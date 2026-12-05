@@ -1,0 +1,99 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'How to get an apostille in Kentucky';
+const description = 'Kentucky apostilles from the Secretary of State in Frankfort: $5 per document by mail, walk-in or online. Mail requests are done within 3 business days, walk-ins while you wait, and electronically notarized PDFs can get an e-Apostille by email. Paper notarizations need a County Clerk certification first.';
+const PAGE = 'https://www.sos.ky.gov/bus/apostilles/Pages/default.aspx';
+const FORM = 'https://www.sos.ky.gov/admin/Documents/ApostilleAuthentication.pdf';
+const KRS = 'https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=49515';
+const PORTAL = 'https://web.sos.ky.gov/apostille/eapostillerequest.aspx';
+const VERIFY = 'https://web.sos.ky.gov/apostille/verification.aspx';
+const HCCH_US = 'https://www.hcch.net/en/states/authorities/details3/?aid=353';
+const CHART = 'https://assets.hcch.net/docs/e8e7549d-e34a-452f-9fa3-cf2241aa4197.pdf';
+---
+<Base title={title} description={description} updated="2026-12-04">
+  <h1>How to get an apostille in Kentucky</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Mail the document, the Request for Apostille or Authentication form, and $5 per document (check payable to the Kentucky State Treasurer) to the Office of the Secretary of State, Authentications and Apostilles, P.O. Box 718, Frankfort, KY 40602. Mailed requests are completed within 3 business days. Walk-in requests at 1025 Capital Center Drive, Suite 201, Frankfort, are done while you wait.<Src href={PAGE} /><Src href={FORM} label="form" /></p></div>
+  <p class="lede">The Kentucky Secretary of State certifies official signatures on public documents issued in Kentucky, and has adopted a <strong>single certificate</strong> for both apostilles and authentications, so you get the same certificate whether or not the destination is a Hague Convention country.<Src href={PAGE} /> The Secretary of State and the Assistant Secretary of State are the designated signers under the U.S. filing with the Hague Conference.<Src href={HCCH_US} /></p>
+
+  <h2>Fees, speed, and contact</h2>
+  <div class="tablewrap">
+    <table>
+      <thead>
+        <tr><th>How you file</th><th>Fee</th><th>How long</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>By mail</td><td>$5 per document<Src href={PAGE} /></td><td>Completed within 3 business days, returned by USPS First-Class Mail<Src href={PAGE} /></td></tr>
+        <tr><td>Walk-in, Frankfort</td><td>$5 per document<Src href={PAGE} /></td><td>Completed while you wait<Src href={PAGE} /></td></tr>
+        <tr><td>Online (e-Apostille, PDF)</td><td>$5 per document<Src href={KRS} label="KRS 423.430" /></td><td>—</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul>
+    <li><strong>Mail to:</strong> Office of the Secretary of State, Authentications and Apostilles, P.O. Box 718, Frankfort, KY 40602<Src href={PAGE} /></li>
+    <li><strong>Walk-in:</strong> 1025 Capital Center Drive, Suite 201, Frankfort, Monday to Friday, 8 a.m. to 4 p.m.<Src href={PAGE} /></li>
+    <li><strong>Payment by mail:</strong> checks payable to the Kentucky State Treasurer.<Src href={FORM} label="form" /></li>
+    <li><strong>Faster return:</strong> include a self-addressed prepaid FedEx, UPS, or USPS Priority label to speed up the return and add tracking.<Src href={PAGE} /></li>
+    <li><strong>Questions:</strong> (502) 564-3490, fax (502) 564-5687, or the email form on the Secretary of State’s apostille page.<Src href={PAGE} /></li>
+  </ul>
+  <p>The $5 figure is also set in statute: KRS 423.430(3)(d) lets the Secretary of State charge $5 per document for issuing an electronic certificate of authority or apostille.<Src href={KRS} label="KRS 423.430" /></p>
+
+  <h2>Get the right signature on the document first</h2>
+  <p>Kentucky rejects requests for documents that don’t carry the signatures it needs.<Src href={PAGE} /> What that means for each kind of document:</p>
+  <div class="tablewrap">
+    <table>
+      <thead>
+        <tr><th>Document</th><th>What Kentucky needs before the apostille</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Birth, marriage, divorce, or single-status certificate</td><td>A certified copy from the Kentucky Office of Vital Statistics bearing the signature of the <em>current</em> State Registrar. Order a current copy from Vital Statistics at (502) 564-4212.<Src href={PAGE} /></td></tr>
+        <tr><td>Paper notarized documents (affidavits, powers of attorney, letters)</td><td>Notarized by a Kentucky notary public, and then the notary’s signature certified by the County Clerk of the county where the notary is registered.<Src href={PAGE} /></td></tr>
+        <tr><td>Transcripts and diplomas</td><td>The school official’s signature notarized by a Kentucky notary, then the notary’s signature certified by the County Clerk. Many schools issue notarized records.<Src href={PAGE} /></td></tr>
+        <tr><td>Kentucky criminal background check</td><td>Ask the Kentucky State Police for a notarized background check, (502) 227-8700, then have the County Clerk certify the notary. Background checks from the Administrative Office of the Courts lack the required signatures and can’t be apostilled directly.<Src href={PAGE} /></td></tr>
+        <tr><td>County Clerk records</td><td>Certified copies signed by a current County Clerk or Deputy Clerk.<Src href={PAGE} /></td></tr>
+        <tr><td>Circuit or District Court records</td><td>Take them to the corresponding County Clerk to certify the Circuit Clerk’s signature first.<Src href={PAGE} /></td></tr>
+        <tr><td>A document that can’t otherwise be notarized</td><td>An Affidavit of True Copy, sworn and notarized by a Kentucky notary, with the notary certified by the County Clerk. Check with the embassy or consulate that this will be accepted.<Src href={PAGE} /></td></tr>
+        <tr><td>FBI checks, IRS records, passports, other federal documents</td><td>Not Kentucky’s to certify: these go to the U.S. Department of State. U.S. District Court documents are certified by the court that issued them.<Src href={PAGE} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Documents issued in another state, a foreign country, or by the U.S. government must be certified in that jurisdiction, not in Kentucky.<Src href={PAGE} /></p>
+
+  <h2>Kentucky e-Apostilles</h2>
+  <p>Kentucky can issue the apostille as a PDF and email it to you. Submit through the <a href={PORTAL} target="_blank" rel="noopener">online request portal</a> and pay there.<Src href={PAGE} /> The rules for the online route:</p>
+  <ul>
+    <li>Upload one PDF per request, and make a separate request for each destination country.<Src href={PORTAL} label="portal" /></li>
+    <li>The document must be certified by a Kentucky County Clerk or Deputy County Clerk, certified by a public university registrar, or electronically notarized by an authorized Kentucky Online Notary Public.<Src href={PORTAL} label="portal" /></li>
+    <li>Electronically notarized documents skip the County Clerk step, but they must be submitted through the portal.<Src href={PAGE} /></li>
+    <li>The online option isn’t available for vital records such as birth certificates.<Src href={PAGE} /></li>
+  </ul>
+  <p>The Hague Conference’s e-APP chart lists Kentucky as issuing e-Apostilles since May 2024 and keeping an online register.<Src href={CHART} /> Before you choose the PDF route, confirm the receiving authority will take an electronic apostille. If you plan to notarize online, the notary has to be an authorized Kentucky online notary; see <a href="/online-notarization-for-apostille/">online notarization for apostille documents</a> for how state rules differ.</p>
+
+  <h2>Checking a Kentucky apostille</h2>
+  <p>Anyone can confirm a certificate on the Secretary of State’s <a href={VERIFY} target="_blank" rel="noopener">apostille and authentication verification page</a>.<Src href={PAGE} /> More on how this works in other states: <a href="/how-to-verify-an-apostille/">how to verify an apostille</a>.</p>
+
+  <HelpCTA state="Kentucky" />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/tennessee-apostille/">Tennessee apostille</a>: another state that adds a County Clerk step for notarized documents.</li>
+    <li><a href="/missouri-apostille/">Missouri apostille</a></li>
+    <li><a href="/virginia-apostille/">Virginia apostille</a></li>
+    <li><a href="/apostille-vs-authentication/">Apostille versus authentication</a></li>
+    <li><a href="/apostille-finder/">Apostille finder</a></li>
+    <li><a href="/apostille-offices-by-state/">Apostille offices by state</a></li>
+    <li><a href="/">All state guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={PAGE} target="_blank" rel="noopener">Apostilles and Authentications (Kentucky Secretary of State)</a></li>
+    <li><a href={FORM} target="_blank" rel="noopener">Request for Apostille or Authentication (mail form, PDF)</a></li>
+    <li><a href={PORTAL} target="_blank" rel="noopener">Submit Request for Apostille (e-Apostille portal)</a></li>
+    <li><a href={KRS} target="_blank" rel="noopener">KRS 423.430, Fees (Kentucky General Assembly)</a></li>
+    <li><a href={CHART} target="_blank" rel="noopener">HCCH Implementation Chart of the e-APP</a></li>
+    <li><a href={HCCH_US} target="_blank" rel="noopener">United States of America, Competent Authorities (HCCH)</a></li>
+  </ul>
+  <p class="meta">Checked December 4, 2026.</p>
+</Base>

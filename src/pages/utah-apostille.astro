@@ -1,0 +1,101 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'How to get an apostille in Utah';
+const description = 'Utah apostilles come from the Lieutenant Governor, not a Secretary of State: $5 per document by mail (order online first, processed in 1 to 3 business days), or $20 per document at a same-day appointment in Salt Lake City, with $5 for each extra document from the same signer. Digital e-Apostilles are available for most documents except Utah birth and death records.';
+const PAGE = 'https://authentications.utah.gov/process-from-home-page/';
+const FAQ = 'https://authentications.utah.gov/frequently-asked-questions/';
+const JULY = 'https://authentications.utah.gov/updates/changes-effective-july-1st-2026/';
+const ORDER = 'https://apostille-xpress.com/utah';
+const VERIFY = 'https://verifyapostille.utah.gov/';
+const HCCH_US = 'https://www.hcch.net/en/states/authorities/details3/?aid=353';
+const CHART = 'https://assets.hcch.net/docs/e8e7549d-e34a-452f-9fa3-cf2241aa4197.pdf';
+---
+<Base title={title} description={description} updated="2026-12-04">
+  <h1>How to get an apostille in Utah</h1>
+  <div class="answer"><p><strong>Short answer:</strong> In Utah, apostilles come from the Office of the Lieutenant Governor. Place the request online first, then mail the original with the printed order delivery form and $5 per document; mail-in requests are processed within 1 to 3 business days of arrival. For same-day service, book an appointment at the State Capitol in Salt Lake City: $20 for the first document, and $5 for each extra document signed by the same official or notary.<Src href={PAGE} /><Src href={FAQ} label="FAQ" /></p></div>
+  <p class="lede">Utah is one of the few states where the apostille authority isn’t a Secretary of State. The U.S. filing with the Hague Conference names the Lieutenant Governor, the Deputy Lieutenant Governor, and an Administrative Assistant as Utah’s designated signers.<Src href={HCCH_US} /> Utah uses one <strong>universal certificate</strong>: it serves as an apostille for Hague Convention countries and as a certificate of authentication for every other country.<Src href={PAGE} /></p>
+
+  <h2>Fees</h2>
+  <div class="tablewrap">
+    <table>
+      <thead>
+        <tr><th>Service</th><th>State fee</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>In-person, same-day (appointment)</td><td>$20 per document<Src href={PAGE} /></td></tr>
+        <tr><td>Each extra document signed by the same public official or notary</td><td>$5 (after the first $20 document)<Src href={PAGE} /></td></tr>
+        <tr><td>Mail-in paper document</td><td>$5 per document<Src href={PAGE} /></td></tr>
+        <tr><td>Electronic document</td><td>$5 per document, plus the digital delivery charge below<Src href={PAGE} /></td></tr>
+        <tr><td>Adoption document</td><td>$5 per document<Src href={PAGE} /></td></tr>
+        <tr><td>Inter-governmental authentication (paper or electronic)</td><td>$20 per document<Src href={PAGE} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p><strong>How the “same signer” rate works:</strong> three documents brought in person and all signed by the same Utah notary cost $20 + $5 + $5 = $30. Two documents signed by different court clerks cost $20 + $20 = $40, because the $5 rate applies only to a repeat signer.<Src href={FAQ} label="FAQ" /> The same logic applies by mail, where every document starts at $5.<Src href={FAQ} label="FAQ" /></p>
+  <p><strong>Digital delivery charge:</strong> a digital apostille is delivered through the State’s contracted platform, and that provider, not the State, collects a separate charge. The Lieutenant Governor’s services page gives it as $69.95, while the same page’s summary and the FAQ show $55, so check the total at checkout.<Src href={PAGE} /><Src href={FAQ} label="FAQ" /> Paper apostilles don’t carry this charge.<Src href={PAGE} /></p>
+  <p><strong>Payment:</strong> all major credit and debit cards; checks or money orders payable to “State of Utah”; cash in person only (sending cash by mail is discouraged).<Src href={PAGE} /></p>
+
+  <h2>By mail: order online first</h2>
+  <p>Every mail-in request now has to start online. Create a free account on the State’s <a href={ORDER} target="_blank" rel="noopener">ApostilleXpress ordering portal</a>, place the order, then mail:<Src href={PAGE} /><Src href={FAQ} label="FAQ" /></p>
+  <ol>
+    <li>Payment (check, money order, or card details on the form)<Src href={PAGE} /></li>
+    <li>A printed copy of your online order delivery form<Src href={PAGE} /></li>
+    <li>The original document or documents<Src href={PAGE} /></li>
+    <li>A self-addressed envelope. Without a prepaid label, documents come back by USPS First-Class Mail with no tracking, and the office isn’t responsible for items lost in transit, so a tracked return envelope is strongly recommended.<Src href={PAGE} /></li>
+  </ol>
+  <ul>
+    <li><strong>USPS address:</strong> Office of the Lieutenant Governor, PO Box 142325, Salt Lake City, Utah 84114<Src href={PAGE} /></li>
+    <li><strong>FedEx or UPS address:</strong> Office of the Lieutenant Governor, 350 North State Street, Suite 220, Salt Lake City, Utah 84114<Src href={PAGE} /></li>
+    <li><strong>Processing:</strong> 1 to 3 business days from the day the office receives your documents. USPS mail goes through State Mail and a security check first, which adds a couple of days, so the office suggests FedEx or UPS.<Src href={PAGE} /></li>
+  </ul>
+  <p>The office no longer accepts documents in its drop box, and anything you mail in has to be mailed back; you can’t mail it and pick it up in person.<Src href={PAGE} /></p>
+
+  <h2>In person: appointments only</h2>
+  <p>Utah doesn’t take walk-ins. Book an appointment at the Utah State Capitol, 350 North State Street, Suite 220, Salt Lake City; parking is on the east side of the Capitol Hill complex.<Src href={PAGE} /><Src href={FAQ} label="FAQ" /> Advance slots open two weeks ahead, and same-day afternoon slots open at 10 a.m. each business day.<Src href={JULY} label="July 2026 notice" /> Fill in the paper request form completely before your appointment.<Src href={JULY} label="July 2026 notice" /> Plan to receive your documents within 10 minutes to 2 hours of your appointment time.<Src href={FAQ} label="FAQ" /> Office hours are Monday to Friday, 8 a.m. to 5 p.m., except state and federal holidays; phone 801-538-1041.<Src href={PAGE} /></p>
+
+  <h2>Digital e-Apostilles</h2>
+  <ul>
+    <li>You can ask for a paper apostille, a digital one, or both. A digital apostille is emailed after processing, can be shared with several recipients, and is legally equivalent to paper.<Src href={PAGE} /></li>
+    <li>Digital delivery isn’t available for vital records issued by the Utah Division of Vital Records and Statistics, such as birth and death certificates.<Src href={PAGE} /><Src href={FAQ} label="FAQ" /></li>
+    <li>Upload clear scans, not photos: remove staples and include every page, including the notary certificate.<Src href={FAQ} label="FAQ" /></li>
+    <li>Acceptance is up to the receiving authority. Utah tells applicants to check the list of accepting countries and confirm with the foreign agency before ordering.<Src href={FAQ} label="FAQ" /></li>
+  </ul>
+  <p>The Hague Conference’s e-APP chart lists Utah’s Office of Lieutenant Governor as issuing e-Apostilles from July 2026, with an e-Register.<Src href={CHART} /> Any Utah certificate, paper or digital, can be checked on the <a href={VERIFY} target="_blank" rel="noopener">Utah verification portal</a>.<Src href={PAGE} /> See <a href="/how-to-verify-an-apostille/">how to verify an apostille</a>.</p>
+
+  <h2>What Utah will and won’t certify</h2>
+  <ul>
+    <li><strong>Notarized documents</strong> need the original document with original signatures (not a photocopy) and a complete, compliant notarial certificate. The office can’t notarize and authenticate at the same visit.<Src href={FAQ} label="FAQ" /></li>
+    <li><strong>Utah documents and Utah notaries only.</strong> Documents produced by other states, or notarized by an out-of-state notary, go to that state’s office.<Src href={FAQ} label="FAQ" /></li>
+    <li><strong>Federal documents.</strong> FBI background checks and certified federal agency documents go to the U.S. Department of State; federal court documents are authenticated by the federal court that issued them.<Src href={FAQ} label="FAQ" /></li>
+    <li><strong>Powers of attorney</strong> can be authenticated only if the notary didn’t attest to the contents, unless the notary is also a licensed attorney.<Src href={FAQ} label="FAQ" /></li>
+    <li><strong>Translations.</strong> The office doesn’t translate documents and doesn’t require them to be in English.<Src href={FAQ} label="FAQ" /></li>
+    <li><strong>Which documents you need</strong> is for the destination country to say; the office can’t decide that for you.<Src href={FAQ} label="FAQ" /></li>
+  </ul>
+  <p>Utah’s FAQ also notes that an apostille doesn’t expire under the Hague Convention.<Src href={FAQ} label="FAQ" /> More on that: <a href="/does-an-apostille-expire/">does an apostille expire?</a></p>
+
+  <HelpCTA state="Utah" />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/colorado-apostille/">Colorado apostille</a>: a neighboring state with its own walk-in expedite option.</li>
+    <li><a href="/arizona-apostille/">Arizona apostille</a></li>
+    <li><a href="/washington-apostille/">Washington apostille</a>: another universal-certificate state.</li>
+    <li><a href="/apostille-vs-authentication/">Apostille versus authentication</a></li>
+    <li><a href="/apostille-finder/">Apostille finder</a></li>
+    <li><a href="/apostille-offices-by-state/">Apostille offices by state</a></li>
+    <li><a href="/">All state guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={PAGE} target="_blank" rel="noopener">Authentication Services (Apostille / Certificate), Office of the Utah Lieutenant Governor</a></li>
+    <li><a href={FAQ} target="_blank" rel="noopener">Authentications FAQs (Office of the Utah Lieutenant Governor)</a></li>
+    <li><a href={JULY} target="_blank" rel="noopener">Changes Effective July 1st 2026 (Office of the Utah Lieutenant Governor)</a></li>
+    <li><a href={VERIFY} target="_blank" rel="noopener">Utah apostille verification portal</a></li>
+    <li><a href={CHART} target="_blank" rel="noopener">HCCH Implementation Chart of the e-APP</a></li>
+    <li><a href={HCCH_US} target="_blank" rel="noopener">United States of America, Competent Authorities (HCCH)</a></li>
+  </ul>
+  <p class="meta">Checked December 4, 2026.</p>
+</Base>

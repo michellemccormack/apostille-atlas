@@ -1,0 +1,88 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'How to get an apostille in Tennessee';
+const description = 'Tennessee apostilles from the Secretary of State in Nashville: $2 per document with form SS-4504, by mail or at the customer service desk (arrive by 2:00 p.m. Central for same-day service). Notarized documents need a County Clerk certification first; vital records signed by the State Registrar do not.';
+const GUIDE = 'https://sos.tn.gov/businesses/guides/apostille-authentication-guide';
+const FORM = 'https://sos-prod.tnsosgovfiles.com/s3fs-public/division/Businesses/document/SS-4504.pdf';
+const FEES = 'https://sos.tn.gov/businesses/services/business-forms-fees';
+const FAQ = 'https://sos.tn.gov/businesses/faqs';
+const CONTACT = 'https://sos.tn.gov/businesses/pages/contact-us';
+const VITAL = 'https://vitalrecords.tn.gov/hc/en-us/articles/36324720552979-I-have-been-told-that-I-need-to-get-an-apostille-on-my-certificate-How-do-I-do-that';
+const VERIFY = 'https://tncab.tnsos.gov/portal/apostille-search';
+const HCCH_US = 'https://www.hcch.net/en/states/authorities/details3/?aid=353';
+const CHART = 'https://assets.hcch.net/docs/e8e7549d-e34a-452f-9fa3-cf2241aa4197.pdf';
+---
+<Base title={title} description={description} updated="2026-12-04">
+  <h1>How to get an apostille in Tennessee</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Send the document, the completed Apostille or Authentication Request Form (SS-4504), the county where it was certified, and $2 per document to Office of Authentications, Tennessee Secretary of State, Business Services Division, ATTN: ATS Section, 312 Rosa L. Parks Ave, 6th Floor, Nashville, TN 37243. Or go in person to the 3rd-floor customer service desk and arrive by 2:00 p.m. Central for same-day service.<Src href={GUIDE} /><Src href={FORM} label="form" /></p></div>
+  <p class="lede">The Tennessee Department of State’s Business Services Division issues apostilles and authentications for documents executed, issued, or certified by Tennessee County Clerks, the Tennessee State Registrar, and the Tennessee Secretary of State.<Src href={FAQ} /> That list is the key to Tennessee: most notarized papers have to pass through a County Clerk before the state will touch them.</p>
+
+  <h2>Fees, speed, and contact</h2>
+  <div class="tablewrap">
+    <table>
+      <thead>
+        <tr><th>Item</th><th>Tennessee rule</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>State fee</td><td>$2.00 for each apostille or authentication<Src href={FORM} label="form" /><Src href={FEES} label="fee list" /></td></tr>
+        <tr><td>Mail to</td><td>Office of Authentications, Tennessee Secretary of State, Business Services Division, ATTN: ATS Section, 312 Rosa L. Parks Ave, 6th Floor, Nashville, TN 37243<Src href={GUIDE} /></td></tr>
+        <tr><td>In person</td><td>Customer service desk, 312 Rosa L. Parks Ave, 3rd Floor, Nashville, Monday to Friday 8:00 a.m. to 4:15 p.m. Central, except state holidays<Src href={GUIDE} /></td></tr>
+        <tr><td>Same-day service</td><td>Arrive in person by 2:00 p.m. Central<Src href={GUIDE} /></td></tr>
+        <tr><td>Mail processing time</td><td>—</td></tr>
+        <tr><td>Contact</td><td>Apostilles &amp; Authentications Section, (615) 741-0536, TNSOS.ATS@tnsos.gov<Src href={CONTACT} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>The form asks for the number of certificates times $2.00, so three documents come to $6.00.<Src href={FORM} label="form" /> If you are paying for a vital record and its apostille through the Office of Vital Records, the apostille fee goes on a separate check payable to the Tennessee Secretary of State.<Src href={VITAL} label="Vital Records" /></p>
+
+  <h2>Which documents need a notary and a County Clerk</h2>
+  <ul>
+    <li><strong>No notarization needed:</strong> documents signed by the Tennessee State Registrar (birth, death, marriage, and divorce certificates) and documents signed by the Tennessee Secretary of State.<Src href={FORM} label="form" /></li>
+    <li><strong>Notarize, then County Clerk:</strong> for other documents, such as school transcripts, diplomas, and background checks, first have the document notarized by a Tennessee notary. Then take it to the County Clerk of the county where that notary was commissioned to have the notary’s signature certified.<Src href={FORM} label="form" /><Src href={GUIDE} /></li>
+    <li><strong>Tell the office the county.</strong> Your request must include the county of certification.<Src href={GUIDE} /></li>
+  </ul>
+  <p>The County Clerk step is the one people miss. The Secretary of State certifies the signatures of County Clerks, the State Registrar, and the Secretary of State, not a notary’s signature directly, so the clerk’s certification is what makes a notarized document eligible.<Src href={FAQ} /></p>
+
+  <h2>Birth, death, and marriage certificates</h2>
+  <p>If you already hold a certified copy, send it straight to the Secretary of State with the $2.00 fee per document. If you don’t, the Tennessee Office of Vital Records can handle both in one request: follow its instructions for a certified copy, include one check to the Office of Vital Records for the copies and a second check to the Tennessee Secretary of State for the apostille. Vital Records then forwards everything to the Secretary of State, which adds the apostille and returns the documents to you.<Src href={VITAL} label="Vital Records" /></p>
+
+  <h2>Apostille or authentication?</h2>
+  <p>Tennessee issues two different certificates, and you choose one on form SS-4504: an <strong>apostille</strong> for a country that is party to the Hague Convention, or an <strong>authentication</strong> for one that isn’t. The form makes the country choice your responsibility.<Src href={FORM} label="form" /> If you’re unsure, the Secretary of State suggests asking the receiving country’s consulate or the U.S. Department of State’s authentication office.<Src href={GUIDE} /></p>
+  <p>An authentication needs one more step: the U.S. Department of State must certify the Tennessee Secretary of State’s signature. Tennessee gives its address as Office of Authentications, U.S. Department of State, CA/PPT/S/TP/AUT, 1st Floor, 1150 Passport Services PL, Dulles, VA 20189-1150, telephone (202) 485-8000.<Src href={GUIDE} /> An apostille doesn’t need that step.<Src href={FAQ} /> Check the destination on <a href="/apostille-countries/">apostille by country</a>, and see <a href="/apostille-vs-authentication/">apostille versus authentication</a>.</p>
+
+  <h2>Getting your documents back</h2>
+  <ul>
+    <li><strong>FedEx or UPS return:</strong> enclose a prepaid return label with your own name as both sender and recipient. A label showing the Tennessee Secretary of State as sender can’t be used. Without a proper label, documents are processed and returned by regular mail.<Src href={GUIDE} /></li>
+    <li><strong>International return address:</strong> enclose a prepaid label from USPS International, DHL Express, FedEx International, or UPS Worldwide, with your name as sender and recipient, plus any customs paperwork. Documents without the proper label are rejected.<Src href={GUIDE} /></li>
+  </ul>
+
+  <h2>Checking a Tennessee apostille</h2>
+  <p>Tennessee keeps an online register, the <a href={VERIFY} target="_blank" rel="noopener">apostille search</a>, which the Hague Conference lists as Tennessee’s e-Register.<Src href={HCCH_US} /><Src href={CHART} label="e-APP chart" /> The e-APP chart doesn’t list Tennessee as issuing electronic apostilles.<Src href={CHART} label="e-APP chart" /> See <a href="/how-to-verify-an-apostille/">how to verify an apostille</a>.</p>
+
+  <HelpCTA state="Tennessee" />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/kentucky-apostille/">Kentucky apostille</a>: also a County Clerk state, at $5 per document.</li>
+    <li><a href="/georgia-apostille/">Georgia apostille</a></li>
+    <li><a href="/north-carolina-apostille/">North Carolina apostille</a></li>
+    <li><a href="/does-an-apostille-expire/">Does an apostille expire?</a></li>
+    <li><a href="/apostille-finder/">Apostille finder</a></li>
+    <li><a href="/apostille-offices-by-state/">Apostille offices by state</a></li>
+    <li><a href="/">All state guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={GUIDE} target="_blank" rel="noopener">Apostille &amp; Authentication Guide (Tennessee Secretary of State)</a></li>
+    <li><a href={FORM} target="_blank" rel="noopener">Apostille or Authentication Request Form SS-4504 (PDF)</a></li>
+    <li><a href={FEES} target="_blank" rel="noopener">Business Forms &amp; Fees (Tennessee Secretary of State)</a></li>
+    <li><a href={FAQ} target="_blank" rel="noopener">Frequently Asked Questions for Businesses (Tennessee Secretary of State)</a></li>
+    <li><a href={CONTACT} target="_blank" rel="noopener">Business Services Division contact page</a></li>
+    <li><a href={VITAL} target="_blank" rel="noopener">Apostilles on vital records (Tennessee Office of Vital Records)</a></li>
+    <li><a href={HCCH_US} target="_blank" rel="noopener">United States of America, Competent Authorities (HCCH)</a></li>
+  </ul>
+  <p class="meta">Checked December 4, 2026.</p>
+</Base>
