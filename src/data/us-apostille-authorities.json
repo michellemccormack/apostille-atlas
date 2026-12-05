@@ -164,10 +164,10 @@
   "competent_authority": "Secretary of State",
   "designated_signers": "Secretary of State; Assistant Secretary of State",
   "verify_apostille_url": "https://web.sos.ky.gov/apostille/verification.aspx",
-  "our_guide": null,
+  "our_guide": "/kentucky-apostille/",
   "source_url": "https://www.hcch.net/en/states/authorities/details3/?aid=353",
   "hcch_page_updated": "2 September 2026",
-  "last_checked": "2026-11-28"
+  "last_checked": "2026-12-04"
  },
  {
   "jurisdiction": "Louisiana",
@@ -414,10 +414,10 @@
   "competent_authority": "Secretary of State",
   "designated_signers": "Secretary of State",
   "verify_apostille_url": "https://tncab.tnsos.gov/portal/apostille-search",
-  "our_guide": null,
+  "our_guide": "/tennessee-apostille/",
   "source_url": "https://www.hcch.net/en/states/authorities/details3/?aid=353",
   "hcch_page_updated": "2 September 2026",
-  "last_checked": "2026-11-23"
+  "last_checked": "2026-12-04"
  },
  {
   "jurisdiction": "Texas",
@@ -434,10 +434,10 @@
   "competent_authority": "Lieutenant Governor",
   "designated_signers": "Lieutenant Governor; Deputy Lieutenant Governor; Administrative Assistant",
   "verify_apostille_url": "https://verifyapostille.utah.gov/",
-  "our_guide": null,
+  "our_guide": "/utah-apostille/",
   "source_url": "https://www.hcch.net/en/states/authorities/details3/?aid=353",
   "hcch_page_updated": "2 September 2026",
-  "last_checked": "2026-11-28"
+  "last_checked": "2026-12-04"
  },
  {
   "jurisdiction": "Vermont",
