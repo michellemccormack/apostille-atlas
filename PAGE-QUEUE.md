@@ -53,11 +53,17 @@ December 4, 2026:
 - [x] Tennessee apostille (/tennessee-apostille/)
 - [x] Utah apostille (/utah-apostille/), from the Lieutenant Governor's authentications site
 
+December 5, 2026:
+
+- [x] Oregon apostille (/oregon-apostille/)
+- [x] Wisconsin apostille (/wisconsin-apostille/), covering both the Secretary of State and DFI
+- [x] South Carolina apostille (/south-carolina-apostille/)
+
 ## Queued (next first)
 
-- [ ] Illinois apostille (ilsos.gov unreachable from our network on Nov 22, 23, 24, 25, 27, and 28 and Dec 4, 2026; official page is https://www.ilsos.gov/departments/index/apostilles.html)
-- [ ] Ohio apostille (ohiosos.gov returned 403 Nov 23, 24, 25, and 27; on Nov 28 the redesigned site showed only a general page with no fee, address or form; 403 and fetch timeout Dec 4)
-- [ ] Federal documents: apostilles from the U.S. Department of State Office of Authentications (needs travel.state.gov, 403 again Nov 28 and Dec 4; Form DS-4194 at eforms.state.gov loads and gives $20 per document)
+- [ ] Illinois apostille (ilsos.gov unreachable from our network on Nov 22, 23, 24, 25, 27, and 28 and Dec 4 and 5, 2026; official page is https://www.ilsos.gov/departments/index/apostilles.html)
+- [ ] Ohio apostille (ohiosos.gov returned 403 Nov 23, 24, 25, and 27; on Nov 28 the redesigned site showed only a general page with no fee, address or form; 403 and fetch timeout Dec 4; 403 Dec 5)
+- [ ] Federal documents: apostilles from the U.S. Department of State Office of Authentications (needs travel.state.gov, 403 again Nov 28, Dec 4 and Dec 5; Form DS-4194 at eforms.state.gov loads and gives $20 per document)
 - [ ] FBI background check apostille (FBI Identity History Summary plus State Department; needs fbi.gov and travel.state.gov, both refused us Dec 4)
 - [ ] Birth certificate apostille: which office issues it, state by state, from the official pages already cited
 - [ ] Diploma and transcript apostilles: the notarization rule in each covered state
@@ -73,9 +79,11 @@ December 4, 2026:
 - [ ] Single status affidavit / certificate of no impediment for marriage abroad
 - [ ] Nevada apostille (Secretary of State; e-Register listed by the HCCH; nvsos.gov served a bot check Dec 4)
 - [ ] e-Apostilles: which U.S. states issue them and whether the destination must accept them (HCCH e-APP chart and Notice on the Acceptance of e-Apostilles)
-- [ ] Oregon apostille (Secretary of State Corporation Division)
-- [ ] Wisconsin apostille (Department of Financial Institutions, not the Secretary of State)
-- [ ] South Carolina apostille (Secretary of State)
 - [ ] Apostille for documents going to India (official Indian embassy or consulate pages)
 - [ ] Apostille for a U.S. document going to the Philippines (HCCH status plus Philippine embassy page)
 - [ ] Apostilling a document notarized in a different state from where you live (which state's office handles it)
+- [ ] Iowa apostille (Secretary of State)
+- [ ] Alabama apostille (Secretary of State)
+- [ ] Louisiana apostille (Secretary of State; the HCCH filing lists its designated signers)
+- [ ] Apostille for a document going to Germany (HCCH status plus official German mission pages on U.S. documents)
+- [ ] Apostille for a U.S. document going to Brazil (HCCH status plus Brazilian consulate pages)
