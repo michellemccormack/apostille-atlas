@@ -1,0 +1,85 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'How to get an apostille in South Carolina';
+const description = 'South Carolina apostilles come from the Secretary of State in Columbia: $5 per document (not per page), with the Authentication Cover Letter and a prepaid return envelope. Foreign-language documents need a notarized English translation by law, and non-Hague documents go on to the U.S. Department of State.';
+const PAGE = 'https://www.sos.sc.gov/services-and-filings/apostilles';
+const COVER = 'https://sos.sc.gov/sites/sos/files/Documents/Mail%20In%20Service/Apostilles/AuthenticationCoverLetter2026.pdf';
+const VITAL = 'https://sos.sc.gov/services-and-filings/apostilles/certification-vital-records';
+const NOTARY = 'https://sos.sc.gov/services-and-filings/apostilles/certifications-commissioned-south-carolina-notaries-public';
+const NONHAGUE = 'https://sos.sc.gov/services-and-filings/apostilles/certifications-non-hague-convention-countries';
+const HCCH_US = 'https://www.hcch.net/en/states/authorities/details3/?aid=353';
+---
+<Base title={title} description={description} updated="2026-12-05">
+  <h1>How to get an apostille in South Carolina</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Send the South Carolina Authentication Cover Letter, the documents, a self-addressed stamped return envelope and $5 per document to the SC Secretary of State’s Office, Attn: Authentications, 1205 Pendleton Street, Suite 525, Columbia, SC 29201. You can also deliver by UPS or FedEx, or hand-deliver between 8:30 a.m. and 4:30 p.m.<Src href={PAGE} /> The fee is per document, not per page.<Src href={COVER} label="cover letter" /></p></div>
+  <p class="lede">The U.S. filing with the Hague Conference names the South Carolina Secretary of State as the state’s competent authority.<Src href={HCCH_US} /> The office certifies the signature of an official whose signature is on file with it, or of a commissioned South Carolina notary public.<Src href={PAGE} /></p>
+
+  <h2>Fee, payment and return</h2>
+  <div class="tablewrap">
+    <table>
+      <thead>
+        <tr><th>Item</th><th>Detail</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>State fee</td><td>$5.00 per document, not per page<Src href={COVER} label="cover letter" /></td></tr>
+        <tr><td>Payment</td><td>Cash, personal, business or cashier’s check, or money order, payable to “South Carolina Secretary of State,” in U.S. currency<Src href={COVER} label="cover letter" /></td></tr>
+        <tr><td>Return by mail</td><td>A self-addressed return envelope with prepaid postage is required<Src href={COVER} label="cover letter" /></td></tr>
+        <tr><td>Pick up</td><td>Give a daytime phone number and an email address on the cover letter<Src href={COVER} label="cover letter" /></td></tr>
+        <tr><td>Processing time</td><td>—</td></tr>
+        <tr><td>Phone</td><td>(803) 734-2512<Src href={COVER} label="cover letter" /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>The office doesn’t publish a processing time on its apostille pages. If you live outside the United States, put an email address on the cover letter: the office won’t make international phone calls about a request.<Src href={COVER} label="cover letter" /></p>
+
+  <h2>The cover letter</h2>
+  <p>The <a href={COVER} target="_blank" rel="noopener">Authentication Cover Letter</a> (in English and Spanish, revised July 2026) asks for your contact details, the destination country, the number of documents, any special instructions, and whether you want the documents mailed back or picked up.<Src href={COVER} label="cover letter" /> The destination country matters: certificates are issued only for documents going to a foreign country, and the country decides whether you get an apostille or an authentication.<Src href={PAGE} /></p>
+
+  <h2>Documents in a foreign language</h2>
+  <p>This is South Carolina’s unusual rule. Every document in a foreign language must come with an English translation signed by the translator, with the translator’s signature notarized, and the cover letter says that translation is required by statute even if you don’t want it authenticated.<Src href={PAGE} /><Src href={COVER} label="cover letter" /> Going the other way, when a foreign-language translation of an English document needs an apostille, the translator signs it before a notary.<Src href={PAGE} /></p>
+
+  <h2>How each document must be prepared</h2>
+  <ul>
+    <li><strong>Notarized documents</strong> need a complete notarial certificate that states the facts the notary attested to, for example “Sworn and subscribed before me on this __ day of __, 20__.”<Src href={NOTARY} label="notaries" /><Src href={COVER} label="cover letter" /> Documents signed by people whose signatures aren’t on file with the Secretary of State must be notarized by a commissioned South Carolina notary.<Src href={NOTARY} label="notaries" /></li>
+    <li><strong>School transcripts, report cards and letters</strong> must be signed by a school official, and that signature notarized.<Src href={NOTARY} label="notaries" /></li>
+    <li><strong>Background checks</strong> from SLED, a sheriff or a police department must be signed by an official there and notarized. A records check obtained from the internet can’t be authenticated.<Src href={NOTARY} label="notaries" /></li>
+    <li><strong>Vital records</strong> must be certified copies from the issuing agency; photocopies aren’t accepted.<Src href={VITAL} label="vital records" /></li>
+  </ul>
+
+  <h2>Where to get a certified vital record</h2>
+  <ul>
+    <li><strong>Birth and death certificates:</strong> only from the state Vital Records Division.<Src href={VITAL} label="vital records" /></li>
+    <li><strong>Marriage licenses:</strong> from the county Probate Court or the state Vital Records Division.<Src href={VITAL} label="vital records" /></li>
+    <li><strong>Divorce decrees:</strong> from the county Clerk of Court or the state Vital Records Division.<Src href={VITAL} label="vital records" /></li>
+  </ul>
+  <p>The Secretary of State’s page lists the Vital Records Division at 2600 Bull Street, Columbia, SC 29201, (803) 898-3630, and VitalChek at 1-877-284-1008.<Src href={VITAL} label="vital records" /></p>
+
+  <h2>Non-Hague countries</h2>
+  <p>For a country outside the Hague Apostille Convention, the state certificate isn’t enough on its own: after South Carolina authenticates the document, it must also be authenticated by the U.S. Department of State, Office of Authentications.<Src href={NONHAGUE} label="non-Hague" /> See <a href="/apostille-vs-authentication/">apostille versus authentication</a> and <a href="/apostille-countries/">apostille by country</a>.</p>
+  <p>The office also won’t certify documents that appear contrary to state or federal law, interest or policy, and it asks you to check documents for correctness before you call and again before you leave the office.<Src href={PAGE} /></p>
+
+  <HelpCTA state="South Carolina" />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/north-carolina-apostille/">North Carolina apostille</a>: the neighbor to the north.</li>
+    <li><a href="/georgia-apostille/">Georgia apostille</a>: the neighbor to the south and west.</li>
+    <li><a href="/tennessee-apostille/">Tennessee apostille</a></li>
+    <li><a href="/apostille-finder/">Apostille finder</a></li>
+    <li><a href="/apostille-offices-by-state/">Apostille offices by state</a></li>
+    <li><a href="/">All state guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={PAGE} target="_blank" rel="noopener">Apostilles, SC Secretary of State</a></li>
+    <li><a href={COVER} target="_blank" rel="noopener">South Carolina Authentication Cover Letter (revised July 2026)</a></li>
+    <li><a href={VITAL} target="_blank" rel="noopener">Certification of Vital Records, SC Secretary of State</a></li>
+    <li><a href={NOTARY} target="_blank" rel="noopener">Certifications by Commissioned South Carolina Notaries Public, SC Secretary of State</a></li>
+    <li><a href={NONHAGUE} target="_blank" rel="noopener">Certifications for Non-Hague Convention Countries, SC Secretary of State</a></li>
+    <li><a href={HCCH_US} target="_blank" rel="noopener">United States of America, Competent Authorities (HCCH)</a></li>
+  </ul>
+  <p class="meta">Checked December 5, 2026.</p>
+</Base>

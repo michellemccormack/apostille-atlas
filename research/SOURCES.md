@@ -242,3 +242,37 @@ Every fee, address, and processing statement on the live site is taken from one 
 - FBI background check apostille: fbi.gov 403 directly and fetch service timed out, and the State Department half needs travel.state.gov; left queued.
 - Nevada: nvsos.gov serves a bot check (Incapsula) to both direct requests and the fetch service; left queued.
 - "Is my country a Hague Apostille Convention member?" removed from the queue: /apostille-countries/ already answers it from the HCCH status table.
+
+## Oregon (checked 2026-12-05)
+
+- https://sos.oregon.gov/business/pages/how-to-get-authentication-apostille.aspx ($10 per apostille; separate certificate per notarized document, one form for several; originals only, no photocopies; complete notarial certificate; vital records as certified copies from the Oregon Center for Health Statistics or county, county copies with clerk's printed name; transcripts and diplomas: registrar certifies and signature notarized; VitalChek can ship directly to the Corporation Division; Model Apostille Certificate)
+- https://sos.oregon.gov/business/Pages/authenticating-documents-faq.aspx (same form for apostille and authentication, works in all countries; office in Salem only, 255 Capitol St. NE, Suite 151; Oregon vital records only; business documents and notarized bylaws/minutes; police checks signed by an official and notarized, no online records checks; FBI checks and federal documents to U.S. Department of State; federal court documents via Justice Management Division; no translation, translate then notarize; don't remove certificate; Vital Records at 800 N.E. Oregon St., Suite 205, Portland, 971-673-1190 / 888-896-4988)
+- https://sos.oregon.gov/business/Documents/notary-forms/notary-request-for-authentication.pdf (form 6/25: $10.00 per document; check/money order payable to Corporation Division or Visa/Mastercard/Discover/Amex; delivery options pick up, SASE, prepaid FedEx/UPS label; USPS Express/Priority not delivered directly to the office; regular mail if no prepaid label; 255 Capitol St. NE, Suite 151, Salem, OR 97310-1327; (503) 986-2200)
+- https://sos.oregon.gov/business/Documents/notary-pamphlets/1502-apost-auth.pdf (brochure dated 08/2022: $10 per authentication, one per official signature; no cash by mail; regular mail allow 10 business days; FedEx/UPS 2-3 business days; hours Mon-Fri 8 am-5 pm; statement on back of diploma or separate sheet). Page states the brochure date next to these times.
+- https://www.hcch.net/en/states/authorities/details3/?aid=353 (Oregon: Secretary of State, Corporation Division; responded 200 on Dec 5)
+
+## Wisconsin (checked 2026-12-05)
+
+- https://sos.wi.gov/Pages/Apostilles/howto.aspx (SOS issues apostilles and authentications; SOS and DFI both competent authorities; authentications from SOS only; standard estimated 7-20 days from receipt, expedited 2-4 business days, walk-in expedited generally same day; $10 standard, $35 expedited; card, cash, check, money order, no change over $50; online portal with MyWisconsinID, orders cancelled if documents not received in 60 days; wet-ink Wisconsin notarizations only, no electronic notarizations; notarization elements; UW records; other school records certified by registrar then notarized; no out-of-state schools; non-English documents accepted, translation service used; no certificates for U.S. states/territories incl. Puerto Rico; no photocopies of vital records; PO Box 7848, Madison, WI 53707-7848; B41 W State Capitol, Madison, WI 53703; (608) 266-8888; Apostilles@wisconsin.gov; no federal, federal court or other-state documents)
+- https://sos.wi.gov/Pages/Apostilles/OrderForm.aspx (instructions, order form and rejection explanation form in English and Spanish)
+- https://dfi.wi.gov/Pages/ConsumerServices/ApostilleServices/Fees.aspx ($10 standard, 3-7 business days; $35 expedited, 1-2 business days; not including mail; PO Box 7838, Madison, WI 53707-7838; 4822 Madison Yards Way, North Tower, Madison, WI 53705; (608) 266-8915; DFIApostille@dfi.wisconsin.gov)
+- https://dfi.wi.gov/Pages/ConsumerServices/ApostilleServices/FAQApostille.aspx (DFI apostilles for Hague countries only; authentications by SOS; DFI began January 4, 2016; regular up to 7 business days, expedited 2 or less; notarization elements, English recommended, "notario" wording barred for non-attorney notaries; no federal/FBI, federal court, out-of-state vital records, military notaries, federal officials, citizenship certificates, consulate officials)
+- https://dfi.wi.gov/Pages/ConsumerServices/ApostilleServices/GeneralInformation.aspx (free portal account; traditional apostille by mail; e-Apostille by upload or mail, mailed documents destroyed after filling; pay by credit card, debit card or e-check; not for use within the U.S. or territories)
+- https://www.hcch.net/en/states/authorities/details3/?aid=353 (Wisconsin: SOS Government Records Division and DFI Division of Corporate and Consumer Services)
+- DFI's paper request form (APO3500.pdf) returned 404 on Dec 5, so the page links DFI's portal and pages only.
+
+## South Carolina (checked 2026-12-05)
+
+- https://www.sos.sc.gov/services-and-filings/apostilles (official signature on file or SC notary; cover letter, SASE, check/money order or cash, $5.00 per document; mail, UPS/FedEx or hand delivery 8:30 am-4:30 pm to SC Secretary of State's Office, Attn: Authentications, 1205 Pendleton Street, Suite 525, Columbia, SC 29201; foreign-country use only, destination required; foreign-language documents need notarized English translation; documents contrary to law or policy not certified)
+- https://sos.sc.gov/sites/sos/files/Documents/Mail%20In%20Service/Apostilles/AuthenticationCoverLetter2026.pdf (revised July 2026: $5.00 per document, not per page; payable to "South Carolina Secretary of State", cash, personal/business/cashier check, money order; translation statutorily required; complete notarial statement with facts attested; return by mail requires prepaid envelope; pickup needs daytime phone and email; no international phone calls, email required outside U.S.; (803) 734-2512; S.C. Code 26-1-200 to 26-1-230)
+- https://sos.sc.gov/services-and-filings/apostilles/certification-vital-records (no photocopies; marriage licenses from county Probate Court or Vital Records; divorce decrees from Clerk of Court or Vital Records; birth/death only from Vital Records; 2600 Bull Street, Columbia, SC 29201, (803) 898-3630; VitalChek 1-877-284-1008)
+- https://sos.sc.gov/services-and-filings/apostilles/certifications-commissioned-south-carolina-notaries-public (non-official signatures notarized by SC notary; school records signed by official and notarized; SLED/sheriff/police checks signed and notarized, internet checks not accepted; complete notarial certificate)
+- https://sos.sc.gov/services-and-filings/apostilles/certifications-non-hague-convention-countries (non-Hague: state certificate then U.S. Department of State Office of Authentications)
+- https://sos.sc.gov/services-and-filings/apostilles/certifications-elected-or-appointed-officials did not respond on Dec 5; not used.
+- No processing time is published on these pages; the site shows a dash.
+
+## Not published Dec 5, 2026
+
+- Illinois: ilsos.gov connection failed (no response); left queued.
+- Ohio: ohiosos.gov 403; left queued.
+- Federal documents and FBI background check: travel.state.gov 403; left queued.

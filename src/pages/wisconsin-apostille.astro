@@ -1,0 +1,92 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'How to get an apostille in Wisconsin';
+const description = 'Wisconsin has two apostille offices: the Secretary of State (apostilles and authentications, walk-ins at the Capitol) and the Department of Financial Institutions (apostilles only, with e-Apostilles). Both charge $10 per document standard and $35 expedited. The Secretary of State accepts only wet-ink Wisconsin notarizations.';
+const SOS = 'https://sos.wi.gov/Pages/Apostilles/howto.aspx';
+const SOS_FORMS = 'https://sos.wi.gov/Pages/Apostilles/OrderForm.aspx';
+const SOS_PORTAL = 'https://sos-services.wi.gov/';
+const DFI = 'https://dfi.wi.gov/Pages/ConsumerServices/ApostilleServices/GeneralInformation.aspx';
+const DFI_FEES = 'https://dfi.wi.gov/Pages/ConsumerServices/ApostilleServices/Fees.aspx';
+const DFI_FAQ = 'https://dfi.wi.gov/Pages/ConsumerServices/ApostilleServices/FAQApostille.aspx';
+const HCCH_US = 'https://www.hcch.net/en/states/authorities/details3/?aid=353';
+---
+<Base title={title} description={description} updated="2026-12-05">
+  <h1>How to get an apostille in Wisconsin</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Wisconsin has two offices that issue apostilles: the Secretary of State and the Department of Financial Institutions (DFI). Both charge $10 per document for standard service and $35 for expedited.<Src href={SOS} /><Src href={DFI_FEES} label="DFI fees" /> If the destination country isn’t in the Hague Apostille Convention, only the Secretary of State can help, because DFI doesn’t issue authentications.<Src href={SOS} /><Src href={DFI_FAQ} label="DFI FAQ" /></p></div>
+  <p class="lede">The U.S. filing with the Hague Conference lists both Wisconsin agencies as competent authorities: the Secretary of State’s Government Records Division and DFI’s Division of Corporate and Consumer Services.<Src href={HCCH_US} /> DFI has issued apostilles since January 4, 2016.<Src href={DFI_FAQ} label="DFI FAQ" /> Picking the right office depends on the country, how fast you need it, and whether you want a digital certificate.</p>
+
+  <h2>Which office to use</h2>
+  <div class="tablewrap">
+    <table>
+      <thead>
+        <tr><th></th><th>Secretary of State</th><th>Department of Financial Institutions</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Certificates</td><td>Apostilles (Hague countries) and authentications (all other countries)<Src href={SOS} /></td><td>Apostilles only, for Hague countries<Src href={DFI} label="DFI" /></td></tr>
+        <tr><td>Standard fee</td><td>$10 per document<Src href={SOS} /></td><td>$10 per document<Src href={DFI_FEES} label="DFI fees" /></td></tr>
+        <tr><td>Expedited fee</td><td>$35 per document<Src href={SOS} /></td><td>$35 per document<Src href={DFI_FEES} label="DFI fees" /></td></tr>
+        <tr><td>Standard time</td><td>An estimated 7 to 20 days from receipt<Src href={SOS} /></td><td>3 to 7 business days, not counting mail time<Src href={DFI_FEES} label="DFI fees" /></td></tr>
+        <tr><td>Expedited time</td><td>2 to 4 business days; walk-in expedited service is generally same-day at the Capitol<Src href={SOS} /></td><td>1 to 2 business days, not counting mail time<Src href={DFI_FEES} label="DFI fees" /></td></tr>
+        <tr><td>How to order</td><td>Online portal (MyWisconsinID login), paper order form, or walk in<Src href={SOS} /></td><td>Free account in DFI’s online filing portal; pay there by card or e-check<Src href={DFI} label="DFI" /></td></tr>
+        <tr><td>Digital certificate</td><td>—</td><td>e-Apostille: upload the document to the portal or mail it in<Src href={DFI} label="DFI" /></td></tr>
+        <tr><td>Payment</td><td>Card, cash, check or money order (no change for bills over $50)<Src href={SOS} /></td><td>Credit card, debit card or e-check through the portal<Src href={DFI} label="DFI" /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>In short: for a non-Hague country, or to walk in and leave the same day, use the Secretary of State. For a Hague country, DFI’s published standard time is shorter, and it’s the office that offers an e-Apostille. If you mail documents to DFI for an e-Apostille, the paper is destroyed after the order is filled, so don’t send something you need back.<Src href={DFI} label="DFI" /> Check that the destination accepts an electronic certificate before choosing one; see <a href="/how-to-verify-an-apostille/">how to verify an apostille</a>.</p>
+
+  <h2>Secretary of State: online, by mail or in person</h2>
+  <ul>
+    <li><strong>Online:</strong> start the order and pay in the <a href={SOS_PORTAL} target="_blank" rel="noopener">online order portal</a>, then mail the documents with a prepaid return envelope. Completed online orders can be cancelled if the documents don’t arrive within 60 days.<Src href={SOS} /></li>
+    <li><strong>Paper:</strong> instructions and the order form, in English and Spanish, are on the <a href={SOS_FORMS} target="_blank" rel="noopener">order forms page</a>.<Src href={SOS_FORMS} label="forms" /></li>
+    <li><strong>Mail:</strong> Wisconsin Secretary of State, PO Box 7848, Madison, WI 53707-7848.<Src href={SOS} /></li>
+    <li><strong>In person:</strong> B41 West, State Capitol (basement level), Madison, WI 53703. Phone (608) 266-8888; email Apostilles@wisconsin.gov.<Src href={SOS} /></li>
+    <li>Always say which country the document is going to. Certificates aren’t issued for U.S. states or territories, including Puerto Rico.<Src href={SOS} /></li>
+  </ul>
+
+  <h2>DFI: through the filing portal</h2>
+  <ul>
+    <li>Create a free account in DFI’s online filing portal and place the order there.<Src href={DFI} label="DFI" /></li>
+    <li>For a paper apostille, mail the original or certified copy to Wisconsin Department of Financial Institutions, PO Box 7838, Madison, WI 53707-7838.<Src href={DFI_FEES} label="DFI fees" /></li>
+    <li>Phone (608) 266-8915; email DFIApostille@dfi.wisconsin.gov. The office is at 4822 Madison Yards Way, North Tower, Madison, WI 53705.<Src href={DFI_FEES} label="DFI fees" /></li>
+  </ul>
+
+  <h2>Notarized documents: wet ink, Wisconsin notary</h2>
+  <p>The Secretary of State accepts only wet-ink, stamped or embossed notarizations by a Wisconsin notary, and can’t accept digital or electronic notarizations.<Src href={SOS} /> So an <a href="/online-notarization-for-apostille/">online notarization</a> won’t work for a document going to the Secretary of State. A complete notarization states the venue (State of Wisconsin and county), the notarial statement, the date, and the notary’s signature, seal and commission expiration date.<Src href={SOS} /><Src href={DFI_FAQ} label="DFI FAQ" /> DFI recommends that notarizations be in English, and notaries who aren’t attorneys may not use the words “notario” or “notario publico.”<Src href={DFI_FAQ} label="DFI FAQ" /></p>
+
+  <h2>School records</h2>
+  <p>University of Wisconsin records signed by UW registrars or presidents can go in as issued.<Src href={SOS} /> Records from any other school, from elementary school through a private college, must first be certified by the registrar or another authorized official (signature and title), and that signature must be notarized by a Wisconsin notary. Many schools have a notary on staff.<Src href={SOS} /> The Secretary of State won’t process records from schools outside Wisconsin.<Src href={SOS} /></p>
+
+  <h2>Vital records and what Wisconsin can’t do</h2>
+  <ul>
+    <li>Send vital records and certified copies exactly as issued: photocopies or notarized copies of them can’t be processed.<Src href={SOS} /></li>
+    <li>Documents in other languages are accepted. The office must be able to read the certification or notarization and uses a translation service to check the basics.<Src href={SOS} /></li>
+    <li>Neither office handles federal documents, FBI background checks, federal court documents, or vital records from other states or countries; those go to the U.S. Department of State or the issuing state or country.<Src href={SOS} /><Src href={DFI_FAQ} label="DFI FAQ" /></li>
+  </ul>
+
+  <HelpCTA state="Wisconsin" />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/minnesota-apostille/">Minnesota apostille</a>: the neighbor to the west.</li>
+    <li><a href="/michigan-apostille/">Michigan apostille</a></li>
+    <li><a href="/apostille-vs-authentication/">Apostille versus authentication</a></li>
+    <li><a href="/how-to-verify-an-apostille/">How to verify an apostille</a></li>
+    <li><a href="/apostille-finder/">Apostille finder</a></li>
+    <li><a href="/apostille-offices-by-state/">Apostille offices by state</a></li>
+    <li><a href="/">All state guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={SOS} target="_blank" rel="noopener">Apostilles and Authentications: How To, Wisconsin Secretary of State</a></li>
+    <li><a href={SOS_FORMS} target="_blank" rel="noopener">Order Forms, Wisconsin Secretary of State</a></li>
+    <li><a href={DFI} target="_blank" rel="noopener">Apostille General Information, Wisconsin DFI</a></li>
+    <li><a href={DFI_FEES} target="_blank" rel="noopener">Apostille Fees, Wisconsin DFI</a></li>
+    <li><a href={DFI_FAQ} target="_blank" rel="noopener">Apostille Frequently Asked Questions, Wisconsin DFI</a></li>
+    <li><a href={HCCH_US} target="_blank" rel="noopener">United States of America, Competent Authorities (HCCH)</a></li>
+  </ul>
+  <p class="meta">Checked December 5, 2026.</p>
+</Base>

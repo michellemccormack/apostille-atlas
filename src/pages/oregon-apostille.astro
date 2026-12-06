@@ -1,0 +1,87 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'How to get an apostille in Oregon';
+const description = 'Oregon apostilles come from the Secretary of State’s Corporation Division in Salem: $10 per document, one certificate that works for every country, by mail, FedEx or UPS, or in person. Transcripts, diplomas and police checks must be notarized first; FBI checks go to the U.S. Department of State.';
+const PAGE = 'https://sos.oregon.gov/business/pages/how-to-get-authentication-apostille.aspx';
+const FAQ = 'https://sos.oregon.gov/business/Pages/authenticating-documents-faq.aspx';
+const FORM = 'https://sos.oregon.gov/business/Documents/notary-forms/notary-request-for-authentication.pdf';
+const BROCHURE = 'https://sos.oregon.gov/business/Documents/notary-pamphlets/1502-apost-auth.pdf';
+const HCCH_US = 'https://www.hcch.net/en/states/authorities/details3/?aid=353';
+---
+<Base title={title} description={description} updated="2026-12-05">
+  <h1>How to get an apostille in Oregon</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Send the original document (never a photocopy) to the Oregon Secretary of State, Corporation Division, 255 Capitol St. NE, Suite 151, Salem, OR 97310-1327, with the Request for Apostille/Authentication form and $10 per document.<Src href={PAGE} /><Src href={FORM} label="form" /> Oregon uses one certificate for every country, so you don’t need to know whether the destination wants an apostille or an authentication.<Src href={FAQ} label="FAQ" /></p></div>
+  <p class="lede">The U.S. filing with the Hague Conference names the Oregon Secretary of State as the state’s competent authority.<Src href={HCCH_US} /> The work is done by the Corporation Division in Salem, using the Hague Conference’s model apostille certificate.<Src href={PAGE} /> There is no Portland counter: requests are mailed or delivered to Salem.<Src href={FAQ} label="FAQ" /></p>
+
+  <h2>Fee and payment</h2>
+  <div class="tablewrap">
+    <table>
+      <thead>
+        <tr><th>Item</th><th>Detail</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>State fee</td><td>$10 per document<Src href={PAGE} /><Src href={FORM} label="form" /></td></tr>
+        <tr><td>How it’s counted</td><td>A separate certificate for each original public official’s or notary’s signature; one request form can list several documents<Src href={PAGE} /><Src href={BROCHURE} label="brochure" /></td></tr>
+        <tr><td>Payment</td><td>Check or money order payable to Corporation Division, or Visa, Mastercard, Discover or American Express on the form<Src href={FORM} label="form" /></td></tr>
+        <tr><td>Cash</td><td>Not accepted by mail<Src href={BROCHURE} label="brochure" /></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>How to send it</h2>
+  <ol>
+    <li>Fill in the <a href={FORM} target="_blank" rel="noopener">Request for Apostille/Authentication</a> form: the destination country, the type of document and the names on it, your contact details and the return address.<Src href={FORM} label="form" /></li>
+    <li>Enclose each original notarized document or original certified copy. Photocopies are not processed.<Src href={PAGE} /><Src href={FORM} label="form" /></li>
+    <li>Choose a return option: pick up in person, a self-addressed stamped envelope (a large one, to avoid damage), or a prepaid, pre-printed FedEx or UPS label. Without a prepaid label, documents come back by regular mail.<Src href={FORM} label="form" /></li>
+    <li>Mail or deliver it to Corporation Division, 255 Capitol St. NE, Suite 151, Salem, OR 97310-1327. Phone (503) 986-2200.<Src href={FORM} label="form" /></li>
+  </ol>
+  <p><strong>Use FedEx or UPS if you’re in a hurry.</strong> The office warns that other mail, including USPS Express and Priority Mail, isn’t delivered directly to the office for expedited processing, which can mean delays.<Src href={FORM} label="form" /> The office’s brochure (dated August 2022) says to allow 10 business days for regular mail and 2 to 3 business days for requests sent by FedEx or UPS.<Src href={BROCHURE} label="brochure" /> Office hours are Monday to Friday, 8 a.m. to 5 p.m.<Src href={BROCHURE} label="brochure" /></p>
+
+  <h2>What Oregon can certify, and how each document must look</h2>
+  <ul>
+    <li><strong>Notarized documents</strong> (powers of attorney, adoption papers, vehicle titles, job references and similar) must be notarized by an Oregon notary and carry a complete notarial certificate.<Src href={PAGE} /><Src href={FAQ} label="FAQ" /></li>
+    <li><strong>Birth and death certificates:</strong> get an original certified copy from the Oregon Center for Health Statistics or the county where the event happened. County copies must show the printed name of the certifying clerk.<Src href={PAGE} /></li>
+    <li><strong>Marriage and divorce certificates:</strong> original certified copies come from the Oregon Center for Health Statistics; a county marriage record also works if it’s an original certified copy with the official’s printed name and signature.<Src href={PAGE} /><Src href={FAQ} label="FAQ" /></li>
+    <li><strong>Transcripts and diplomas</strong> (any Oregon school, from elementary through college): the registrar or principal signs a statement certifying the record, and that signature is notarized. The statement goes on the back or on a separate stapled sheet, not on the face of the document.<Src href={PAGE} /><Src href={BROCHURE} label="brochure" /></li>
+    <li><strong>Court documents</strong> such as divorce decrees and name changes must be original certified copies with the circuit clerk’s or judge’s signature, printed name and title.<Src href={FAQ} label="FAQ" /></li>
+    <li><strong>Business documents on file with the Secretary of State</strong> (articles, certificates of existence, assumed names, trademarks) are certified copies. Bylaws or minutes that aren’t on file must be notarized first.<Src href={FAQ} label="FAQ" /></li>
+    <li><strong>Police checks</strong> from the Oregon State Police or a local sheriff or police department must be signed by an official there and that signature notarized. Records checks printed online can’t be authenticated.<Src href={FAQ} label="FAQ" /></li>
+  </ul>
+
+  <h2>Ordering a vital record? Ship it straight to Salem</h2>
+  <p>If you order an Oregon birth, death or marriage certificate through VitalChek, you can use the Corporation Division’s address as the shipping address. Send the request form, payment and your return envelope or prepaid label separately; the office matches the record to your form, attaches the certificate and ships it back.<Src href={PAGE} /> Oregon Vital Records is at 800 N.E. Oregon St., Suite 205, Portland, OR 97232, phone 971-673-1190 or 888-896-4988.<Src href={FAQ} label="FAQ" /></p>
+
+  <h2>What goes somewhere else</h2>
+  <ul>
+    <li><strong>Other states’ records.</strong> Oregon can only certify Oregon documents; a New Jersey birth certificate goes to New Jersey.<Src href={FAQ} label="FAQ" /></li>
+    <li><strong>FBI background checks</strong> and other federal documents go to the U.S. Department of State, not Oregon.<Src href={FAQ} label="FAQ" /></li>
+    <li><strong>Federal court documents</strong> get a preliminary authentication from the Justice Management Division, then go to the U.S. Department of State.<Src href={FAQ} label="FAQ" /></li>
+    <li><strong>Translations.</strong> The office doesn’t translate. Get the translation done, have it notarized, and then it can be apostilled.<Src href={FAQ} label="FAQ" /></li>
+  </ul>
+  <p>Once a certificate is attached, don’t remove it to add pages: removal invalidates it.<Src href={FAQ} label="FAQ" /> Which documents you need is for the destination country to say; Oregon points applicants to that country’s embassy.<Src href={FAQ} label="FAQ" /></p>
+
+  <HelpCTA state="Oregon" />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/washington-apostille/">Washington apostille</a>: the neighbor to the north, which also uses one certificate for every country.</li>
+    <li><a href="/utah-apostille/">Utah apostille</a></li>
+    <li><a href="/california-apostille/">California apostille</a></li>
+    <li><a href="/apostille-vs-authentication/">Apostille versus authentication</a></li>
+    <li><a href="/apostille-finder/">Apostille finder</a></li>
+    <li><a href="/apostille-offices-by-state/">Apostille offices by state</a></li>
+    <li><a href="/">All state guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={PAGE} target="_blank" rel="noopener">How to Get an Authentication (or Apostille), Oregon Secretary of State</a></li>
+    <li><a href={FAQ} target="_blank" rel="noopener">Authenticating Documents (Apostille) FAQ, Oregon Secretary of State</a></li>
+    <li><a href={FORM} target="_blank" rel="noopener">Request for Apostille/Authentication form (6/25)</a></li>
+    <li><a href={BROCHURE} target="_blank" rel="noopener">Authentications and Apostilles for Oregon Public Officials (brochure, 08/2022)</a></li>
+    <li><a href={HCCH_US} target="_blank" rel="noopener">United States of America, Competent Authorities (HCCH)</a></li>
+  </ul>
+  <p class="meta">Checked December 5, 2026.</p>
+</Base>
