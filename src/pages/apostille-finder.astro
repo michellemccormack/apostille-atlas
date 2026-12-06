@@ -84,6 +84,7 @@ const schema = [
       if(f.kind==='co'){ if(how==='person') return {v:f.exp*n,t:n+' × $15 expedited walk-in (drop-off for later pickup is $5 each)'}; return {v:f.per*n,t:n+' × $5'}; }
       if(f.kind==='az'){ if(how==='person') return {v:f.per*n+f.exp,t:n+' × $3 + $25 walk-in expedite fee (limit 6 documents)'}; return {v:f.per*n,t:n+' × $3'}; }
       if(f.kind==='ut'){ if(how==='person'){ if(same&&n>1) return {v:f.person+(n-1)*f.same,t:'$20 + '+(n-1)+' × $5 (same signer, in person)'}; return {v:f.person*n,t:n+' × $20 in person'}; } return {v:f.per*n,t:n+' × $5 by mail'}; }
+      if(f.kind==='wi'){ if(how==='person') return {v:f.exp*n,t:n+' × $35 expedited walk-in'}; return {v:f.per*n,t:n+' × $10 standard (expedited is $35 each)'}; }
       if(f.kind==='va'){ if(same&&n>1) return {v:f.per+(n-1)*f.extra,t:'$10 + '+(n-1)+' × $5 (same official, same date, same country)'}; return {v:f.per*n,t:n+' × $10'}; }
       return {v:null,t:'—'};
     }
@@ -117,7 +118,8 @@ const schema = [
       h+='<h2 style="margin-top:1rem">'+esc(st)+': your steps</h2><ol>';
       h+='<li><strong>Check it qualifies.</strong> '+esc(s.general)+src(s.src)+'</li>';
       h+='<li><strong>Prepare the document.</strong> '+(prep?esc(prep):'Our '+esc(st)+' guide has no extra step for this document type beyond the rule above. Use the original or a certified copy, not a photocopy.')+src(s.src)+'</li>';
-      if(doc==='notarized'&&st==='Virginia') h+='<li><strong>Use an in-person notary.</strong> Virginia can\'t authenticate electronic notarizations. <a href="/online-notarization-for-apostille/">Online notarization and apostilles</a></li>';
+      if(doc==='notarized'&&st==='Wisconsin') h+='<li><strong>Use an in-person notary.</strong> The Wisconsin Secretary of State accepts only wet-ink Wisconsin notarizations, not electronic ones. <a href="/online-notarization-for-apostille/">Online notarization and apostilles</a></li>';
+      else if(doc==='notarized'&&st==='Virginia') h+='<li><strong>Use an in-person notary.</strong> Virginia can\'t authenticate electronic notarizations. <a href="/online-notarization-for-apostille/">Online notarization and apostilles</a></li>';
       else if(doc==='notarized') h+='<li><strong>Need a notary?</strong> The apostille comes from the state where the notary is commissioned, so for a '+esc(st)+' apostille use a '+esc(st)+' notary. Rules on online notarization differ by state; see <a href="/online-notarization-for-apostille/">online notarization for apostille documents</a>.</li>';
       h+='<li><strong>Check the destination.</strong> '+destTxt(dest,s)+'</li>';
       h+='<li><strong>'+(how==='mail'?'Mail it':'Go in person')+'.</strong> '+esc(m.notes||'')+' '+src(s.src)+'</li></ol>';
