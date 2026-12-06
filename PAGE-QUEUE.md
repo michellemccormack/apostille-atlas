@@ -61,6 +61,16 @@ December 5, 2026:
 
 ## Queued (next first)
 
+- [ ] Strengthen the New Jersey apostille page (/new-jersey-apostille/): update, not a new page. Highest-impression state page (237 impressions, position about 87). Official NJ sources only. (GSC also: "new jersey apostille services" 25, "new jersey apostille" 16, "apostille nj" 15)
+- [ ] Strengthen the New York apostille page (/new-york-apostille/): update, not a new page (119 impressions). Official NY sources only; nysenate.gov has blocked fetches before. (GSC: "new york state apostille" 38 impressions)
+- [ ] Strengthen the Washington apostille page (/washington-apostille/): update, not a new page (102 impressions). Official WA sources only. (GSC: "washington apostille" 18, "apostille birth certificate washington state" 15)
+- [ ] Strengthen the Pennsylvania apostille page (/pennsylvania-apostille/): update, not a new page (99 impressions). Official PA sources only. (GSC: "pennsylvania apostille services" 17)
+- [ ] Strengthen the North Carolina apostille page (/north-carolina-apostille/): update, not a new page (84 impressions). Official NC sources only. (GSC: "north carolina apostille" 18)
+- [ ] Strengthen the Maryland apostille page (/maryland-apostille/): update, not a new page (80 impressions). Official MD sources only. (GSC: "maryland apostille" 22)
+- [ ] Strengthen the Michigan apostille page (/michigan-apostille/): update, not a new page (79 impressions). Official MI sources only. (GSC: "michigan apostille" 27, "apostille services michigan" 18)
+- [ ] Austin apostille: a city page for people searching "apostille austin" (16 impressions), "apostille austin texas" (11) and "apostille austin tx" (1). Distinct from /texas-apostille/. Use official Texas Secretary of State sources, and only mention an Austin office if those pages say the SOS issues apostilles there. Do not invent a local or county office.
+- [ ] What is the Hague Apostille Convention? An explainer aimed at the "apostille convention" query (20 impressions, position 8.6). Distinct from /apostille-vs-authentication/ and /apostille-countries/: cover what the 1961 Convention is, how membership works, and how to check a country, from HCCH pages only. Do not retread the certificate-type comparison or the country list.
+
 - [ ] Illinois apostille (ilsos.gov unreachable from our network on Nov 22, 23, 24, 25, 27, and 28 and Dec 4 and 5, 2026; official page is https://www.ilsos.gov/departments/index/apostilles.html)
 - [ ] Ohio apostille (ohiosos.gov returned 403 Nov 23, 24, 25, and 27; on Nov 28 the redesigned site showed only a general page with no fee, address or form; 403 and fetch timeout Dec 4; 403 Dec 5)
 - [ ] Federal documents: apostilles from the U.S. Department of State Office of Authentications (needs travel.state.gov, 403 again Nov 28, Dec 4 and Dec 5; Form DS-4194 at eforms.state.gov loads and gives $20 per document)
