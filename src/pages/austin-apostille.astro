@@ -1,0 +1,74 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+import Crumbs from '../components/Crumbs.astro';
+import Aff from '../components/Aff.astro';
+const title = 'Getting an apostille in Austin, Texas';
+const description = 'Every Texas apostille comes from one office: the Secretary of State’s Authentications Unit at 400 West 15th Street in Austin. Appointment days, walk-in days, the 10-document limit, the bulk drop box, the $15 fee, and how to pay in person.';
+const REQ = 'https://www.sos.texas.gov/notary-and-apostille/request-an-apostille';
+const APPT = 'https://www.sos.texas.gov/sites/default/files/2026-08/appointmentguide.pdf';
+const CANCEL = 'https://www.sos.texas.gov/sites/default/files/2026-08/cancelappointmentguide.pdf';
+const BOOK = 'https://415407.waitwell.us/book/44';
+const GUIDE = 'https://www.sos.texas.gov/sites/default/files/form-library/documents/apostilleguide.pdf';
+const HCCH_US = 'https://www.hcch.net/en/states/authorities/details3/?aid=353';
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/austin-apostille/', dateModified: '2026-12-06', citation: [REQ, APPT], publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-06">
+  <Crumbs items={[{ name: 'Home', href: '/' }, { name: 'Texas apostille', href: '/texas-apostille/' }, { name: 'Austin' }]} />
+  <h1>Getting an apostille in Austin, Texas</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Texas apostilles are issued by the Office of the Texas Secretary of State, Authentications Unit, at 400 West 15th Street, Austin, TX 78701. You can go in person for same-day service: book an appointment for a Tuesday, Wednesday, or Thursday, or walk in on a Monday or Friday, between 8:00 a.m. and 5:00 p.m. Central Time. The fee is $15 per document, and the counter takes up to 10 documents per person, company, or transaction per day.<Src href={REQ} /></p></div>
+  <p class="lede">If you searched for an apostille in Austin, the good news is that the state’s only apostille counter is there. The Texas Secretary of State is the competent authority Texas has designated with the Hague Conference,<Src href={HCCH_US} /> and its request page lists the Austin office as the place to bring documents in person.<Src href={REQ} /> This page covers the Austin visit itself. For the full rules on which Texas documents qualify, see our <a href="/texas-apostille/">Texas apostille guide</a>.</p>
+
+  <h2>Appointment or walk-in?</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Day</th><th>How it works</th></tr></thead>
+      <tbody>
+        <tr><td>Monday and Friday</td><td>Walk in without an appointment, 8:00 a.m. to 5:00 p.m. Central Time.<Src href={REQ} /> The booking guide describes walk-in service as available “on an as needed basis.”<Src href={APPT} label="booking guide" /></td></tr>
+        <tr><td>Tuesday, Wednesday, and Thursday</td><td>Appointment required. Appointments offer same-day service.<Src href={REQ} /></td></tr>
+        <tr><td>Any weekday, more than 10 documents</td><td>Use the bulk drop box near the front entrance with a Drop-Box Request Form and payment. Documents can take up to 72 hours to be ready for pickup, and you can choose pickup or return by mail.<Src href={REQ} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>How to book an appointment</h2>
+  <ol>
+    <li>Open the Secretary of State’s <a href={BOOK} target="_blank" rel="noopener">appointment booking page</a> (linked from the official request page) and pick a date and time.<Src href={REQ} /><Src href={APPT} label="booking guide" /></li>
+    <li>Enter your details. An email address is required, because the booking confirmation is sent by email. Each appointment is limited to 10 documents per person, company, or transaction.<Src href={APPT} label="booking guide" /></li>
+    <li>Watch for the reminder emails and texts. They carry the parking instructions, and one asks you to check in for your appointment. If you don’t check in, the appointment is cancelled.<Src href={APPT} label="booking guide" /></li>
+    <li>Need to move or cancel it? The office publishes a separate <a href={CANCEL} target="_blank" rel="noopener">cancel or reschedule guide (PDF)</a>.<Src href={REQ} /></li>
+  </ol>
+
+  <h2>What to bring</h2>
+  <ul>
+    <li><strong>The right document.</strong> It must be a Texas document: an original or certified copy of a Texas government record, or a document notarized by a Texas notary public. Texas can’t apostille federal records such as FBI background checks or naturalization certificates, or documents issued by another state or country.<Src href={REQ} /></li>
+    <li><strong>A recent record.</strong> The office can only guarantee an apostille for government-issued documents (originals and certified copies) less than 5 years old. Older documents may still be apostilled, but that isn’t guaranteed.<Src href={REQ} /></li>
+    <li><strong>A finished notarization.</strong> For notarized documents, you must have signed (or acknowledged your signature) in front of a Texas notary, and the notary must have completed the certificate and added a seal. The office sends back documents missing these items.<Src href={REQ} /> The required wording for each document type is in the <a href={GUIDE} target="_blank" rel="noopener">Texas Apostille and Authentication Guide (PDF)</a>.<Src href={REQ} /></li>
+    <li><strong>The destination country.</strong> In person, the request form is provided at the office.<Src href={REQ} /></li>
+    <li><strong>Payment.</strong> $15 per document ($10 per document for an international adoption, up to $100 per child).<Src href={REQ} /> At the office you can pay by check or money order payable to the Texas Secretary of State, by credit or debit card, or with the exact amount in cash.<Src href={REQ} /></li>
+  </ul>
+  <p>Expect a red stamp: the office stamps documents to prevent fraud. If you don’t want your original stamped, bring a certified copy instead.<Src href={REQ} /></p>
+
+  <h2>Not in Austin? Mail or courier</h2>
+  <p>You don’t have to make the trip. Mail the documents, the completed Form 2102, and a check or money order to Authentications Unit, Office of the Texas Secretary of State, PO Box 13550, Austin, TX 78711-3550. FedEx, UPS, and other couriers that need a street address use 400 West 15th Street, Austin, TX 78701. Include a self-addressed stamped envelope, or a prepaid, pre-addressed label if you want the documents back by an overnight service; otherwise they come back by regular mail.<Src href={REQ} /> Fees, adoption pricing, and the other mail rules are on our <a href="/texas-apostille/">Texas apostille page</a>.</p>
+
+  <h2>Getting a document notarized first</h2>
+  <p>Diploma and transcript copies, copies of a driver’s license or passport, affidavits, letters, and powers of attorney all go through a Texas notary before the apostille.<Src href={REQ} /> Texas will apostille a remote online notarization if you include the notary’s audit log (the date and time signatures were applied, a description of the document, and signer information) and an online notarial certificate stating the document was notarized by “electronic or online notarization by two-way audio and visual communication.” Some countries still don’t accept online notarizations even after Texas certifies them.<Src href={REQ} /></p>
+  <p>If you go that route, the notary still has to be a Texas notary, so confirm that before the session. Online notarization platforms include <Aff id="notarize" href="https://app.proof.com/referral?campaign=813d4b9c-eab9-4604-8f1b-99eb28ff49b8" text="Notarize (Proof)" /> and <Aff id="bluenotary" href="https://app.bluenotary.us/business/register?referralCode=ve5sumc1gl" text="BlueNotary" />. More on how this works: <a href="/online-notarization-for-apostille/">online notarization for apostille documents</a>. See the <a href="/affiliate-disclosure/">affiliate disclosure</a>.</p>
+
+  <h2>Where the document is going</h2>
+  <p>The Texas certificate works as an apostille for Hague Convention countries. For other countries, see <a href="/apostille-vs-authentication/">apostille versus authentication</a>, and check your destination on <a href="/apostille-countries/">apostille by country</a>. New to the system? Start with <a href="/hague-apostille-convention/">what the Hague Apostille Convention is</a>.</p>
+
+  <HelpCTA state="Texas" />
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={REQ} target="_blank" rel="noopener">Texas Secretary of State: Request an Apostille</a> (checked December 6, 2026)</li>
+    <li><a href={APPT} target="_blank" rel="noopener">How-To Book an Appointment for a Universal Apostille (PDF, revised July 15, 2026)</a></li>
+    <li><a href={CANCEL} target="_blank" rel="noopener">Cancel or reschedule an appointment (PDF)</a></li>
+    <li><a href={HCCH_US} target="_blank" rel="noopener">HCCH: United States competent authorities</a></li>
+  </ul>
+</Base>

@@ -1,0 +1,80 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'How to get an apostille in Alabama';
+const description = 'Alabama apostilles and certifications cost $5 per document from the Secretary of State’s Authentication Division in Montgomery. Whose signature qualifies, why birth certificates need the State Registrar, the county step for non-Hague countries, and how to mail or walk in.';
+const PAGE = 'https://www.sos.alabama.gov/administrative-services/authentications';
+const FORM = 'https://www.sos.alabama.gov/sites/default/files/form-files/trademark-files/AUTHENTICATION-SUBMITTAL-FORM.pdf';
+const HB = 'https://www.sos.alabama.gov/sites/default/files/Authentications_Handbook.pdf';
+const HCCH_US = 'https://www.hcch.net/en/states/authorities/details3/?aid=353';
+---
+<Base title={title} description={description} updated="2026-12-06">
+  <h1>How to get an apostille in Alabama</h1>
+  <div class="answer"><p><strong>Short answer:</strong> The Alabama Secretary of State’s Authentication Division in Montgomery charges $5.00 per document, whether you need an apostille (Hague Convention countries) or a certification (all other countries). Send the document with the one-page Authentication Submittal Form, or walk in at 770 Washington Ave, RSA Plaza, Suite 580, Montgomery. The document must carry the original signature and seal of a currently commissioned Alabama official, such as a notary public, probate judge, or the State Registrar.<Src href={PAGE} /><Src href={FORM} label="form" /></p></div>
+  <p class="lede">The Secretary of State is Alabama’s competent authority under the Hague Apostille Convention.<Src href={HCCH_US} /> Its Authentication Division handles Alabama public documents for use in foreign countries, including birth and marriage certificates, statements of marital status, articles of incorporation, corporate bylaws, certificates of merger, powers of attorney, diplomas, school transcripts, deeds, and Alabama Bureau of Investigation (ABI) background checks.<Src href={PAGE} /><Src href={HB} label="handbook" /></p>
+
+  <h2>At a glance</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Item</th><th>What the official pages say</th></tr></thead>
+      <tbody>
+        <tr><td>Issuing office</td><td>Office of the Secretary of State, Authentication Division, 770 Washington Ave, RSA Plaza, Suite 580, Montgomery, Alabama 36130; (334) 242-5325<Src href={FORM} label="form" /></td></tr>
+        <tr><td>Fee</td><td>$5.00 per document, for an apostille or a certification. You need one document for each apostille or certification.<Src href={HB} label="handbook" /><Src href={FORM} label="form" /></td></tr>
+        <tr><td>Payment</td><td>Check or money order payable to the Secretary of State, cash, or Visa, Mastercard, American Express, or Discover (convenience fees apply to cards).<Src href={FORM} label="form" /></td></tr>
+        <tr><td>Form</td><td>Authentication Submittal Form: only one form is needed per request. It asks for the foreign country, the number of documents, and whether you need an apostille or a certification.<Src href={FORM} label="form" /></td></tr>
+        <tr><td>Walk-in</td><td>8:00 a.m. to 4:30 p.m., Monday to Friday, per the submittal form.<Src href={FORM} label="form" /> The 2020 handbook gives 8:00 a.m. to 5:00 p.m., so arrive before 4:30.<Src href={HB} label="handbook" /></td></tr>
+        <tr><td>Mail time</td><td>The form says to allow five business days for mail time.<Src href={FORM} label="form" /></td></tr>
+        <tr><td>Processing time</td><td>—</td></tr>
+        <tr><td>Use in the U.S.</td><td>Not offered: authentication services are for international use only.<Src href={FORM} label="form" /></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Apostille or certification: whose signature counts</h2>
+  <p>Alabama issues two kinds of certificate, and the destination country decides which one you get. Hague Convention countries get an apostille; other countries get a certification. The office notes that being a Member of the Hague Conference is not the same as being a party to the Convention.<Src href={PAGE} /> (Our explainer on <a href="/hague-apostille-convention/">the Hague Apostille Convention</a> covers that difference.) The two certificates accept different signers:</p>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Certificate</th><th>Signatures the office will certify</th><th>Extra step</th></tr></thead>
+      <tbody>
+        <tr><td>Apostille (Hague countries)</td><td>A currently commissioned Alabama notary public, probate judge, or the current Alabama State Registrar<Src href={PAGE} /></td><td>None</td></tr>
+        <tr><td>Certification (non-Hague countries)</td><td>A currently commissioned Alabama probate judge, circuit clerk, or the current Alabama State Registrar<Src href={PAGE} /></td><td>A notarized document first needs a county authentication of the notary’s commission from the probate judge’s office in the county where the notary is commissioned.<Src href={PAGE} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Note what isn’t on the apostille list: a circuit clerk. Court documents signed only by a circuit clerk fit the certification list, so check with the office before sending a clerk-signed record to a Hague country.<Src href={PAGE} /></p>
+  <p>For a non-Hague country, the Alabama certification is usually just one step; see <a href="/apostille-vs-authentication/">apostille versus authentication</a> for what follows at the U.S. Department of State and the embassy.</p>
+
+  <h2>Document rules</h2>
+  <ul>
+    <li><strong>Original signature and seal.</strong> The document must bear an original signature and an embossed (raised) or ink-stamped seal of a currently commissioned Alabama public official.<Src href={PAGE} /></li>
+    <li><strong>Birth and death certificates.</strong> For an apostille they must bear the signature of the current Alabama State Registrar.<Src href={PAGE} /> A copy signed by anyone other than the current State Registrar won’t qualify for an apostille, which can matter for an older certificate.</li>
+    <li><strong>Diplomas and transcripts.</strong> A registrar’s signature and school seal are not acceptable. The documents must be notarized by an Alabama notary public first; for a certification they must also be county authenticated.<Src href={PAGE} /></li>
+    <li><strong>Foreign-language documents.</strong> Every document in a foreign language must come with a notarized English translation; without one, the request is rejected.<Src href={HB} label="handbook" /></li>
+    <li><strong>Federal documents.</strong> Not accepted. Federal documents go to the U.S. Department of State Office of Authentications.<Src href={PAGE} /></li>
+    <li><strong>Other states’ documents.</strong> The office handles Alabama public documents only.<Src href={PAGE} /> A document notarized in another state needs that state’s apostille; see <a href="/apostille-offices-by-state/">apostille offices by state</a>.</li>
+  </ul>
+  <p>Because so much of the Alabama process runs through an Alabama notary, plan that step first. The office’s pages refer to a commissioned Alabama notary and don’t address remote online notarizations, so ask the office before relying on one; our <a href="/online-notarization-for-apostille/">online notarization guide</a> explains why the notary’s state matters.</p>
+
+  <h2>Sending it by mail</h2>
+  <ol>
+    <li>Complete the <a href={FORM} target="_blank" rel="noopener">Authentication Submittal Form (PDF)</a>: your name, address, email, daytime phone, apostille or certification, the foreign country, and the number of documents at $5.00 each.<Src href={FORM} label="form" /></li>
+    <li>Enclose payment, or fill in the card section on the form.<Src href={FORM} label="form" /></li>
+    <li>Add a return method. Without one, documents go back to a U.S. sender by regular USPS. Documents going to a foreign country must include a prepaid envelope or shipping label. Accepted options: a self-addressed first-class, Priority, or Express envelope with postage, a prepaid courier envelope (FedEx, UPS, Airborne, DHL), or a courier envelope with the account number printed on the label.<Src href={FORM} label="form" /></li>
+    <li>Mail everything to Office of the Secretary of State, Authentication Division, 770 Washington Ave, RSA Plaza, Suite 580, Montgomery, Alabama 36130.<Src href={FORM} label="form" /> The Authentications page also lists P.O. Box 5616, Montgomery, AL 36103-5616 for the Secretary of State’s office.<Src href={PAGE} /></li>
+  </ol>
+  <p>Want it sent straight to someone else? The office will send the finished document to a third party if you enclose a pre-addressed, prepaid carrier envelope. The office says it is not responsible for documents lost by the U.S. Postal Service.<Src href={PAGE} /><Src href={FORM} label="form" /></p>
+
+  <p>Nearby states: <a href="/tennessee-apostille/">Tennessee</a>, <a href="/georgia-apostille/">Georgia</a>, and <a href="/florida-apostille/">Florida</a>.</p>
+
+  <HelpCTA state="Alabama" />
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={PAGE} target="_blank" rel="noopener">Alabama Secretary of State: Authentications</a></li>
+    <li><a href={FORM} target="_blank" rel="noopener">Authentication Submittal Form (PDF)</a></li>
+    <li><a href={HB} target="_blank" rel="noopener">Authentications: The Handbook, first edition 2020 (PDF)</a></li>
+    <li><a href={HCCH_US} target="_blank" rel="noopener">HCCH: United States competent authorities</a></li>
+  </ul>
+  <p>All sources checked December 6, 2026.</p>
+</Base>

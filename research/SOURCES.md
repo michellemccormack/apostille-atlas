@@ -276,3 +276,37 @@ Every fee, address, and processing statement on the live site is taken from one 
 - Illinois: ilsos.gov connection failed (no response); left queued.
 - Ohio: ohiosos.gov 403; left queued.
 - Federal documents and FBI background check: travel.state.gov 403; left queued.
+
+## Austin, Texas (checked 2026-12-06)
+
+- https://www.sos.texas.gov/notary-and-apostille/request-an-apostille (redesigned SOS site; the older statdoc/request.shtml, authfaqs.shtml and authinfo.shtml URLs now show a "page may have moved" notice. Austin office: Authentications Unit, 400 West 15th Street, Austin, TX 78701; appointments required Tue/Wed/Thu, walk-in Mon and Fri, 8:00 a.m.-5:00 p.m. Central; appointments offer same-day service; booking at https://415407.waitwell.us/book/44; 10 documents per person, company or transaction per day; bulk drop box near front entrance with Drop-Box Request Form and payment, up to 72 hours to be ready, pickup or mail return; $15 per document, adoption $10 up to $100 per child (Form 2103); in person: check/money order payable to Texas Secretary of State, credit/debit, exact cash; request form provided at the office; mail: PO Box 13550, Austin, TX 78711-3550, couriers use 400 West 15th Street, check or money order only, SASE or prepaid label for overnight return; guarantee only for government documents under 5 years old; no federal records (FBI checks, naturalization certificates), other states or countries; notarized documents must be signed/acknowledged before a Texas notary with completed certificate and seal; RON accepted with audit log and online notarial certificate, some countries refuse; red stamp on documents, bring a certified copy to avoid stamping the original)
+- https://www.sos.texas.gov/sites/default/files/2026-08/appointmentguide.pdf (revised 7/15/2026: appointments Tue/Wed/Thu; walk-ins "on an as needed basis" Mon and Fri 8:00 AM-5:00 PM; 10 documents per appointment; email required for confirmation; reminder emails/texts include parking instructions; check-in required or the appointment is cancelled)
+- https://www.sos.texas.gov/sites/default/files/2026-08/cancelappointmentguide.pdf (cancel/reschedule guide; responded 200)
+- https://www.sos.texas.gov/sites/default/files/form-library/documents/apostilleguide.pdf (Texas Apostille and Authentication Guide; responded 200)
+- https://www.hcch.net/en/states/authorities/details3/?aid=353 (Texas: Secretary of State)
+- No mail processing time is stated on the redesigned request page, so the Austin page gives none.
+
+## Hague Apostille Convention explainer (checked 2026-12-06)
+
+- https://www.hcch.net/en/instruments/conventions/full-text/?cid=41 (Arts. 1-15: public documents covered and exclusions; Art. 2 definition of legalisation; Art. 3 apostille as only formality; Art. 4 form, allonge, French title; Art. 5 what it certifies; Art. 6 designation of authorities; Art. 7 register and verification; Art. 9 consular legalisation prevented; Arts. 10-12 signature/ratification/accession, six-month objection window, entry into force 60 days later; Art. 13 extension to territories; Art. 14 five-year tacit renewal and denunciation six months before end; done 5 October 1961, French prevails)
+- https://www.hcch.net/en/instruments/conventions/status-table/?cid=41 (last update 30-VI-2026; 130 Contracting Parties, including parties not yet in force; entry into force 24-I-1965; United States accession 24-XII-1980, EIF 15-X-1981; A** = Objection; bold = HCCH Members, italics = non-members; Algeria A** EIF 9-VII-2026; Viet Nam A** EIF 11-IX-2026; Thailand accession 30-VI-2026, EIF 28-II-2027)
+- https://www.hcch.net/en/instruments/conventions/specialised-sections/apostille (purpose; 130 Contracting Parties; e-APP launched 2006; e-Apostille cannot be refused for being electronic and must be accepted by all Contracting Parties; Permanent Bureau does not issue or verify Apostilles)
+- https://assets.hcch.net/docs/b6305c32-7ea8-4ae8-80b1-9f5368d0a002.pdf (Notice on the Acceptance of e-Apostilles; responded 200)
+- https://assets.hcch.net/docs/80d0e86f-7da8-46f8-8164-df046285bcdd.pdf (Outline of the Convention; responded 200)
+- https://www.hcch.net/en/instruments/conventions/authorities1/?cid=41 (Competent Authorities list)
+- https://www.hcch.net/en/states/authorities/details3/?aid=353 (U.S.: Department of State Office of Authentications for federal documents, Passport Services Vital Records Section for consular reports, federal court clerks, and state authorities)
+
+## Alabama (checked 2026-12-06)
+
+- https://www.sos.alabama.gov/administrative-services/authentications (Authentication Division; documents listed: birth and marriage certificates, statements of marital status, articles of incorporation, bylaws, certificates of merger, powers of attorney, diplomas, transcripts, deeds, ABI background checks; Apostille for Hague parties, Certification for others; Members vs Parties note; Apostille signers: commissioned Alabama notary, probate judge, current State Registrar; birth/death certificates must bear current State Registrar's signature; Certification signers: probate judge, circuit clerk, State Registrar; notarized documents for Certification need county authentication from the probate judge in the notary's county; $5.00 per document; original signature and embossed or ink-stamped seal; foreign language needs notarized English translation; school documents must be notarized by an Alabama notary, registrar signature/seal not acceptable; federal documents to U.S. Department of State; third-party delivery with pre-addressed prepaid carrier envelope, otherwise returned by USPS; P.O. Box 5616, Montgomery, AL 36103-5616; (334) 242-7200)
+- https://www.sos.alabama.gov/sites/default/files/form-files/trademark-files/AUTHENTICATION-SUBMITTAL-FORM.pdf (international use only; one form; $5.00 per document; check/money order payable to the Secretary of State, cash, Visa/Mastercard/Amex/Discover with convenience fees; return by regular USPS unless prepaid envelope/label; documents going to a foreign country must have prepaid envelope or label; office not responsible for USPS loss; 770 Washington Ave RSA Plaza Ste 580, Montgomery, Alabama 36130; (334) 242-5325; allow five business days for mail time; walk-in 8:00AM-4:30PM Mon-Fri)
+- https://www.sos.alabama.gov/sites/default/files/Authentications_Handbook.pdf (first edition 2020: same fee for Apostille or Certification; missing English translation results in rejection; walk-in 8:00am-5:00pm Mon-Fri at 770 Washington Ave; DOS Authentications 202-485-8000)
+- https://www.hcch.net/en/states/authorities/details3/?aid=353 (Alabama: Secretary of State)
+- No processing time is published; the page shows a dash.
+
+## Not published Dec 6, 2026
+
+- Illinois: ilsos.gov no response (curl and fetch service); left queued.
+- Ohio: ohiosos.gov 403; left queued.
+- Federal documents and FBI background check: travel.state.gov 403 (curl) and fetch-service timeout; left queued.
+- Iowa: sos.iowa.gov 403 to curl; left queued.

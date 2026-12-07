@@ -1,0 +1,83 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Crumbs from '../components/Crumbs.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+const title = 'What is the Hague Apostille Convention?';
+const description = 'The 1961 Hague Apostille Convention replaced embassy legalisation with a single certificate, the apostille. What the treaty covers, what an apostille certifies, how countries join (and why some pairs of countries don’t apply it), and how to check a country, from the Hague Conference’s own pages.';
+const SECTION = 'https://www.hcch.net/en/instruments/conventions/specialised-sections/apostille';
+const TEXT = 'https://www.hcch.net/en/instruments/conventions/full-text/?cid=41';
+const STATUS = 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41';
+const AUTH = 'https://www.hcch.net/en/instruments/conventions/authorities1/?cid=41';
+const NOTICE = 'https://assets.hcch.net/docs/b6305c32-7ea8-4ae8-80b1-9f5368d0a002.pdf';
+const OUTLINE = 'https://assets.hcch.net/docs/80d0e86f-7da8-46f8-8164-df046285bcdd.pdf';
+const HCCH_US = 'https://www.hcch.net/en/states/authorities/details3/?aid=353';
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/hague-apostille-convention/', dateModified: '2026-12-06', citation: [TEXT, STATUS, SECTION], publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-06">
+  <Crumbs items={[{ name: 'Home', href: '/' }, { name: 'The Hague Apostille Convention' }]} />
+  <h1>What is the Hague Apostille Convention?</h1>
+  <div class="answer"><p><strong>Short answer:</strong> It is the Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents, a treaty of the Hague Conference on Private International Law (HCCH). Between the countries that have joined it, the old chain of embassy or consular “legalisation” is replaced by one certificate, the apostille, issued by a designated authority in the country where the document comes from. As of the HCCH status table last updated June 30, 2026, the Convention has 130 Contracting Parties.<Src href={SECTION} /><Src href={STATUS} label="status table" /></p></div>
+  <p class="lede">Most people meet the Convention as a line on a checklist: “get an apostille.” This page explains the treaty behind that instruction, straight from the Convention text and the HCCH’s Apostille Section. For the list of countries, see <a href="/apostille-countries/">apostille by country</a>; for what happens when a country isn’t a party, see <a href="/apostille-vs-authentication/">apostille versus authentication</a>.</p>
+
+  <h2>The treaty in five facts</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Question</th><th>What the official sources say</th></tr></thead>
+      <tbody>
+        <tr><td>When was it made?</td><td>Done at The Hague on October 5, 1961, in French and English, with the French text prevailing if they differ.<Src href={TEXT} label="text" /> It entered into force on January 24, 1965.<Src href={STATUS} label="status table" /></td></tr>
+        <tr><td>What problem does it solve?</td><td>It abolishes the traditional requirement of legalisation, replacing the often long and costly legalisation process with a single Apostille certificate from a Competent Authority where the document originates.<Src href={SECTION} /></td></tr>
+        <tr><td>How many countries apply it?</td><td>130 Contracting Parties. That count includes parties for which the Convention has not yet entered into force.<Src href={STATUS} label="status table" /></td></tr>
+        <tr><td>When did the United States join?</td><td>By accession on December 24, 1980; the Convention entered into force for the U.S. on October 15, 1981.<Src href={STATUS} label="status table" /></td></tr>
+        <tr><td>Who issues U.S. apostilles?</td><td>The authorities each state and territory has designated (usually the Secretary of State), plus the U.S. Department of State for federal documents, as listed in the U.S. filing with the HCCH.<Src href={HCCH_US} /> See <a href="/apostille-offices-by-state/">apostille offices by state</a>.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>What legalisation was, and what replaced it</h2>
+  <p>The Convention defines legalisation narrowly: the formality by which the diplomatic or consular agents of the country where a document will be used certify the authenticity of the signature, the capacity of the signer, and, where appropriate, the seal or stamp.<Src href={TEXT} label="Art. 2" /> Each party must exempt covered documents from that formality, and the only formality it may require instead is the apostille certificate, issued by the competent authority of the country the document comes from.<Src href={TEXT} label="Art. 3" /> Parties must also stop their own embassies and consulates from legalising documents the Convention covers.<Src href={TEXT} label="Art. 9" /></p>
+  <p>An apostille, properly filled in, certifies the authenticity of the signature, the capacity in which the signer acted, and where appropriate the identity of the seal or stamp.<Src href={TEXT} label="Art. 5" /> It does not vouch for what the document says. That is why the receiving office can still set its own requirements for the document itself; see <a href="/does-an-apostille-expire/">does an apostille expire?</a></p>
+
+  <h2>Which documents it covers</h2>
+  <p>The Convention applies to public documents executed in one Contracting State that must be produced in another. It names four kinds:<Src href={TEXT} label="Art. 1" /></p>
+  <ul>
+    <li>documents from an authority or official connected with the courts, including a public prosecutor, a court clerk, or a process-server;</li>
+    <li>administrative documents;</li>
+    <li>notarial acts;</li>
+    <li>official certificates placed on documents signed by private persons, such as official certificates recording the registration of a document or that it existed on a certain date, and official and notarial authentications of signatures.</li>
+  </ul>
+  <p>It does <strong>not</strong> apply to documents executed by diplomatic or consular agents, or to administrative documents dealing directly with commercial or customs operations.<Src href={TEXT} label="Art. 1" /> This is why a private document such as a diploma copy or a power of attorney is usually notarized first: the notarial act is the public document the apostille attaches to.</p>
+
+  <h2>What the certificate looks like</h2>
+  <p>The apostille is placed on the document itself or on an attached sheet (an “allonge”), and must follow the model annexed to the Convention. It may be in the issuing authority’s language, but its title must be in French: “Apostille (Convention de La Haye du 5 octobre 1961).”<Src href={TEXT} label="Art. 4" /> Each competent authority keeps a register of the apostilles it issues and, on request, must confirm whether a certificate matches its records.<Src href={TEXT} label="Art. 7" /> That register is how you check one; see <a href="/how-to-verify-an-apostille/">how to verify an apostille</a>.</p>
+  <p>The HCCH itself does not issue or verify apostilles. Only the designated Competent Authorities of each Contracting Party do, and the HCCH publishes their contact details.<Src href={SECTION} /><Src href={AUTH} label="authorities" /></p>
+
+  <h2>Electronic apostilles</h2>
+  <p>The HCCH launched its electronic Apostille Programme (e-APP) in 2006. An e-Apostille is an official apostille issued in digital form; the HCCH states that it cannot be refused simply because it is electronic, is just as valid as a paper apostille, and must be accepted by all Contracting Parties.<Src href={SECTION} /> The HCCH’s <a href={NOTICE} target="_blank" rel="noopener">Notice on the Acceptance of e-Apostilles (PDF)</a> sets this out. Some U.S. states issue e-Apostilles; our state guides note which.</p>
+
+  <h2>How countries join, and why “member” isn’t the same as “party”</h2>
+  <p>States that took part in the 1961 drafting session could sign and ratify; every other state can accede once the Convention is in force.<Src href={TEXT} label="Arts. 10–12" /> An accession has a catch: it only takes effect between the new state and the existing parties that don’t object within six months. The Convention then enters into force between them sixty days after that six-month window closes.<Src href={TEXT} label="Art. 12" /> In the HCCH status table, an accession marked <strong>A**</strong> is one that drew an objection, so the Convention does not apply between that country and the objecting party.<Src href={STATUS} label="status table" /> Our <a href="/apostille-countries/">country pages</a> note whether the Convention applies between each country and the United States.</p>
+  <p>Membership of the Hague Conference (the organization) is a separate thing from being a party to this Convention. The status table shows parties that are also HCCH Members in bold and non-members in italics.<Src href={STATUS} label="status table" /> A country can be a party without being an HCCH Member, so check the Convention’s own status table rather than the membership list.</p>
+  <p>The list keeps growing. Recent entries on the status table include Algeria (in force July 9, 2026) and Viet Nam (in force September 11, 2026), both marked A**, and Thailand, which acceded on June 30, 2026, with entry into force on February 28, 2027.<Src href={STATUS} label="status table" /> A party may also extend the Convention to territories it is responsible for, or denounce it with six months’ notice before the end of a five-year period.<Src href={TEXT} label="Arts. 13–14" /></p>
+
+  <h2>How to use this in practice</h2>
+  <ol>
+    <li>Look up the destination country on <a href="/apostille-countries/">apostille by country</a>, which is built from the HCCH status table.</li>
+    <li>If the Convention applies, get the apostille from the office in the place your document was issued: your state for state documents and notarizations, the U.S. Department of State for federal documents. Start with <a href="/apostille-offices-by-state/">apostille offices by state</a> or the <a href="/apostille-finder/">apostille finder</a>.</li>
+    <li>If it doesn’t apply, you will usually need an authentication and then embassy or consular legalisation; see <a href="/apostille-vs-authentication/">apostille versus authentication</a>.</li>
+  </ol>
+
+  <HelpCTA />
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={TEXT} target="_blank" rel="noopener">HCCH: full text of the 1961 Apostille Convention</a></li>
+    <li><a href={STATUS} target="_blank" rel="noopener">HCCH: status table (last updated June 30, 2026)</a></li>
+    <li><a href={SECTION} target="_blank" rel="noopener">HCCH: Apostille Section</a></li>
+    <li><a href={OUTLINE} target="_blank" rel="noopener">HCCH: Outline of the Convention (PDF)</a></li>
+    <li><a href={AUTH} target="_blank" rel="noopener">HCCH: Competent Authorities</a></li>
+  </ul>
+  <p>All sources checked December 6, 2026.</p>
+</Base>
