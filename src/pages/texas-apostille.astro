@@ -3,12 +3,17 @@ import Base from '../layouts/Base.astro';
 import HelpCTA from '../components/HelpCTA.astro';
 import Src from '../components/Src.astro';
 const title = 'How to get an apostille in Texas';
-const description = 'Texas universal apostille: the official $15 fee, adoption fee cap, Austin in-person rules, drop-box timing, and mail turnaround, from the Secretary of State.';
+const description = 'Texas universal apostille: the official $15 fee, adoption fee cap, Austin in-person rules, and mail instructions, from the Secretary of State.';
+const REQ = 'https://www.sos.texas.gov/notary-and-apostille/request-an-apostille';
+const FORM = 'https://www.sos.texas.gov/sites/default/files/form-library/documents/2102new.pdf';
+const FORM2103 = 'https://www.sos.texas.gov/sites/default/files/form-library/documents/2103.pdf';
+const GUIDE = 'https://www.sos.texas.gov/sites/default/files/form-library/documents/apostilleguide.pdf';
+const APPT = 'https://www.sos.texas.gov/sites/default/files/2026-08/appointmentguide.pdf';
 ---
-<Base title={title} description={description} updated="2026-11-22">
+<Base title={title} description={description} updated="2026-12-06">
   <h1>How to get an apostille in Texas</h1>
-  <div class="answer"><p><strong>Short answer:</strong> The Texas Secretary of State's Authentications Unit in Austin charges $15 per universal apostille ($10 for adoption documents, capped at $100 per child). It works as an apostille for Hague countries and as an authentication for others. In-person service is same-day for up to 10 documents; mailed requests can take up to two weeks. <Src href="https://www.sos.state.tx.us/authfaqs.shtml" /><Src href="https://www.sos.texas.gov/statdoc/request.shtml" /></p></div>
-  <p class="lede">The Texas Secretary of State, Authentications Unit, issues a “universal Apostille.” Officially, that certificate operates as an apostille for countries that are party to the Apostille Convention and as an authentication for countries that are not.</p>
+  <div class="answer"><p><strong>Short answer:</strong> The Texas Secretary of State’s Authentications Unit in Austin charges $15 per document for a Request for Universal Apostille ($10 per document for an international adoption, up to $100 per child). In-person service is same-day for up to 10 documents: appointments are required Tuesday through Thursday, and walk-in service is Monday and Friday, 8:00 a.m. to 5:00 p.m. Central Time. Mail is accepted; the official request page does not publish a mail processing time. <Src href={REQ} /></p></div>
+  <p class="lede">The office issues a “universal apostille.” Its official guide says that certificate “will work for any foreign country, even for those that request an authentication certificate,” though countries that request an authentication certificate “may need to be further authenticated by the U.S. Department of State.”<Src href={GUIDE} label="official guide" /></p>
 
   <h2>At a glance</h2>
   <div class="tablewrap">
@@ -17,28 +22,30 @@ const description = 'Texas universal apostille: the official $15 fee, adoption f
         <tr><th>Item</th><th>What the official page says</th></tr>
       </thead>
       <tbody>
-        <tr><td>Issuing office</td><td>Office of the Texas Secretary of State, Authentications Unit, 400 West 15th Street, Austin, TX 78701<Src href="https://www.sos.texas.gov/statdoc/request.shtml" /></td></tr>
-        <tr><td>Fee</td><td>$15.00 per universal apostille, not per page. For an adoption, $10.00 per apostille, and total fees may not exceed $100.00 for the adoption of each child. Adoption requests use Form 2103.<Src href="https://www.sos.state.tx.us/authfaqs.shtml" /></td></tr>
-        <tr><td>Mail</td><td>Yes, first come, first served. Include Form 2102, payment, and a prepaid return envelope. Credit-card payment is not accepted through the mail.<Src href="https://www.sos.texas.gov/statdoc/forms/2102new.pdf" /></td></tr>
-        <tr><td>Mailing address</td><td>Authentications Unit, P.O. Box 13550, Austin, TX 78711-3550, as printed on official Form 2102. The physical address for walk-in and appointment service is 400 West 15th St., Austin, TX 78701.<Src href="https://www.sos.texas.gov/statdoc/forms/2102new.pdf" /></td></tr>
-        <tr><td>In person</td><td>Same-day service for a maximum of 10 documents per person, company, or transaction. Appointments are required Tuesday through Thursday (one appointment per person or company per day). Walk-in service is Monday and Friday only, no appointment. Groups should be limited to no more than two people. The office will not pull a mailed request for walk-in service.<Src href="https://www.sos.texas.gov/statdoc/request.shtml" /></td></tr>
-        <tr><td>Drop-off</td><td>More than 10 documents may be dropped off Monday through Friday for a three-day / 72-hour processing turnaround. Requests must be registered in the office’s QR drop-box system and must include the bulk drop-off form.<Src href="https://www.sos.texas.gov/statdoc/request.shtml" /></td></tr>
-        <tr><td>Processing as published</td><td>In person: same day. Drop-off: within 72 hours / three days. Mail: “can take up to two weeks from the day of receipt”; “actual processing times may vary depending on volume.” The office also says “Please allow at least two weeks from the date we receive your documents for processing.”<Src href="https://www.sos.texas.gov/statdoc/request.shtml" /></td></tr>
+        <tr><td>Issuing office</td><td>Authentications Unit, Office of the Texas Secretary of State, 400 West 15th Street, Austin, TX 78701<Src href={REQ} /></td></tr>
+        <tr><td>Fee</td><td>$15 per document. For an international adoption, $10 per document, up to $100 per child. Adoption requests use Form 2103.<Src href={REQ} /></td></tr>
+        <tr><td>Mail</td><td>Yes. Mail a completed request form (Form 2102, or Form 2103 for an adoption), the documents, and payment. Include a self-addressed stamped envelope, or a prepaid, pre-addressed label if you want the documents back by overnight service; otherwise they come back by regular mail. Credit cards are not accepted through the mail.<Src href={REQ} /><Src href={FORM} label="Form 2102" /></td></tr>
+        <tr><td>Mailing address</td><td>Authentications Unit, Office of the Texas Secretary of State, PO Box 13550, Austin, TX 78711-3550. Couriers that need a street address use 400 West 15th Street, Austin, TX 78701.<Src href={REQ} /></td></tr>
+        <tr><td>In person</td><td>Same-day service for a maximum of 10 documents per person, company, or transaction per day. Appointments are required Tuesday through Thursday. Walk-in service is Monday and Friday, with no appointment. Hours are 8:00 a.m. to 5:00 p.m. Central Time. The request form is provided at the office.<Src href={REQ} /></td></tr>
+        <tr><td>Drop-off</td><td>For more than 10 documents, use the bulk drop box near the front entrance with a Drop-Box Request Form and payment. Documents can take up to 72 hours to be ready for pickup, and you can choose pickup or return by mail.<Src href={REQ} /></td></tr>
+        <tr><td>Processing as published</td><td>In person: same day (appointments offer same-day service). Drop-off: up to 72 hours. The official request page does not publish a mail processing time.<Src href={REQ} /></td></tr>
       </tbody>
     </table>
   </div>
 
   <h2>Hours and payment</h2>
-  <p>The walk-in office is listed at 400 West 15th Street, Austin, TX 78701, 8:00 a.m. to 5:00 p.m., Monday through Friday. The request page warns that in-person wait times may exceed an hour, and that the office was closed Wednesday, November 25, through Friday, November 27, 2026, for Thanksgiving — confirm current closures before you go.<Src href="https://www.sos.texas.gov/statdoc/request.shtml" /></p>
-  <p>Walk-in payment may be by check, money order, credit or debit card, or cash with exact change. Mailed requests may be paid by check or money order drawn on a U.S. bank and payable to the Office of the Texas Secretary of State, or by funding an SOS client account. The FAQ says checks and money orders should be in favor of the “Secretary of State of Texas.” Personal checks or money orders missing the amount, the requestor’s complete address, or the payee’s signature will not be accepted.<Src href="https://www.sos.texas.gov/statdoc/request.shtml" /><Src href="https://www.sos.state.tx.us/authfaqs.shtml" /></p>
+  <p>The Austin office is at 400 West 15th Street, Austin, TX 78701, 8:00 a.m. to 5:00 p.m. Central Time, Monday through Friday. Book an appointment for Tuesday, Wednesday, or Thursday, or walk in on Monday or Friday.<Src href={REQ} /> Step-by-step booking instructions are in the official <a href={APPT} target="_blank" rel="noopener">appointment booking guide (PDF)</a>.</p>
+  <p>In person, you may pay by check or money order payable to the Texas Secretary of State, by credit or debit card, or with the exact amount in cash. Mailed requests may be paid by check or money order only, payable to the Texas Secretary of State. Credit cards are not accepted through the mail.<Src href={REQ} /><Src href={FORM} label="Form 2102" /></p>
 
   <h2>Which documents qualify for a Texas apostille?</h2>
-  <p>All documents must be issued from the state of Texas or properly notarized by a Texas notary public. You must submit the original Texas-issued document, a Texas-issued certified copy, or an original Texas-notarized document. The office does not apostille copies of certified or notarized records, and it does not apostille documents for use within the United States or its territories. Certified records must have been issued within the past five years; the official page says documents older than five years may not be verifiable and cannot be apostilled.<Src href="https://www.sos.texas.gov/statdoc/request.shtml" /></p>
-  <p>You must indicate the destination country on Form 2102.<Src href="https://www.sos.texas.gov/statdoc/request.shtml" /></p>
-  <p>If the destination country is not a party to the Apostille Convention, the official FAQ says you “likely need to get your universal Apostille validated by the Office of Authentications with the U.S. State Department.”<Src href="https://www.sos.state.tx.us/authfaqs.shtml" /></p>
+  <p>You must submit the original Texas-issued document, a Texas-issued certified copy, or an original Texas-notarized document. A photocopy or scan of a certified or notarized document is not accepted.<Src href={REQ} /> Texas cannot apostille federal records such as FBI background checks or Certificates of Naturalization, or documents issued by another U.S. state or country. For federal documents, use the U.S. State Department Office of Authentications.<Src href={REQ} /></p>
+  <p>The office can only guarantee an apostille for government-issued documents (originals and certified copies) that are less than 5 years old. Older documents may still be apostilled, but that isn’t guaranteed.<Src href={REQ} /> Form 2102 also states: “Apostilles cannot be presented to the United States.”<Src href={FORM} label="Form 2102" /></p>
+  <p>For a notarized document, you must have signed the document (or acknowledged your signature) in front of a Texas notary public, and the notary must have completed the notarial certificate and added a seal. The office sends back documents missing these items.<Src href={REQ} /></p>
+  <p>You must include the country where the document will be used on the request form.<Src href={REQ} /></p>
+  <p>If the destination country requests an authentication certificate rather than an apostille, the official guide says the universal apostille “will work for any foreign country,” but that country “may need to be further authenticated by the U.S. Department of State.”<Src href={GUIDE} label="official guide" /></p>
 
   <h2>Can Texas apostille a remote online (RON) notarization?</h2>
-  <p>Texas will apostille an online (RON) notarization if you also present a notarization ledger (date and time signatures were applied, document description, and signer information) and a notarial certificate stating the document was notarized via “electronic or online notarization by two-way audio and visual communication.” The official page warns that some countries do not accept online notarized documents even after this office authenticates them.<Src href="https://www.sos.texas.gov/authinfo.shtml" /> See <a href="/online-notarization-for-apostille/">online notarization for apostille documents</a>.</p>
+  <p>Yes, if you include the notary audit log that lists the date and time signatures were applied, a description of the document, and signer information, and an online notarial certificate stating the document was notarized via “electronic or online notarization by two-way audio and visual communication.” The official page warns that some countries still do not accept remote online notary service even after Texas stamps the document.<Src href={REQ} /> See <a href="/online-notarization-for-apostille/">online notarization for apostille documents</a>.</p>
 
   <p>Going to the office yourself? See <a href="/austin-apostille/">getting an apostille in Austin</a> for appointment and walk-in days, booking, and the bulk drop box.</p>
 
@@ -46,9 +53,10 @@ const description = 'Texas universal apostille: the official $15 fee, adoption f
 
   <h2>Official sources</h2>
   <ul>
-    <li><a href="https://www.sos.texas.gov/statdoc/request.shtml" target="_blank" rel="noopener">Request a Universal Apostille</a></li>
-    <li><a href="https://www.sos.state.tx.us/authfaqs.shtml" target="_blank" rel="noopener">Authentication of Documents — Frequently Asked Questions</a></li>
-    <li><a href="https://www.sos.texas.gov/authinfo.shtml" target="_blank" rel="noopener">Apostille/Authentication of Documents</a> (including the official RON checklist)</li>
-    <li><a href="https://www.sos.texas.gov/statdoc/forms/2102new.pdf" target="_blank" rel="noopener">Form 2102 — Request for a Universal Apostille (PDF)</a></li>
+    <li><a href={REQ} target="_blank" rel="noopener">Texas Secretary of State: Request an Apostille</a> (checked December 6, 2026)</li>
+    <li><a href={FORM} target="_blank" rel="noopener">Form 2102 — Request for Universal Apostille (PDF)</a></li>
+    <li><a href={FORM2103} target="_blank" rel="noopener">Form 2103 — Adoption Proceedings, Request for Official Certificate or Apostille (PDF)</a></li>
+    <li><a href={GUIDE} target="_blank" rel="noopener">Texas Apostille and Authentication Guide (PDF)</a></li>
+    <li><a href={APPT} target="_blank" rel="noopener">How-To Book an Appointment for a Universal Apostille (PDF)</a></li>
   </ul>
 </Base>
