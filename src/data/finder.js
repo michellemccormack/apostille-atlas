@@ -359,4 +359,18 @@ export const STATES = {
     },
     nonHague: 'A state authentication, which must then be authenticated by the U.S. Department of State.',
   },
+  'Alabama': {
+    page: '/alabama-apostille/', src: 'https://www.sos.alabama.gov/administrative-services/authentications',
+    office: 'Alabama Secretary of State, Authentication Division',
+    fee: { kind: 'flat', per: 5, text: '$5 per document (apostille or certification)' },
+    mail: { ok: true, addr: 'Office of the Secretary of State, Authentication Division, 770 Washington Ave, RSA Plaza, Suite 580, Montgomery, Alabama 36130', time: '—', notes: 'Include the Authentication Submittal Form and payment. Documents go back to U.S. senders by regular USPS unless you enclose a prepaid envelope or label; documents going abroad must include one. Allow five business days for mail time.' },
+    person: { ok: true, where: '770 Washington Ave, RSA Plaza, Suite 580, Montgomery, 8:00 a.m. to 4:30 p.m.', time: '—', notes: 'Pay by check, money order, cash, or card (convenience fees apply to cards).' },
+    general: 'Alabama public documents with the original signature and seal of a currently commissioned Alabama notary public, probate judge, or the current State Registrar (circuit clerks for certifications).',
+    docs: {
+      notarized: 'Notarized by an Alabama notary public. For a non-Hague certification, also get a county authentication from the probate judge in the notary\'s county.',
+      vital: 'Birth and death certificates must bear the signature of the current Alabama State Registrar.',
+      school: 'A registrar\'s signature and school seal are not accepted: the document must be notarized by an Alabama notary.',
+    },
+    nonHague: 'A certification, from the same office for the same $5 fee; notarized documents first need a county authentication.',
+  },
 };
