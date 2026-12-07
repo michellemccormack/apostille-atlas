@@ -99,7 +99,7 @@ Current official sources are listed under Austin, Texas (checked 2026-12-06).
 - https://www.sos.mo.gov/CMSImages/Business/Notary/CoverLetterComplete.pdf (cover letter; phone numbers)
 - https://www.sos.mo.gov/CMSImages/Business/Notary/CreditCardPaymentSheet.pdf
 - https://www.sos.mo.gov/CMSImages/Business/Notary/NotaryHandbook.pdf (PDF modified Oct 23, 2026: walk-in same day 8 a.m. to 4:30 p.m.; mail same-day or next-day service; branch offices in St. Louis, Kansas City, Springfield; school document statement; third-party forwarding; RSMo 486.975 electronic certificate up to $10. The handbook also lists PO Box 784 for mail and "Director of Revenue" as payee; the page uses the web page's Room 322 address and "Secretary of State's Office" payee, which match the current cover letter.)
-- https://health.mo.gov/data/vitalrecords/index.php (linked only)
+- https://health.mo.gov/vital-records-registries/vital-records (Bureau of Vital Records; (573) 751-6387; URL updated 2026-12-06 after the old /data/vitalrecords/index.php path returned 404)
 
 ## Washington (checked 2026-11-24)
 
