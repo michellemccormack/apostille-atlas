@@ -67,6 +67,23 @@ December 6, 2026:
 
 ## Queued (next first)
 
+### Buyer-intent first (added 2026-12-07)
+
+Do these before the other queued items. Why: Apostille Steps' average position is still about 59. The pages that earn clicks and rank best are the country guides (/apostille-countries/moldova/ and /apostille-countries/australia/ got the clicks; Brazil 27 impressions at position 14, Canada 20, Brunei 13 at position 7, Dominican Republic 9 at position 7), so build more useful country and how-to pages, plus comparison pages where a reader is choosing how to get it done. Every fee, address, time and rule still comes from an official source; skip anything that can't be sourced. Three a night is fine; never publish a thin page to hit the count.
+Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNotary (bluenotary), NotaryLive (notarylive), Apostille USA (apostille-usa), Luro (luro). Use them only where the reader actually needs a notary or a service, and point "do it for me" readers to /get-it-done/.
+
+- [ ] B1. Strengthen the top-impression country pages (updates, not new pages): Brazil, Canada, Brunei, Dominican Republic, Colombia, Algeria. Add "sending a U.S. document to <country>: step by step" from the country's official embassy/consulate pages and the HCCH status table, plus the get-it-done link. Fix titles so they match how people search ("apostille for Brazil from the U.S.").
+- [ ] B2. Power of attorney apostille (moved up from the list below): notarize, then apostille; which states accept a remotely notarized POA for an apostille, from official state pages. Notarize/BlueNotary links where remote notarization is allowed.
+- [ ] B3. Online notary for apostille documents compared: Proof (Notarize) vs BlueNotary vs NotaryLive, price per notarization, ID rules, certificate state, from each provider's own pages. Cross-link /online-notarization-for-apostille/ and don't repeat it; this page is the "X vs Y" choice. All three affiliate links.
+- [ ] B4. Apostille service vs doing it yourself: official state fee and processing time vs published prices and turnaround from Apostille USA and Luro (their own pages only), and when a service is worth it (deadline, embassy legalization, out-of-state). Affiliate links plus /get-it-done/.
+- [ ] B5. Birth certificate apostille, state by state (moved up from the list below): which office issues the certified copy and which office apostilles it, from the official pages already cited. (GSC: "apostille birth certificate washington state" 15, "michigan" 8, "arizona" 5)
+- [ ] B6. Diploma and transcript apostilles (moved up): the notarization rule in each covered state; notary links where a notarized copy is required.
+- [ ] B7. Apostille on a copy of a U.S. passport (moved up): notary-certified copy rules by state; notary links where allowed.
+- [ ] B8. Apostilling a document notarized in a different state from where you live (moved up): which state's office handles it, from official pages.
+- [ ] B9. More country guides like the ones that get clicks, using official embassy pages: Germany, Brazil, Philippines, India, South Korea, Mexico/Spain/Italy (already queued below; do them in this order once B1 to B8 are done).
+
+### Then the rest, in this order
+
 - [ ] Strengthen the New Jersey apostille page (/new-jersey-apostille/): update, not a new page. Highest-impression state page (237 impressions, position about 87). Official NJ sources only. (GSC also: "new jersey apostille services" 25, "new jersey apostille" 16, "apostille nj" 15)
 - [ ] Strengthen the New York apostille page (/new-york-apostille/): update, not a new page (119 impressions). Official NY sources only; nysenate.gov has blocked fetches before. (GSC: "new york state apostille" 38 impressions)
 - [ ] Strengthen the Washington apostille page (/washington-apostille/): update, not a new page (102 impressions). Official WA sources only. (GSC: "washington apostille" 18, "apostille birth certificate washington state" 15)
@@ -81,23 +98,23 @@ December 6, 2026:
 - [ ] Ohio apostille (ohiosos.gov returned 403 Nov 23, 24, 25, and 27; on Nov 28 the redesigned site showed only a general page with no fee, address or form; 403 and fetch timeout Dec 4; 403 Dec 5 and Dec 6)
 - [ ] Federal documents: apostilles from the U.S. Department of State Office of Authentications (needs travel.state.gov, 403 again Nov 28, Dec 4, Dec 5 and Dec 6; Form DS-4194 at eforms.state.gov loads and gives $20 per document)
 - [ ] FBI background check apostille (FBI Identity History Summary plus State Department; needs fbi.gov and travel.state.gov, both refused us Dec 4)
-- [ ] Birth certificate apostille: which office issues it, state by state, from the official pages already cited
-- [ ] Diploma and transcript apostilles: the notarization rule in each covered state
+- ~~Birth certificate apostille: which office issues it, state by state, from the official pages already cited~~ moved up to B5 (2026-12-07)
+- ~~Diploma and transcript apostilles: the notarization rule in each covered state~~ moved up to B6 (2026-12-07)
 - [ ] Marriage certificate apostille for use abroad
-- [ ] Power of attorney apostille (notarize, then apostille)
+- ~~Power of attorney apostille (notarize, then apostille)~~ moved up to B2 (2026-12-07)
 - [ ] Corporate documents apostille (certificate of good standing, articles)
 - [ ] Non-Hague countries: authentication plus embassy legalization
 - [ ] Apostille for documents going to China (HCCH status table plus official Chinese embassy page)
 - [ ] Apostille for documents going to Mexico, Spain, and Italy (official consulate pages)
 - [ ] Translations and apostilles: which comes first, by state
 - [ ] Apostille fees and processing times compared across covered states
-- [ ] Apostille on a copy of a U.S. passport (notary-certified copy rules by state)
+- ~~Apostille on a copy of a U.S. passport (notary-certified copy rules by state)~~ moved up to B7 (2026-12-07)
 - [ ] Single status affidavit / certificate of no impediment for marriage abroad
 - [ ] Nevada apostille (Secretary of State; e-Register listed by the HCCH; nvsos.gov served a bot check Dec 4)
 - [ ] e-Apostilles: which U.S. states issue them and whether the destination must accept them (HCCH e-APP chart and Notice on the Acceptance of e-Apostilles)
 - [ ] Apostille for documents going to India (official Indian embassy or consulate pages)
 - [ ] Apostille for a U.S. document going to the Philippines (HCCH status plus Philippine embassy page)
-- [ ] Apostilling a document notarized in a different state from where you live (which state's office handles it)
+- ~~Apostilling a document notarized in a different state from where you live (which state's office handles it)~~ moved up to B8 (2026-12-07)
 - [ ] Iowa apostille (Secretary of State; sos.iowa.gov returned 403 Dec 6)
 - [ ] Louisiana apostille (Secretary of State; the HCCH filing lists its designated signers)
 - [ ] Apostille for a document going to Germany (HCCH status plus official German mission pages on U.S. documents)
