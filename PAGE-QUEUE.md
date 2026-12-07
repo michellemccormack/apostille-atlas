@@ -59,6 +59,12 @@ December 5, 2026:
 - [x] Wisconsin apostille (/wisconsin-apostille/), covering both the Secretary of State and DFI
 - [x] South Carolina apostille (/south-carolina-apostille/)
 
+December 6, 2026:
+
+- [x] Austin apostille (/austin-apostille/): in-person service at the Texas Secretary of State in Austin, from the redesigned SOS request page and appointment guide
+- [x] What is the Hague Apostille Convention? (/hague-apostille-convention/), from the HCCH Convention text, status table and Apostille Section
+- [x] Alabama apostille (/alabama-apostille/)
+
 ## Queued (next first)
 
 - [ ] Strengthen the New Jersey apostille page (/new-jersey-apostille/): update, not a new page. Highest-impression state page (237 impressions, position about 87). Official NJ sources only. (GSC also: "new jersey apostille services" 25, "new jersey apostille" 16, "apostille nj" 15)
@@ -68,12 +74,12 @@ December 5, 2026:
 - [ ] Strengthen the North Carolina apostille page (/north-carolina-apostille/): update, not a new page (84 impressions). Official NC sources only. (GSC: "north carolina apostille" 18)
 - [ ] Strengthen the Maryland apostille page (/maryland-apostille/): update, not a new page (80 impressions). Official MD sources only. (GSC: "maryland apostille" 22)
 - [ ] Strengthen the Michigan apostille page (/michigan-apostille/): update, not a new page (79 impressions). Official MI sources only. (GSC: "michigan apostille" 27, "apostille services michigan" 18)
-- [ ] Austin apostille: a city page for people searching "apostille austin" (16 impressions), "apostille austin texas" (11) and "apostille austin tx" (1). Distinct from /texas-apostille/. Use official Texas Secretary of State sources, and only mention an Austin office if those pages say the SOS issues apostilles there. Do not invent a local or county office.
-- [ ] What is the Hague Apostille Convention? An explainer aimed at the "apostille convention" query (20 impressions, position 8.6). Distinct from /apostille-vs-authentication/ and /apostille-countries/: cover what the 1961 Convention is, how membership works, and how to check a country, from HCCH pages only. Do not retread the certificate-type comparison or the country list.
 
-- [ ] Illinois apostille (ilsos.gov unreachable from our network on Nov 22, 23, 24, 25, 27, and 28 and Dec 4 and 5, 2026; official page is https://www.ilsos.gov/departments/index/apostilles.html)
-- [ ] Ohio apostille (ohiosos.gov returned 403 Nov 23, 24, 25, and 27; on Nov 28 the redesigned site showed only a general page with no fee, address or form; 403 and fetch timeout Dec 4; 403 Dec 5)
-- [ ] Federal documents: apostilles from the U.S. Department of State Office of Authentications (needs travel.state.gov, 403 again Nov 28, Dec 4 and Dec 5; Form DS-4194 at eforms.state.gov loads and gives $20 per document)
+- [ ] Fix /texas-apostille/ source links: the Texas SOS redesigned its site, and statdoc/request.shtml, authfaqs.shtml and authinfo.shtml now show a "page may have moved" notice (Dec 6). Re-verify every Texas fact against https://www.sos.texas.gov/notary-and-apostille/request-an-apostille; the new page no longer states the "up to two weeks" mail time.
+
+- [ ] Illinois apostille (ilsos.gov unreachable from our network on Nov 22, 23, 24, 25, 27, and 28 and Dec 4, 5 and 6, 2026; official page is https://www.ilsos.gov/departments/index/apostilles.html)
+- [ ] Ohio apostille (ohiosos.gov returned 403 Nov 23, 24, 25, and 27; on Nov 28 the redesigned site showed only a general page with no fee, address or form; 403 and fetch timeout Dec 4; 403 Dec 5 and Dec 6)
+- [ ] Federal documents: apostilles from the U.S. Department of State Office of Authentications (needs travel.state.gov, 403 again Nov 28, Dec 4, Dec 5 and Dec 6; Form DS-4194 at eforms.state.gov loads and gives $20 per document)
 - [ ] FBI background check apostille (FBI Identity History Summary plus State Department; needs fbi.gov and travel.state.gov, both refused us Dec 4)
 - [ ] Birth certificate apostille: which office issues it, state by state, from the official pages already cited
 - [ ] Diploma and transcript apostilles: the notarization rule in each covered state
@@ -92,8 +98,9 @@ December 5, 2026:
 - [ ] Apostille for documents going to India (official Indian embassy or consulate pages)
 - [ ] Apostille for a U.S. document going to the Philippines (HCCH status plus Philippine embassy page)
 - [ ] Apostilling a document notarized in a different state from where you live (which state's office handles it)
-- [ ] Iowa apostille (Secretary of State)
-- [ ] Alabama apostille (Secretary of State)
+- [ ] Iowa apostille (Secretary of State; sos.iowa.gov returned 403 Dec 6)
 - [ ] Louisiana apostille (Secretary of State; the HCCH filing lists its designated signers)
 - [ ] Apostille for a document going to Germany (HCCH status plus official German mission pages on U.S. documents)
 - [ ] Apostille for a U.S. document going to Brazil (HCCH status plus Brazilian consulate pages)
+- [ ] Houston and Dallas apostille searches: explain that Texas has no local apostille office and point to Austin by mail, courier or appointment (only if Search Console shows the queries; official Texas SOS sources only)
+- [ ] Apostille for documents going to South Korea (HCCH status plus official Korean embassy or consulate pages)
