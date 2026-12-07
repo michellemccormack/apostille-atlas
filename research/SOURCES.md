@@ -25,10 +25,14 @@ Every fee, address, and processing statement on the live site is taken from one 
 
 ## Texas
 
-- https://www.sos.texas.gov/statdoc/request.shtml
-- https://www.sos.state.tx.us/authfaqs.shtml
-- https://www.sos.texas.gov/authinfo.shtml
-- https://www.sos.texas.gov/statdoc/forms/2102new.pdf
+The November 22, 2026 launch used these URLs, which the redesigned SOS site retired. They now 404 or redirect to a generic page (checked December 6, 2026):
+
+- https://www.sos.texas.gov/statdoc/request.shtml (404)
+- https://www.sos.state.tx.us/authfaqs.shtml (redirects to https://www.sos.texas.gov/redirect)
+- https://www.sos.texas.gov/authinfo.shtml (404)
+- https://www.sos.texas.gov/statdoc/forms/2102new.pdf (404)
+
+Current official sources are listed under Austin, Texas (checked 2026-12-06).
 
 ## Florida
 
@@ -279,12 +283,14 @@ Every fee, address, and processing statement on the live site is taken from one 
 
 ## Austin, Texas (checked 2026-12-06)
 
-- https://www.sos.texas.gov/notary-and-apostille/request-an-apostille (redesigned SOS site; the older statdoc/request.shtml, authfaqs.shtml and authinfo.shtml URLs now show a "page may have moved" notice. Austin office: Authentications Unit, 400 West 15th Street, Austin, TX 78701; appointments required Tue/Wed/Thu, walk-in Mon and Fri, 8:00 a.m.-5:00 p.m. Central; appointments offer same-day service; booking at https://415407.waitwell.us/book/44; 10 documents per person, company or transaction per day; bulk drop box near front entrance with Drop-Box Request Form and payment, up to 72 hours to be ready, pickup or mail return; $15 per document, adoption $10 up to $100 per child (Form 2103); in person: check/money order payable to Texas Secretary of State, credit/debit, exact cash; request form provided at the office; mail: PO Box 13550, Austin, TX 78711-3550, couriers use 400 West 15th Street, check or money order only, SASE or prepaid label for overnight return; guarantee only for government documents under 5 years old; no federal records (FBI checks, naturalization certificates), other states or countries; notarized documents must be signed/acknowledged before a Texas notary with completed certificate and seal; RON accepted with audit log and online notarial certificate, some countries refuse; red stamp on documents, bring a certified copy to avoid stamping the original)
+- https://www.sos.texas.gov/notary-and-apostille/request-an-apostille (redesigned SOS site; the older statdoc/request.shtml, authfaqs.shtml and authinfo.shtml URLs now 404 or redirect to a generic page (Form 2102 also moved from /statdoc/forms/2102new.pdf to /sites/default/files/form-library/documents/2102new.pdf). Austin office: Authentications Unit, 400 West 15th Street, Austin, TX 78701; appointments required Tue/Wed/Thu, walk-in Mon and Fri, 8:00 a.m.-5:00 p.m. Central; appointments offer same-day service; booking at https://415407.waitwell.us/book/44; 10 documents per person, company or transaction per day; bulk drop box near front entrance with Drop-Box Request Form and payment, up to 72 hours to be ready, pickup or mail return; $15 per document, adoption $10 up to $100 per child (Form 2103); in person: check/money order payable to Texas Secretary of State, credit/debit, exact cash; request form provided at the office; mail: PO Box 13550, Austin, TX 78711-3550, couriers use 400 West 15th Street, check or money order only, SASE or prepaid label for overnight return; guarantee only for government documents under 5 years old; no federal records (FBI checks, naturalization certificates), other states or countries; notarized documents must be signed/acknowledged before a Texas notary with completed certificate and seal; RON accepted with audit log and online notarial certificate, some countries refuse; red stamp on documents, bring a certified copy to avoid stamping the original)
 - https://www.sos.texas.gov/sites/default/files/2026-08/appointmentguide.pdf (revised 7/15/2026: appointments Tue/Wed/Thu; walk-ins "on an as needed basis" Mon and Fri 8:00 AM-5:00 PM; 10 documents per appointment; email required for confirmation; reminder emails/texts include parking instructions; check-in required or the appointment is cancelled)
 - https://www.sos.texas.gov/sites/default/files/2026-08/cancelappointmentguide.pdf (cancel/reschedule guide; responded 200)
-- https://www.sos.texas.gov/sites/default/files/form-library/documents/apostilleguide.pdf (Texas Apostille and Authentication Guide; responded 200)
+- https://www.sos.texas.gov/sites/default/files/form-library/documents/apostilleguide.pdf (Texas Apostille and Authentication Guide; responded 200. “Our universal apostille will work for any foreign country, even for those that request an authentication certificate.” Note: those countries “may need to be further authenticated by the U.S. Department of State.”)
+- https://www.sos.texas.gov/sites/default/files/form-library/documents/2102new.pdf (Form 2102, Request for Universal Apostille, Rev. 06/2026; linked from /node/60681; responded 200. Payee “Texas Secretary of State”; “Payment via Credit Card is not accepted through the mail.” “Apostilles cannot be presented to the United States.” Mail: PO Box 13550, Austin, TX 78711-3550; walk-in/appointment: 400 West 15th St, Austin, TX 78701.)
+- https://www.sos.texas.gov/sites/default/files/form-library/documents/2103.pdf (Form 2103, Adoption Proceedings; responded 200)
 - https://www.hcch.net/en/states/authorities/details3/?aid=353 (Texas: Secretary of State)
-- No mail processing time is stated on the redesigned request page, so the Austin page gives none.
+- No mail processing time is stated on the redesigned request page, so the Texas and Austin pages give none. The retired “up to two weeks” mail time was removed from the live pages on December 6, 2026. The 5-year rule on the new page is a guarantee for government-issued documents less than 5 years old; older documents may still be apostilled, but that is not guaranteed (the old wording that older documents “cannot be apostilled” was dropped).
 
 ## Hague Apostille Convention explainer (checked 2026-12-06)
 

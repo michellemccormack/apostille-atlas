@@ -75,7 +75,7 @@ December 6, 2026:
 - [ ] Strengthen the Maryland apostille page (/maryland-apostille/): update, not a new page (80 impressions). Official MD sources only. (GSC: "maryland apostille" 22)
 - [ ] Strengthen the Michigan apostille page (/michigan-apostille/): update, not a new page (79 impressions). Official MI sources only. (GSC: "michigan apostille" 27, "apostille services michigan" 18)
 
-- [ ] Fix /texas-apostille/ source links: the Texas SOS redesigned its site, and statdoc/request.shtml, authfaqs.shtml and authinfo.shtml now show a "page may have moved" notice (Dec 6). Re-verify every Texas fact against https://www.sos.texas.gov/notary-and-apostille/request-an-apostille; the new page no longer states the "up to two weeks" mail time.
+- [x] Fix /texas-apostille/ source links: the Texas SOS redesigned its site, and statdoc/request.shtml, authfaqs.shtml and authinfo.shtml now 404 or redirect to a generic page (fixed Dec 6). Re-verified every Texas fact against https://www.sos.texas.gov/notary-and-apostille/request-an-apostille; the new page no longer states the "up to two weeks" mail time, so that claim was removed.
 
 - [ ] Illinois apostille (ilsos.gov unreachable from our network on Nov 22, 23, 24, 25, 27, and 28 and Dec 4, 5 and 6, 2026; official page is https://www.ilsos.gov/departments/index/apostilles.html)
 - [ ] Ohio apostille (ohiosos.gov returned 403 Nov 23, 24, 25, and 27; on Nov 28 the redesigned site showed only a general page with no fee, address or form; 403 and fetch timeout Dec 4; 403 Dec 5 and Dec 6)
