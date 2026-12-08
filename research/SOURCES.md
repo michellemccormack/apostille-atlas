@@ -316,3 +316,33 @@ Current official sources are listed under Austin, Texas (checked 2026-12-06).
 - Ohio: ohiosos.gov 403; left queued.
 - Federal documents and FBI background check: travel.state.gov 403 (curl) and fetch-service timeout; left queued.
 - Iowa: sos.iowa.gov 403 to curl; left queued.
+
+## Birth certificate apostille, power of attorney apostille, notarized in a different state (checked 2026-12-07)
+
+Pages: /birth-certificate-apostille/, /power-of-attorney-apostille/, /apostille-out-of-state-notary/. Every fact on these pages was re-read on the official page below on December 7, 2026.
+
+- https://www.sos.alabama.gov/administrative-services/authentications (State Registrar signature on birth certificates; Alabama notary; county authentication for certifications)
+- https://www.sos.ca.gov/notary/apostille-faqs (birth certificate signers; county clerk certification for local-registrar copies)
+- https://www.coloradosos.gov/pubs/apostilles/general.html (Vital Records or county certification; Colorado notary; notary statement in English with state, county, date; certified copies of out-of-state government documents by a Colorado notary; no online apostilles)
+- https://portal.ct.gov/sots/legislative-services/authentication-of-documents-and-the-apostille (local registrars; vital records paper apostille only; out-of-state notaries and vital records not accepted)
+- https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information (certified copies from DCH, probate court or health department, preferably since 2000; never notarized; Georgia notarization and seal requirements; no out-of-state documents)
+- https://www.sos.ky.gov/bus/apostilles/Pages/default.aspx (current State Registrar signature; Office of Vital Statistics (502) 564-4212; online option not for vital records; county clerk certification of paper notarizations; Kentucky Online Notary Public PDFs through the portal; other states' documents legalized there)
+- https://sos.maryland.gov/Certifications/Pages/default.aspx (state/county birth certificate with seal and signature; born-abroad birth certificates are federal; circuit court clerk certification in the notary's county of commission)
+- https://www.michigan.gov/sos/faqs/office-of-the-great-seal/document-authentication (certified copies from county clerk or State Registrar; city registrars in Wayne, Oakland, Macomb only; only Michigan notaries and listed officials; original signatures required)
+- https://www.michigan.gov/sos/-/media/Project/Websites/sos/Notary/Power-of-Attorney.pdf?rev=59de6d5ca9de45218d99199f3d1d344f&hash=C5B1F29A72ACE8497074EAC94214B3D3 (POA: notary not named at the start as stating the whole document; no signer details in the notarial block; notarized English translation for foreign-language documents; embosser alone not acceptable)
+- https://www.sos.mn.gov/media/2264/authentication-mail-form.pdf (original certified Minnesota documents need no notarization; other documents incl. powers of attorney need a Minnesota notary with six elements under MS 358.65; $5.00 per apostille)
+- https://www.sos.mo.gov/Business/Notary/notary/certify (birth certificate certified copy from the Bureau of Vital Records, (573) 751-6387)
+- https://www.nj.gov/treasury/revenue/apostilles.shtml (vital records from 1923 on from Office of Vital Statistics and Registry, 609-292-4087; earlier from State Archives; no other states' vital records; translation gets its own apostille and fee)
+- https://sos.oregon.gov/business/Pages/authenticating-documents-faq.aspx (State Registrar or county certified copies; only Oregon vital records; born abroad to U.S. parents: U.S. Department of State Passport Services; POA notarized by an Oregon notary)
+- https://www.pa.gov/services/dos/get-document-certifications---apostilles (originals signed by the proper Pennsylvania official with seal; birth certificates don't need notarization)
+- https://sos.sc.gov/services-and-filings/apostilles/certification-vital-records (birth certificates only from DHEC Vital Records Division; no photocopies)
+- https://www.sos.texas.gov/notary-and-apostille/request-an-apostille (recordable documents incl. birth certificates can't be notarized and must be under five years old; no other states' documents; Texas notary; online notarizations with audit log and online certificate; some countries refuse RON)
+- https://authentications.utah.gov/frequently-asked-questions/ (no out-of-state documents or notarizations; POA only if the notary doesn't attest to the contents unless also an attorney; no digital apostille for Utah Vital Records birth and death records)
+- https://www.commonwealth.virginia.gov/official-documents/authentications/types-of-documents/ (vital records from VDH Vital Records or DMV within 12 months, not notarized; Virginia notary within 12 months; no documents notarized in another state; no electronic notarizations; no other states' vital records)
+- https://www.sos.wa.gov/corporations-charities/apostilles-program/apostille-frequently-asked-questions (original certified Washington birth certificate; other states' birth certificates go to the state of birth; only original or certified copies)
+- https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page (Washington notary certificate; personal documents incl. POA notarized by a Washington notary; copies of out-of-state school documents notarized by a Washington notary may be accepted)
+- https://sos.wi.gov/Pages/Apostilles/howto.aspx (vital records as issued, no photocopies or notarized copies; no other states' vital records; only wet-ink Wisconsin notarizations, no electronic notarizations)
+- https://www.sosnc.gov/frequently_asked_questions/by_title/_Authentications (no out-of-state documents)
+- https://assets.hcch.net/docs/6dd54368-bebd-4b10-a078-0a92e5bca40a.pdf (ABCs of Apostilles: apostille certifies origin; birth certificates and notarial acknowledgments are public documents)
+
+Not reachable December 7, 2026 (so not cited on these pages): dos.ny.gov apostille page (403), azsos.gov (403), vitalrecords.tn.gov (403), ilsos.gov (no response), ohiosos.gov (403), travel.state.gov (403).

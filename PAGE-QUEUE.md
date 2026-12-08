@@ -65,6 +65,12 @@ December 6, 2026:
 - [x] What is the Hague Apostille Convention? (/hague-apostille-convention/), from the HCCH Convention text, status table and Apostille Section
 - [x] Alabama apostille (/alabama-apostille/)
 
+December 7, 2026:
+
+- [x] Birth certificate apostille, state by state (/birth-certificate-apostille/): 19 states from official apostille pages (B5)
+- [x] Power of attorney apostille (/power-of-attorney-apostille/): notary rules from 13 state offices and which take online notarizations (B2)
+- [x] Notarized in a different state? (/apostille-out-of-state-notary/): which state apostilles it (B8)
+
 ## Queued (next first)
 
 ### Buyer-intent first (added 2026-12-07)
@@ -73,13 +79,13 @@ Do these before the other queued items. Why: Apostille Steps' average position i
 Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNotary (bluenotary), NotaryLive (notarylive), Apostille USA (apostille-usa), Luro (luro). Use them only where the reader actually needs a notary or a service, and point "do it for me" readers to /get-it-done/.
 
 - [ ] B1. Strengthen the top-impression country pages (updates, not new pages): Brazil, Canada, Brunei, Dominican Republic, Colombia, Algeria. Add "sending a U.S. document to <country>: step by step" from the country's official embassy/consulate pages and the HCCH status table, plus the get-it-done link. Fix titles so they match how people search ("apostille for Brazil from the U.S.").
-- [ ] B2. Power of attorney apostille (moved up from the list below): notarize, then apostille; which states accept a remotely notarized POA for an apostille, from official state pages. Notarize/BlueNotary links where remote notarization is allowed.
+- [x] B2. (Shipped Dec 7 as /power-of-attorney-apostille/) Power of attorney apostille (moved up from the list below): notarize, then apostille; which states accept a remotely notarized POA for an apostille, from official state pages. Notarize/BlueNotary links where remote notarization is allowed.
 - [ ] B3. Online notary for apostille documents compared: Proof (Notarize) vs BlueNotary vs NotaryLive, price per notarization, ID rules, certificate state, from each provider's own pages. Cross-link /online-notarization-for-apostille/ and don't repeat it; this page is the "X vs Y" choice. All three affiliate links.
 - [ ] B4. Apostille service vs doing it yourself: official state fee and processing time vs published prices and turnaround from Apostille USA and Luro (their own pages only), and when a service is worth it (deadline, embassy legalization, out-of-state). Affiliate links plus /get-it-done/.
-- [ ] B5. Birth certificate apostille, state by state (moved up from the list below): which office issues the certified copy and which office apostilles it, from the official pages already cited. (GSC: "apostille birth certificate washington state" 15, "michigan" 8, "arizona" 5)
+- [x] B5. (Shipped Dec 7 as /birth-certificate-apostille/) Birth certificate apostille, state by state (moved up from the list below): which office issues the certified copy and which office apostilles it, from the official pages already cited. (GSC: "apostille birth certificate washington state" 15, "michigan" 8, "arizona" 5)
 - [ ] B6. Diploma and transcript apostilles (moved up): the notarization rule in each covered state; notary links where a notarized copy is required.
 - [ ] B7. Apostille on a copy of a U.S. passport (moved up): notary-certified copy rules by state; notary links where allowed.
-- [ ] B8. Apostilling a document notarized in a different state from where you live (moved up): which state's office handles it, from official pages.
+- [x] B8. (Shipped Dec 7 as /apostille-out-of-state-notary/) Apostilling a document notarized in a different state from where you live (moved up): which state's office handles it, from official pages.
 - [ ] B9. More country guides like the ones that get clicks, using official embassy pages: Germany, Brazil, Philippines, India, South Korea, Mexico/Spain/Italy (already queued below; do them in this order once B1 to B8 are done).
 
 ### Then the rest, in this order
@@ -94,9 +100,9 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 
 - [x] Fix /texas-apostille/ source links: the Texas SOS redesigned its site, and statdoc/request.shtml, authfaqs.shtml and authinfo.shtml now 404 or redirect to a generic page (fixed Dec 6). Re-verified every Texas fact against https://www.sos.texas.gov/notary-and-apostille/request-an-apostille; the new page no longer states the "up to two weeks" mail time, so that claim was removed.
 
-- [ ] Illinois apostille (ilsos.gov unreachable from our network on Nov 22, 23, 24, 25, 27, and 28 and Dec 4, 5 and 6, 2026; official page is https://www.ilsos.gov/departments/index/apostilles.html)
-- [ ] Ohio apostille (ohiosos.gov returned 403 Nov 23, 24, 25, and 27; on Nov 28 the redesigned site showed only a general page with no fee, address or form; 403 and fetch timeout Dec 4; 403 Dec 5 and Dec 6)
-- [ ] Federal documents: apostilles from the U.S. Department of State Office of Authentications (needs travel.state.gov, 403 again Nov 28, Dec 4, Dec 5 and Dec 6; Form DS-4194 at eforms.state.gov loads and gives $20 per document)
+- [ ] Illinois apostille (ilsos.gov unreachable from our network on Nov 22, 23, 24, 25, 27, and 28 and Dec 4, 5, 6 and 7, 2026; official page is https://www.ilsos.gov/departments/index/apostilles.html)
+- [ ] Ohio apostille (ohiosos.gov returned 403 Nov 23, 24, 25, and 27; on Nov 28 the redesigned site showed only a general page with no fee, address or form; 403 and fetch timeout Dec 4; 403 Dec 5, Dec 6 and Dec 7)
+- [ ] Federal documents: apostilles from the U.S. Department of State Office of Authentications (needs travel.state.gov, 403 again Nov 28, Dec 4, Dec 5, Dec 6 and Dec 7; Form DS-4194 at eforms.state.gov loads and gives $20 per document)
 - [ ] FBI background check apostille (FBI Identity History Summary plus State Department; needs fbi.gov and travel.state.gov, both refused us Dec 4)
 - ~~Birth certificate apostille: which office issues it, state by state, from the official pages already cited~~ moved up to B5 (2026-12-07)
 - ~~Diploma and transcript apostilles: the notarization rule in each covered state~~ moved up to B6 (2026-12-07)
@@ -121,3 +127,5 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 - [ ] Apostille for a U.S. document going to Brazil (HCCH status plus Brazilian consulate pages)
 - [ ] Houston and Dallas apostille searches: explain that Texas has no local apostille office and point to Austin by mail, courier or appointment (only if Search Console shows the queries; official Texas SOS sources only)
 - [ ] Apostille for documents going to South Korea (HCCH status plus official Korean embassy or consulate pages)
+- [ ] Death certificate apostille for estates abroad: which office signs and which state apostilles it (official state pages; several already note state-registrar signature rules)
+- [ ] School transcript from an out-of-state school: which state apostilles it (Washington, Virginia, Connecticut and Georgia pages already address this)
