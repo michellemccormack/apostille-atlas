@@ -1,0 +1,100 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Crumbs from '../components/Crumbs.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Aff from '../components/Aff.astro';
+const title = 'Power of attorney apostille: notarize first, then apostille';
+const description = 'How to get an apostille on a U.S. power of attorney for use abroad: sign it in front of a notary of the state that will apostille it, add any county certification, then send it to that state. Notary rules from 13 state offices, and which accept online notarizations.';
+const AL = 'https://www.sos.alabama.gov/administrative-services/authentications';
+const CO = 'https://www.coloradosos.gov/pubs/apostilles/general.html';
+const GA = 'https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information';
+const KY = 'https://www.sos.ky.gov/bus/apostilles/Pages/default.aspx';
+const MD = 'https://sos.maryland.gov/Certifications/Pages/default.aspx';
+const MI_POA = 'https://www.michigan.gov/sos/-/media/Project/Websites/sos/Notary/Power-of-Attorney.pdf?rev=59de6d5ca9de45218d99199f3d1d344f&hash=C5B1F29A72ACE8497074EAC94214B3D3';
+const MI = 'https://www.michigan.gov/sos/faqs/office-of-the-great-seal/document-authentication';
+const MN = 'https://www.sos.mn.gov/media/2264/authentication-mail-form.pdf';
+const OR = 'https://sos.oregon.gov/business/Pages/authenticating-documents-faq.aspx';
+const TX = 'https://www.sos.texas.gov/notary-and-apostille/request-an-apostille';
+const UT = 'https://authentications.utah.gov/frequently-asked-questions/';
+const VA = 'https://www.commonwealth.virginia.gov/official-documents/authentications/types-of-documents/';
+const WA = 'https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page';
+const WI = 'https://sos.wi.gov/Pages/Apostilles/howto.aspx';
+const ABC = 'https://assets.hcch.net/docs/6dd54368-bebd-4b10-a078-0a92e5bca40a.pdf';
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/power-of-attorney-apostille/', dateModified: '2026-12-07', citation: [TX, MI_POA, UT, VA], publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-07">
+  <Crumbs items={[{ name: 'Home', href: '/' }, { name: 'Power of attorney apostille' }]} />
+  <h1>Power of attorney apostille: notarize first, then apostille</h1>
+  <div class="answer"><p><strong>Short answer:</strong> A power of attorney is a private document, so it can’t be apostilled until a notary has notarized your signature on it. The apostille then certifies the notary, not the POA itself. Sign it in front of a notary commissioned in the state whose office will apostille it, complete any county step that state requires, and send the original to that state’s apostille office. Texas, Colorado, Oregon, Minnesota, Washington and Georgia all list powers of attorney among the documents that need a notarization by their own notaries first.<Src href={TX} label="TX" /><Src href={CO} label="CO" /><Src href={OR} label="OR" /><Src href={MN} label="MN" /><Src href={WA} label="WA" /><Src href={GA} label="GA" /></p></div>
+  <p class="lede">The Hague Conference lists notarial acts and notarial acknowledgments of signatures among the public documents an apostille can cover, and stresses that an apostille certifies only the origin of the document, never its content.<Src href={ABC} /> Whether the POA itself is valid and in the form the other country needs is a question for the receiving authority or a lawyer there. The state rules below were checked December 7, 2026.</p>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li><strong>Get the wording right for the destination.</strong> Ask whoever will rely on the POA abroad (bank, registry, notary or lawyer) what form and language they need. If it isn’t in English, some states want a notarized English translation; Michigan requires one for powers of attorney.<Src href={MI_POA} /></li>
+    <li><strong>Sign in front of a notary of the right state.</strong> Pick the state first, then the notary: the apostille office can only certify its own notaries.<Src href={VA} /> If you signed in another state, see <a href="/apostille-out-of-state-notary/">notarized in a different state</a>.</li>
+    <li><strong>Check the notarial certificate.</strong> It needs the state and county, date, signature and seal; missing elements are a common reason for rejection (Minnesota lists six required elements).<Src href={MN} /></li>
+    <li><strong>Do the county step if your state has one.</strong> Maryland and Kentucky want the notary certified by a county clerk first.<Src href={MD} label="MD" /><Src href={KY} label="KY" /></li>
+    <li><strong>Send the original to the state apostille office</strong> with its form and fee (see the state guide in the table). Check on <a href="/apostille-countries/">apostille by country</a> whether the destination is a Hague country; if it isn’t, you need an authentication instead (<a href="/apostille-vs-authentication/">apostille versus authentication</a>).</li>
+  </ol>
+
+  <h2>State notary rules for a power of attorney</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>State</th><th>Notarization the office needs</th><th>Online (remote) notarization</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/texas-apostille/">Texas</a></td><td>Signed or acknowledged in front of a Texas notary, with the correct statement for the document type and the notary’s seal.<Src href={TX} /></td><td>Accepted with the notary audit log and an online notarial certificate.<Src href={TX} /></td></tr>
+        <tr><td><a href="/kentucky-apostille/">Kentucky</a></td><td>Paper: a Kentucky notary, then certification by the County Clerk where the notary is registered.<Src href={KY} /></td><td>Accepted if notarized by an authorized Kentucky Online Notary Public and submitted as a PDF through the online portal; no county clerk step.<Src href={KY} /></td></tr>
+        <tr><td><a href="/virginia-apostille/">Virginia</a></td><td>A Virginia notary, within the past 12 months; other states’ notarizations aren’t accepted.<Src href={VA} /></td><td>Not accepted at this time.<Src href={VA} /></td></tr>
+        <tr><td><a href="/wisconsin-apostille/">Wisconsin</a></td><td>Wet-ink stamped or embossed notarization by a Wisconsin notary.<Src href={WI} /></td><td>Not accepted at this time.<Src href={WI} /></td></tr>
+        <tr><td><a href="/michigan-apostille/">Michigan</a></td><td>A Michigan notary; the notary shouldn’t be named at the start of the document as if stating the whole document, and the notarial block can’t include the signer’s details such as address or date of birth.<Src href={MI_POA} /></td><td>—</td></tr>
+        <tr><td><a href="/utah-apostille/">Utah</a></td><td>A Utah notary, and only if the notary doesn’t attest to the contents (unless the notary is also a licensed attorney).<Src href={UT} /></td><td>—</td></tr>
+        <tr><td><a href="/maryland-apostille/">Maryland</a></td><td>Certified by the Clerk of the Circuit Court in the county where the notary was commissioned, then the Secretary of State.<Src href={MD} /></td><td>—</td></tr>
+        <tr><td><a href="/georgia-apostille/">Georgia</a></td><td>Notarized in line with Georgia law before submission; seal shows the notary’s name, county, “Notary Public” and the state.<Src href={GA} /></td><td>—</td></tr>
+        <tr><td><a href="/colorado-apostille/">Colorado</a></td><td>A Colorado notary; the notary statement must give the state, county and date, in English.<Src href={CO} /></td><td>—</td></tr>
+        <tr><td><a href="/washington-apostille/">Washington</a></td><td>Properly notarized by a Washington notary.<Src href={WA} /></td><td>—</td></tr>
+        <tr><td><a href="/oregon-apostille/">Oregon</a></td><td>Notarized by an Oregon notary.<Src href={OR} /></td><td>—</td></tr>
+        <tr><td><a href="/minnesota-apostille/">Minnesota</a></td><td>A Minnesota notary, with all six elements required by Minn. Stat. 358.65.<Src href={MN} /></td><td>—</td></tr>
+        <tr><td><a href="/alabama-apostille/">Alabama</a></td><td>A currently commissioned Alabama notary; a certification for a non-Hague country also needs county authentication by the probate judge’s office.<Src href={AL} /></td><td>—</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>A dash means the state’s apostille page doesn’t address online notarization; ask the office before relying on one.</p>
+
+  <h2>Can I get the POA notarized online?</h2>
+  <p>Sometimes. It works when the state that commissioned the online notary will apostille an electronic notarization, as Texas and Kentucky do, and when the destination accepts it. Texas warns that some countries still don’t accept remote online notarizations even after the state stamps the document.<Src href={TX} /> Virginia and Wisconsin can’t apostille electronic notarizations at all.<Src href={VA} /><Src href={WI} /> Our <a href="/online-notarization-for-apostille/">online notarization for apostille documents</a> guide has the details.</p>
+  <p>If online notarization fits your case, confirm which state commissions the notary before you book. Two services we work with: <Aff id="notarize" href="https://app.proof.com/referral?campaign=813d4b9c-eab9-4604-8f1b-99eb28ff49b8" text="Notarize (Proof)" /> and <Aff id="bluenotary" href="https://app.bluenotary.us/business/register?referralCode=ve5sumc1gl" text="BlueNotary" />. See the <a href="/affiliate-disclosure/">affiliate disclosure</a> for how those links work.</p>
+
+  <h2>Mistakes that get a POA sent back</h2>
+  <ul>
+    <li><strong>A notary from the wrong state.</strong> Virginia, Utah and Connecticut won’t take out-of-state notarizations.<Src href={VA} label="VA" /><Src href={UT} label="UT" /><Src href="https://portal.ct.gov/sots/legislative-services/authentication-of-documents-and-the-apostille" label="CT" /></li>
+    <li><strong>A notary who “certifies” the whole document.</strong> Michigan and Utah both reject notarizations that read as if the notary vouches for the contents.<Src href={MI_POA} label="MI" /><Src href={UT} label="UT" /></li>
+    <li><strong>Skipping the county clerk</strong> in Maryland or Kentucky.<Src href={MD} label="MD" /><Src href={KY} label="KY" /></li>
+    <li><strong>A stale notarization in Virginia</strong>, which wants it within the past 12 months.<Src href={VA} /></li>
+    <li><strong>Sending a photocopy.</strong> Michigan asks for original signatures, and an embosser alone isn’t acceptable there.<Src href={MI_POA} /><Src href={MI} /></li>
+  </ul>
+
+  <HelpCTA />
+
+  <h2>Official sources</h2>
+  <p>All checked December 7, 2026.</p>
+  <ul>
+    <li><a href={TX} target="_blank" rel="noopener">Request an apostille, Texas Secretary of State</a></li>
+    <li><a href={KY} target="_blank" rel="noopener">Apostilles, Kentucky Secretary of State</a></li>
+    <li><a href={VA} target="_blank" rel="noopener">Types of documents, Virginia Secretary of the Commonwealth</a></li>
+    <li><a href={WI} target="_blank" rel="noopener">How to get an apostille, Wisconsin Secretary of State</a></li>
+    <li><a href={MI_POA} target="_blank" rel="noopener">Instructions to authenticate power of attorney documents (PDF), Michigan Office of the Great Seal</a></li>
+    <li><a href={MI} target="_blank" rel="noopener">Document authentication FAQs, Michigan Secretary of State</a></li>
+    <li><a href={UT} target="_blank" rel="noopener">Frequently asked questions, Utah Office of the Lieutenant Governor, Authentications</a></li>
+    <li><a href={MD} target="_blank" rel="noopener">Certifications, Maryland Secretary of State</a></li>
+    <li><a href={GA} target="_blank" rel="noopener">General apostille information, GSCCCA (Georgia)</a></li>
+    <li><a href={CO} target="_blank" rel="noopener">Apostilles and authentications, Colorado Secretary of State</a></li>
+    <li><a href={WA} target="_blank" rel="noopener">Apostille services information resource page, Washington Secretary of State</a></li>
+    <li><a href={OR} target="_blank" rel="noopener">Authenticating documents (apostille) FAQ, Oregon Secretary of State</a></li>
+    <li><a href={MN} target="_blank" rel="noopener">Apostille/Authentication information (PDF), Minnesota Secretary of State</a></li>
+    <li><a href={AL} target="_blank" rel="noopener">Authentications, Alabama Secretary of State</a></li>
+    <li><a href={ABC} target="_blank" rel="noopener">The ABCs of Apostilles (HCCH, PDF)</a></li>
+  </ul>
+</Base>
