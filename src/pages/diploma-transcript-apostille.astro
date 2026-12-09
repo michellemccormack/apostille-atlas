@@ -1,0 +1,97 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Crumbs from '../components/Crumbs.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+const title = 'Diploma and transcript apostille: the notary rule in each state';
+const description = 'Most states won’t apostille a diploma or transcript on the school’s signature alone: a school official’s signature has to be notarized first, or a notary certifies a copy. What 14 state apostille offices require, and why only the school’s state can do it.';
+const AL = 'https://www.sos.alabama.gov/administrative-services/authentications';
+const CT = 'https://portal.ct.gov/sots/legislative-services/authentication-of-documents-and-the-apostille';
+const GA = 'https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information';
+const KY = 'https://www.sos.ky.gov/bus/apostilles/Pages/default.aspx';
+const MD = 'https://sos.maryland.gov/Certifications/Pages/default.aspx';
+const MI = 'https://www.michigan.gov/sos/faqs/office-of-the-great-seal/document-authentication';
+const MN = 'https://www.sos.mn.gov/media/2264/authentication-mail-form.pdf';
+const MO = 'https://www.sos.mo.gov/Business/Notary/notary/certify';
+const OR = 'https://sos.oregon.gov/business/Pages/authenticating-documents-faq.aspx';
+const SC = 'https://sos.sc.gov/services-and-filings/apostilles/certifications-commissioned-south-carolina-notaries-public';
+const TX = 'https://www.sos.texas.gov/notary-and-apostille/request-an-apostille';
+const VA = 'https://www.commonwealth.virginia.gov/official-documents/authentications/types-of-documents/';
+const WA = 'https://www.sos.wa.gov/corporations-charities/apostilles-program/apostille-frequently-asked-questions';
+const WAR = 'https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page';
+const WI = 'https://sos.wi.gov/Pages/Apostilles/howto.aspx';
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/diploma-transcript-apostille/', dateModified: '2026-12-08', citation: [WAR, WI, GA, MD], publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-08">
+  <Crumbs items={[{ name: 'Home', href: '/' }, { name: 'Diploma and transcript apostille' }]} />
+  <h1>Diploma and transcript apostille: the notary rule in each state</h1>
+  <div class="answer"><p><strong>Short answer:</strong> A diploma or transcript is apostilled by the state where the school is, and in most states only after a notary is involved: either a school official signs the record in front of a notary, or a notary certifies a copy. Alabama says plainly that a record with only the registrar’s signature and the school seal is not acceptable; it must be notarized by an Alabama notary first.<Src href={AL} /> Washington is the main exception: official transcripts from its public schools and state colleges need no notary.<Src href={WA} /></p></div>
+  <p class="lede">School officials’ signatures aren’t on file with the state the way a county clerk’s or registrar’s are, so the apostille office usually certifies the notary instead. That is why the notarization has to follow that state’s rules exactly. The table below shows what each state’s own apostille page says, checked December 8, 2026.</p>
+
+  <h2>Two rules that apply almost everywhere</h2>
+  <ol>
+    <li><strong>The school’s state only.</strong> Connecticut and Virginia both say out-of-state transcripts must be authenticated by the state where the school is;<Src href={CT} label="CT" /><Src href={VA} label="VA" /> Georgia apostilles only Georgia schools’ transcripts,<Src href={GA} /> and Wisconsin won’t process records from schools outside Wisconsin.<Src href={WI} /> Washington is a partial exception for notarized copies (see the table).<Src href={WA} /></li>
+    <li><strong>A notary from that same state.</strong> The notarization has to be done by a notary commissioned in the state that will issue the apostille: Alabama, Wisconsin, Washington and Minnesota each name their own state’s notaries.<Src href={AL} label="AL" /><Src href={WI} label="WI" /><Src href={WAR} label="WA" /><Src href={MN} label="MN" /> See <a href="/apostille-out-of-state-notary/">notarized in a different state?</a> if yours wasn’t.</li>
+  </ol>
+
+  <h2>State by state</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>State</th><th>Transcripts</th><th>Diplomas</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/alabama-apostille/">Alabama</a></td><td>Must be notarized by an Alabama notary; the registrar’s signature and school seal alone aren’t accepted.<Src href={AL} /></td><td>Same rule for all school documents. For a non-Hague country, the notary’s signature also needs county authentication first.<Src href={AL} /></td></tr>
+        <tr><td><a href="/connecticut-apostille/">Connecticut</a></td><td>Out-of-state school transcripts go to the state where the school is located.<Src href={CT} /></td><td>—</td></tr>
+        <tr><td><a href="/georgia-apostille/">Georgia</a></td><td>Signed by a school official (principal, guidance counselor, registrar) in the presence of a notary; Georgia schools only. A short signed letter from the official stating the attached are the student’s official records is the simplest route.<Src href={GA} /></td><td>A Georgia notary may make a certified copy of the original diploma, stating it is a “true and exact copy of the original”; the apostille goes on the copy.<Src href={GA} /></td></tr>
+        <tr><td><a href="/kentucky-apostille/">Kentucky</a></td><td>The school official’s signature notarized by a Kentucky notary, then the notary’s signature certified by the County Clerk where the notary is registered.<Src href={KY} /></td><td>Same as transcripts. Many schools issue notarized records.<Src href={KY} /></td></tr>
+        <tr><td><a href="/maryland-apostille/">Maryland</a></td><td>Take the school’s sealed envelope to a notary, who opens it and notarizes the record; then the Clerk of the Circuit Court where the notary is commissioned certifies the notary before the Secretary of State.<Src href={MD} /></td><td>Same procedure as transcripts.<Src href={MD} /></td></tr>
+        <tr><td><a href="/michigan-apostille/">Michigan</a></td><td>—</td><td>Michigan notaries can’t certify copies. A school official can certify a duplicate as a true copy, or the person named on the diploma can make a true copy statement that a notary acknowledges.<Src href={MI} /></td></tr>
+        <tr><td><a href="/minnesota-apostille/">Minnesota</a></td><td>Properly notarized by a Minnesota notary, with all six elements of Minn. Stat. 358.65.<Src href={MN} /></td><td>Same as transcripts. $5.00 per document; a three-page notarized transcript counts as one.<Src href={MN} /></td></tr>
+        <tr><td><a href="/missouri-apostille/">Missouri</a></td><td>A certified copy from the school.<Src href={MO} /></td><td>Same as transcripts.<Src href={MO} /></td></tr>
+        <tr><td><a href="/oregon-apostille/">Oregon</a></td><td>Signed by a school official, and the official’s signature notarized.<Src href={OR} /></td><td>Same as transcripts (also report cards).<Src href={OR} /></td></tr>
+        <tr><td><a href="/south-carolina-apostille/">South Carolina</a></td><td>Signed by a school official, and the official’s signature notarized by a South Carolina notary.<Src href={SC} /></td><td>—</td></tr>
+        <tr><td><a href="/texas-apostille/">Texas</a></td><td>A copy of a school transcript is a “non-recordable” document that can be notarized by a Texas notary.<Src href={TX} /></td><td>Same for a copy of a diploma.<Src href={TX} /></td></tr>
+        <tr><td><a href="/virginia-apostille/">Virginia</a></td><td>Virginia schools only; out-of-state transcripts must be certified by the state of origin.<Src href={VA} /></td><td>Same for out-of-state diplomas.<Src href={VA} /></td></tr>
+        <tr><td><a href="/washington-apostille/">Washington</a></td><td>Public high school and state college transcripts need no notary, but must be official and signed (principal, vice principal or registrar for high schools; registrar for colleges).<Src href={WA} /> Private and out-of-state school records must be notarized copies by a Washington notary.<Src href={WA} /></td><td>Original college diplomas need no notary; notarized copies are accepted. Washington can process notarized copies of out-of-state diplomas.<Src href={WA} /></td></tr>
+        <tr><td><a href="/wisconsin-apostille/">Wisconsin</a></td><td>University of Wisconsin records signed by UW registrars or presidents can go straight in;<Src href={WI} /> every other school’s record must be certified by the registrar or an authorized faculty member, and that signature notarized by a Wisconsin notary.<Src href={WI} /></td><td>Same rule. A notary-certified photocopy is an option only if the requesting country has agreed to accept a photocopy.<Src href={WI} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>A dash means the state’s apostille page doesn’t address that document separately. Fees, addresses and processing times are on each state guide in the table; the <a href="/apostille-finder/">apostille finder</a> picks the right one.</p>
+
+  <h2>Watch the sealed envelope</h2>
+  <p>Schools often mail transcripts in a sealed envelope marked “do not open.” Maryland’s process has the notary open it and notarize the record.<Src href={MD} /> Washington recommends opening a sealed high school transcript to check it is signed by the principal or vice principal, because requested transcripts often aren’t.<Src href={WA} /> Ask the school for the signed, notarized version up front; Kentucky notes many schools already issue them.<Src href={KY} /></p>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li>Find the state where the school is; that is the state whose office will apostille the record.<Src href={VA} /></li>
+    <li>Ask the registrar for an official transcript or diploma copy signed by a school official, ideally signed in front of the school’s own notary (Wisconsin notes many schools have one on staff).<Src href={WI} /></li>
+    <li>Make sure the notary is commissioned in that state and the certificate is complete, and add the county clerk step if your state requires it, as Kentucky and Maryland do.<Src href={KY} label="KY" /><Src href={MD} label="MD" /></li>
+    <li>Check whether the destination is a Hague country on <a href="/apostille-countries/">apostille by country</a>. If it isn’t, see <a href="/apostille-vs-authentication/">apostille versus authentication</a>.</li>
+    <li>Send the record to the state’s apostille office with its form and fee, using the state guide in the table.</li>
+  </ol>
+  <p>Related: <a href="/birth-certificate-apostille/">birth certificate apostille</a>, <a href="/does-an-apostille-expire/">does an apostille expire?</a></p>
+
+  <HelpCTA />
+
+  <h2>Official sources</h2>
+  <p>All checked December 8, 2026.</p>
+  <ul>
+    <li><a href={AL} target="_blank" rel="noopener">Authentications, Alabama Secretary of State</a></li>
+    <li><a href={CT} target="_blank" rel="noopener">Authentication of documents and the apostille, Connecticut Secretary of the State</a></li>
+    <li><a href={GA} target="_blank" rel="noopener">General apostille information, GSCCCA (Georgia)</a></li>
+    <li><a href={KY} target="_blank" rel="noopener">Apostilles, Kentucky Secretary of State</a></li>
+    <li><a href={MD} target="_blank" rel="noopener">Certifications, Maryland Secretary of State</a></li>
+    <li><a href={MI} target="_blank" rel="noopener">Document authentication FAQs, Michigan Secretary of State</a></li>
+    <li><a href={MN} target="_blank" rel="noopener">Apostille/Authentication information (PDF), Minnesota Secretary of State</a></li>
+    <li><a href={MO} target="_blank" rel="noopener">Certifications and authentications, Missouri Secretary of State</a></li>
+    <li><a href={OR} target="_blank" rel="noopener">Authenticating documents (apostille) FAQ, Oregon Secretary of State</a></li>
+    <li><a href={SC} target="_blank" rel="noopener">Certifications by commissioned South Carolina notaries public, South Carolina Secretary of State</a></li>
+    <li><a href={TX} target="_blank" rel="noopener">Request an apostille, Texas Secretary of State</a></li>
+    <li><a href={VA} target="_blank" rel="noopener">Types of documents, Virginia Secretary of the Commonwealth</a></li>
+    <li><a href={WA} target="_blank" rel="noopener">Apostille FAQs, Washington Secretary of State</a></li>
+    <li><a href={WAR} target="_blank" rel="noopener">Apostilles services and information resource page, Washington Secretary of State</a></li>
+    <li><a href={WI} target="_blank" rel="noopener">How to get an apostille, Wisconsin Secretary of State</a></li>
+  </ul>
+</Base>

@@ -1,0 +1,87 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Crumbs from '../components/Crumbs.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Aff from '../components/Aff.astro';
+const title = 'Apostille on a copy of a U.S. passport: how it works by state';
+const description = 'A state can’t apostille your passport itself, because it is a federal document. What it can apostille is a notarized copy: a true-copy certification or a passport holder’s affidavit signed before that state’s notary. The rules in Washington, Texas, Georgia, Kentucky, Wisconsin, Michigan and more.';
+const WA = 'https://www.sos.wa.gov/corporations-charities/apostilles-program/apostille-frequently-asked-questions';
+const WAR = 'https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page';
+const TX = 'https://www.sos.texas.gov/notary-and-apostille/request-an-apostille';
+const GA = 'https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information';
+const KY = 'https://www.sos.ky.gov/bus/apostilles/Pages/default.aspx';
+const WI = 'https://sos.wi.gov/Pages/Apostilles/howto.aspx';
+const MI = 'https://www.michigan.gov/sos/faqs/office-of-the-great-seal/document-authentication';
+const CT = 'https://portal.ct.gov/sots/legislative-services/authentication-of-documents-and-the-apostille';
+const OR = 'https://sos.oregon.gov/business/Pages/authenticating-documents-faq.aspx';
+const VA = 'https://www.commonwealth.virginia.gov/official-documents/authentications/types-of-documents/';
+const MN = 'https://www.sos.mn.gov/media/2264/authentication-mail-form.pdf';
+const DE = 'https://corp.delaware.gov/apost_info/';
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/passport-copy-apostille/', dateModified: '2026-12-08', citation: [WA, TX, GA, KY], publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-08">
+  <Crumbs items={[{ name: 'Home', href: '/' }, { name: 'Apostille on a passport copy' }]} />
+  <h1>Apostille on a copy of a U.S. passport</h1>
+  <div class="answer"><p><strong>Short answer:</strong> A U.S. passport is a federal document, so no state can apostille the passport itself; Kentucky lists passports with FBI checks and IRS records as documents only the U.S. Department of State can authenticate.<Src href={KY} /> What a state can apostille is a <em>notarized copy</em>. Washington, for example, needs a copy of your passport notarized as a true and correct copy by a Washington notary.<Src href={WA} /> The apostille then certifies that notary’s signature and seal, not the passport.<Src href={TX} /></p></div>
+  <p class="lede">So the question is really how the notary has to word the copy in your state. Some states let the notary certify the copy, others want the passport holder to swear to it, and a few accept neither for certain documents. The table below shows what each state’s own apostille page says, checked December 8, 2026.</p>
+
+  <h2>State by state</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>State</th><th>How the passport copy has to be notarized</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/washington-apostille/">Washington</a></td><td>A copy notarized as a true and correct copy by a Washington notary;<Src href={WA} /> the notary should follow the short-form certificates in RCW 42.45.140.<Src href={WAR} /></td></tr>
+        <tr><td><a href="/texas-apostille/">Texas</a></td><td>A copy of a passport is a “non-recordable” document that can be notarized by a Texas notary.<Src href={TX} /></td></tr>
+        <tr><td><a href="/georgia-apostille/">Georgia</a></td><td>A Georgia notary may make a certified copy of a U.S. passport using the passport holder’s affidavit; the GSCCCA requires its own passport affidavit form (Notary Files &amp; Forms, Passport Affidavit section). A foreign passport uses a separate Foreign Passport Affidavit.<Src href={GA} /></td></tr>
+        <tr><td><a href="/kentucky-apostille/">Kentucky</a></td><td>An Affidavit of True Copy, signed by you and notarized by a Kentucky notary, can be attached to a document that can’t otherwise be notarized; the notary’s signature is then certified by the County Clerk. Check first that the embassy or consulate will accept it.<Src href={KY} /></td></tr>
+        <tr><td><a href="/wisconsin-apostille/">Wisconsin</a></td><td>A notary can photocopy the original and certify it as a true and correct copy, but Wisconsin says to do this only if the requesting country has agreed to accept a photocopy.<Src href={WI} /></td></tr>
+        <tr><td><a href="/michigan-apostille/">Michigan</a></td><td>Michigan notaries can’t certify copies. The person named on the document makes a true copy statement and the notary acknowledges that signature.<Src href={MI} /></td></tr>
+        <tr><td><a href="/connecticut-apostille/">Connecticut</a></td><td>A copy can be authenticated if it comes with a written statement that it is true and accurate, sworn to and signed before a Connecticut notary.<Src href={CT} /></td></tr>
+        <tr><td><a href="/oregon-apostille/">Oregon</a></td><td>Accepts documents notarized or certified as true copies by an Oregon notary.<Src href={OR} /></td></tr>
+        <tr><td><a href="/virginia-apostille/">Virginia</a></td><td>The notarial statement must say what was notarized, such as a true copy of an original; the notary must be a Virginia notary.<Src href={VA} /></td></tr>
+        <tr><td><a href="/minnesota-apostille/">Minnesota</a></td><td>A Minnesota notary, with all six elements of Minn. Stat. 358.65; the notarial statement can be a true copy.<Src href={MN} /></td></tr>
+        <tr><td>Delaware</td><td>Photocopied documents can’t be apostilled, and remotely or electronically notarized documents aren’t accepted.<Src href={DE} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Fees, addresses and processing times are on each state guide in the table; the <a href="/apostille-finder/">apostille finder</a> picks the right one.</p>
+
+  <h2>Which state’s notary?</h2>
+  <p>The apostille comes from the state that commissioned the notary, so use a notary in the state whose office you’ll send it to. Washington, Wisconsin, Connecticut, Virginia and Minnesota each name their own state’s notaries.<Src href={WA} label="WA" /><Src href={WI} label="WI" /><Src href={CT} label="CT" /><Src href={VA} label="VA" /><Src href={MN} label="MN" /> Where you live doesn’t matter; see <a href="/apostille-out-of-state-notary/">notarized in a different state?</a></p>
+
+  <h2>Can the copy be notarized online?</h2>
+  <p>Only in some states. Texas will apostille an online notarization if you include the notary’s audit log and an online notarial certificate,<Src href={TX} /> and Kentucky accepts PDFs notarized by a Kentucky Online Notary Public through its portal.<Src href={KY} /> Delaware, Virginia and Wisconsin don’t accept electronic notarizations for apostille.<Src href={DE} label="DE" /><Src href={VA} label="VA" /><Src href={WI} label="WI" /> Also confirm the receiving country will accept a copy at all; Wisconsin and Kentucky both say to check first.<Src href={WI} label="WI" /><Src href={KY} label="KY" /></p>
+  <p>If an online notary fits your case, confirm which state commissions the notary before you book. Two services we work with: <Aff id="notarize" href="https://app.proof.com/referral?campaign=813d4b9c-eab9-4604-8f1b-99eb28ff49b8" text="Notarize (Proof)" /> and <Aff id="bluenotary" href="https://app.bluenotary.us/business/register?referralCode=ve5sumc1gl" text="BlueNotary" />. More in our <a href="/online-notarization-for-apostille/">online notarization for apostille documents</a> guide and the <a href="/affiliate-disclosure/">affiliate disclosure</a>.</p>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li>Ask the receiving authority whether a notarized passport copy with an apostille is acceptable, rather than a different identity document.<Src href={WI} /></li>
+    <li>Pick the state whose apostille office you’ll use and find a notary commissioned there.</li>
+    <li>Photocopy the passport’s photo page and have it notarized using that state’s wording: a notary’s true-copy certificate, or your own sworn true-copy statement or affidavit (Georgia has a required form).<Src href={GA} label="GA" /><Src href={MI} label="MI" /></li>
+    <li>Add any county step your state requires, such as Kentucky’s County Clerk certification.<Src href={KY} /></li>
+    <li>Check whether the destination is a Hague country on <a href="/apostille-countries/">apostille by country</a>; if not, see <a href="/apostille-vs-authentication/">apostille versus authentication</a>. Then send it to the state office using its state guide.</li>
+  </ol>
+  <p>Related: <a href="/birth-certificate-apostille/">birth certificate apostille</a>, <a href="/diploma-transcript-apostille/">diploma and transcript apostille</a>, <a href="/power-of-attorney-apostille/">power of attorney apostille</a>.</p>
+
+  <HelpCTA />
+
+  <h2>Official sources</h2>
+  <p>All checked December 8, 2026.</p>
+  <ul>
+    <li><a href={WA} target="_blank" rel="noopener">Apostille FAQs, Washington Secretary of State</a></li>
+    <li><a href={WAR} target="_blank" rel="noopener">Apostilles services and information resource page, Washington Secretary of State</a></li>
+    <li><a href={TX} target="_blank" rel="noopener">Request an apostille, Texas Secretary of State</a></li>
+    <li><a href={GA} target="_blank" rel="noopener">General apostille information, GSCCCA (Georgia)</a></li>
+    <li><a href={KY} target="_blank" rel="noopener">Apostilles, Kentucky Secretary of State</a></li>
+    <li><a href={WI} target="_blank" rel="noopener">How to get an apostille, Wisconsin Secretary of State</a></li>
+    <li><a href={MI} target="_blank" rel="noopener">Document authentication FAQs, Michigan Secretary of State</a></li>
+    <li><a href={CT} target="_blank" rel="noopener">Authentication of documents and the apostille, Connecticut Secretary of the State</a></li>
+    <li><a href={OR} target="_blank" rel="noopener">Authenticating documents (apostille) FAQ, Oregon Secretary of State</a></li>
+    <li><a href={VA} target="_blank" rel="noopener">Types of documents, Virginia Secretary of the Commonwealth</a></li>
+    <li><a href={MN} target="_blank" rel="noopener">Apostille/Authentication information (PDF), Minnesota Secretary of State</a></li>
+    <li><a href={DE} target="_blank" rel="noopener">Certifications, apostilles and authentication of documents, Delaware Division of Corporations</a></li>
+  </ul>
+</Base>

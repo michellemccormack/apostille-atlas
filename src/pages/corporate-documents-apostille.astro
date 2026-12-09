@@ -1,0 +1,83 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Crumbs from '../components/Crumbs.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+const title = 'Apostille for business documents: good standing, articles and bylaws';
+const description = 'A certificate of good standing or articles of incorporation is apostilled by the state where the company was formed, and only as a fresh certified copy from that state’s business filing office. Bylaws and minutes need a notary instead. The ordering rules in Delaware, Washington, Virginia, North Carolina, Georgia, Oregon and more.';
+const DE = 'https://corp.delaware.gov/apost_info/';
+const WA = 'https://www.sos.wa.gov/corporations-charities/apostilles-program/apostille-frequently-asked-questions';
+const WAR = 'https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page';
+const VA = 'https://www.commonwealth.virginia.gov/official-documents/authentications/types-of-documents/';
+const NC = 'https://www.sosnc.gov/frequently_asked_questions/by_title/_Authentications';
+const GA = 'https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information';
+const OR = 'https://sos.oregon.gov/business/Pages/authenticating-documents-faq.aspx';
+const TX = 'https://www.sos.texas.gov/notary-and-apostille/request-an-apostille';
+const PA = 'https://www.pa.gov/services/dos/get-document-certifications---apostilles';
+const MD = 'https://sos.maryland.gov/Certifications/Pages/default.aspx';
+const AL = 'https://www.sos.alabama.gov/administrative-services/authentications';
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/corporate-documents-apostille/', dateModified: '2026-12-08', citation: [DE, WA, VA, NC, GA, OR], publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-08">
+  <Crumbs items={[{ name: 'Home', href: '/' }, { name: 'Business documents apostille' }]} />
+  <h1>Apostille for business documents: good standing, articles and bylaws</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Documents on file with the state, such as a certificate of good standing, articles of incorporation or organization, or a certificate of merger, are apostilled by the state where the company is registered, on a certified copy ordered from that state’s business filing office. Washington won’t accept previously issued copies that have already left its office,<Src href={WA} /> and Delaware won’t accept documents certified under a single cover certification: each document must be certified separately.<Src href={DE} /> Company records that aren’t on file with the state, like bylaws and meeting minutes, have to be notarized first.<Src href={OR} /></p></div>
+  <p class="lede">Business filings are an everyday apostille request: Pennsylvania lists articles of incorporation, certificates of good standing and bylaws as common examples, and Maryland lists corporate good-standing certificates among its common documents.<Src href={PA} label="PA" /><Src href={MD} label="MD" /> What differs is how you order the certified copy. The rules below come from each state’s own apostille page, checked December 8, 2026.</p>
+
+  <h2>Two kinds of business document</h2>
+  <ul>
+    <li><strong>On file with the state</strong> (good standing or existence certificates, articles, certificates of merger or limited partnership, assumed names): order a certified copy from the state business division and have it apostilled. Oregon lists exactly these, plus trademark registrations and certificates of existence or fact.<Src href={OR} /> These are signed by a public official, so they are never notarized; Virginia says State Corporation Commission documents can’t be notarized and are signed only by the Clerk of the Commission.<Src href={VA} /></li>
+    <li><strong>Not on file with the state</strong> (bylaws, minutes, resolutions, contracts): a company officer signs in front of a notary in the same state, and the apostille certifies the notary. Oregon says bylaws and minutes not on file must be notarized,<Src href={OR} /> Georgia lists corporate documents among the notarized documents it handles,<Src href={GA} /> and Texas lists a copy of bylaws or contracts as a document a Texas notary can notarize.<Src href={TX} /></li>
+  </ul>
+
+  <h2>State by state</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>State</th><th>How to get the certified copy for an apostille</th><th>Other rules</th></tr></thead>
+      <tbody>
+        <tr><td>Delaware</td><td>Request apostilles on documents filed with the Secretary of State; each document certified separately, not under a one-cover certification.<Src href={DE} /></td><td>Delaware documents only; documents in a foreign language need an English translation, with both versions notarized; no remotely or electronically notarized documents.<Src href={DE} /></td></tr>
+        <tr><td><a href="/washington-apostille/">Washington</a></td><td>Certified copies or certificates from the Corporations Division, ordered at the same time as the apostille with the Business Records Request Form; they can’t be ordered online.<Src href={WAR} /> Send a written request with the record type, the destination country, the entity name and UBI number, and your contact details.<Src href={WA} /></td><td>Previously issued documents that already left the office aren’t accepted; the two departments charge separate fees.<Src href={WA} /> The apostille fee is $15.00 per document.<Src href={WAR} /></td></tr>
+        <tr><td><a href="/virginia-apostille/">Virginia</a></td><td>Call the State Corporation Commission at 804-371-9733 and ask for a certified copy for international authentication, then send it with the cover letter, fee and return mailer to the Secretary of the Commonwealth.<Src href={VA} /></td><td>A foreign-registered company uses its Virginia certificate of authority or good standing; Commission documents from other states aren’t processed.<Src href={VA} /></td></tr>
+        <tr><td><a href="/north-carolina-apostille/">North Carolina</a></td><td>Call the Business Registration Division at 919-814-5400 (menu option 4), say the certified document is to be authenticated, and pay the emailed invoice.<Src href={NC} /></td><td>Mail the invoice copy, the authentications cover sheet and a prepaid return envelope or courier label; processing starts only when the package is complete.<Src href={NC} /></td></tr>
+        <tr><td><a href="/georgia-apostille/">Georgia</a></td><td>Certified copies issued by the current Secretary of State, ordered from the Corporations Division (404-656-2817) or downloaded from its website.<Src href={GA} /></td><td>Apostilles go to the GSCCCA, not the Corporations Division.<Src href={GA} /></td></tr>
+        <tr><td><a href="/oregon-apostille/">Oregon</a></td><td>Certified copies of business documents on file with the Secretary of State; mail, fax or hand deliver the form and fee.<Src href={OR} /></td><td>Bylaws and minutes not on file must be notarized first.<Src href={OR} /></td></tr>
+        <tr><td><a href="/texas-apostille/">Texas</a></td><td>The request page treats business documents, such as a certificate of formation or certificate of fact, as their own request type.<Src href={TX} /></td><td>A photocopy of a certified or notarized Texas document can’t be apostilled.<Src href={TX} /></td></tr>
+        <tr><td><a href="/alabama-apostille/">Alabama</a></td><td>Articles of incorporation, corporate bylaws and certificates of merger are among the Alabama public documents the Authentication Division handles.<Src href={AL} /></td><td>—</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>A dash means the state’s apostille page doesn’t say. Fees, addresses and processing times for each state are on the state guides linked in the table.</p>
+
+  <h2>Formed in one state, doing business in another</h2>
+  <p>The apostille comes from the state that issued the document. A company formed in Delaware gets its good standing apostilled in Delaware; Delaware won’t handle other states’ documents,<Src href={DE} /> and Virginia won’t process another state’s commission documents.<Src href={VA} /> If the foreign buyer, bank or registry wants proof the company is authorized where it operates, Virginia uses its own certificate of authority or good standing for a foreign-registered company.<Src href={VA} /></p>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li>Confirm with the receiving bank, registry or lawyer exactly which documents they want and the destination country.</li>
+    <li>For filings on record, order new certified copies from the state business division and say they are for an apostille (Washington and North Carolina want this in the request).<Src href={WA} label="WA" /><Src href={NC} label="NC" /></li>
+    <li>For bylaws, minutes or resolutions, have an officer sign before a notary commissioned in the state whose office will issue the apostille.<Src href={OR} /> See <a href="/apostille-out-of-state-notary/">notarized in a different state?</a></li>
+    <li>Check whether the destination is a Hague country on <a href="/apostille-countries/">apostille by country</a>; if not, see <a href="/apostille-vs-authentication/">apostille versus authentication</a>.</li>
+    <li>Send everything to the state’s apostille office with its form and fee. If a translation is needed, see Delaware’s rule above and the state guide.<Src href={DE} /></li>
+  </ol>
+  <p>Related: <a href="/power-of-attorney-apostille/">power of attorney apostille</a>, <a href="/does-an-apostille-expire/">does an apostille expire?</a></p>
+
+  <HelpCTA />
+
+  <h2>Official sources</h2>
+  <p>All checked December 8, 2026.</p>
+  <ul>
+    <li><a href={DE} target="_blank" rel="noopener">Certifications, apostilles and authentication of documents, Delaware Division of Corporations</a></li>
+    <li><a href={WA} target="_blank" rel="noopener">Apostille FAQs, Washington Secretary of State</a></li>
+    <li><a href={WAR} target="_blank" rel="noopener">Apostilles services and information resource page, Washington Secretary of State</a></li>
+    <li><a href={VA} target="_blank" rel="noopener">Types of documents, Virginia Secretary of the Commonwealth</a></li>
+    <li><a href={NC} target="_blank" rel="noopener">Authentications FAQs, North Carolina Secretary of State</a></li>
+    <li><a href={GA} target="_blank" rel="noopener">General apostille information, GSCCCA (Georgia)</a></li>
+    <li><a href={OR} target="_blank" rel="noopener">Authenticating documents (apostille) FAQ, Oregon Secretary of State</a></li>
+    <li><a href={TX} target="_blank" rel="noopener">Request an apostille, Texas Secretary of State</a></li>
+    <li><a href={PA} target="_blank" rel="noopener">Get document certifications and apostilles, Pennsylvania Department of State</a></li>
+    <li><a href={MD} target="_blank" rel="noopener">Certifications, Maryland Secretary of State</a></li>
+    <li><a href={AL} target="_blank" rel="noopener">Authentications, Alabama Secretary of State</a></li>
+  </ul>
+</Base>
