@@ -1,0 +1,83 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Crumbs from '../components/Crumbs.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+const title = 'e-Apostille: which U.S. states issue electronic apostilles';
+const description = 'An e-Apostille is a digitally signed apostille delivered as a file. Which U.S. states issue them (Connecticut, Kentucky, Montana, Utah and Wisconsin’s DFI), which ran pilots, what documents qualify, and why a Hague country cannot refuse one for being electronic.';
+const CHART = 'https://assets.hcch.net/docs/e8e7549d-e34a-452f-9fa3-cf2241aa4197.pdf';
+const NOTICE = 'https://assets.hcch.net/docs/b6305c32-7ea8-4ae8-80b1-9f5368d0a002.pdf';
+const SEC = 'https://www.hcch.net/en/instruments/conventions/specialised-sections/apostille';
+const CT = 'https://portal.ct.gov/sots/legislative-services/authentication-of-documents-and-the-apostille';
+const KY = 'https://www.sos.ky.gov/bus/apostilles/Pages/default.aspx';
+const KYE = 'https://web.sos.ky.gov/apostille/eapostillerequest.aspx';
+const UT = 'https://authentications.utah.gov/frequently-asked-questions/';
+const WI = 'https://dfi.wi.gov/Pages/ConsumerServices/ApostilleServices/GeneralInformation.aspx';
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/e-apostille/', dateModified: '2026-12-09', citation: [CHART, NOTICE, SEC, CT, KY, KYE, UT, WI], publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-09">
+  <Crumbs items={[{ name: 'Home', href: '/' }, { name: 'e-Apostille' }]} />
+  <h1>e-Apostille: which U.S. states issue electronic apostilles</h1>
+  <div class="answer"><p><strong>Short answer:</strong> An e-Apostille is an official apostille issued in digital form, signed electronically and linked to a secure digital certificate. It is as valid as a paper apostille, and a country that belongs to the Hague Apostille Convention cannot refuse it just because it is electronic.<Src href={SEC} label="HCCH" /> In the United States only a handful of offices issue them today: Connecticut, Kentucky, Montana and Utah are listed by the Hague Conference, and Wisconsin’s Department of Financial Institutions offers them too.<Src href={CHART} label="HCCH chart" /><Src href={WI} /> Vital records generally still get paper.</p></div>
+  <p class="lede">The e-Apostille is one half of the Hague Conference’s electronic Apostille Programme (e-APP), launched in 2006. The other half is the e-Register, an online list where anyone can check an apostille.<Src href={SEC} label="HCCH" /> Far more U.S. states run an e-Register than issue e-Apostilles, so it is easy to mix the two up. This page covers issuing; <a href="/how-to-verify-an-apostille/">how to verify an apostille</a> covers the registers.</p>
+
+  <h2>Can the receiving country refuse an e-Apostille?</h2>
+  <p>Not for being electronic. In a notice dated July 1, 2026, the Hague Conference said validly issued e-Apostilles must be recognised and accepted by all Contracting Parties, that the same rules apply to issuing an e-Apostille as a paper one, and that failing to accept a valid e-Apostille violates the Convention even if the destination country doesn’t issue e-Apostilles itself.<Src href={NOTICE} label="HCCH notice" /></p>
+  <p>The state offices still tell you to check first. Connecticut says applicants should confirm acceptance requirements with the receiving agency or institution before ordering, and Utah says individual foreign agencies decide whether they accept digital files or want traditional paper, so verifying acceptance is your responsibility.<Src href={CT} /><Src href={UT} /> The receiving office can also have its own rules about the document underneath; see <a href="/does-an-apostille-expire/">does an apostille expire?</a></p>
+
+  <h2>U.S. offices that issue e-Apostilles</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>State</th><th>e-Apostilles since</th><th>What the office says</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/connecticut-apostille/">Connecticut</a> (Secretary of the State)</td><td>July 6, 2026 <Src href={CT} /></td><td>Order through the online apostille system and upload the document. Processed within one business day of a complete application; regular paper orders take 5 to 7 business days. Not valid if printed. Vital records, including birth, death, marriage and adoption certificates, are not eligible and get a paper apostille. <Src href={CT} /></td></tr>
+        <tr><td><a href="/kentucky-apostille/">Kentucky</a> (Secretary of State)</td><td>May 2024 <Src href={CHART} label="HCCH chart" /></td><td>Submit a PDF and pay online; the e-Apostille or authentication comes back as a PDF by email. Not available for vital records. <Src href={KY} /> The document must be certified by a Kentucky county clerk or deputy clerk, electronically notarized by an authorized Kentucky notary, or certified by a public university registrar. One PDF per request, and a separate request for each country. <Src href={KYE} /></td></tr>
+        <tr><td>Montana (Secretary of State)</td><td>February 2023 <Src href={CHART} label="HCCH chart" /></td><td>The Hague Conference lists Montana as offering both e-Apostilles and verification through its e-Register. <Src href={CHART} label="HCCH chart" /></td></tr>
+        <tr><td><a href="/utah-apostille/">Utah</a> (Lieutenant Governor)</td><td>July 2026 <Src href={CHART} label="HCCH chart" /></td><td>Each recipient gets an email with secure download instructions through Utah’s e-Register, and each e-Apostille has a certificate number for verification. Paper is still available: choose a physical delivery option on the request form. <Src href={UT} /></td></tr>
+        <tr><td><a href="/wisconsin-apostille/">Wisconsin</a> (Department of Financial Institutions)</td><td>&mdash;</td><td>Create a free account in the DFI filing portal; upload the documents, or mail them (mailed documents for an e-Apostille are destroyed after the order is filled). Pay by credit card, debit card or e-check. <Src href={WI} /> Wisconsin’s Secretary of State is a separate office; our <a href="/wisconsin-apostille/">Wisconsin guide</a> covers both.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">The Hague Conference chart is built from what each country reports and can lag behind, and Wisconsin DFI is not on it yet even though its own page offers e-Apostilles.<Src href={CHART} label="HCCH chart" /><Src href={WI} /> If your state isn’t listed, assume a paper apostille and check the state’s page from our <a href="/apostille-offices-by-state/">list of apostille offices</a>.</p>
+
+  <h2>States that ran pilots</h2>
+  <p>Three states issued e-Apostilles in pilot programmes that have ended. The Hague Conference says e-Apostilles issued during these pilots are legitimate and validly issued, so an e-Apostille you already hold from one of them still counts:<Src href={CHART} label="HCCH chart" /></p>
+  <ul>
+    <li><a href="/minnesota-apostille/">Minnesota</a>: March 15, 2024 to September 30, 2025</li>
+    <li>Rhode Island: November 1, 2023 to September 30, 2025</li>
+    <li><a href="/washington-apostille/">Washington</a>: February 12, 2024 to September 30, 2025</li>
+  </ul>
+  <p>Connecticut also ran a pilot from September 19, 2023 to September 30, 2025 before its permanent service began.<Src href={CHART} label="HCCH chart" /></p>
+
+  <h2>Is an e-Apostille right for your document?</h2>
+  <ul>
+    <li><strong>Vital records: usually no.</strong> Connecticut and Kentucky both exclude vital records from e-Apostille service.<Src href={CT} /><Src href={KY} /> See the <a href="/birth-certificate-apostille/">birth certificate</a> and <a href="/marriage-certificate-apostille/">marriage certificate</a> guides for the paper route.</li>
+    <li><strong>Electronically notarized documents: sometimes.</strong> Kentucky accepts a PDF electronically notarized by an authorized Kentucky notary.<Src href={KYE} /> The notary has to be commissioned in the state that issues the apostille; our <a href="/online-notarization-for-apostille/">online notarization guide</a> explains why.</li>
+    <li><strong>Keep the file, not a printout.</strong> Connecticut says its e-Apostille is not valid if printed, so send the receiving office the file itself.<Src href={CT} /></li>
+    <li><strong>Federal documents: not from a state.</strong> An FBI check or other federal record goes to the U.S. Department of State, not a state e-Apostille service. See the <a href="/criminal-background-check-apostille/">background check guide</a>.</li>
+  </ul>
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/how-to-verify-an-apostille/">How to verify an apostille online</a></li>
+    <li><a href="/hague-apostille-convention/">What is the Hague Apostille Convention?</a></li>
+    <li><a href="/corporate-documents-apostille/">Business documents apostille</a></li>
+  </ul>
+
+  <HelpCTA />
+
+  <h2>Sources</h2>
+  <ul>
+    <li><a href={CHART} target="_blank" rel="noopener">Implementation Chart of the e-APP (HCCH, PDF, December 2026 version)</a></li>
+    <li><a href={NOTICE} target="_blank" rel="noopener">Notice on the Acceptance of e-Apostilles (HCCH, PDF, July 1, 2026)</a></li>
+    <li><a href={SEC} target="_blank" rel="noopener">Apostille Section, HCCH</a></li>
+    <li><a href={CT} target="_blank" rel="noopener">Authentication of documents and the apostille, Connecticut Secretary of the State</a></li>
+    <li><a href={KY} target="_blank" rel="noopener">Apostilles and authentications, Kentucky Secretary of State</a></li>
+    <li><a href={KYE} target="_blank" rel="noopener">e-Apostille request portal, Kentucky Secretary of State</a></li>
+    <li><a href={UT} target="_blank" rel="noopener">Frequently asked questions, Utah Office of the Lieutenant Governor</a></li>
+    <li><a href={WI} target="_blank" rel="noopener">Apostille services general information, Wisconsin Department of Financial Institutions</a></li>
+  </ul>
+  <p>All sources checked December 9, 2026.</p>
+</Base>

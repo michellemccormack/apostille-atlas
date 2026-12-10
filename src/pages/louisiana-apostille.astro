@@ -1,0 +1,81 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'How to get an apostille in Louisiana';
+const description = 'Louisiana apostilles and certificates of authentication cost $20 per document ($10 for adoption documents) from the Secretary of State’s Commissions Division in Baton Rouge. Whose signatures qualify, the notary ID rule, walk-in hours, mail addresses and the 2 to 3 business day turnaround.';
+const PAGE = 'https://www.sos.la.gov/certifications/apostilles-authentications';
+const NOTARY = 'https://www.sos.la.gov/notary/apostilles-authentications-and-proclamations';
+const FORM = 'https://www.sos.la.gov/media/vdag5if3/authentication-request-form.pdf';
+const VITAL = 'https://ldh.la.gov/page/2663';
+const HCCH_US = 'https://www.hcch.net/en/states/authorities/details3/?aid=353';
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/louisiana-apostille/', dateModified: '2026-12-09', citation: [PAGE, NOTARY, FORM, HCCH_US], publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-09">
+  <h1>How to get an apostille in Louisiana</h1>
+  <div class="answer"><p><strong>Short answer:</strong> The Louisiana Secretary of State’s Commissions Division in Baton Rouge charges $20 per document for an apostille or a certificate of authentication, or $10 per document when the document relates to an adoption.<Src href={PAGE} /> Walk in at 8585 Archives Ave., Monday to Friday, 8:00 a.m. to 4:00 p.m., or mail the document with the authentication request form and allow two to three business days for processing.<Src href={PAGE} /><Src href={FORM} label="form" /></p></div>
+  <p class="lede">The Secretary of State is Louisiana’s competent authority under the Hague Apostille Convention.<Src href={HCCH_US} /> The office decides which certificate you need from the destination country: Hague Convention countries get an apostille, and every other country gets a certificate of authentication.<Src href={PAGE} /> It only certifies documents for use abroad, never for use inside the United States.<Src href={PAGE} /></p>
+
+  <h2>At a glance</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Item</th><th>What the official pages say</th></tr></thead>
+      <tbody>
+        <tr><td>Issuing office</td><td>Louisiana Secretary of State, Commissions Division; (225) 922-0330, commissions@sos.la.gov<Src href={NOTARY} /></td></tr>
+        <tr><td>Fee</td><td>$20 per document; $10 per document if the content is related to an adoption (the office may ask for evidence of that).<Src href={PAGE} /></td></tr>
+        <tr><td>Payment by mail</td><td>Check or money order payable to Secretary of State, or Visa, Mastercard, American Express or Discover. The form adds a $5.00 state fee for credit card users.<Src href={FORM} label="form" /></td></tr>
+        <tr><td>Walk-in</td><td>8585 Archives Ave., Baton Rouge, Monday to Friday, 8:00 a.m. to 4:00 p.m., except state holidays and office closures<Src href={PAGE} /></td></tr>
+        <tr><td>Mail processing</td><td>Allow two to three business days. Sending overnight delivery supplies does not guarantee overnight processing.<Src href={FORM} label="form" /></td></tr>
+        <tr><td>Use in the U.S.</td><td>Not offered: apostilles are strictly for use of public documents abroad.<Src href={PAGE} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Whose signature the office will certify</h2>
+  <p>The Commissions Division certifies the signatures of Louisiana officials that it has on record, on State of Louisiana documents only:<Src href={PAGE} /></p>
+  <ul>
+    <li>Notaries public and ex-officio notaries</li>
+    <li>Clerks and deputy clerks of court</li>
+    <li>Sheriffs and deputy sheriffs</li>
+    <li>Judges and justices of the peace</li>
+    <li>The registrar of vital records</li>
+    <li>Registrars, presidents and deans of Louisiana state-accredited universities, on official transcripts and diplomas</li>
+  </ul>
+  <p>A document from another state needs that state’s apostille, and a federal document goes to the U.S. Department of State. See <a href="/apostille-offices-by-state/">apostille offices by state</a> and, if you signed in another state, <a href="/apostille-out-of-state-notary/">notarized in a different state</a>.</p>
+
+  <h2>Document rules</h2>
+  <ul>
+    <li><strong>Send the original.</strong> The office needs the original document that requires legalization.<Src href={PAGE} /></li>
+    <li><strong>Court and vital records: no notary, no photocopies.</strong> Documents issued by the clerks of court and the Louisiana Department of Vital Records don’t have to be notarized, but photocopies of them are not accepted.<Src href={PAGE} /> Order birth and death certificates from the <a href={VITAL} target="_blank" rel="noopener">Louisiana Department of Health, Vital Records</a>. Our <a href="/birth-certificate-apostille/">birth certificate</a> and <a href="/death-certificate-apostille/">death certificate</a> guides compare other states.</li>
+    <li><strong>Everything else: a Louisiana notary.</strong> A document issued without a certification, or certified by someone who isn’t on record with the Secretary of State, must be notarized by a Louisiana notary before the office will accept it.<Src href={PAGE} /></li>
+    <li><strong>The notary block must be complete.</strong> The notarization has to comply fully with Louisiana notary law, and the notary’s printed name and notary identification number must appear beneath the signature. Otherwise the document is returned for correction.<Src href={PAGE} /></li>
+  </ul>
+  <p>The office’s pages don’t say whether it accepts remote online notarizations, so ask the Commissions Division before relying on one. Our <a href="/online-notarization-for-apostille/">online notarization guide</a> explains why the notary’s state decides which office apostilles the document. For a <a href="/power-of-attorney-apostille/">power of attorney</a> or <a href="/diploma-transcript-apostille/">school records</a>, see those guides for how other states handle the notary step.</p>
+
+  <h2>Sending it by mail</h2>
+  <ol>
+    <li>Complete the <a href={FORM} target="_blank" rel="noopener">authentication request form (PDF)</a>, or write your own request. It must state the country where the document will be used and give a daytime phone number so the office can resolve problems.<Src href={PAGE} /><Src href={FORM} label="form" /></li>
+    <li>Enclose payment: $20 per document, or $10 per adoption document.<Src href={FORM} label="form" /></li>
+    <li>Include a return mailer: a self-addressed first-class envelope with postage, a self-addressed USPS Priority or Express envelope with postage, or a self-addressed FedEx, UPS or DHL label with your account number. The office does not pay for return courier service, and you should not put the Secretary of State’s address on the return label.<Src href={PAGE} /><Src href={FORM} label="form" /></li>
+    <li>Mail by USPS to Louisiana Secretary of State, Commissions Division, P.O. Box 94125, Baton Rouge, LA 70804-9125. For FedEx, UPS or DHL, use Louisiana Secretary of State, Commissions Division, 8585 Archives Ave., Baton Rouge, LA 70809.<Src href={PAGE} /></li>
+  </ol>
+  <p>Need it faster than two to three business days? The form says to call (225) 922-0330 for immediate service.<Src href={FORM} label="form" /></p>
+
+  <h2>Apostille or certificate of authentication</h2>
+  <p>Both certificates come from the same office, and the $20 fee (or $10 for adoptions) applies to each document.<Src href={PAGE} /><Src href={FORM} label="form" /> Which one you get depends only on the destination: Louisiana uses the HCCH list of Convention countries to decide.<Src href={PAGE} /> Check a country on our <a href="/apostille-countries/">apostille by country</a> pages, and read <a href="/apostille-vs-authentication/">apostille versus authentication</a> for what a non-Hague country may ask for after the state certificate.</p>
+
+  <p>Nearby states: <a href="/texas-apostille/">Texas</a>, <a href="/alabama-apostille/">Alabama</a>, and <a href="/tennessee-apostille/">Tennessee</a>. All state guides are on the <a href="/">home page</a>.</p>
+
+  <HelpCTA state="Louisiana" />
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={PAGE} target="_blank" rel="noopener">Louisiana Secretary of State: Apostilles &amp; Authentications</a></li>
+    <li><a href={NOTARY} target="_blank" rel="noopener">Louisiana Secretary of State: Apostilles, authentications, and proclamations (Notary section)</a></li>
+    <li><a href={FORM} target="_blank" rel="noopener">Authentication Request Form (PDF)</a></li>
+    <li><a href={HCCH_US} target="_blank" rel="noopener">HCCH: United States competent authorities</a></li>
+  </ul>
+  <p>All sources checked December 9, 2026.</p>
+</Base>

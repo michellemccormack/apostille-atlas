@@ -1,0 +1,94 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Crumbs from '../components/Crumbs.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+const title = 'Translations and apostilles: which comes first, state by state';
+const description = 'Do you translate before or after the apostille? What 12 state apostille offices say about foreign-language documents and translations: who requires a notarized English translation, who apostilles the translation itself, and the translator affidavit rules.';
+const AL = 'https://www.sos.alabama.gov/administrative-services/authentications';
+const CA = 'https://www.sos.ca.gov/notary/apostille-faqs';
+const DE = 'https://corp.delaware.gov/apost_info/';
+const FL = 'https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification/faq';
+const GA = 'https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information';
+const MI = 'https://www.michigan.gov/sos/all-services/document-authentication-and-apostille';
+const NC = 'https://www.sosnc.gov/frequently_asked_questions/by_title/_Authentications';
+const NJ = 'https://www.nj.gov/treasury/revenue/apostilles.shtml';
+const OR = 'https://sos.oregon.gov/business/Pages/authenticating-documents-faq.aspx';
+const TX = 'https://www.sos.texas.gov/notary-and-apostille/request-an-apostille';
+const UT = 'https://authentications.utah.gov/frequently-asked-questions/';
+const WI = 'https://sos.wi.gov/Pages/Apostilles/howto.aspx';
+const HC = 'https://assets.hcch.net/docs/a19ae90b-27bf-4596-b5ee-0140858abeaa.pdf';
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/translation-apostille/', dateModified: '2026-12-09', citation: [AL, CA, DE, FL, GA, MI, NC, NJ, OR, TX, UT, WI], publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-09">
+  <Crumbs items={[{ name: 'Home', href: '/' }, { name: 'Translations and apostilles' }]} />
+  <h1>Translations and apostilles: which comes first</h1>
+  <div class="answer"><p><strong>Short answer:</strong> No state apostille office will translate for you. If the country abroad wants your U.S. document in its language, the usual order is: get the document, have it translated, have the translation notarized in the same state, then send it for the apostille. Oregon, for example, says to get the document translated and the translation notarized before it can do the apostille.<Src href={OR} /> A U.S. office reads the signature it is certifying, so a document <em>coming into</em> a state office in another language can also need an English translation first.</p></div>
+  <p class="lede">An apostille certifies the signature and seal on a document, not its contents, so the translation question is really about two things: whether the state office can read the signature it is certifying, and whether the country abroad wants the translation itself to carry an apostille. The state rules differ more than you might expect. Every rule below comes from the state’s own apostille page, checked December 9, 2026.</p>
+
+  <h2>Two situations, two answers</h2>
+  <ul>
+    <li><strong>The country abroad wants a translation into its language.</strong> The translation is a new document. To carry an apostille it needs a signature the state can certify, which in practice means the translator’s statement notarized by a notary in that state. Georgia, for instance, lists translations among the notarized documents it apostilles, and Texas lists translations among the documents a Texas notary can notarize.<Src href={GA} /> <Src href={TX} /> Ask the receiving office whether it wants the apostille on the original, on the translation, or on both.</li>
+    <li><strong>Your document is not in English and you are sending it to a U.S. state office.</strong> Several offices won’t process it without an English translation; others don’t care what language the document is in, as long as the notarization is readable. See the table.</li>
+  </ul>
+
+  <h2>What each state says</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>State</th><th>Documents in another language</th><th>Translator and notary rules</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/alabama-apostille/">Alabama</a></td><td>All documents in a foreign language must be accompanied by a notarized English translation. <Src href={AL} /></td><td>&mdash;</td></tr>
+        <tr><td><a href="/california-apostille/">California</a></td><td>If the notarization is in English, the Secretary of State can issue an apostille; the rest of the document can be in any other language. <Src href={CA} /></td><td>The office does not translate. For a certified translation it points to the American Translators Association. <Src href={CA} /></td></tr>
+        <tr><td>Delaware</td><td>A foreign-language document must come with an English translation, and both the foreign-language and English versions must be notarized. <Src href={DE} /></td><td>Delaware’s certificates are issued in English; the Division of Corporations does not translate. <Src href={DE} /></td></tr>
+        <tr><td><a href="/florida-apostille/">Florida</a></td><td>&mdash;</td><td>The office does not translate. The person translating the document cannot be the person who notarizes it. <Src href={FL} /></td></tr>
+        <tr><td><a href="/georgia-apostille/">Georgia</a></td><td>No translation needed: the language is not relevant, because the apostille authenticates the notary’s signature and seal. <Src href={GA} /></td><td>For an apostille on a translation, the translator signs an affidavit, before a Georgia notary, that they know English and the other language and that the translation is true and complete. The notary cannot also be the translator. <Src href={GA} /></td></tr>
+        <tr><td><a href="/michigan-apostille/">Michigan</a></td><td>Documents in foreign languages must include a written English translation. <Src href={MI} /></td><td>&mdash;</td></tr>
+        <tr><td><a href="/new-jersey-apostille/">New Jersey</a></td><td>The office recommends attaching a notarized English translation. <Src href={NJ} /></td><td>If you attach a notarized translation to a vital record, New Jersey issues two apostilles or certifications and charges two fees. <Src href={NJ} /></td></tr>
+        <tr><td><a href="/north-carolina-apostille/">North Carolina</a></td><td>Authenticated only if you also provide a certified or notarized English copy. A missing translation is one of the listed reasons for a denial. <Src href={NC} /></td><td>Since late 2024 the English translation must have a wet (original) signature. <Src href={NC} /></td></tr>
+        <tr><td><a href="/oregon-apostille/">Oregon</a></td><td>&mdash;</td><td>The office does not translate. Get the document translated, then have the translation notarized, before the apostille. <Src href={OR} /></td></tr>
+        <tr><td><a href="/texas-apostille/">Texas</a></td><td>&mdash;</td><td>Translations of documents are listed as non-recordable documents that a Texas notary can notarize for an apostille. <Src href={TX} /></td></tr>
+        <tr><td><a href="/utah-apostille/">Utah</a></td><td>No translation required to process the document. <Src href={UT} /></td><td>The Lieutenant Governor’s office does not translate. <Src href={UT} /></td></tr>
+        <tr><td><a href="/wisconsin-apostille/">Wisconsin</a></td><td>Documents can be sent in languages other than English, but the office must be able to read the certification or notarization, and it uses a translation service to check the basic contents. <Src href={WI} /></td><td>&mdash;</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">A dash means the state’s apostille page doesn’t address that point. For other states, start from the <a href="/apostille-offices-by-state/">list of apostille offices by state</a> and ask the office before you pay for a translation.</p>
+
+  <h2>Getting the order right</h2>
+  <ol>
+    <li><strong>Ask the receiving office abroad first.</strong> Find out whether it wants a translation at all, whether it must be done by a translator in that country, and whether the apostille goes on the original, the translation, or both. The HCCH Apostille Handbook notes that the Convention leaves the country of destination free to decide whether a foreign document is admissible and what requirements it must meet. <Src href={HC} label="HCCH Handbook" /></li>
+    <li><strong>Get the right original.</strong> A vital record usually has to be a certified copy signed by an official the state recognizes. See the <a href="/birth-certificate-apostille/">birth</a>, <a href="/marriage-certificate-apostille/">marriage</a> and <a href="/death-certificate-apostille/">death certificate</a> guides.</li>
+    <li><strong>Translate, then notarize in the same state.</strong> The translator’s statement is notarized by a notary commissioned in the state whose office will do the apostille. In Florida and Georgia the translator and the notary must be different people. <Src href={FL} /> <Src href={GA} /> If you are not in that state, our guide to <a href="/apostille-out-of-state-notary/">documents notarized in a different state</a> explains which office handles what, and the <a href="/online-notarization-for-apostille/">online notarization guide</a> covers when a remote notary works.</li>
+    <li><strong>Budget for each certificate.</strong> Each apostilled document is usually charged separately; New Jersey says outright that a vital record with an attached notarized translation gets two apostilles and two fees. <Src href={NJ} /> State fees are in each state guide on the <a href="/">home page</a>.</li>
+  </ol>
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/power-of-attorney-apostille/">Power of attorney apostille</a></li>
+    <li><a href="/diploma-transcript-apostille/">Diploma and transcript apostille</a></li>
+    <li><a href="/does-an-apostille-expire/">Does an apostille expire?</a></li>
+    <li><a href="/apostille-vs-authentication/">Apostille versus authentication</a></li>
+  </ul>
+
+  <HelpCTA />
+
+  <h2>Sources</h2>
+  <ul>
+    <li><a href={AL} target="_blank" rel="noopener">Authentications, Alabama Secretary of State</a></li>
+    <li><a href={CA} target="_blank" rel="noopener">Apostille FAQs, California Secretary of State</a></li>
+    <li><a href={DE} target="_blank" rel="noopener">Authentication and apostille information, Delaware Division of Corporations</a></li>
+    <li><a href={FL} target="_blank" rel="noopener">Apostille and notarial certification FAQ, Florida Department of State</a></li>
+    <li><a href={GA} target="_blank" rel="noopener">General apostille information, GSCCCA (Georgia)</a></li>
+    <li><a href={MI} target="_blank" rel="noopener">Document authentication and apostille, Michigan Secretary of State</a></li>
+    <li><a href={NJ} target="_blank" rel="noopener">Apostilles and notary certifications, New Jersey Division of Revenue</a></li>
+    <li><a href={NC} target="_blank" rel="noopener">Authentications FAQs, North Carolina Secretary of State</a></li>
+    <li><a href={OR} target="_blank" rel="noopener">Authenticating documents FAQ, Oregon Secretary of State</a></li>
+    <li><a href={TX} target="_blank" rel="noopener">Request an apostille, Texas Secretary of State</a></li>
+    <li><a href={UT} target="_blank" rel="noopener">Frequently asked questions, Utah Office of the Lieutenant Governor</a></li>
+    <li><a href={WI} target="_blank" rel="noopener">How to get an apostille, Wisconsin Secretary of State</a></li>
+    <li><a href={HC} target="_blank" rel="noopener">Apostille Handbook, paragraph 25 (HCCH, PDF)</a></li>
+  </ul>
+  <p>All sources checked December 9, 2026.</p>
+</Base>
