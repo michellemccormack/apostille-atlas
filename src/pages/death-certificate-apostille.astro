@@ -1,0 +1,94 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Crumbs from '../components/Crumbs.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+const title = "Death Certificate Apostille: Which Signature Each State Accepts";
+const description = "How to get an apostille on a US death certificate for use abroad: which office issues the certified copy and which signature each state accepts, with links to the official sources.";
+const AL = 'https://www.sos.alabama.gov/administrative-services/authentications';
+const CO = 'https://www.coloradosos.gov/pubs/apostilles/general.html';
+const CT = 'https://portal.ct.gov/sots/legislative-services/authentication-of-documents-and-the-apostille';
+const GA = 'https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information';
+const MD = 'https://sos.maryland.gov/Certifications/Pages/default.aspx';
+const MI = 'https://www.michigan.gov/sos/faqs/office-of-the-great-seal/document-authentication';
+const MN = 'https://www.sos.mn.gov/media/2264/authentication-mail-form.pdf';
+const NJ = 'https://www.nj.gov/treasury/revenue/apostilles.shtml';
+const OR = 'https://sos.oregon.gov/business/pages/how-to-get-authentication-apostille.aspx';
+const PAD = 'https://www.pa.gov/agencies/dos/programs/document-certification';
+const SC = 'https://sos.sc.gov/services-and-filings/apostilles/certification-vital-records';
+const TN = 'https://sos-prod.tnsosgovfiles.com/s3fs-public/division/Businesses/document/SS-4504.pdf';
+const VA = 'https://www.commonwealth.virginia.gov/official-documents/authentications/types-of-documents/';
+const WA = 'https://www.sos.wa.gov/corporations-charities/apostilles-program/apostille-frequently-asked-questions';
+const HC = 'https://assets.hcch.net/docs/6dd54368-bebd-4b10-a078-0a92e5bca40a.pdf';
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/death-certificate-apostille/', dateModified: '2026-12-09', citation: [AL, CO, CT, GA, MD, MI, MN, NJ, OR, PAD, SC, TN, VA, WA], publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-09">
+  <Crumbs items={[{ name: 'Home', href: '/' }, { name: "Death certificate apostille" }]} />
+  <h1>Death certificate apostille: which signature each state accepts</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Order a certified copy of the death certificate from the office your state names, then send it to the state that issued it for the apostille. Several states will only accept the state registrar&rsquo;s signature, so a local copy can be rejected.</p></div>
+  <p class="lede">A death certificate is a vital record. The apostille office compares the signature on it to the signatures it has on file, so the wrong copy is the usual reason for a rejection.</p>
+  <h2>Check these before you order</h2>
+  <ul>
+    <li><strong>Apostille from the issuing state.</strong> Washington says that if a death certificate was issued in another state, you contact that state. <Src href={WA} /></li>
+    <li><strong>State registrar signature.</strong> Alabama requires the current State Registrar&rsquo;s signature on every death certificate that needs an apostille. Pennsylvania rejects certificates signed by a local registrar. <Src href={AL} /> <Src href={PAD} /></li>
+    <li><strong>Original certified copy.</strong> Oregon and South Carolina do not accept photocopies. <Src href={OR} /> <Src href={SC} /></li>
+    <li><strong>No notary.</strong> Georgia says death certificates are never notarized, and Virginia says a vital record cannot be notarized. <Src href={GA} /> <Src href={VA} /></li>
+  </ul>
+
+  <h2>What each state says</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>State</th><th>Where the certified copy comes from</th><th>Other rules from the state</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/alabama-apostille/">Alabama</a></td><td>All death certificates requiring an apostille must bear the signature of the current Alabama State Registrar. <Src href={AL} /></td><td>&mdash;</td></tr>
+        <tr><td><a href="/colorado-apostille/">Colorado</a></td><td>Certified copies of Colorado death certificates can be ordered from the Vital Records Office of Colorado. <Src href={CO} /></td><td>Death certificates are listed among the documents that need an apostille for use abroad.</td></tr>
+        <tr><td><a href="/connecticut-apostille/">Connecticut</a></td><td>Order death records from your Town Clerk or the Department of Public Health Vital Records Unit. <Src href={CT} /></td><td>Vital records, death included, are not eligible for an e-Apostille and get a paper apostille.</td></tr>
+        <tr><td><a href="/georgia-apostille/">Georgia</a></td><td>An official certified copy issued by the Georgia Department of Community Health, or by the county Probate Court or Health Department, preferably issued since 2000, with the official&rsquo;s signature and seal. <Src href={GA} /></td><td>Death certificates are never notarized.</td></tr>
+        <tr><td><a href="/maryland-apostille/">Maryland</a></td><td>The death certificate with the seal and authorized signature of the issuing department goes to the Secretary of State in Annapolis. <Src href={MD} /></td><td>&mdash;</td></tr>
+        <tr><td><a href="/michigan-apostille/">Michigan</a></td><td>The Office of the Great Seal cannot authenticate an original death record. Use a certified document from the county clerk or the Michigan state registrar. <Src href={MI} /></td><td>&mdash;</td></tr>
+        <tr><td><a href="/minnesota-apostille/">Minnesota</a></td><td>An original certified death certificate issued in Minnesota, not a photocopy. No notarization needed. <Src href={MN} /></td><td>Apostille certificates are $5.00 each.</td></tr>
+        <tr><td><a href="/new-jersey-apostille/">New Jersey</a></td><td>Vital records from January 1, 1923 forward come from the New Jersey Department of Health, Office of Vital Statistics and Registry. Earlier records come from the State Archives. <Src href={NJ} /></td><td>New Jersey cannot issue apostilles for vital records from other states.</td></tr>
+        <tr><td><a href="/oregon-apostille/">Oregon</a></td><td>First get a certified copy from the Oregon Center for Health Statistics or the Oregon county where the death took place. It must be an original certified copy, not a photocopy. <Src href={OR} /></td><td>A county copy must show the printed name of the clerk certifying it. <Src href={OR} /></td></tr>
+        <tr><td><a href="/pennsylvania-apostille/">Pennsylvania</a></td><td>Death certificates must be signed by the state registrar. Certificates signed by a local registrar will not be accepted. <Src href={PAD} /></td><td>&mdash;</td></tr>
+        <tr><td><a href="/south-carolina-apostille/">South Carolina</a></td><td>A death certificate can only be provided by the Vital Records Division of DHEC. <Src href={SC} /></td><td>Photocopies of vital records are not acceptable.</td></tr>
+        <tr><td><a href="/tennessee-apostille/">Tennessee</a></td><td>Documents signed by the Tennessee State Registrar, death certificates included, can be submitted without being notarized. <Src href={TN} /></td><td>&mdash;</td></tr>
+        <tr><td><a href="/virginia-apostille/">Virginia</a></td><td>Issued by the Virginia Department of Health Vital Records Division (or a local DMV office) within the past 12 months. It cannot be notarized. <Src href={VA} /></td><td>&mdash;</td></tr>
+        <tr><td><a href="/washington-apostille/">Washington</a></td><td>For a Washington death certificate, send an original certified death certificate. <Src href={WA} /></td><td>If the death certificate was issued in another state, contact that state.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">This table covers the states we have checked against the official page. For any other state, start from the <a href="/apostille-offices-by-state/">list of apostille offices by state</a>. Rules change, so confirm with the office before you order copies.</p>
+
+  <h2>Which countries need it</h2>
+  <p>An apostille only works in countries that belong to the Hague Apostille Convention. For other countries you may need an authentication instead. See <a href="/hague-apostille-convention/">the Hague Apostille Convention</a> and <a href="/apostille-vs-authentication/">apostille vs authentication</a>, and ask the agency abroad what it needs. <Src href={HC} label="HCCH" /></p>
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/birth-certificate-apostille/">Birth certificate apostille</a></li>
+    <li><a href="/marriage-certificate-apostille/">Marriage certificate apostille</a></li>
+    <li><a href="/power-of-attorney-apostille/">Power of attorney apostille</a></li>
+  </ul>
+
+  <HelpCTA />
+
+  <h2>Sources</h2>
+  <ul>
+    <li><a href={AL} target="_blank" rel="noopener">Authentications, Alabama Secretary of State</a></li>
+    <li><a href={CO} target="_blank" rel="noopener">Apostilles and authentications, Colorado Secretary of State</a></li>
+    <li><a href={CT} target="_blank" rel="noopener">Authentication of documents and the apostille, Connecticut Secretary of the State</a></li>
+    <li><a href={GA} target="_blank" rel="noopener">General apostille information, GSCCCA (Georgia)</a></li>
+    <li><a href={MD} target="_blank" rel="noopener">Certifications, Maryland Secretary of State</a></li>
+    <li><a href={MI} target="_blank" rel="noopener">Document authentication FAQs, Michigan Secretary of State</a></li>
+    <li><a href={MN} target="_blank" rel="noopener">Apostille/Authentication information (PDF), Minnesota Secretary of State</a></li>
+    <li><a href={NJ} target="_blank" rel="noopener">Apostilles and notary certifications, New Jersey Division of Revenue</a></li>
+    <li><a href={OR} target="_blank" rel="noopener">How to get an authentication or apostille, Oregon Secretary of State</a></li>
+    <li><a href={PAD} target="_blank" rel="noopener">Document certification, Pennsylvania Department of State</a></li>
+    <li><a href={SC} target="_blank" rel="noopener">Certification of vital records, South Carolina Secretary of State</a></li>
+    <li><a href={TN} target="_blank" rel="noopener">Apostille or authentication request form SS-4504 (PDF), Tennessee Secretary of State</a></li>
+    <li><a href={VA} target="_blank" rel="noopener">Types of documents, Virginia Secretary of the Commonwealth</a></li>
+    <li><a href={WA} target="_blank" rel="noopener">Apostille FAQs, Washington Secretary of State</a></li>
+    <li><a href={HC} target="_blank" rel="noopener">The ABCs of Apostilles (HCCH, PDF)</a></li>
+  </ul>
+</Base>

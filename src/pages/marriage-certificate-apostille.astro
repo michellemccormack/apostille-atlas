@@ -1,0 +1,99 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Crumbs from '../components/Crumbs.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+const title = "Marriage Certificate Apostille: Who Must Sign It, State by State";
+const description = "How to get an apostille on a US marriage certificate: which office issues the certified copy, who has to sign it and what each state says, with links to the official sources.";
+const AL = 'https://www.sos.alabama.gov/administrative-services/authentications';
+const CO = 'https://www.coloradosos.gov/pubs/apostilles/general.html';
+const CT = 'https://portal.ct.gov/sots/legislative-services/authentication-of-documents-and-the-apostille';
+const GA = 'https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information';
+const KY = 'https://www.sos.ky.gov/bus/apostilles/Pages/default.aspx';
+const MD = 'https://sos.maryland.gov/Certifications/Pages/default.aspx';
+const MI = 'https://www.michigan.gov/sos/faqs/office-of-the-great-seal/document-authentication';
+const MN = 'https://www.sos.mn.gov/media/2264/authentication-mail-form.pdf';
+const MO = 'https://www.sos.mo.gov/Business/Notary/notary/certify';
+const NJ = 'https://www.nj.gov/treasury/revenue/apostilles.shtml';
+const OR = 'https://sos.oregon.gov/business/pages/how-to-get-authentication-apostille.aspx';
+const PAD = 'https://www.pa.gov/agencies/dos/programs/document-certification';
+const SC = 'https://sos.sc.gov/services-and-filings/apostilles/certification-vital-records';
+const TN = 'https://sos-prod.tnsosgovfiles.com/s3fs-public/division/Businesses/document/SS-4504.pdf';
+const VA = 'https://www.commonwealth.virginia.gov/official-documents/authentications/types-of-documents/';
+const WA = 'https://www.sos.wa.gov/corporations-charities/apostilles-program/apostille-frequently-asked-questions';
+const HC = 'https://assets.hcch.net/docs/6dd54368-bebd-4b10-a078-0a92e5bca40a.pdf';
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/marriage-certificate-apostille/', dateModified: '2026-12-09', citation: [AL, CO, CT, GA, KY, MD, MI, MN, MO, NJ, OR, PAD, SC, TN, VA, WA], publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-09">
+  <Crumbs items={[{ name: 'Home', href: '/' }, { name: "Marriage certificate apostille" }]} />
+  <h1>Marriage certificate apostille: who must sign it, state by state</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Get a certified copy of the marriage record from the office your state names, then send that copy to the state that issued it. A marriage certificate is a vital record, and Washington says vital records must be apostilled by the issuing state. Georgia, Minnesota, Tennessee and Virginia do not want it notarized.</p></div>
+  <p class="lede">A marriage certificate is a public document, so it gets an apostille from the state where the marriage was recorded. The part that trips people up is the signature. Each state apostilles only the signature it has on file, so the copy has to come from the right office.</p>
+  <h2>Three rules that apply almost everywhere</h2>
+  <ul>
+    <li><strong>The issuing state does the apostille.</strong> If the marriage was recorded in another state, you need that state&rsquo;s office. <Src href={WA} /> New Jersey says the same about vital records from other states. <Src href={NJ} /></li>
+    <li><strong>It has to be a certified copy.</strong> South Carolina says photocopies of vital records are not acceptable. <Src href={SC} /> Minnesota wants an original certified document, not a photocopy. <Src href={MN} /></li>
+    <li><strong>Do not notarize it unless your state says so.</strong> Georgia says these documents are never notarized, and Virginia says a vital record cannot be notarized. <Src href={GA} /> <Src href={VA} /></li>
+  </ul>
+
+  <h2>What each state says</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>State</th><th>Where the certified copy comes from</th><th>Other rules from the state</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/alabama-apostille/">Alabama</a></td><td>The Secretary of State lists marriage certificates among the documents it authenticates for foreign use. An apostille goes on documents bearing the official signature and seal of a commissioned Alabama notary, a probate judge or the current State Registrar. <Src href={AL} /></td><td>&mdash;</td></tr>
+        <tr><td><a href="/colorado-apostille/">Colorado</a></td><td>Copies of marriage licenses come from the County Clerk and Recorder or the Clerk of the District Court where they were issued. <Src href={CO} /></td><td>Marriage licenses are listed among the documents that need an apostille for use abroad.</td></tr>
+        <tr><td><a href="/connecticut-apostille/">Connecticut</a></td><td>Order marriage records from your Town Clerk or the Department of Public Health Vital Records Unit. <Src href={CT} /></td><td>Vital records, marriage included, are not eligible for an e-Apostille and get a paper apostille.</td></tr>
+        <tr><td><a href="/georgia-apostille/">Georgia</a></td><td>An official certified copy issued by the county Probate Court, preferably issued since 2000, carrying the official&rsquo;s signature and seal. <Src href={GA} /></td><td>Marriage certificates are never notarized.</td></tr>
+        <tr><td><a href="/kentucky-apostille/">Kentucky</a></td><td>Marriage certificates from the State Registrar of Vital Statistics must bear the signature of the current State Registrar. <Src href={KY} /></td><td>Requests without the required signatures are rejected.</td></tr>
+        <tr><td><a href="/maryland-apostille/">Maryland</a></td><td>The marriage certificate with the seal and authorized signature of the issuing department goes to the Secretary of State in Annapolis. <Src href={MD} /></td><td>&mdash;</td></tr>
+        <tr><td><a href="/michigan-apostille/">Michigan</a></td><td>The Office of the Great Seal cannot authenticate an original marriage record. Use a certified document from the county clerk or the Michigan state registrar. <Src href={MI} /></td><td>&mdash;</td></tr>
+        <tr><td><a href="/minnesota-apostille/">Minnesota</a></td><td>An original certified marriage certificate issued in Minnesota, not a photocopy. No notarization needed. <Src href={MN} /></td><td>Apostille certificates are $5.00 each.</td></tr>
+        <tr><td><a href="/missouri-apostille/">Missouri</a></td><td>A certified copy from the Recorder of Deeds of the county of the marriage, or a statement related to marriage from the Bureau of Vital Records. <Src href={MO} /></td><td>&mdash;</td></tr>
+        <tr><td><a href="/new-jersey-apostille/">New Jersey</a></td><td>Vital records from January 1, 1923 forward come from the New Jersey Department of Health, Office of Vital Statistics and Registry. Earlier records come from the State Archives. <Src href={NJ} /></td><td>New Jersey cannot issue apostilles for vital records from other states.</td></tr>
+        <tr><td><a href="/oregon-apostille/">Oregon</a></td><td>Original certified copies of marriage certificates are available from the Oregon Center for Health Statistics. A county copy must show the printed name of the clerk certifying it. <Src href={OR} /></td><td>&mdash;</td></tr>
+        <tr><td><a href="/pennsylvania-apostille/">Pennsylvania</a></td><td>Marriage certificates must be signed by the register of wills or the clerk of the orphans&rsquo; court, not only the officiant or clergyperson. <Src href={PAD} /></td><td>County documents must be signed by the clerk in charge. Documents signed by an assistant or deputy clerk are not accepted.</td></tr>
+        <tr><td><a href="/south-carolina-apostille/">South Carolina</a></td><td>Certified copies of marriage licenses come from the county Probate Court or the Vital Records Division of DHEC. <Src href={SC} /></td><td>Photocopies of vital records are not acceptable.</td></tr>
+        <tr><td><a href="/tennessee-apostille/">Tennessee</a></td><td>Documents signed by the Tennessee State Registrar, marriage certificates included, can be submitted without being notarized. <Src href={TN} /></td><td>&mdash;</td></tr>
+        <tr><td><a href="/virginia-apostille/">Virginia</a></td><td>Issued by the Virginia Department of Health Vital Records Division (or a local DMV office) within the past 12 months. It cannot be notarized. <Src href={VA} /></td><td>Circuit Court marriage certificates must carry a Certification of Official Record (triple seal).</td></tr>
+        <tr><td><a href="/washington-apostille/">Washington</a></td><td>Send a certified copy. You can order one from the county auditor that issued it or from the Center for Vital Statistics in Tumwater. <Src href={WA} /></td><td>Vital records must be apostilled by the state that issued them.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">This table covers the states we have checked against the official page. For any other state, start from the <a href="/apostille-offices-by-state/">list of apostille offices by state</a>. Some states call the record a marriage license and some a marriage certificate. The office names the copy it will accept, so order what it asks for.</p>
+
+  <h2>Which countries need it</h2>
+  <p>An apostille only works in countries that belong to the Hague Apostille Convention. For other countries you may need an authentication instead, which is a different process. See <a href="/hague-apostille-convention/">the Hague Apostille Convention</a> and <a href="/apostille-vs-authentication/">apostille vs authentication</a>, and check the requirements with the agency abroad that asked for the document. <Src href={HC} label="HCCH" /></p>
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/birth-certificate-apostille/">Birth certificate apostille</a></li>
+    <li><a href="/death-certificate-apostille/">Death certificate apostille</a></li>
+    <li><a href="/apostille-out-of-state-notary/">Out-of-state notary and your apostille</a></li>
+  </ul>
+
+  <HelpCTA />
+
+  <h2>Sources</h2>
+  <ul>
+    <li><a href={AL} target="_blank" rel="noopener">Authentications, Alabama Secretary of State</a></li>
+    <li><a href={CO} target="_blank" rel="noopener">Apostilles and authentications, Colorado Secretary of State</a></li>
+    <li><a href={CT} target="_blank" rel="noopener">Authentication of documents and the apostille, Connecticut Secretary of the State</a></li>
+    <li><a href={GA} target="_blank" rel="noopener">General apostille information, GSCCCA (Georgia)</a></li>
+    <li><a href={KY} target="_blank" rel="noopener">Apostilles, Kentucky Secretary of State</a></li>
+    <li><a href={MD} target="_blank" rel="noopener">Certifications, Maryland Secretary of State</a></li>
+    <li><a href={MI} target="_blank" rel="noopener">Document authentication FAQs, Michigan Secretary of State</a></li>
+    <li><a href={MN} target="_blank" rel="noopener">Apostille/Authentication information (PDF), Minnesota Secretary of State</a></li>
+    <li><a href={MO} target="_blank" rel="noopener">Certifications and authentications, Missouri Secretary of State</a></li>
+    <li><a href={NJ} target="_blank" rel="noopener">Apostilles and notary certifications, New Jersey Division of Revenue</a></li>
+    <li><a href={OR} target="_blank" rel="noopener">Authenticating documents (apostille) FAQ, Oregon Secretary of State</a></li>
+    <li><a href={PAD} target="_blank" rel="noopener">Document certification, Pennsylvania Department of State</a></li>
+    <li><a href={SC} target="_blank" rel="noopener">Certification of vital records, South Carolina Secretary of State</a></li>
+    <li><a href={TN} target="_blank" rel="noopener">Apostille or authentication request form SS-4504 (PDF), Tennessee Secretary of State</a></li>
+    <li><a href={VA} target="_blank" rel="noopener">Types of documents, Virginia Secretary of the Commonwealth</a></li>
+    <li><a href={WA} target="_blank" rel="noopener">Apostille FAQs, Washington Secretary of State</a></li>
+    <li><a href={HC} target="_blank" rel="noopener">The ABCs of Apostilles (HCCH, PDF)</a></li>
+  </ul>
+</Base>

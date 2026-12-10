@@ -77,6 +77,12 @@ December 8, 2026:
 - [x] Apostille on a copy of a U.S. passport (/passport-copy-apostille/): notarized-copy rules from 11 state offices (B7)
 - [x] Business documents apostille (/corporate-documents-apostille/): good standing, articles and bylaws, from Delaware, Washington, Virginia, North Carolina, Georgia, Oregon, Texas and others
 
+December 9, 2026:
+
+- [x] Marriage certificate apostille (/marriage-certificate-apostille/)
+- [x] Death certificate apostille (/death-certificate-apostille/)
+- [x] Criminal background check apostille (/criminal-background-check-apostille/)
+
 ## Queued (next first)
 
 ### Buyer-intent first (added 2026-12-07)

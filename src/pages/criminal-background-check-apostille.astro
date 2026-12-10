@@ -1,0 +1,77 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Crumbs from '../components/Crumbs.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+const title = "Criminal Background Check Apostille: State vs FBI, and What to Notarize";
+const description = "How to get an apostille on a US criminal background check: state and local checks versus FBI checks, which states want a notarized signature and what the official pages say.";
+const AL = 'https://www.sos.alabama.gov/administrative-services/authentications';
+const GA = 'https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information';
+const KY = 'https://www.sos.ky.gov/bus/apostilles/Pages/default.aspx';
+const MD = 'https://sos.maryland.gov/Certifications/Pages/default.aspx';
+const ORF = 'https://sos.oregon.gov/business/Pages/authenticating-documents-faq.aspx';
+const PAD = 'https://www.pa.gov/agencies/dos/programs/document-certification';
+const SCN = 'https://sos.sc.gov/services-and-filings/apostilles/certifications-commissioned-south-carolina-notaries-public';
+const TN = 'https://sos-prod.tnsosgovfiles.com/s3fs-public/division/Businesses/document/SS-4504.pdf';
+const WAR = 'https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page';
+const HC = 'https://assets.hcch.net/docs/6dd54368-bebd-4b10-a078-0a92e5bca40a.pdf';
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/criminal-background-check-apostille/', dateModified: '2026-12-09', citation: [AL, GA, KY, MD, ORF, PAD, SCN, TN, WAR], publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-09">
+  <Crumbs items={[{ name: 'Home', href: '/' }, { name: "Criminal background check apostille" }]} />
+  <h1>Criminal background check apostille: state and local vs FBI checks</h1>
+  <div class="answer"><p><strong>Short answer:</strong> It depends on who issued the check. State and local police checks go to the state apostille office, and many states want the issuing official&rsquo;s signature notarized first. FBI checks are federal and go to the U.S. Department of State.</p></div>
+  <p class="lede">A background check is not a vital record, so the rules are different. Several states will only authenticate a check that carries a signed, notarized signature from the issuing agency, and some will not accept one printed from the internet.</p>
+  <h2>Step 1: find out which kind of check you need</h2>
+  <p>Georgia describes three sources of criminal record checks: national checks from the FBI, statewide checks from the Georgia Bureau of Investigation and checks from your local police department. It tells applicants to ask the destination country which type of check it wants. <Src href={GA} /></p>
+
+  <h2>Step 2: FBI checks go federal</h2>
+  <p>Maryland says federal documents, with FBI background checks as its example, can be submitted directly to the U.S. State Department for certification or apostille. <Src href={MD} /> Pennsylvania points to the same office for FBI background checks and other federal documents. <Src href={PAD} /> Follow the U.S. Department of State instructions for that route.</p>
+
+  <h2>Step 3: state and local checks go to the state office</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>State</th><th>What the state asks for</th><th>Other rules from the state</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/alabama-apostille/">Alabama</a></td><td>Alabama lists ABI background checks among the documents the Secretary of State authenticates for foreign use. <Src href={AL} /></td><td>&mdash;</td></tr>
+        <tr><td><a href="/georgia-apostille/">Georgia</a></td><td>Georgia names three sources of criminal record checks: the FBI (national), the Georgia Bureau of Investigation (statewide) and your local police department. <Src href={GA} /></td><td>Ask the destination country which type of check it wants.</td></tr>
+        <tr><td><a href="/kentucky-apostille/">Kentucky</a></td><td>The signature of the issuing official must be notarized by a Kentucky notary, and the notary&rsquo;s signature certified by the County Clerk where the notary is registered. <Src href={KY} /></td><td>You can get a notarized check from the Kentucky State Police, but you must specifically request a notarized one.</td></tr>
+        <tr><td><a href="/maryland-apostille/">Maryland</a></td><td>A certification of status of criminal records with the seal and authorized signature of the issuing department goes to the Secretary of State in Annapolis. <Src href={MD} /></td><td>FBI background checks go directly to the U.S. State Department.</td></tr>
+        <tr><td><a href="/oregon-apostille/">Oregon</a></td><td>A check from the Oregon State Police or a local sheriff or police department must be signed by an official from that office, and that signature must be notarized. <Src href={ORF} /></td><td>The Secretary of State cannot authenticate a records check obtained online.</td></tr>
+        <tr><td><a href="/pennsylvania-apostille/">Pennsylvania</a></td><td>Criminal record checks must be notarized by a Pennsylvania notary public before you request the apostille. <Src href={PAD} /></td><td>The U.S. Department of State handles legalization of FBI background checks and other federal documents.</td></tr>
+        <tr><td><a href="/south-carolina-apostille/">South Carolina</a></td><td>Record checks from SLED, local sheriffs or police departments must be signed by an official from that office, and the signature must be notarized. <Src href={SCN} /></td><td>The Secretary of State cannot authenticate a records check obtained from the Internet.</td></tr>
+        <tr><td><a href="/tennessee-apostille/">Tennessee</a></td><td>Have the check notarized by a Notary Public At Large in Tennessee, then have that notary&rsquo;s signature certified by the County Clerk of the county where the notary was commissioned. <Src href={TN} /></td><td>Complete those steps before you submit to the Secretary of State.</td></tr>
+        <tr><td><a href="/washington-apostille/">Washington</a></td><td>Get a notarized clearance letter from the Washington State Patrol. <Src href={WAR} /></td><td>If the check was based on fingerprints, include the original fingerprint card with the notarized letter.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">This table covers the states we have checked against the official page. For any other state, start from the <a href="/apostille-offices-by-state/">list of apostille offices by state</a>. Where a state says the check must be notarized, the notarization is of the issuing official&rsquo;s signature. Rules change, so confirm with the office first.</p>
+
+  <h2>Which countries need it</h2>
+  <p>An apostille only works in countries that belong to the Hague Apostille Convention. For other countries you may need an authentication instead. See <a href="/hague-apostille-convention/">the Hague Apostille Convention</a> and <a href="/apostille-vs-authentication/">apostille vs authentication</a>, and ask the agency abroad what it needs. <Src href={HC} label="HCCH" /></p>
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/online-notarization-for-apostille/">Online notarization for apostille</a></li>
+    <li><a href="/diploma-transcript-apostille/">Diploma and transcript apostille</a></li>
+    <li><a href="/apostille-out-of-state-notary/">Out-of-state notary and your apostille</a></li>
+  </ul>
+
+  <HelpCTA />
+
+  <h2>Sources</h2>
+  <ul>
+    <li><a href={AL} target="_blank" rel="noopener">Authentications, Alabama Secretary of State</a></li>
+    <li><a href={GA} target="_blank" rel="noopener">General apostille information, GSCCCA (Georgia)</a></li>
+    <li><a href={KY} target="_blank" rel="noopener">Apostilles, Kentucky Secretary of State</a></li>
+    <li><a href={MD} target="_blank" rel="noopener">Certifications, Maryland Secretary of State</a></li>
+    <li><a href={ORF} target="_blank" rel="noopener">Authenticating documents (apostille) FAQ, Oregon Secretary of State</a></li>
+    <li><a href={PAD} target="_blank" rel="noopener">Document certification, Pennsylvania Department of State</a></li>
+    <li><a href={SCN} target="_blank" rel="noopener">Certifications for South Carolina notaries public, South Carolina Secretary of State</a></li>
+    <li><a href={TN} target="_blank" rel="noopener">Apostille or authentication request form SS-4504 (PDF), Tennessee Secretary of State</a></li>
+    <li><a href={WAR} target="_blank" rel="noopener">Apostilles services information, Washington Secretary of State</a></li>
+    <li><a href={HC} target="_blank" rel="noopener">The ABCs of Apostilles (HCCH, PDF)</a></li>
+  </ul>
+</Base>
