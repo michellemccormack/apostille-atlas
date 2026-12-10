@@ -373,3 +373,44 @@ Pages: /diploma-transcript-apostille/, /passport-copy-apostille/, /corporate-doc
 Not reachable December 8, 2026 (so not cited): dos.ny.gov apostille page (403), azsos.gov (403), vitalrecords.tn.gov (403), ilsos.gov (no response), ohiosos.gov (403), travel.state.gov (403). corp.delaware.gov/apostille/ and /authentication/ returned 404 (the live page is /apost_info/).
 
 Skipped Dec 8: B3 (online notary comparison) and B4 (service vs DIY) need provider pricing pages, which are not official sources.
+
+## December 9, 2026 (evening run)
+
+Pages: /louisiana-apostille/, /translation-apostille/, /e-apostille/. Every fact on these pages was re-read on the official page below on December 9, 2026 (all returned 200).
+
+Louisiana:
+- https://www.sos.la.gov/certifications/apostilles-authentications (Hague countries get an apostille, all others a Certificate of Authentication; not for use within the U.S.; certifies Louisiana notaries, ex-officio notaries, clerks and deputy clerks of court, sheriffs and deputies, judges, justices of the peace, registrar of vital records, on Louisiana documents only; transcripts and diplomas signed by Louisiana state-accredited university registrars, presidents, deans; original document; clerk-of-court and Vital Records documents need no notarization, no photocopies; other documents notarized by a Louisiana notary in full compliance with notary law, printed name and notary ID number beneath signature; $20 per document, $10 if related to an adoption, may require evidence; walk-in Mon-Fri 8:00am-4:00pm except state holidays and closures; mail: written request naming country plus daytime phone, prepaid return envelope or label, office does not pay return courier, don't list SOS address on return label; USPS P.O. Box 94125, Baton Rouge, LA 70804-9125; FedEx/UPS/DHL 8585 Archives Ave., Baton Rouge, LA 70809; Commissions Division 225.922.0330)
+- https://www.sos.la.gov/notary/apostilles-authentications-and-proclamations (same rules; contact commissions@sos.la.gov or (225) 922-0330)
+- https://www.sos.la.gov/media/vdag5if3/authentication-request-form.pdf (country of use; $10.00 adoptions, $20.00 all others; check, money order, Visa, Mastercard, American Express, Discover; $5.00 state fee for credit card users; return mailer options: first-class envelope with postage, USPS Priority or Express with postage, FedEx/UPS/DHL label with account number; overnight supplies don't guarantee overnight processing; allow 2 to 3 business days; immediate service call 225.922.0330)
+- https://ldh.la.gov/page/2663 (Department of Vital Records, linked from the SOS page)
+- https://www.hcch.net/en/states/authorities/details3/?aid=353 (Louisiana: Secretary of State)
+- Not used: https://www.sos.la.gov/media/txzk4b2z/fee-schedule-2024.pdf is a proposed-rule notice, so the page cites the live page and form for fees instead. No in-person processing time is published, shown as a dash.
+
+Translations:
+- https://www.sos.alabama.gov/administrative-services/authentications (all foreign-language documents must be accompanied by a notarized English translation)
+- https://www.sos.ca.gov/notary/apostille-faqs (Q10-11: if the notarization is in English an apostille can be issued, rest of the document in any language; no translation services; American Translators Association)
+- https://corp.delaware.gov/apost_info/ (foreign-language document must provide an English translation, both versions notarized; certificates in English; no translation services)
+- https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification/faq (Q8: no translation services; the person translating cannot be the person that notarizes it)
+- https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information (translations listed among Georgia notarized documents; language not relevant; translator affidavit before a Georgia notary, notary cannot act as translator)
+- https://www.michigan.gov/sos/all-services/document-authentication-and-apostille (documents in foreign languages must include a written English translation)
+- https://www.sosnc.gov/frequently_asked_questions/by_title/_Authentications (certified or notarized English copy required; since late 2024 translation must have a wet/original signature; missing translation is a denial reason)
+- https://www.nj.gov/treasury/revenue/apostilles.shtml (recommends a notarized English translation; translation attached to a vital record means two apostilles and two fees)
+- https://sos.oregon.gov/business/Pages/authenticating-documents-faq.aspx (does not translate; translate, then notarize the translation, before the apostille)
+- https://www.sos.texas.gov/notary-and-apostille/request-an-apostille (translations of documents listed as non-recordable documents a Texas notary can notarize)
+- https://authentications.utah.gov/frequently-asked-questions/ (does not translate, does not require English translation)
+- https://sos.wi.gov/Pages/Apostilles/howto.aspx (other languages accepted; office must be able to read the certification/notarization; uses a translation service to check basic contents)
+- https://assets.hcch.net/docs/a19ae90b-27bf-4596-b5ee-0140858abeaa.pdf (Apostille Handbook para 25: State of destination determines admissibility and probative value)
+
+e-Apostilles:
+- https://assets.hcch.net/docs/e8e7549d-e34a-452f-9fa3-cf2241aa4197.pdf (Implementation Chart of the e-APP, PDF created December 2, 2026: U.S. e-Apostilles Connecticut July 2026 plus pilot Sept 19, 2023 to Sept 30, 2025; Kentucky May 2024; Montana February 2023; Utah July 2026; pilots Minnesota Mar 15, 2024 to Sept 30, 2025, Rhode Island Nov 1, 2023 to Sept 30, 2025, Washington Feb 12, 2024 to Sept 30, 2025, pilot e-Apostilles legitimate and validly issued; content supplied by Contracting Parties and may be delayed)
+- https://assets.hcch.net/docs/b6305c32-7ea8-4ae8-80b1-9f5368d0a002.pdf (Notice on the Acceptance of e-Apostilles, The Hague, July 1, 2026)
+- https://www.hcch.net/en/instruments/conventions/specialised-sections/apostille (e-APP launched 2006; e-Apostille definition; as valid as paper, must be accepted by all Contracting Parties)
+- https://portal.ct.gov/sots/legislative-services/authentication-of-documents-and-the-apostille (e-Apostilles since July 6, 2026; upload; processed within one business day; not valid if printed; vital records excluded; confirm acceptance with receiving agency; regular paper 5-7 business days)
+- https://www.sos.ky.gov/bus/apostilles/Pages/default.aspx (electronic PDF submission and payment; e-Apostille by email; not for vital records)
+- https://web.sos.ky.gov/apostille/eapostillerequest.aspx (county clerk certified, electronically notarized by authorized Kentucky notary, or public university registrar; PDF only; one document per request; separate request per country)
+- https://authentications.utah.gov/frequently-asked-questions/ (Digital Apostilles; emailed download via e-Register; certificate number; acceptance varies by receiving authority; paper option remains)
+- https://dfi.wi.gov/Pages/ConsumerServices/ApostilleServices/GeneralInformation.aspx (free portal account; e-Apostille by upload or mail, mailed documents destroyed after filling; credit card, debit card or e-check)
+
+Not reachable December 9, 2026 (so not used): ilsos.gov (no response), ohiosos.gov (403), travel.state.gov (403/timeout), sos.iowa.gov (403), nvsos.gov (bot check), sosmt.gov (403; Montana cited from the HCCH chart only).
+
+Skipped Dec 9 evening: driver's license copy apostille (only Washington, Texas and Georgia address it; would mostly repeat /passport-copy-apostille/); B9 country guides (the /apostille-countries/ pages already exist, so these are updates).

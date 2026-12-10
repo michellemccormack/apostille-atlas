@@ -82,6 +82,9 @@ December 9, 2026:
 - [x] Marriage certificate apostille (/marriage-certificate-apostille/)
 - [x] Death certificate apostille (/death-certificate-apostille/)
 - [x] Criminal background check apostille (/criminal-background-check-apostille/)
+- [x] Louisiana apostille (/louisiana-apostille/)
+- [x] Translations and apostilles: which comes first (/translation-apostille/), from 12 state offices
+- [x] e-Apostilles: which U.S. states issue them (/e-apostille/), from the HCCH e-APP chart and notice
 
 ## Queued (next first)
 
@@ -118,31 +121,41 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 - [ ] FBI background check apostille (FBI Identity History Summary plus State Department; needs fbi.gov and travel.state.gov, both refused us Dec 4)
 - ~~Birth certificate apostille: which office issues it, state by state, from the official pages already cited~~ moved up to B5 (2026-12-07)
 - ~~Diploma and transcript apostilles: the notarization rule in each covered state~~ moved up to B6 (2026-12-07)
-- [ ] Marriage certificate apostille for use abroad
+- [x] Marriage certificate apostille for use abroad (shipped Dec 9 as /marriage-certificate-apostille/)
 - ~~Power of attorney apostille (notarize, then apostille)~~ moved up to B2 (2026-12-07)
 - [x] Corporate documents apostille (shipped Dec 8 as /corporate-documents-apostille/)
 - [ ] Non-Hague countries: authentication plus embassy legalization
 - [ ] Apostille for documents going to China (HCCH status table plus official Chinese embassy page)
 - [ ] Apostille for documents going to Mexico, Spain, and Italy (official consulate pages)
-- [ ] Translations and apostilles: which comes first, by state
+- [x] Translations and apostilles: which comes first, by state (shipped Dec 9 as /translation-apostille/)
 - [ ] Apostille fees and processing times compared across covered states
 - ~~Apostille on a copy of a U.S. passport (notary-certified copy rules by state)~~ moved up to B7 (2026-12-07)
 - [ ] Single status affidavit / certificate of no impediment for marriage abroad
 - [ ] Nevada apostille (Secretary of State; e-Register listed by the HCCH; nvsos.gov served a bot check Dec 4)
-- [ ] e-Apostilles: which U.S. states issue them and whether the destination must accept them (HCCH e-APP chart and Notice on the Acceptance of e-Apostilles)
+- [x] (Shipped Dec 9 as /e-apostille/) e-Apostilles: which U.S. states issue them and whether the destination must accept them (HCCH e-APP chart and Notice on the Acceptance of e-Apostilles)
 - [ ] Apostille for documents going to India (official Indian embassy or consulate pages)
 - [ ] Apostille for a U.S. document going to the Philippines (HCCH status plus Philippine embassy page)
 - ~~Apostilling a document notarized in a different state from where you live (which state's office handles it)~~ moved up to B8 (2026-12-07)
 - [ ] Iowa apostille (Secretary of State; sos.iowa.gov returned 403 Dec 6)
-- [ ] Louisiana apostille (Secretary of State; the HCCH filing lists its designated signers)
+- [x] Louisiana apostille (shipped Dec 9 as /louisiana-apostille/)
 - [ ] Apostille for a document going to Germany (HCCH status plus official German mission pages on U.S. documents)
 - [ ] Apostille for a U.S. document going to Brazil (HCCH status plus Brazilian consulate pages)
 - [ ] Houston and Dallas apostille searches: explain that Texas has no local apostille office and point to Austin by mail, courier or appointment (only if Search Console shows the queries; official Texas SOS sources only)
 - [ ] Apostille for documents going to South Korea (HCCH status plus official Korean embassy or consulate pages)
-- [ ] Death certificate apostille for estates abroad: which office signs and which state apostilles it (official state pages; several already note state-registrar signature rules)
+- [x] (Shipped Dec 9 as /death-certificate-apostille/) Death certificate apostille for estates abroad: which office signs and which state apostilles it (official state pages; several already note state-registrar signature rules)
 - [ ] School transcript from an out-of-state school: which state apostilles it (Washington, Virginia, Connecticut and Georgia pages already address this)
 - [ ] Delaware apostille (Division of Corporations; https://corp.delaware.gov/apost_info/ loaded Dec 8: Delaware notaries and officials only, no remote or electronic notarizations, no photocopies; still need fee and address from an official page)
-- [ ] Driver's license copy apostille (Washington: notarized copy or a Department of Licensing abstract within 30 days; Texas and Georgia copy rules; official pages already cited)
+- [ ] Driver's license copy apostille (skipped Dec 9: only WA, TX and GA address it, and it would mostly repeat /passport-copy-apostille/; fold into that page instead; Washington: notarized copy or a Department of Licensing abstract within 30 days; Texas and Georgia copy rules; official pages already cited)
 - [ ] Certificate of naturalization apostille (federal: certified true copy from DHS, then the U.S. Department of State; Colorado's page explains this; needs travel.state.gov for the federal step)
-- [ ] Criminal background check apostille: state and local checks (Georgia GBI and police, South Carolina SLED, Kentucky notarized checks; FBI checks go federal)
+- [x] (Shipped Dec 9 as /criminal-background-check-apostille/) Criminal background check apostille: state and local checks (Georgia GBI and police, South Carolina SLED, Kentucky notarized checks; FBI checks go federal)
 - [ ] Notary good standing certificate: when a country asks for proof of the notary's appointment (Delaware and Pennsylvania official pages)
+- [ ] Arkansas apostille (Secretary of State; the HCCH e-APP chart lists an Arkansas e-Register)
+- [ ] West Virginia apostille (Secretary of State; e-Register on the HCCH chart)
+- [ ] Rhode Island apostille (Secretary of State; e-Register and a past e-Apostille pilot on the HCCH chart)
+- [ ] Indiana apostille (Secretary of State)
+- [ ] Oklahoma apostille (Secretary of State)
+- [ ] Kansas apostille (Secretary of State)
+- [ ] New Mexico apostille (Secretary of State)
+- [ ] District of Columbia apostille (Office of the Secretary of the District of Columbia)
+- [ ] Adoption documents apostille: which states charge a reduced fee (Louisiana $10 per adoption document; check other states on their official pages)
+- [ ] Divorce decree apostille: certified copy from the court clerk, then the state office (official state pages)
