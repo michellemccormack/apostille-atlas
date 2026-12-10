@@ -373,4 +373,18 @@ export const STATES = {
     },
     nonHague: 'A certification, from the same office for the same $5 fee; notarized documents first need a county authentication.',
   },
+  'Louisiana': {
+    page: '/louisiana-apostille/', src: 'https://www.sos.la.gov/certifications/apostilles-authentications',
+    office: 'Louisiana Secretary of State, Commissions Division',
+    fee: { kind: 'flat', per: 20, text: '$20 per document ($10 per document if related to an adoption)' },
+    mail: { ok: true, addr: 'USPS: Louisiana Secretary of State, Commissions Division, P.O. Box 94125, Baton Rouge, LA 70804-9125. FedEx, UPS or DHL: Commissions Division, 8585 Archives Ave., Baton Rouge, LA 70809', time: '2 to 3 business days', notes: 'Include a written request or the authentication request form naming the destination country and a daytime phone number, payment, and a prepaid return envelope or label. Do not put the Secretary of State\'s address on the return label.' },
+    person: { ok: true, where: '8585 Archives Ave., Baton Rouge, Monday to Friday, 8:00 a.m. to 4:00 p.m.', time: '—', notes: 'Closed state holidays and office closures.' },
+    general: 'Louisiana documents signed by an official on record with the Secretary of State: notaries, clerks and deputy clerks of court, sheriffs, judges, justices of the peace, the registrar of vital records, and university registrars, presidents and deans on transcripts and diplomas.',
+    docs: {
+      notarized: 'Notarized by a Louisiana notary in full compliance with Louisiana notary law, with the notary\'s printed name and notary ID number beneath the signature.',
+      vital: 'Certified copies from the Louisiana Department of Vital Records need no notarization; photocopies are not accepted.',
+      school: 'Official transcripts and diplomas signed by a Louisiana state-accredited university registrar, president or dean can be certified.',
+    },
+    nonHague: 'A certificate of authentication, from the same office for the same fee.',
+  },
 };

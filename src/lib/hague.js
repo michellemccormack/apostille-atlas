@@ -28,5 +28,5 @@ export const GUIDES = [
   ['Georgia', '/georgia-apostille/'], ['Colorado', '/colorado-apostille/'], ['Minnesota', '/minnesota-apostille/'],
   ['Arizona', '/arizona-apostille/'], ['Kentucky', '/kentucky-apostille/'], ['Tennessee', '/tennessee-apostille/'],
   ['Utah', '/utah-apostille/'], ['Oregon', '/oregon-apostille/'], ['Wisconsin', '/wisconsin-apostille/'],
-  ['South Carolina', '/south-carolina-apostille/'], ['Alabama', '/alabama-apostille/'],
+  ['South Carolina', '/south-carolina-apostille/'], ['Alabama', '/alabama-apostille/'], ['Louisiana', '/louisiana-apostille/'],
 ];
