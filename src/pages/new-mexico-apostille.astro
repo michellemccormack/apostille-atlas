@@ -1,0 +1,70 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'How to get an apostille in New Mexico';
+const description = 'New Mexico apostilles and certificates of appointment cost $3 per document, a fee set by statute, from the Secretary of State in Santa Fe. File the request online first, then mail or bring the originals to 325 Don Gaspar, Suite 300. The eyelet rule and vital records.';
+const PAGE = 'https://www.sos.nm.gov/notary-and-apostille/apostille-authentications/';
+const PORTAL = 'https://enterprise.sos.nm.gov/';
+const FORMS = 'https://enterprise.sos.nm.gov/forms/apostille';
+const VITAL = 'https://www.nmhealth.org/';
+const HCCH_US = 'https://www.hcch.net/en/states/authorities/details3/?aid=353';
+const HCCH_LIST = 'https://www.hcch.net/en/instruments/conventions/authorities1/?cid=41';
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/new-mexico-apostille/', dateModified: '2026-12-10', citation: [PAGE, HCCH_US], publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-10">
+  <h1>How to get an apostille in New Mexico</h1>
+  <div class="answer"><p><strong>Short answer:</strong> The New Mexico Secretary of State charges the statutory fee of $3.00 per document for an apostille or a certificate of appointment.<Src href={PAGE} /> File the authentication request online at the <a href={PORTAL} target="_blank" rel="noopener">Secretary of State’s business portal</a> and pay there by credit card or e-check, then mail or bring the request with your original documents to 325 Don Gaspar, Suite 300, Santa Fe, New Mexico 87501.<Src href={PAGE} /></p></div>
+  <p class="lede">The Secretary of State is New Mexico’s competent authority under the Hague Apostille Convention, and the only office in the state that can certify a notarized or government-issued document going to a foreign country.<Src href={HCCH_US} /><Src href={PAGE} /> Hague Convention countries get an apostille; every other country gets a certificate of appointment.<Src href={PAGE} /></p>
+
+  <h2>At a glance</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Item</th><th>What the official page says</th></tr></thead>
+      <tbody>
+        <tr><td>Issuing office</td><td>New Mexico Secretary of State, Business Services Division; 1-800-477-3632<Src href={PAGE} /></td></tr>
+        <tr><td>Fee</td><td>$3.00 per document, for an apostille or a certificate of appointment<Src href={PAGE} /></td></tr>
+        <tr><td>How to request</td><td>Authentication requests must be filed online; pay by credit card or e-check<Src href={PAGE} /></td></tr>
+        <tr><td>Mail or in person</td><td>325 Don Gaspar, Suite 300, Santa Fe, New Mexico 87501<Src href={PAGE} /></td></tr>
+        <tr><td>Processing days</td><td>Requests are processed daily, Monday to Thursday, 8:00 a.m. to 4:30 p.m.<Src href={PAGE} /></td></tr>
+        <tr><td>Turnaround</td><td>—</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>What the certificate verifies</h2>
+  <p>For a notarized document, the apostille or certificate of appointment confirms that the notary held a New Mexico commission at the time of the notarization. For a certified record from a government agency, it confirms that the person who certified it was an appointed or elected New Mexico official at the time.<Src href={PAGE} /> That includes records from county clerks and the New Mexico State Registrar of Vital Records, and examples on the office’s page include birth and death certificates, marriage licenses, divorce decrees, court documents and school transcripts.<Src href={PAGE} /></p>
+
+  <h2>Rules that trip people up</h2>
+  <ul>
+    <li><strong>Originals only, and you probably won’t get them back.</strong> The certificate is attached to the original notarized document or certified recorded instrument with an eyelet that can’t be removed. The office warns that you will likely not get the document back from the foreign country, and that removing the eyelet tears the document and voids the authentication.<Src href={PAGE} /> If you need to keep a copy, order an extra certified copy first.</li>
+    <li><strong>No notarized photocopies of vital or recordable records.</strong> A New Mexico notary may not photocopy a birth, death or marriage certificate or a publicly recordable document.<Src href={PAGE} /> Certified birth and death certificates come only from the State Registrar of Vital Records at Vital Records &amp; Health Statistics in Santa Fe, 505-827-0121, or through <a href={VITAL} target="_blank" rel="noopener">nmhealth.org</a>.<Src href={PAGE} /> Our <a href="/birth-certificate-apostille/">birth certificate</a> and <a href="/passport-copy-apostille/">passport copy</a> guides show how other states treat copies.</li>
+    <li><strong>New Mexico documents and notaries only.</strong> The office certifies New Mexico notaries and New Mexico officials.<Src href={PAGE} /> A document notarized or issued elsewhere goes to that state; see <a href="/apostille-out-of-state-notary/">notarized in a different state</a> and <a href="/apostille-offices-by-state/">apostille offices by state</a>.</li>
+  </ul>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li>Get the original notarized document from a New Mexico notary, or a certified copy from the agency that holds the record.<Src href={PAGE} /></li>
+    <li>File the authentication request online at <a href={PORTAL} target="_blank" rel="noopener">enterprise.sos.nm.gov</a> (the <a href={FORMS} target="_blank" rel="noopener">apostille and authentication request form</a>) and pay $3.00 per document by credit card or e-check.<Src href={PAGE} /></li>
+    <li>Mail or bring the request together with your original documents to 325 Don Gaspar, Suite 300, Santa Fe, New Mexico 87501.<Src href={PAGE} /></li>
+    <li>If the documents are coming back to you in a foreign country, enclose a complete prepaid, pre-addressed international air bill and international envelope.<Src href={PAGE} /></li>
+  </ol>
+  <p>The office’s page doesn’t publish a turnaround time or say how domestic returns are sent, so call 1-800-477-3632 if your deadline is close.<Src href={PAGE} /></p>
+
+  <h2>Apostille or certificate of appointment</h2>
+  <p>Both cost $3.00 per document and come from the same office. Which one you need depends on whether the destination is a party to the 1961 Hague Convention; the office points to the <a href={HCCH_LIST} target="_blank" rel="noopener">HCCH list of Convention countries</a>.<Src href={PAGE} /> Check a country on our <a href="/apostille-countries/">apostille by country</a> pages, and read <a href="/apostille-vs-authentication/">apostille versus authentication</a> for what a non-Hague country may ask for after the state certificate.</p>
+
+  <p>Nearby states: <a href="/arizona-apostille/">Arizona</a>, <a href="/colorado-apostille/">Colorado</a>, <a href="/texas-apostille/">Texas</a> and <a href="/kansas-apostille/">Kansas</a>. All state guides are on the <a href="/">home page</a>.</p>
+
+  <HelpCTA state="New Mexico" />
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={PAGE} target="_blank" rel="noopener">New Mexico Secretary of State: Apostille / Authentications</a></li>
+    <li><a href={FORMS} target="_blank" rel="noopener">New Mexico Secretary of State business portal: Apostille and Authentication Requests</a></li>
+    <li><a href={HCCH_US} target="_blank" rel="noopener">HCCH: United States competent authorities</a></li>
+  </ul>
+  <p>All sources checked December 10, 2026.</p>
+</Base>

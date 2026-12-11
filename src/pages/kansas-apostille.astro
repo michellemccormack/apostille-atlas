@@ -1,0 +1,74 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'How to get an apostille in Kansas';
+const description = 'Kansas apostilles and authentications cost $10 per document from the Secretary of State in Topeka (the fee rose on March 2, 2026). Form DC, which documents qualify, the court-official rule, FedEx return and the 3 to 5 business day turnaround.';
+const PAGE = 'https://www.sos.ks.gov/general-services/apostilles-authentications.html';
+const FORM = 'https://sos.ks.gov/forms/administration/DC.pdf';
+const HANDBOOK = 'https://sos.ks.gov/general-services/notary_public/NotaryHandbook.pdf';
+const VITAL = 'https://www.kdhe.ks.gov/vital/index.html';
+const HCCH_US = 'https://www.hcch.net/en/states/authorities/details3/?aid=353';
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/kansas-apostille/', dateModified: '2026-12-10', citation: [PAGE, FORM, HANDBOOK, HCCH_US], publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-10">
+  <h1>How to get an apostille in Kansas</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Send Form DC, the original or a certified copy of your Kansas document, and $10 per document to the Kansas Secretary of State, Docking State Office Building, 915 SW Harrison Street, Topeka, KS 66612.<Src href={PAGE} /> The fee went up to $10 per document on March 2, 2026.<Src href={PAGE} /> Requests are generally processed within 3 to 5 business days of arriving at the office.<Src href={FORM} label="form" /></p></div>
+  <p class="lede">The Secretary of State is Kansas’s competent authority under the Hague Apostille Convention.<Src href={HCCH_US} /> It issues an apostille for countries that belong to the 1961 Hague Convention and an authentication for countries that don’t, and both verify the seal and signature of a Kansas public official or a Kansas notary.<Src href={PAGE} /> Neither one checks what the document says.<Src href={HANDBOOK} label="handbook" /></p>
+
+  <h2>At a glance</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Item</th><th>What the official pages say</th></tr></thead>
+      <tbody>
+        <tr><td>Issuing office</td><td>Kansas Secretary of State; (785) 296-4564, kssos@ks.gov<Src href={FORM} label="form" /></td></tr>
+        <tr><td>Fee</td><td>$10 per document, for an apostille or an authentication<Src href={PAGE} /></td></tr>
+        <tr><td>Payment</td><td>Check or money order payable to the Kansas Secretary of State, or a credit card on Form DC. Don’t send cash.<Src href={FORM} label="form" /></td></tr>
+        <tr><td>Where to send it</td><td>Mail or deliver to Kansas Secretary of State, Docking State Office Building, 915 SW Harrison Street, Topeka, KS 66612<Src href={PAGE} /></td></tr>
+        <tr><td>Processing</td><td>Generally 3 to 5 business days from the date the office receives the request<Src href={FORM} label="form" /></td></tr>
+        <tr><td>Return</td><td>U.S. mail by default, or FedEx if you complete the FedEx section of Form DC<Src href={PAGE} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Which documents Kansas will apostille</h2>
+  <p>The Secretary of State’s page lists these Kansas documents:<Src href={PAGE} /></p>
+  <ul>
+    <li>Kansas birth, marriage and death certificates, and Kansas divorce decrees</li>
+    <li>Diplomas from Kansas schools, which may need to be notarized by a Kansas notary</li>
+    <li>Judgments from a Kansas court, as long as the court official’s signature is on file with the Secretary of State. Write the official’s printed name and title (for example, deputy clerk) on Form DC.</li>
+    <li>Other documents issued by a public authority or notarized by a Kansas notary, including documents in a foreign language as long as the notarization is in English</li>
+  </ul>
+  <p>Order certified copies of birth, marriage, death and divorce records from the <a href={VITAL} target="_blank" rel="noopener">Kansas Office of Vital Statistics</a>, and other public documents from the agency or court that issued them.<Src href={PAGE} /> Public documents on file with an office must be certified by that office, and the notary handbook warns notaries not to make certified copies of documents marked not to be copied.<Src href={HANDBOOK} label="handbook" /> Our <a href="/birth-certificate-apostille/">birth certificate</a>, <a href="/marriage-certificate-apostille/">marriage certificate</a> and <a href="/diploma-transcript-apostille/">diploma and transcript</a> guides compare other states.</p>
+  <p>Kansas only handles Kansas documents. A state-issued document with a Kansas apostille needs nothing more from the U.S. Department of State or an embassy for a Hague country, and the Department of State won’t apostille state-issued documents.<Src href={PAGE} /> If a document came from another state, see <a href="/apostille-offices-by-state/">apostille offices by state</a>.</p>
+
+  <h2>Getting the notarization right</h2>
+  <p>The office can’t issue an apostille or authentication for a document with an incorrect or incomplete notarial certificate, so the Kansas notary must complete it fully.<Src href={HANDBOOK} label="handbook" /> Kansas notaries may also notarize remotely on an approved platform; the handbook says a certificate for a remotely located signer must include a statement such as “This notarial act involved the use of communication technology.”<Src href={HANDBOOK} label="handbook" /> Because Kansas certifies Kansas notaries, a remote notarization only helps here if the notary holds a Kansas commission. Our <a href="/online-notarization-for-apostille/">online notarization guide</a> explains how the notary’s state decides which office apostilles the document, and <a href="/apostille-out-of-state-notary/">notarized in a different state</a> covers the rest.</p>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li>Get the original document or a certified copy from the office that issued it, or have it notarized by a Kansas notary.<Src href={PAGE} /></li>
+    <li>Complete <a href={FORM} target="_blank" rel="noopener">Form DC (PDF)</a>: your contact details and return address, the court official’s name for court documents, the foreign country, and the number of documents for that country.<Src href={FORM} label="form" /> A Spanish version is linked from the Secretary of State’s page.<Src href={PAGE} /></li>
+    <li>Pay $10 per document by check, money order or credit card.<Src href={FORM} label="form" /></li>
+    <li>Choose a return method: enclose a self-addressed prepaid envelope or a domestic or international shipping label, or have the office return it by FedEx Standard Overnight or 2Day to a U.S. address, charged to your card or FedEx account. FedEx return through the form can’t go to an international address.<Src href={FORM} label="form" /></li>
+    <li>Mail or deliver everything to the Docking State Office Building, 915 SW Harrison Street, Topeka, KS 66612.<Src href={PAGE} /></li>
+  </ol>
+
+  <h2>Apostille or authentication</h2>
+  <p>The same office issues both for the same $10 fee; the destination country decides which one you get.<Src href={PAGE} /> Check a country on our <a href="/apostille-countries/">apostille by country</a> pages, and read <a href="/apostille-vs-authentication/">apostille versus authentication</a> for what a non-Hague country may ask for after the state certificate.</p>
+
+  <p>Nearby states: <a href="/missouri-apostille/">Missouri</a>, <a href="/colorado-apostille/">Colorado</a> and <a href="/new-mexico-apostille/">New Mexico</a>. All state guides are on the <a href="/">home page</a>.</p>
+
+  <HelpCTA state="Kansas" />
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={PAGE} target="_blank" rel="noopener">Kansas Secretary of State: Apostilles &amp; Authentications</a></li>
+    <li><a href={FORM} target="_blank" rel="noopener">Form DC, Request for Document Certification (PDF)</a></li>
+    <li><a href={HANDBOOK} target="_blank" rel="noopener">Kansas Notary Handbook (PDF)</a></li>
+    <li><a href={HCCH_US} target="_blank" rel="noopener">HCCH: United States competent authorities</a></li>
+  </ul>
+  <p>All sources checked December 10, 2026.</p>
+</Base>

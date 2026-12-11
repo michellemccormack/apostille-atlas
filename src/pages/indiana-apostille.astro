@@ -1,0 +1,71 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'How to get an apostille in Indiana';
+const description = 'Indiana apostilles cost $2 each from the Secretary of State in Indianapolis, and birth and death certificates, adoption documents and student transcripts and diplomas are free. State Form 56720, appointments, same-day limits and the 1 to 2 business day turnaround.';
+const PAGE = 'https://www.in.gov/sos/business/apostilleauthentication/';
+const FORM = 'https://forms.in.gov/Download.aspx?id=16676';
+const CODE = 'https://iga.in.gov/ic/2026/Title_33/Article_42.pdf';
+const BOOK = 'https://outlook.office365.com/owa/calendar/AppointmentScheduler1@state.in.us/bookings/';
+const VITAL = 'https://www.in.gov/health/vital-records/';
+const NOTARY_SEARCH = 'https://search.notary.sos.in.gov/public-search';
+const HCCH_US = 'https://www.hcch.net/en/states/authorities/details3/?aid=353';
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/indiana-apostille/', dateModified: '2026-12-10', citation: [PAGE, FORM, CODE, HCCH_US], publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-10">
+  <h1>How to get an apostille in Indiana</h1>
+  <div class="answer"><p><strong>Short answer:</strong> The Indiana Secretary of State charges $2.00 per apostille, and nothing at all for Indiana birth and death certificates, adoption documents, student transcripts and diplomas, or documents prepared by the Secretary of State.<Src href={FORM} label="form" /> Mail State Form 56720 with the document and a prepaid return envelope to 302 W. Washington Street, Room E-018, Indianapolis, IN 46204, or bring it in person. Requests normally take 1 to 2 business days.<Src href={PAGE} /></p></div>
+  <p class="lede">The Secretary of State is Indiana’s competent authority under the Hague Apostille Convention.<Src href={HCCH_US} /> Since July 1, 2022 the office has used the Hague model single certificate, so it no longer separates apostille requests from authentication requests: every request gets the same trilingual certificate with a unique number that can be verified.<Src href={PAGE} /> Indiana’s certificates can’t be used inside the United States, and the office can’t issue one for Puerto Rico.<Src href={PAGE} /></p>
+
+  <h2>At a glance</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Item</th><th>What the official pages say</th></tr></thead>
+      <tbody>
+        <tr><td>Issuing office</td><td>Indiana Secretary of State, Business Services Division; (317) 234-9768, INBiz@sos.in.gov. There are no branch offices.<Src href={PAGE} /></td></tr>
+        <tr><td>Fee</td><td>$2.00 per apostille, nonrefundable<Src href={FORM} label="form" /></td></tr>
+        <tr><td>No fee</td><td>Indiana birth and death certificates, adoption documents, student transcripts and diplomas, and documents prepared by the Secretary of State<Src href={FORM} label="form" /></td></tr>
+        <tr><td>Payment</td><td>Mail: check or money order payable to “Secretary of State.” In person: credit, debit, check or money order.<Src href={PAGE} /><Src href={FORM} label="form" /></td></tr>
+        <tr><td>Address</td><td>302 W. Washington Street, Room E-018, Indianapolis, IN 46204<Src href={PAGE} /></td></tr>
+        <tr><td>Processing</td><td>Normally 1 to 2 business days from receipt; more than 30 documents may take longer<Src href={PAGE} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Why the free categories matter</h2>
+  <p>The fee waiver comes from Indiana law: IC 33-42-15-2 sets the $2 fee but bars it for an adoption, an Indiana-issued birth or death certificate, and a student transcript or diploma issued by an Indiana school and attested in a notarial act by the school’s registrar or equivalent official.<Src href={CODE} label="IC 33-42-15-2" /> So a student sending a notarized Indiana transcript abroad, or a family sending adoption papers, pays no state fee. Compare other states in our <a href="/diploma-transcript-apostille/">diploma and transcript</a> and <a href="/birth-certificate-apostille/">birth certificate</a> guides.</p>
+
+  <h2>Document rules</h2>
+  <ul>
+    <li><strong>Original or certified copy.</strong> Submit the original or a certified copy of each document.<Src href={PAGE} /></li>
+    <li><strong>Vital records and divorce decrees need no notary.</strong> Marriage, divorce, death and birth certificates don’t need notarization; every other document does.<Src href={PAGE} /> Get birth and death records from <a href={VITAL} target="_blank" rel="noopener">Indiana Vital Records</a> or a county health officer, and a final divorce decree from the county where it was entered.<Src href={PAGE} /></li>
+    <li><strong>Marriage licenses go through the county first.</strong> The current circuit court clerk of the county where the marriage took place must certify the license before the Secretary of State authenticates it.<Src href={PAGE} /> More in our <a href="/marriage-certificate-apostille/">marriage certificate guide</a>.</li>
+    <li><strong>Complete notarial certificate.</strong> A notarized document must carry a properly completed notarial certificate with the notary’s signature and seal.<Src href={PAGE} /> You can check that an Indiana notary is commissioned in the <a href={NOTARY_SEARCH} target="_blank" rel="noopener">state notary search</a>.<Src href={PAGE} /></li>
+    <li><strong>School records.</strong> The school’s registrar or principal usually signs a statement in front of a notary that the transcript or diploma is true and original. The office publishes a sample short form and suggests confirming the destination country’s preferred method first.<Src href={PAGE} /></li>
+    <li><strong>Translations.</strong> The office doesn’t translate; a translation must be notarized before it can be authenticated.<Src href={PAGE} /> See <a href="/translation-apostille/">translations and apostilles</a>.</li>
+    <li><strong>Never remove the certificate.</strong> Removing an attached certificate invalidates it; authenticate the added page separately or resubmit the whole package.<Src href={PAGE} /></li>
+  </ul>
+
+  <h2>Documents Indiana sends to the U.S. Department of State</h2>
+  <p>State Form 56720 tells you not to send federal documents, including FBI background checks, documents related to citizenship, documents under the seal of a federal court, and originals or photocopies from the Departments of Justice, Treasury, Homeland Security, and Health and Human Services or the U.S. Patent and Trademark Office.<Src href={FORM} label="form" /> Those go to the U.S. Department of State, and a federal court document first needs the Justice Management Division’s authentication.<Src href={PAGE} /> Indiana also only authenticates Indiana vital records, so an out-of-state birth certificate goes back to the state of birth.<Src href={PAGE} /> Our <a href="/criminal-background-check-apostille/">background check guide</a> explains the federal route.</p>
+
+  <h2>By mail or in person</h2>
+  <p><strong>By mail:</strong> download and complete <a href={FORM} target="_blank" rel="noopener">State Form 56720 (PDF)</a>, including the destination country, enclose the documents and a check or money order, and include a self-addressed stamped envelope. For overnight return, include a pre-addressed, prepaid airbill.<Src href={PAGE} /> International returns need a prepaid return envelope, and the form recommends a prepaid expedited label for time-sensitive documents because the office can’t provide expedited shipping.<Src href={FORM} label="form" /></p>
+  <p><strong>In person:</strong> <a href={BOOK} target="_blank" rel="noopener">schedule an appointment</a> and bring the completed form, your documents and payment.<Src href={PAGE} /> With an appointment the office processes up to 10 documents while you wait; without one, up to 5. Larger requests need an appointment or a self-addressed stamped envelope, and documents dropped off by noon are mailed the next business day (after noon, within two business days).<Src href={PAGE} /></p>
+
+  <p>Nearby states: <a href="/michigan-apostille/">Michigan</a>, <a href="/kentucky-apostille/">Kentucky</a> and <a href="/tennessee-apostille/">Tennessee</a>. All state guides are on the <a href="/">home page</a>.</p>
+
+  <HelpCTA state="Indiana" />
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={PAGE} target="_blank" rel="noopener">Indiana Secretary of State: Authentications</a></li>
+    <li><a href={FORM} target="_blank" rel="noopener">State Form 56720, Request for Apostille Authentication (PDF)</a></li>
+    <li><a href={CODE} target="_blank" rel="noopener">Indiana Code Title 33, Article 42 (PDF), Chapter 15: Apostilles</a></li>
+    <li><a href={HCCH_US} target="_blank" rel="noopener">HCCH: United States competent authorities</a></li>
+  </ul>
+  <p>All sources checked December 10, 2026.</p>
+</Base>
