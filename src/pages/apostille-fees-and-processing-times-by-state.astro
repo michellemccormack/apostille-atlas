@@ -1,0 +1,95 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+// fee: base state fee per document, as a number for the summary; feeText: what the official page says.
+const ROWS = [
+  { st: 'Alabama', slug: 'alabama', fee: 5, feeText: '$5.00', fast: 'Walk-in, Montgomery (no turnaround published)', std: 'Not published; the form says to allow five business days for mail time', src: 'https://www.sos.alabama.gov/administrative-services/authentications', checked: 'Dec 6' },
+  { st: 'Arizona', slug: 'arizona', fee: 3, feeText: '$3', fast: 'Walk-in, Phoenix or Tucson: $25 expedite fee, up to 6 documents', std: '10 to 20 business days by mail', src: 'https://azsos.gov/business/authentication', checked: 'Nov 28' },
+  { st: 'California', slug: 'california', fee: 20, feeText: '$20 ($6 special handling per official\u2019s signature if in person)', fast: 'In person, Sacramento or Los Angeles: typically within 30 minutes', std: 'Mail: no fixed time; the office posts the date it is working on (on Nov 20, 2026, requests received Nov 12)', src: 'https://www.sos.ca.gov/notary/request-apostille', checked: 'Nov 22' },
+  { st: 'Colorado', slug: 'colorado', fee: 5, feeText: '$5 by mail or drop-off', fast: 'Walk-in expedited, $15: generally under an hour', std: 'Not published', src: 'https://www.coloradosos.gov/pubs/apostilles/general.html', checked: 'Nov 27' },
+  { st: 'Connecticut', slug: 'connecticut', fee: 40, feeText: '$40 ($15 for adoption-related documents)', fast: 'e-Apostille, same fee: within 24 hours', std: 'Paper: 5 to 7 business days', src: 'https://portal.ct.gov/sots/legislative-services/authentication-of-documents-and-the-apostille', checked: 'Nov 25' },
+  { st: 'Florida', slug: 'florida', fee: 10, feeText: '$10 ($20 if certified by a county clerk of court)', fast: 'Walk-in, Tallahassee: most requests while you wait (no expedited service)', std: 'Mail: in order received; the office posts its current date (on Nov 20, 2026, requests received Nov 16)', src: 'https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification', checked: 'Nov 22' },
+  { st: 'Georgia', slug: 'georgia', fee: 3, feeText: '$3', fast: 'Walk-in, Atlanta: usually under 20 minutes', std: 'Mail: 1 to 2 business days', src: 'https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information', checked: 'Nov 27' },
+  { st: 'Indiana', slug: 'indiana', fee: 2, feeText: '$2 (free for some documents, such as Indiana birth and death certificates)', fast: 'None published', std: '1 to 2 business days', src: 'https://www.in.gov/sos/business/apostilleauthentication/', checked: 'Dec 10' },
+  { st: 'Kansas', slug: 'kansas', fee: 10, feeText: '$10', fast: 'None published', std: '3 to 5 business days', src: 'https://www.sos.ks.gov/general-services/apostilles-authentications.html', checked: 'Dec 10' },
+  { st: 'Kentucky', slug: 'kentucky', fee: 5, feeText: '$5', fast: 'Walk-in, Frankfort: while you wait; online e-Apostille also $5', std: 'Mail: within 3 business days', src: 'https://www.sos.ky.gov/bus/apostilles/Pages/default.aspx', checked: 'Dec 4' },
+  { st: 'Louisiana', slug: 'louisiana', fee: 20, feeText: '$20 ($10 for adoption documents)', fast: 'None published', std: '2 to 3 business days', src: 'https://www.sos.la.gov/certifications/apostilles-authentications', checked: 'Dec 9' },
+  { st: 'Maryland', slug: 'maryland', fee: 5, feeText: '$5', fast: 'None published', std: 'About 3 to 4 days by FedEx, UPS or USPS Priority Mail; regular mail 7 to 14 business days', src: 'https://sos.maryland.gov/Certifications/Pages/default.aspx', checked: 'Nov 25' },
+  { st: 'Massachusetts', slug: 'massachusetts', fee: 6, feeText: '$6', fast: 'Boston counter: up to 3 documents per customer', std: 'Mail: 2 to 3 weeks', src: 'https://www.sec.state.ma.us/divisions/commissions/apostilles.htm', checked: 'Nov 22' },
+  { st: 'Michigan', slug: 'michigan', fee: 1, feeText: '$1', fast: 'None (no expedited service)', std: '1 to 2 weeks per the FAQ; 4 to 6 weeks per the request form', src: 'https://www.michigan.gov/sos/all-services/document-authentication-and-apostille', checked: 'Nov 25' },
+  { st: 'Minnesota', slug: 'minnesota', fee: 5, feeText: '$5', fast: 'In-person appointment (no turnaround published)', std: 'Not published', src: 'https://www.sos.mn.gov/media/2264/authentication-mail-form.pdf', checked: 'Nov 27' },
+  { st: 'Missouri', slug: 'missouri', fee: 10, feeText: '$10 per notary or official', fast: 'Walk-in, Jefferson City: same day', std: 'Mail: same-day or next-day service, per the state\u2019s notary handbook', src: 'https://www.sos.mo.gov/Business/Notary/notary/certify', checked: 'Nov 24' },
+  { st: 'New Jersey', slug: 'new-jersey', fee: 25, feeText: '$25 standard (plus a $2.50 card or $1.00 e-check fee)', fast: 'Expedited, $40: about 8.5 business hours', std: '12 to 20 business days', src: 'https://www.nj.gov/treasury/revenue/apostilles.shtml', checked: 'Nov 23' },
+  { st: 'New Mexico', slug: 'new-mexico', fee: 3, feeText: '$3', fast: 'None published', std: 'Not published', src: 'https://www.sos.nm.gov/notary-and-apostille/apostille-authentications/', checked: 'Dec 10' },
+  { st: 'New York', slug: 'new-york', fee: 10, feeText: '$10', fast: 'Walk-in, same day at five offices, up to 10 documents', std: 'Mail: not published', src: 'https://dos.ny.gov/apostille-certificate-authentication', checked: 'Nov 22' },
+  { st: 'North Carolina', slug: 'north-carolina', fee: 10, feeText: '$10', fast: 'Walk-in, Raleigh: no appointment needed', std: 'Mail takes about five business days longer than hand delivery; the office posts current turnaround times', src: 'https://www.sosnc.gov/divisions/authentications/Apostille_Certificates', checked: 'Nov 23' },
+  { st: 'Oregon', slug: 'oregon', fee: 10, feeText: '$10', fast: 'FedEx or UPS: 2 to 3 business days (office brochure dated August 2022)', std: 'Regular mail: 10 business days (same 2022 brochure)', src: 'https://sos.oregon.gov/business/pages/how-to-get-authentication-apostille.aspx', checked: 'Dec 5' },
+  { st: 'Pennsylvania', slug: 'pennsylvania', fee: 15, feeText: '$15', fast: 'Walk-in, Harrisburg: while you wait', std: 'Mail: 5 to 7 business days (services page) or about 2 to 3 weeks (program page)', src: 'https://www.pa.gov/services/dos/get-document-certifications---apostilles', checked: 'Nov 24' },
+  { st: 'South Carolina', slug: 'south-carolina', fee: 5, feeText: '$5', fast: 'None published', std: 'Not published', src: 'https://www.sos.sc.gov/services-and-filings/apostilles', checked: 'Dec 5' },
+  { st: 'Tennessee', slug: 'tennessee', fee: 2, feeText: '$2', fast: 'In person, Nashville: same day if you arrive by 2:00 p.m. Central', std: 'Mail: not published', src: 'https://sos.tn.gov/businesses/guides/apostille-authentication-guide', checked: 'Dec 4' },
+  { st: 'Texas', slug: 'texas', fee: 15, feeText: '$15 ($10 for an international adoption)', fast: 'In person, Austin: same day, up to 10 documents', std: 'Drop-off: up to 72 hours; mail time not published', src: 'https://www.sos.texas.gov/notary-and-apostille/request-an-apostille', checked: 'Dec 6' },
+  { st: 'Utah', slug: 'utah', fee: 5, feeText: '$5 by mail ($20 for a same-day appointment)', fast: 'Same-day appointment, Salt Lake City: $20', std: 'Mail: 1 to 3 business days', src: 'https://authentications.utah.gov/process-from-home-page/', checked: 'Dec 4' },
+  { st: 'Virginia', slug: 'virginia', fee: 10, feeText: '$10 ($5 for each extra document signed by the same official)', fast: 'In person by appointment: most processed the same day', std: 'Mail: 7 to 10 business days (about 4 weeks per a November 23, 2026 holiday notice)', src: 'https://www.commonwealth.virginia.gov/official-documents/authentications/', checked: 'Nov 23' },
+  { st: 'Washington', slug: 'washington', fee: 15, feeText: '$15', fast: 'Expedited: $100 more per 10 documents, 2 to 3 business days; same day in person: $150 more for the first 10', std: 'Standard: 7 to 10 business days', src: 'https://www.sos.wa.gov/corporations-charities/frequently-asked-questions-faqs/fee-schedules-priority-services', checked: 'Nov 24' },
+  { st: 'Wisconsin', slug: 'wisconsin', fee: 10, feeText: '$10 standard, $35 expedited', fast: 'Expedited: 2 to 4 business days (Secretary of State) or 1 to 2 (Dept. of Financial Institutions), not counting mail time', std: 'Secretary of State: an estimated 7 to 20 days; Dept. of Financial Institutions: 3 to 7 business days, not counting mail time', src: 'https://sos.wi.gov/Pages/Apostilles/howto.aspx', checked: 'Dec 5' },
+];
+const fees = ROWS.map((r) => r.fee).sort((a, b) => a - b);
+const median = fees[Math.floor(fees.length / 2)];
+const cheap = ROWS.filter((r) => r.fee === fees[0]).map((r) => r.st);
+const top = ROWS.filter((r) => r.fee === fees[fees.length - 1]).map((r) => r.st);
+const tenOrLess = fees.filter((f) => f <= 10).length;
+const title = 'Apostille Fees and Processing Times by State: 29 State Offices Compared';
+const description = 'State apostille fees run from $1 in Michigan to $40 in Connecticut, and published processing times from same-day to several weeks. Fee per document, fastest option and standard processing for 29 states, each from the state office\u2019s own page.';
+const updated = '2026-12-11';
+const schema = [{ '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-fees-and-processing-times-by-state/', dateModified: updated, datePublished: updated, publisher: { '@type': 'Organization', name: 'Atlas Guides' } }];
+---
+<Base title={title} description={description} schema={schema} updated={updated}>
+  <h1>{title}</h1>
+  <p class="lede">What an apostille costs and how long it takes depends on the state that issued the document. This table puts the figures from the 29 state guides we've written side by side. Every row links to the state office's own page, and every figure is what that page says, not an estimate of ours.</p>
+
+  <div class="note"><strong>The short version.</strong> The base fee per document runs from ${fees[0]} ({cheap.join(', ')}) to ${fees[fees.length - 1]} ({top.join(', ')}). The middle state charges ${median}, and {tenOrLess} of the {ROWS.length} states charge $10 or less. Speed varies more than price: some offices finish while you wait or within a day or two, some quote weeks, and several don't publish a mail turnaround at all, so we say "not published" rather than guess.</div>
+
+  <h2>Fees and processing times, state by state</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>State</th><th>Fee per document</th><th>Fastest option the office publishes</th><th>Standard processing as published</th><th>Official page</th></tr></thead>
+    <tbody>
+      {ROWS.map((r) => (
+        <tr>
+          <td><a href={'/' + r.slug + '-apostille/'}>{r.st}</a></td>
+          <td>{r.feeText}</td>
+          <td>{r.fast}</td>
+          <td>{r.std}</td>
+          <td><Src href={r.src} label={'official, checked ' + r.checked} /></td>
+        </tr>
+      ))}
+    </tbody>
+  </table></div>
+
+  <h2>How we built the table</h2>
+  <ol>
+    <li><strong>Source.</strong> Each row comes from the state office's own website or request form, as recorded in our state guide. We link the official page in the last column and the full guide in the first.</li>
+    <li><strong>What counts as the fee.</strong> The base state fee per document for an ordinary apostille. Adoption discounts, per-signature charges, card fees and expedite fees are noted in the same cell and are not part of the number used in the summary above.</li>
+    <li><strong>What counts as processing time.</strong> The turnaround the office publishes, quoted as the office states it. Where an office says nothing, the cell says "not published" or "none published." We don't fill gaps with averages or private estimates.</li>
+    <li><strong>Dates.</strong> Each state was last checked between November 22 and December 10, 2026; the date is in the last column. Fees and turnaround times change, and some offices post current processing dates daily, so confirm on the official page before you file.</li>
+  </ol>
+
+  <h2>What this table doesn't cover</h2>
+  <ul>
+    <li><strong>Only 29 states.</strong> The other states and D.C. are not in our guides yet. See <a href="/apostille-offices-by-state/">which office issues apostilles in every state</a>.</li>
+    <li><strong>Mailing and notary costs.</strong> The fee is the state's charge only. Postage, return shipping, certified copies, county clerk certifications and notary fees are extra and are explained in each state guide.</li>
+    <li><strong>Federal documents.</strong> FBI background checks and other federal documents go to the U.S. Department of State, not a state office.</li>
+    <li><strong>Not legal advice.</strong> Requirements differ by document and destination country.</li>
+  </ul>
+
+  <h2>Related</h2>
+  <ul>
+    <li><a href="/apostille-offices-by-state/">Apostille offices by state</a></li>
+    <li><a href="/apostille-finder/">Apostille finder: your steps, office and fee</a></li>
+    <li><a href="/apostille-vs-authentication/">Apostille versus authentication</a></li>
+    <li><a href="/apostille-countries/">Apostille by country</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+  <p>Compiled December 11, 2026 from the guides linked above. You're welcome to cite or reuse the table with a link back to this page. Some pages on this site carry referral links, which we disclose in our <a href="/affiliate-disclosure/">affiliate disclosure</a>.</p>
+  <HelpCTA />
+</Base>
