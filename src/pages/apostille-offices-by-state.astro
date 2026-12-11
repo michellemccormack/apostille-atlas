@@ -38,5 +38,6 @@ const schema = [
 
   <h2>Checking that an apostille is genuine</h2>
   <p>The Apostille Convention lets each competent authority keep a register of the apostilles it issues. {withVerify.length} of the jurisdictions above publish an online search: {withVerify.map((o, i) => <>{i > 0 && ', '}<a href={o.verify_apostille_url} target="_blank" rel="noopener">{o.jurisdiction}</a></>)}. For the others, contact the issuing office. Our guide to <a href="/how-to-verify-an-apostille/">verifying an apostille</a> has the full list of U.S. e-Registers from the Hague Conference’s November 2026 chart and the steps to follow.</p>
+  <p>Not sure whether your document goes to a state office at all? <a href="/which-apostille-office/">Which office do I need?</a> covers state records, notarized documents, federal documents and court records.</p>
   <HelpCTA />
 </Base>

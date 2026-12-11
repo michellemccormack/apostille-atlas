@@ -1,0 +1,63 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import { D } from '../lib/office-picker-data.js';
+const updated = '2026-12-11';
+const title = "Which Office Do I Need for an Apostille? State, State Department or Embassy";
+const description = "Free finder: pick the document type, the issuing state and whether the destination is in the Hague Convention, and see whether it goes to your state Secretary of State, the U.S. Department of State, a federal court clerk, or needs embassy legalization.";
+const url = 'https://apostillesteps.com/which-apostille-office/';
+const embedUrl = 'https://apostillesteps.com/embed/which-apostille-office/';
+const iframe = '<iframe src="' + embedUrl + '" title="Which office do I need for an apostille?" width="100%" height="820" style="border:1px solid #e3e6ea;border-radius:8px;max-width:720px" loading="lazy"></iframe>\n<p style="font-size:14px">Finder by <a href="' + url + '">Apostille Atlas</a></p>';
+const share = 'Free tool: not sure which office handles your apostille? Pick the document type, the state and the destination country to see whether it goes to the state Secretary of State, the U.S. Department of State, a federal court clerk, or needs embassy legalization. ' + url;
+const schema = [
+  {"@context":"https://schema.org","@type":"WebApplication","name":"Which Office Do I Need? Apostille Finder","url":url,"description":description,"applicationCategory":"ReferenceApplication","operatingSystem":"Any (runs in the browser)","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"isAccessibleForFree":true,"dateModified":updated,"publisher":{"@type":"Organization","name":"Atlas Guides"}},
+];
+const HCCH_US = 'https://www.hcch.net/en/states/authorities/details3/?aid=353';
+---
+<Base title={title} description={description} updated={updated} schema={schema}>
+  <link rel="stylesheet" href="/css/which-apostille-office.css" />
+  <h1>Which office do I need for an apostille?</h1>
+  <div class="answer"><p><strong>Short answer:</strong> A state-issued or state-notarized document goes to the issuing state's apostille office, usually the Secretary of State. A federal agency document, such as an FBI background check, goes to the U.S. Department of State. A federal court document goes to that court's clerk. <Src href={HCCH_US} label="HCCH" /></p></div>
+  <p class="lede">Answer three questions and the tool names the office, says what you'll get back (an apostille or an authentication), and links to the state guide. It runs in your browser and sends nothing anywhere.</p>
+
+  <div id="aop-root"></div>
+  <noscript><p class="warnbox">The finder needs JavaScript. The same answers are in <a href="/apostille-offices-by-state/">apostille offices by state</a> and <a href="/apostille-vs-authentication/">apostille vs authentication</a>.</p></noscript>
+  <script type="application/json" id="aop-data" set:html={JSON.stringify(D)} />
+
+  <h2>The rules it uses</h2>
+  <ul>
+    <li><strong>State records and notarized documents:</strong> the Hague Conference says public documents issued by U.S. states "may be apostillized by designated competent authorities in their respective jurisdictions, generally the state Secretary of State's office." <Src href={HCCH_US} label="HCCH" /> For the office in each state we use our state guides, which link to each state's own page, and the Hague Conference's list for the rest.</li>
+    <li><strong>Federal agency documents:</strong> the HCCH says the U.S. Department of State's Office of Authentications issues apostilles for documents issued by federal agencies. <Src href={HCCH_US} label="HCCH" /></li>
+    <li><strong>Federal court documents:</strong> the clerks and deputy clerks of the federal courts issue apostilles on documents issued by those courts. <Src href={HCCH_US} label="HCCH" /></li>
+    <li><strong>Hague or not:</strong> an apostille replaces the longer legalization chain for countries in the Convention. For other countries you get an authentication, and the embassy or consulate may need to legalize it. <Src href="https://www.hcch.net/en/instruments/conventions/specialised-sections/apostille" label="HCCH" /> Whether a country is in the Convention comes from the <a href="https://www.hcch.net/en/instruments/conventions/status-table/?cid=41" target="_blank" rel="noopener">HCCH status table</a>, as copied into our <a href="/apostille-countries/">country pages</a>.</li>
+  </ul>
+
+  <h2>What it leaves out</h2>
+  <p>It doesn't quote fees, processing times or the State Department's steps. Fees and addresses for the states we've written guides for are in the <a href="/apostille-finder/">apostille finder</a>. We couldn't load the State Department's own pages when we checked, so we link to them instead of paraphrasing them. Diplomas, transcripts and business documents each have their own guide: <a href="/diploma-transcript-apostille/">diplomas and transcripts</a> and <a href="/corporate-documents-apostille/">corporate documents</a>. This is general information, not legal advice.</p>
+
+  <h2>Embed this finder on your site</h2>
+  <p>Free to use on any website. Copy this snippet; it includes a credit link back to this page.</p>
+  <textarea id="embed-snippet" readonly rows="5" style="width:100%;max-width:720px;font:13px/1.4 ui-monospace,Menlo,Consolas,monospace;padding:8px" set:text={iframe}></textarea>
+  <p><button type="button" class="btn" id="copy-embed">Copy embed code</button> <span class="meta" id="copy-embed-msg" aria-live="polite"></span></p>
+  <h3>Short description to share</h3>
+  <textarea id="share-text" readonly rows="3" style="width:100%;max-width:720px;font:15px/1.4 inherit;padding:8px" set:text={share}></textarea>
+  <p><button type="button" class="btn" id="copy-share">Copy description</button> <span class="meta" id="copy-share-msg" aria-live="polite"></span></p>
+
+  <h2>Related</h2>
+  <ul>
+    <li><a href="/apostille-finder/">Apostille finder</a>: steps, fee and mail or in person for your state</li>
+    <li><a href="/apostille-vs-authentication/">Apostille versus authentication</a></li>
+    <li><a href="/apostille-offices-by-state/">Apostille offices by state</a></li>
+    <li><a href="/hague-apostille-convention/">The Hague Apostille Convention</a> and <a href="/apostille-countries/">countries that accept apostilles</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <script is:inline src="/js/apostille-office-picker.js"></script>
+  <script is:inline>
+  (function(){
+    function wire(btn, ta, msg){ var b=document.getElementById(btn), t=document.getElementById(ta), m=document.getElementById(msg); if(!b||!t) return;
+      b.addEventListener('click', function(){ t.select(); var ok=false; try{ ok=document.execCommand('copy'); }catch(e){} if(navigator.clipboard&&!ok){ navigator.clipboard.writeText(t.value).then(function(){m.textContent='Copied.';}); } else { m.textContent= ok?'Copied.':'Press Ctrl+C to copy.'; } }); }
+    wire('copy-embed','embed-snippet','copy-embed-msg'); wire('copy-share','share-text','copy-share-msg');
+  })();
+  </script>
+</Base>

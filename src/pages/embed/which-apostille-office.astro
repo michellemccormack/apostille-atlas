@@ -1,0 +1,29 @@
+---
+import { D } from '../../lib/office-picker-data.js';
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Which office do I need for an apostille? (embed) | Apostille Atlas</title>
+  <meta name="robots" content="noindex, follow" />
+  <link rel="canonical" href="https://apostillesteps.com/which-apostille-office/" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/css/which-apostille-office.css" />
+  <style is:global>
+    body{margin:0;padding:12px;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#1b1f24;background:#fff}
+    h1{font-size:1.25rem;margin:0 0 .6rem}
+    a{color:#6b2a3a}
+    .credit{margin-top:1rem;font-size:13px;color:#5b6470}
+  </style>
+</head>
+<body>
+  <h1>Which office do I need for an apostille?</h1>
+  <div id="aop-root"></div>
+  <noscript><p>This finder needs JavaScript. <a href="https://apostillesteps.com/apostille-offices-by-state/" target="_top">See apostille offices by state</a>.</p></noscript>
+  <script type="application/json" id="aop-data" set:html={JSON.stringify(D)} />
+  <p class="credit">Finder by <a href="https://apostillesteps.com/which-apostille-office/" target="_blank" rel="noopener">Apostille Atlas</a> · <a href="https://apostillesteps.com/apostille-finder/" target="_blank" rel="noopener">fees by state</a></p>
+  <script is:inline src="/js/apostille-office-picker.js"></script>
+</body>
+</html>

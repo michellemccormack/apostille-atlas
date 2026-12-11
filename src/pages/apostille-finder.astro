@@ -31,6 +31,8 @@ const schema = [
   <h1>Apostille finder</h1>
   <p class="lede">Choose where your document was issued, what it is, and where it's going. You'll get the steps in order, the office, the fee for your number of documents, and how mail and in-person filing compare. Every detail comes from the state's official page, as summarized in our state guides.</p>
 
+  <p>Not sure which office handles your document at all? Start with <a href="/which-apostille-office/">which office do I need?</a></p>
+
   <form id="af" class="card" style="display:grid;gap:12px;max-width:640px" onsubmit="return false">
     <label>What is the document?<br/>
       <select id="doc" style="width:100%;padding:8px;font-size:16px">{DOCS.map(([v, t]) => <option value={v}>{t}</option>)}</select>
