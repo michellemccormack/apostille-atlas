@@ -1,0 +1,74 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'How to get an apostille in Washington, D.C.';
+const description = 'D.C. apostilles cost $15 per document from the Office of Notary Commissions and Authentications (ONCA) at 899 North Capitol Street NE. Same-day walk-in service without an appointment, five business days by mail, the online notification form, and why federal documents go elsewhere.';
+const PAGE = 'https://os.dc.gov/service/authentications';
+const GUIDE = 'https://os.dc.gov/sites/default/files/dc/sites/os/service_content/attachments/ONCA_Mail_In_Service_Request_Guide_2026_0.pdf';
+const FORM = 'https://os.dc.gov/sites/default/files/dc/sites/os/service_content/attachments/ONCA_Authentication%20Request%20Form_FY26.pdf';
+const NOTIFY = 'https://forms.office.com/pages/responsepage.aspx?id=8Unkj5SLt0-ZBm-Tnagtc0raKx7Ky4dGibB18mvFxshUMTZMRkExNFVRTVhDUlQ2Tk5PVVdaU0ZERSQlQCN0PWcu&route=shorturl';
+const VITAL = 'https://dchealth.dc.gov/service/vital-records';
+const HCCH_US = 'https://www.hcch.net/en/states/authorities/details3/?aid=353';
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/district-of-columbia-apostille/', dateModified: '2026-12-11', citation: [PAGE, GUIDE, FORM, HCCH_US], publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-11">
+  <h1>How to get an apostille in Washington, D.C.</h1>
+  <div class="answer"><p><strong>Short answer:</strong> D.C. documents are apostilled by the Office of Notary Commissions and Authentications (ONCA), 899 North Capitol Street NE, Suite 8100, Washington, DC 20002, for $15 per document.<Src href={PAGE} /> Walk in from 9 a.m. to 1 p.m. on weekdays for same-day service with no appointment, or mail the request and get it back within five business days of receipt.<Src href={PAGE} /></p></div>
+  <p class="lede">ONCA is part of the Office of the Secretary of the District of Columbia, and the HCCH lists D.C. alongside the states as a U.S. jurisdiction with its own competent authority.<Src href={HCCH_US} /> It authenticates documents notarized by a D.C. notary public and certified documents issued or signed by a D.C. government agency, confirming that the signer was properly commissioned. It doesn’t verify the contents, the accreditation of a school, or the underlying record.<Src href={PAGE} /></p>
+
+  <h2>At a glance</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Item</th><th>What the official pages say</th></tr></thead>
+      <tbody>
+        <tr><td>Issuing office</td><td>Office of Notary Commissions and Authentications (ONCA), notary@dc.gov<Src href={GUIDE} label="mail guide" /></td></tr>
+        <tr><td>Fee</td><td>$15 per document authenticated, the same by mail or walk-in<Src href={PAGE} /></td></tr>
+        <tr><td>Payment</td><td>American Express, Mastercard or Visa, or a check or money order payable to “DC Treasurer” from a U.S. financial institution, for the exact amount<Src href={PAGE} /></td></tr>
+        <tr><td>Walk-in</td><td>9:00 a.m. to 1:00 p.m., Monday to Friday except holidays; no appointment; same-day service; a third party can bring documents for you<Src href={PAGE} /></td></tr>
+        <tr><td>Mail</td><td>Returned to mail within five business days of receipt of a completed request<Src href={PAGE} /></td></tr>
+        <tr><td>Address</td><td>899 North Capitol Street NE, Suite 8100, Washington, DC 20002<Src href={PAGE} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>What ONCA won’t authenticate</h2>
+  <ul>
+    <li>Documents notarized by a notary outside D.C.: go to the Secretary of State where that notary is commissioned (see <a href="/apostille-offices-by-state/">apostille offices by state</a>).<Src href={PAGE} /></li>
+    <li>Federal documents, including citizenship documents, FBI background checks and FBI clearance letters: these go to the U.S. Department of State’s Office of Authentications.<Src href={PAGE} /></li>
+    <li>Photocopies of birth, death or marriage certificates issued in another state, and documents issued by the D.C. Superior Court Clerk of Court.<Src href={GUIDE} label="mail guide" /></li>
+    <li>Documents for Guam or Puerto Rico, which are U.S. territories and don’t need authentication.<Src href={PAGE} /></li>
+  </ul>
+  <p>For a D.C. birth certificate, order a certified copy from <a href={VITAL} target="_blank" rel="noopener">DC Health Vital Records</a>; ONCA authenticates certified documents issued by the appropriate D.C. agency.<Src href={GUIDE} label="mail guide" /> College degrees and transcripts can be authenticated as the original or as a copy notarized by a D.C. notary.<Src href={GUIDE} label="mail guide" /> The certificate is permanently attached to the document.<Src href={GUIDE} label="mail guide" /></p>
+
+  <h2>Three kinds of certificate</h2>
+  <p>ONCA issues an <strong>apostille</strong> for Hague Convention countries, which can go straight to the country of use; a <strong>department head certificate</strong>, used for both Hague and non-Hague countries; and a <strong>foreign certificate</strong> for non-Hague countries, which then has to be authenticated by the U.S. Department of State.<Src href={PAGE} /> ONCA checks the requirement against the country where the document will be used.<Src href={GUIDE} label="mail guide" /> Read <a href="/apostille-vs-authentication/">apostille versus authentication</a> for what happens after the federal step, and check a country on our <a href="/apostille-countries/">apostille by country</a> pages.</p>
+
+  <h2>Mail-in step by step</h2>
+  <ol>
+    <li>Submit the online <a href={NOTIFY} target="_blank" rel="noopener">ONCA Mail In Services Request Notification Form</a> before you mail anything.<Src href={GUIDE} label="mail guide" /></li>
+    <li>Complete a hard copy of the <a href={FORM} target="_blank" rel="noopener">Authentication Request Form (PDF)</a> to send with the documents.<Src href={PAGE} /></li>
+    <li>Make a self-addressed, stamped return envelope. FedEx and USPS are preferred because they pick up from ONCA daily; with DHL or UPS you must arrange the pickup after you’re told the request is done.<Src href={PAGE} /></li>
+    <li>Mail the documents, envelope, form and any check or money order to ONCA at 899 North Capitol Street NE, Suite 8100, Washington, DC 20002.<Src href={PAGE} /></li>
+    <li>Watch your email: ONCA confirms when the request is received, assigned and mailed, and sends a credit card payment link after it reviews the documents (card is the preferred method).<Src href={GUIDE} label="mail guide" /></li>
+  </ol>
+  <p>If you’re ordering a document such as a D.C. birth certificate or GED, the issuing office can send it straight to ONCA; say so in a comment on the notification form.<Src href={PAGE} /></p>
+
+  <h2>Getting a D.C. notarization</h2>
+  <p>ONCA doesn’t notarize documents, so find a D.C. notary public first.<Src href={GUIDE} label="mail guide" /> If you live overseas, a U.S. embassy or consulate, or a commissioned military officer, may be able to notarize for you.<Src href={PAGE} /> If your document was notarized online by a notary commissioned in another state, it goes to that state instead; see <a href="/online-notarization-for-apostille/">online notarization for apostille documents</a> and <a href="/apostille-out-of-state-notary/">notarized in a different state</a>.</p>
+
+  <p>Nearby: <a href="/maryland-apostille/">Maryland</a>, <a href="/virginia-apostille/">Virginia</a> and <a href="/west-virginia-apostille/">West Virginia</a>. All state guides are on the <a href="/">home page</a>.</p>
+
+  <HelpCTA state="District of Columbia" />
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={PAGE} target="_blank" rel="noopener">Office of the Secretary of the District of Columbia: Authentications</a></li>
+    <li><a href={GUIDE} target="_blank" rel="noopener">ONCA Mail In Service Center Guide (PDF)</a></li>
+    <li><a href={FORM} target="_blank" rel="noopener">ONCA Authentication Request Form (PDF)</a></li>
+    <li><a href={HCCH_US} target="_blank" rel="noopener">HCCH: United States competent authorities</a></li>
+  </ul>
+  <p>All sources checked December 11, 2026.</p>
+</Base>

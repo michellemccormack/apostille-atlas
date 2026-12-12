@@ -1,0 +1,95 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'How to get an apostille in Rhode Island';
+const description = 'Rhode Island apostilles cost $5 per document from the Department of State in Providence, processed in 3 to 5 business days. Why city and town vital records are refused, which court and school records qualify, translation rules, prepaid labels and online tracking.';
+const PAGE = 'https://www.sos.ri.gov/Divisions/NotaryPublic/Apostilles';
+const BEFORE = 'https://www.sos.ri.gov/Divisions/NotaryPublic/Apostilles/GetApostille/BeforeYouBegin';
+const SUBMIT = 'https://www.sos.ri.gov/Divisions/NotaryPublic/Apostilles/GetApostille/SubmissionProcess';
+const FORM = 'https://docs.sos.ri.gov/documents/BusinessServices/Apostille-Order-Form.pdf';
+const TRACK = 'https://business.sos.ri.gov/Apostille/SubmissionStatus';
+const VERIFY = 'https://business.sos.ri.gov/Apostille/ApostilleSearch';
+const HCCH_US = 'https://www.hcch.net/en/states/authorities/details3/?aid=353';
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/rhode-island-apostille/', dateModified: '2026-12-11', citation: [PAGE, BEFORE, SUBMIT, FORM, HCCH_US], publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-11">
+  <h1>How to get an apostille in Rhode Island</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Send or bring the Rhode Island document, the Apostille/Legalization Order Form and $5 per document to the RI Department of State, Business Services Division/Apostille, 148 West River Street, Providence, RI 02904.<Src href={SUBMIT} label="submission" /> Requests are processed within 3 to 5 business days of receipt, and you can check progress online.<Src href={SUBMIT} label="submission" /></p></div>
+  <p class="lede">The Rhode Island Secretary of State is the state’s competent authority under the Hague Apostille Convention.<Src href={HCCH_US} /> The Department of State apostilles documents issued by a Rhode Island official or properly notarized by a Rhode Island notary, and an apostilled document can go straight to a Hague Convention country without further authentication.<Src href={PAGE} /></p>
+
+  <h2>At a glance</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Item</th><th>What the official pages say</th></tr></thead>
+      <tbody>
+        <tr><td>Issuing office</td><td>RI Department of State, Business Services Division; 401-222-3040, Monday to Friday 8:30 a.m. to 4:30 p.m.<Src href={PAGE} /></td></tr>
+        <tr><td>Fee</td><td>$5 per document<Src href={SUBMIT} label="submission" /></td></tr>
+        <tr><td>Payment</td><td>Check or money order payable to RI Department of State; don’t mail cash. If you can’t pay that way, email the office for instructions.<Src href={SUBMIT} label="submission" /></td></tr>
+        <tr><td>Where to send it</td><td>148 West River Street, Providence, RI 02904, by mail or in person<Src href={SUBMIT} label="submission" /></td></tr>
+        <tr><td>Processing</td><td>3 to 5 business days from receipt<Src href={SUBMIT} label="submission" /></td></tr>
+        <tr><td>Return</td><td>USPS first class by default; for expedited or international return, enclose a prepaid label from a carrier such as DHL, FedEx or UPS<Src href={SUBMIT} label="submission" /></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>What Rhode Island can’t apostille</h2>
+  <p>The Department of State can’t legalize:<Src href={BEFORE} label="before you begin" /></p>
+  <ul>
+    <li>Birth, marriage and death certificates issued by Rhode Island cities and towns</li>
+    <li>Public records issued by another state or country</li>
+    <li>Documents without an original signature from a Rhode Island official or notary (no photocopies)</li>
+    <li>Personal documents that haven’t been properly notarized by a Rhode Island notary</li>
+    <li>Federal documents, such as naturalization records and federal background checks</li>
+  </ul>
+  <p>Not sure about a document? The office offers pre-clearance: email a scan to the Business Services Division before you send it.<Src href={BEFORE} label="before you begin" /></p>
+
+  <h2>Document by document</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Document</th><th>What Rhode Island needs</th></tr></thead>
+      <tbody>
+        <tr><td>Birth, marriage and death certificates</td><td>Issued by the RI Department of Health’s Center for Vital Records and signed by the State Registrar or Deputy State Registrar. City or town copies are refused. Birth and marriage records over 100 years old and death records over 50 years old come from the RI State Archives.<Src href={BEFORE} label="before you begin" /></td></tr>
+        <tr><td>Single status certificate</td><td>Order a Certified Single Marital Status Letter from the Center for Vital Records<Src href={BEFORE} label="before you begin" /></td></tr>
+        <tr><td>Powers of attorney, passport copies, wills</td><td>Properly notarized by a commissioned Rhode Island notary<Src href={BEFORE} label="before you begin" /></td></tr>
+        <tr><td>Criminal background check</td><td>A certified BCI record from the Attorney General’s office bearing the Attorney General’s seal and signature; tell that office it’s for use overseas<Src href={BEFORE} label="before you begin" /></td></tr>
+        <tr><td>Divorce decrees and custody orders</td><td>Issued by the RI Family Court Clerk’s Office<Src href={BEFORE} label="before you begin" /></td></tr>
+        <tr><td>Other court judgments and orders</td><td>Certified by the court that issued them; probate records by the probate court of the city or town<Src href={BEFORE} label="before you begin" /></td></tr>
+        <tr><td>URI, RIC and CCRI records</td><td>The original signed record with the school seal; no notarization needed, because the office has the registrars’ signatures on file<Src href={BEFORE} label="before you begin" /></td></tr>
+        <tr><td>Records from other schools and colleges</td><td>Properly notarized by a Rhode Island notary, either when the school official signs or by a copy certification of the original record<Src href={BEFORE} label="before you begin" /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Notaries can’t notarize or copy-certify vital records or court records in Rhode Island.<Src href={BEFORE} label="before you begin" /> For a vital record you’re ordering for an apostille, the Department of Health can send it directly to the Department of State; email the office for instructions.<Src href={SUBMIT} label="submission" /> Our <a href="/birth-certificate-apostille/">birth certificate</a>, <a href="/criminal-background-check-apostille/">background check</a>, <a href="/diploma-transcript-apostille/">diploma and transcript</a> and <a href="/passport-copy-apostille/">passport copy</a> guides compare other states.</p>
+
+  <h2>Notarizations and translations</h2>
+  <p>A notarized document needs a complete notarial certificate in English showing the act performed, who appeared, and where and when; a legible notary signature matching the one on file; and an inked notary stamp with all required elements.<Src href={BEFORE} label="before you begin" /> For a translation, the translator must sign in the physical presence of a Rhode Island notary, the notarial certificate must be in English, and both signatures must be originals.<Src href={BEFORE} label="before you begin" /> See <a href="/translation-apostille/">translations and apostilles</a> and <a href="/apostille-out-of-state-notary/">notarized in a different state</a>.</p>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li>Check that the document was issued by a Rhode Island official or properly notarized, has original signatures or seals, and that multi-page documents are stapled together.<Src href={SUBMIT} label="submission" /></li>
+    <li>Complete the <a href={FORM} target="_blank" rel="noopener">Apostille/Legalization Order Form (PDF)</a> with the destination country and number of documents.<Src href={FORM} label="form" /></li>
+    <li>Enclose $5 per document by check or money order.<Src href={SUBMIT} label="submission" /></li>
+    <li>Add a prepaid shipping label if you want faster or international return. The office only accepts prepaid labels, not bill-later labels or card details on the label.<Src href={SUBMIT} label="submission" /></li>
+    <li>Mail or deliver it to 148 West River Street, Providence, then <a href={TRACK} target="_blank" rel="noopener">track the submission online</a>.<Src href={SUBMIT} label="submission" /> The recipient can confirm the certificate with the office’s <a href={VERIFY} target="_blank" rel="noopener">apostille search</a>.<Src href={PAGE} /></li>
+  </ol>
+
+  <h2>Non-Hague countries</h2>
+  <p>If the destination country isn’t a party to the 1961 Hague Convention, the document needs further legalization through the U.S. Department of State before it goes overseas.<Src href={SUBMIT} label="submission" /> Check a country on our <a href="/apostille-countries/">apostille by country</a> pages, and read <a href="/apostille-vs-authentication/">apostille versus authentication</a>.</p>
+
+  <p>Nearby states: <a href="/massachusetts-apostille/">Massachusetts</a>, <a href="/connecticut-apostille/">Connecticut</a> and <a href="/new-york-apostille/">New York</a>. All state guides are on the <a href="/">home page</a>.</p>
+
+  <HelpCTA state="Rhode Island" />
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={PAGE} target="_blank" rel="noopener">RI Department of State: Apostilles</a></li>
+    <li><a href={BEFORE} target="_blank" rel="noopener">RI Department of State: Before You Begin</a></li>
+    <li><a href={SUBMIT} target="_blank" rel="noopener">RI Department of State: Submit Your Request</a></li>
+    <li><a href={FORM} target="_blank" rel="noopener">Apostille/Legalization Order Form (PDF)</a></li>
+    <li><a href={HCCH_US} target="_blank" rel="noopener">HCCH: United States competent authorities</a></li>
+  </ul>
+  <p>All sources checked December 11, 2026.</p>
+</Base>

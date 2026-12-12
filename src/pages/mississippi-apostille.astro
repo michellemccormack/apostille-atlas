@@ -1,0 +1,63 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'How to get an apostille in Mississippi';
+const description = 'Mississippi apostilles and authentications cost $5 per document from the Secretary of State in Jackson. Form 11, the PO Box versus the FedEx address, the prepaid return envelope rule, and why a notary can’t copy-certify your birth certificate or passport.';
+const PAGE = 'https://www.sos.ms.gov/regulation-enforcement/notaries-apostilles/apostilles-authentications';
+const FORM = 'https://www.sos.ms.gov/content/documents/business/Apostille_Certification_Request_form.pdf';
+const VITAL = 'https://msdh.ms.gov/page/31,0,109.html';
+const HCCH_US = 'https://www.hcch.net/en/states/authorities/details3/?aid=353';
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/mississippi-apostille/', dateModified: '2026-12-11', citation: [PAGE, FORM, HCCH_US], publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-11">
+  <h1>How to get an apostille in Mississippi</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Mail the original Mississippi document, the Request for Apostille/Certification (Form 11) and $5 per document to the Secretary of State, Attention: Notary / Apostille / Authentication, P.O. Box 136, Jackson, MS 39205-0136.<Src href={FORM} label="form" /> If you ship by FedEx or UPS, use the street address, 660 North Street, Jackson, MS 39202.<Src href={PAGE} /></p></div>
+  <p class="lede">The Mississippi Secretary of State is the state’s competent authority under the Hague Apostille Convention.<Src href={HCCH_US} /> It issues apostilles and authentications for documents notarized by a Mississippi notary public or bearing the signature of a Mississippi public official.<Src href={PAGE} /></p>
+
+  <h2>At a glance</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Item</th><th>What the official pages say</th></tr></thead>
+      <tbody>
+        <tr><td>Issuing office</td><td>Mississippi Secretary of State, Notary Division; 601-359-1615<Src href={PAGE} /></td></tr>
+        <tr><td>Fee</td><td>$5.00 per document, for an apostille or an authentication<Src href={PAGE} /></td></tr>
+        <tr><td>Payment</td><td>Check or money order payable to Secretary of State<Src href={PAGE} /></td></tr>
+        <tr><td>Mail (USPS)</td><td>Secretary of State, P.O. Box 136, Jackson, MS 39205-0136, Attention: Notary / Apostille / Authentication<Src href={FORM} label="form" /></td></tr>
+        <tr><td>FedEx or UPS</td><td>Secretary of State, 660 North Street, Jackson, MS 39202, Attention: Notary/Apostille/Authentication<Src href={PAGE} /></td></tr>
+        <tr><td>Processing</td><td>—</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>What to send</h2>
+  <ul>
+    <li><strong>The original document.</strong> The office asks for originals.<Src href={PAGE} /></li>
+    <li><strong>Form 11.</strong> The <a href={FORM} target="_blank" rel="noopener">Request for Apostille / Certification (PDF)</a> asks for your name, return address, daytime phone, the country where the document will be used, and whether you want an apostille or an authentication. The certificate is mailed to the name and address exactly as you enter them on the form.<Src href={FORM} label="form" /></li>
+    <li><strong>$5 per document</strong> by check or money order.<Src href={PAGE} /></li>
+  </ul>
+
+  <h2>Copies a notary can’t certify</h2>
+  <p>A Mississippi notary who isn’t an employee of the issuing government agency may not certify or authenticate a copy of an official government document, including a birth certificate, death certificate, driver’s license, passport, Social Security card or any official security card.<Src href={PAGE} /> For a birth or death certificate, order a certified copy from <a href={VITAL} target="_blank" rel="noopener">Mississippi Vital Records</a> instead of having a photocopy notarized. Our <a href="/birth-certificate-apostille/">birth certificate</a> and <a href="/passport-copy-apostille/">passport copy</a> guides show how other states handle this.</p>
+  <p>For papers you sign yourself, such as a power of attorney or an affidavit, sign before a Mississippi notary public; the office can only certify a Mississippi notary or official.<Src href={PAGE} /> If the notary was commissioned elsewhere, including an online notary, see <a href="/apostille-out-of-state-notary/">notarized in a different state</a>.</p>
+
+  <h2>Getting it back by courier</h2>
+  <p>If you send documents by FedEx or UPS and want them back the same way, put a second, prepaid, completed FedEx or UPS return envelope inside your package. Without one, the office returns the documents by regular mail.<Src href={PAGE} /> The office doesn’t publish a processing time; for questions about preparing a document, call the Notary Division at 601-359-1615.<Src href={PAGE} /></p>
+
+  <h2>Apostille or authentication</h2>
+  <p>You choose on Form 11, based on the destination country.<Src href={FORM} label="form" /> Check a country on our <a href="/apostille-countries/">apostille by country</a> pages, and read <a href="/apostille-vs-authentication/">apostille versus authentication</a> for what a non-Hague country may ask for after the state certificate.</p>
+
+  <p>Nearby states: <a href="/louisiana-apostille/">Louisiana</a>, <a href="/alabama-apostille/">Alabama</a>, <a href="/tennessee-apostille/">Tennessee</a> and <a href="/arkansas-apostille/">Arkansas</a>. All state guides are on the <a href="/">home page</a>.</p>
+
+  <HelpCTA state="Mississippi" />
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={PAGE} target="_blank" rel="noopener">Mississippi Secretary of State: Apostilles &amp; Authentications</a></li>
+    <li><a href={FORM} target="_blank" rel="noopener">Request for Apostille / Certification, Form 11 (PDF)</a></li>
+    <li><a href={HCCH_US} target="_blank" rel="noopener">HCCH: United States competent authorities</a></li>
+  </ul>
+  <p>All sources checked December 11, 2026.</p>
+</Base>
