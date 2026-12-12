@@ -1,0 +1,79 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'How to get an apostille in Arkansas';
+const description = 'Arkansas apostilles cost $10 per document and certifications (for non-Hague countries) $5 from the Secretary of State in Little Rock or Fayetteville. Which division handles which document, the acknowledgment rule for notarized papers, translations and the 24 to 48 hour target.';
+const PAGE = 'https://www.sos.arkansas.gov/business-commercial-services-bcs/for-apostille-certification';
+const BROCHURE = 'https://www.sos.arkansas.gov/uploads/bcs/2025_Apostille_brochure-folds.pdf';
+const FORM = 'https://www.sos.arkansas.gov/uploads/bcs/ApostilleCertificationRequestForm.pdf';
+const ONLINE = 'https://bcs.sos.arkansas.gov/forms/new/9464';
+const VERIFY = 'https://bcs.sos.arkansas.gov/apostille';
+const HCCH_US = 'https://www.hcch.net/en/states/authorities/details3/?aid=353';
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/arkansas-apostille/', dateModified: '2026-12-11', citation: [PAGE, BROCHURE, FORM, HCCH_US], publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-11">
+  <h1>How to get an apostille in Arkansas</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Send your Arkansas document with the Apostille/Certification Request Form and $10 per document to the Arkansas Secretary of State, 1401 W Capitol, Suite 250, Little Rock, AR 72201, or deliver it to the Fayetteville office at 300 N College, Suite 201F.<Src href={FORM} label="form" /> Certifications for non-Hague countries are $5 per document, and the office aims to process requests within 24 to 48 hours of receipt.<Src href={BROCHURE} label="brochure" /></p></div>
+  <p class="lede">The Business and Commercial Services (BCS) Division of the Arkansas Secretary of State is the state’s competent authority and the only Arkansas official that may issue apostilles and certifications for public documents used abroad.<Src href={PAGE} /> The office says it applies strict standards and won’t authenticate documents that don’t comply, so the preparation steps below matter.<Src href={PAGE} /></p>
+
+  <h2>At a glance</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Item</th><th>What the official pages say</th></tr></thead>
+      <tbody>
+        <tr><td>Issuing office</td><td>Arkansas Secretary of State, Business &amp; Commercial Services; 888-233-0325 or 501-682-3409, corprequest@sos.arkansas.gov<Src href={PAGE} /></td></tr>
+        <tr><td>Fee</td><td>Apostille $10 per document; certification $5 per document<Src href={FORM} label="form" /></td></tr>
+        <tr><td>Expedite</td><td>No extra fee to expedite<Src href={BROCHURE} label="brochure" /></td></tr>
+        <tr><td>Payment</td><td>Check or money order from a U.S. bank payable to the Arkansas Secretary of State, or a card with a 4% convenience fee<Src href={FORM} label="form" /></td></tr>
+        <tr><td>Where to send it</td><td>Mail or deliver to 1401 W Capitol, Suite 250, Little Rock, AR 72201, or 300 N College, Suite 201F, Fayetteville, AR 72701<Src href={FORM} label="form" /></td></tr>
+        <tr><td>Processing</td><td>The office strives to process requests within 24 to 48 hours of receipt<Src href={BROCHURE} label="brochure" /></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Which documents qualify, and which don’t</h2>
+  <p>Arkansas issues apostilles and certifications for birth, marriage and death certificates; court records; patents; notarial acts and acknowledgments of signatures; and diplomas and transcripts.<Src href={BROCHURE} label="brochure" /> Each must be properly notarized by an Arkansas notary or bear the seal and signature of an Arkansas elected official.<Src href={BROCHURE} label="brochure" /></p>
+  <p>The office will not apostille or certify:<Src href={BROCHURE} label="brochure" /></p>
+  <ul>
+    <li>Foreign-language documents that haven’t been translated into English with a notarized translator’s affidavit</li>
+    <li>Documents concerning immigration, citizenship or sovereignty</li>
+    <li>Documents without an accurate and complete notarization by an Arkansas notary, or the signature and seal of an Arkansas elected official</li>
+    <li>Documents issued by the U.S. Department of State</li>
+  </ul>
+  <p>For a birth certificate, send the original or a certified copy from the Arkansas Department of Health’s Vital Records office; a notarized photocopy isn’t accepted, because a notary may not certify a photocopy of a vital record or public record.<Src href={BROCHURE} label="brochure" /> Our <a href="/birth-certificate-apostille/">birth certificate</a>, <a href="/marriage-certificate-apostille/">marriage certificate</a> and <a href="/diploma-transcript-apostille/">diploma and transcript</a> guides compare other states.</p>
+
+  <h2>The notarization rules</h2>
+  <p>A notarized document must carry an acknowledgment statement for every signature on it, and the brochure prints a sample acknowledgment to follow.<Src href={BROCHURE} label="brochure" /> The office also publishes <a href="https://www.sos.arkansas.gov/uploads/Affidavit_Acknowledgement.pdf" target="_blank" rel="noopener">affidavit and acknowledgment templates (PDF)</a>.<Src href={PAGE} /></p>
+  <p><strong>Translations:</strong> a document in a foreign language needs an English translation of the whole document, even if the notarization itself is in English. The translator signs an affidavit that the translation is true and accurate, and an Arkansas notary acknowledges the translator’s signature.<Src href={BROCHURE} label="brochure" /> See <a href="/translation-apostille/">translations and apostilles</a> for how other states compare.</p>
+
+  <h2>Which Arkansas office to use</h2>
+  <p>The brochure splits the work by document: the Elections Division at the State Capitol, Room 026, handles documents bearing an elected official’s seal, such as marriage licenses, divorce decrees and judgments, while BCS at 1401 West Capitol Avenue, Suite 250, handles documents from a state agency or notarized by an Arkansas notary, such as diplomas, transcripts and vital records.<Src href={BROCHURE} label="brochure" /> If you have both kinds, you don’t need to split them: either office may assist with the request.<Src href={BROCHURE} label="brochure" /> Only BCS takes credit cards; the Elections Division accepts cash, check or money order.<Src href={BROCHURE} label="brochure" /></p>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li>Get the original or a certified copy from the issuing office, or have the document properly notarized by an Arkansas notary with a full acknowledgment.<Src href={BROCHURE} label="brochure" /></li>
+    <li>Complete the <a href={FORM} target="_blank" rel="noopener">Apostille/Certification Request Form (PDF)</a>, or <a href={ONLINE} target="_blank" rel="noopener">prepare the request online</a>, naming the destination country.<Src href={PAGE} /> Choose either apostille or certification on the form, not both.<Src href={FORM} label="form" /></li>
+    <li>Pay $10 per apostille or $5 per certification.<Src href={FORM} label="form" /></li>
+    <li>For return by DHL, UPS or FedEx, include a prepaid, pre-addressed air bill and envelope; otherwise a return envelope isn’t needed.<Src href={BROCHURE} label="brochure" /> You can also tick the form’s box to pick up the documents.<Src href={FORM} label="form" /></li>
+    <li>Mail or deliver everything to Little Rock or Fayetteville.<Src href={FORM} label="form" /> Anyone receiving the document can check it on the office’s <a href={VERIFY} target="_blank" rel="noopener">apostille verification search</a>.<Src href={PAGE} /></li>
+  </ol>
+
+  <h2>Apostille or certification</h2>
+  <p>It’s up to you to find out which one the destination country needs, and the brochure recommends checking with that country’s embassy or consulate.<Src href={BROCHURE} label="brochure" /> Start with our <a href="/apostille-countries/">apostille by country</a> pages and <a href="/apostille-vs-authentication/">apostille versus authentication</a>.</p>
+
+  <p>Nearby states: <a href="/missouri-apostille/">Missouri</a>, <a href="/tennessee-apostille/">Tennessee</a>, <a href="/louisiana-apostille/">Louisiana</a>, <a href="/texas-apostille/">Texas</a>, <a href="/oklahoma-apostille/">Oklahoma</a> and <a href="/mississippi-apostille/">Mississippi</a>. All state guides are on the <a href="/">home page</a>.</p>
+
+  <HelpCTA state="Arkansas" />
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={PAGE} target="_blank" rel="noopener">Arkansas Secretary of State: Apostille / Certification</a></li>
+    <li><a href={BROCHURE} target="_blank" rel="noopener">All About Apostilles &amp; Certifications in the State of Arkansas (brochure, PDF)</a></li>
+    <li><a href={FORM} target="_blank" rel="noopener">Apostille/Certificate of Authentication Request Form (PDF)</a></li>
+    <li><a href={HCCH_US} target="_blank" rel="noopener">HCCH: United States competent authorities</a></li>
+  </ul>
+  <p>All sources checked December 11, 2026.</p>
+</Base>

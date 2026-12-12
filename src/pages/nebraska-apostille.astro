@@ -1,0 +1,74 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'How to get an apostille in Nebraska';
+const description = 'Nebraska apostilles and authentications cost $10 per document or notarization from the Secretary of State’s Notary Division in Lincoln. Online request or paper form, same-day walk-in service, 3 to 5 business days by mail, and the per-notary fee rule.';
+const PAGE = 'https://sos.nebraska.gov/business-services/apostilles-and-authentications';
+const FORM = 'https://sos.nebraska.gov/sites/default/files/doc/business-services/Notary/CertificationRequestForm.pdf';
+const VITAL = 'https://dhhs.ne.gov/Pages/Vital-Records.aspx';
+const HCCH_US = 'https://www.hcch.net/en/states/authorities/details3/?aid=353';
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/nebraska-apostille/', dateModified: '2026-12-11', citation: [PAGE, FORM, HCCH_US], publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-11">
+  <h1>How to get an apostille in Nebraska</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Send the original Nebraska document, a Certification Request Form (or the receipt from the online request), and $10 per document to the Nebraska Secretary of State, Notary Division, PO Box 95104, Lincoln, NE 68509.<Src href={PAGE} /> Mailed requests normally take 3 to 5 business days from receipt; walk-in requests at 1201 N Street, Suite 120 are completed the same day.<Src href={PAGE} /></p></div>
+  <p class="lede">The Nebraska Secretary of State is the state’s competent authority under the Hague Apostille Convention.<Src href={HCCH_US} /> Its Notary Division certifies the signature of a Nebraska notary or a county or state official: an apostille for Hague Convention countries and an authentication for all other countries.<Src href={PAGE} /></p>
+
+  <h2>At a glance</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Item</th><th>What the official pages say</th></tr></thead>
+      <tbody>
+        <tr><td>Issuing office</td><td>Nebraska Secretary of State, Notary Division; (402) 471-2558, sos.notary@nebraska.gov<Src href={PAGE} /></td></tr>
+        <tr><td>Fee</td><td>$10 per document or notarization, regardless of the number of pages<Src href={PAGE} /></td></tr>
+        <tr><td>Payment</td><td>Online: credit or debit card. Paper form: check or money order payable to Nebraska Secretary of State, or cash (the form advises against mailing cash).<Src href={FORM} label="form" /></td></tr>
+        <tr><td>Mail (USPS)</td><td>PO Box 95104, Lincoln, NE 68509<Src href={FORM} label="form" /></td></tr>
+        <tr><td>FedEx, UPS or in person</td><td>1201 N Street, Suite 120, Lincoln, NE 68508<Src href={FORM} label="form" /></td></tr>
+        <tr><td>Processing</td><td>Mail: normally 3 to 5 business days from receipt. Walk-in: handled immediately and completed that day.<Src href={PAGE} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>How the $10 fee is counted</h2>
+  <p>The fee is per document or notarization, not per page. If one document has several signatures notarized by different notaries, you pay $10 for each notarization. Over- or underpaying delays the request and can get the documents sent back unprocessed.<Src href={PAGE} /></p>
+
+  <h2>Which documents qualify</h2>
+  <p>Documents must be issued by Nebraska officials; the office can’t certify anything else.<Src href={PAGE} /> The Secretary of State lists these as documents that may need an apostille or authentication:<Src href={PAGE} /></p>
+  <ul>
+    <li>Birth or death certificates, marriage licenses and divorce decrees</li>
+    <li>Documentation for overseas adoptions</li>
+    <li>School transcripts, diplomas and degrees</li>
+    <li>Business documentation and powers of attorney</li>
+  </ul>
+  <p>Order certified vital records from <a href={VITAL} target="_blank" rel="noopener">Nebraska DHHS Vital Records</a>. Papers you sign yourself, such as a power of attorney, need a Nebraska notary.<Src href={PAGE} /> Our <a href="/birth-certificate-apostille/">birth certificate</a>, <a href="/diploma-transcript-apostille/">diploma and transcript</a>, <a href="/power-of-attorney-apostille/">power of attorney</a> and <a href="/corporate-documents-apostille/">business documents</a> guides compare other states, and <a href="/apostille-out-of-state-notary/">notarized in a different state</a> explains what to do if the notary wasn’t commissioned in Nebraska.</p>
+
+  <h2>Two ways to file</h2>
+  <p><strong>Online:</strong> submit the request and pay by card through the state’s business portal, then mail or bring in the original document with the receipt from the online transaction.<Src href={PAGE} /></p>
+  <p><strong>Paper:</strong> print the <a href={FORM} target="_blank" rel="noopener">Certification Request Form (PDF)</a>, fill in the destination country and the type of document, and send it with a check or money order.<Src href={FORM} label="form" /></p>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li>Get the original or certified Nebraska document, or have it signed before a Nebraska notary.<Src href={PAGE} /></li>
+    <li>File online or complete the paper form.<Src href={PAGE} /></li>
+    <li>Include a return envelope or mailing label. Without one, the office returns documents by standard postage to the address on the form and isn’t responsible for mail losses, so it recommends a tracked priority service.<Src href={PAGE} /></li>
+    <li>Mail USPS shipments to the PO Box; send FedEx or UPS to 1201 N Street, Suite 120, Lincoln, NE 68508, or walk in for same-day service.<Src href={FORM} label="form" /></li>
+  </ol>
+
+  <h2>Apostille or authentication</h2>
+  <p>Both cost the same $10; the destination country decides which certificate you get.<Src href={PAGE} /> Check a country on our <a href="/apostille-countries/">apostille by country</a> pages, and read <a href="/apostille-vs-authentication/">apostille versus authentication</a> for what a non-Hague country may ask for after the state certificate.</p>
+
+  <p>Nearby states: <a href="/kansas-apostille/">Kansas</a>, <a href="/missouri-apostille/">Missouri</a>, <a href="/colorado-apostille/">Colorado</a> and <a href="/minnesota-apostille/">Minnesota</a>. All state guides are on the <a href="/">home page</a>.</p>
+
+  <HelpCTA state="Nebraska" />
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={PAGE} target="_blank" rel="noopener">Nebraska Secretary of State: Apostilles and Authentications</a></li>
+    <li><a href={FORM} target="_blank" rel="noopener">Apostille/Certificate of Authentication Request (PDF)</a></li>
+    <li><a href={HCCH_US} target="_blank" rel="noopener">HCCH: United States competent authorities</a></li>
+  </ul>
+  <p>All sources checked December 11, 2026.</p>
+</Base>

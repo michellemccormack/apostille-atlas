@@ -1,0 +1,89 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'How to get an apostille in West Virginia';
+const description = 'West Virginia apostilles and certificates cost $10 for the first document and $5 for each additional one, using Form AC-1, from the Secretary of State in Charleston. Which official must sign each document, why plain copies are refused, and the 48-business-hour target.';
+const PAGE = 'https://sos.wv.gov/business/apostilles-and-authentications/authentication-documents-international-use';
+const FORM = 'https://sos.wv.gov/media/225/download?inline';
+const NOTARY = 'https://sos.wv.gov/media/336/download?inline';
+const VITAL = 'https://dhhr.wv.gov/HSC/VR/CR/Pages/default.aspx';
+const HCCH_US = 'https://www.hcch.net/en/states/authorities/details3/?aid=353';
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/west-virginia-apostille/', dateModified: '2026-12-11', citation: [PAGE, FORM, HCCH_US], publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-11">
+  <h1>How to get an apostille in West Virginia</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Send the original or certified West Virginia document with Form AC-1 and the fee ($10 for the first document, $5 for each additional one) to the West Virginia Secretary of State, 1900 Kanawha Blvd. East, Bldg. 1, Ste. 157-K, Charleston, WV 25305.<Src href={FORM} label="Form AC-1" /> The office tries to process requests within 48 business hours, and walk-in customers are usually served within minutes.<Src href={PAGE} /></p></div>
+  <p class="lede">The Secretary of State is West Virginia’s competent authority under the Hague Apostille Convention.<Src href={HCCH_US} /> It issues an apostille for Hague Convention countries and a certificate for other countries, both with the West Virginia state seal in red ink, and it can only certify documents attested by a proper West Virginia officer, such as a notary public, a county clerk or the State Registrar of Vital Statistics.<Src href={PAGE} /></p>
+
+  <h2>At a glance</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Item</th><th>What the official pages say</th></tr></thead>
+      <tbody>
+        <tr><td>Issuing office</td><td>West Virginia Secretary of State, Business &amp; Licensing Division; (304) 558-8000, toll free 1-866-767-8683<Src href={FORM} label="Form AC-1" /></td></tr>
+        <tr><td>Fee</td><td>$10 for the first document, $5 for each additional document<Src href={FORM} label="Form AC-1" /></td></tr>
+        <tr><td>Payment</td><td>Check or money order for the exact amount, payable to WV Secretary of State<Src href={FORM} label="Form AC-1" /></td></tr>
+        <tr><td>Where to send it</td><td>1900 Kanawha Blvd. East, Bldg. 1, Ste. 157-K, Charleston, WV 25305<Src href={FORM} label="Form AC-1" /></td></tr>
+        <tr><td>In person</td><td>Monday to Friday, 8:30 a.m. to 5 p.m. Eastern<Src href={PAGE} /></td></tr>
+        <tr><td>Processing</td><td>Every attempt to process within 48 business hours; walk-ins usually within minutes<Src href={PAGE} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>The Secretary of State’s web page describes the $5 rate as applying to additional documents certified by the same public official, with $10 for each other certification, so expect $10 per document when each one carries a different official’s signature.<Src href={PAGE} /></p>
+
+  <h2>Who has to sign each document</h2>
+  <p>West Virginia is specific about which official’s signature the office will certify:<Src href={PAGE} /></p>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Document</th><th>What to submit</th></tr></thead>
+      <tbody>
+        <tr><td>Birth or death certificate</td><td>Certified copy signed by the State Registrar or the Clerk of the County Commission where the record is on file, with the office’s stamp</td></tr>
+        <tr><td>Marriage certificate</td><td>Certified copy signed by the Clerk of the County Commission in the county where the marriage was performed</td></tr>
+        <tr><td>Divorce decree</td><td>Certified copy signed by the Clerk of the Circuit Court that issued the decree</td></tr>
+        <tr><td>Court order</td><td>Certified copy signed by the Clerk of the court that issued it</td></tr>
+        <tr><td>Recorded deeds, wills and estate documents</td><td>Certified copies signed by the Clerk of the County Commission</td></tr>
+        <tr><td>Transcripts, diplomas and school records</td><td>Signed by the school official and properly notarized in West Virginia</td></tr>
+        <tr><td>Power of attorney</td><td>Signed by the person giving the power and properly notarized in West Virginia</td></tr>
+        <tr><td>Adoption documents (home studies, references, doctor’s and financial statements)</td><td>Originals signed by the person making the document and properly notarized in West Virginia</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Order birth and death certificates through the <a href={VITAL} target="_blank" rel="noopener">State Registrar</a>.<Src href={PAGE} /> FBI background checks go to the U.S. Department of State, not the West Virginia office; sending one to Charleston only delays it.<Src href={PAGE} /> Our <a href="/criminal-background-check-apostille/">background check</a>, <a href="/birth-certificate-apostille/">birth certificate</a>, <a href="/diploma-transcript-apostille/">diploma and transcript</a> and <a href="/power-of-attorney-apostille/">power of attorney</a> guides compare other states.</p>
+
+  <h2>How to avoid a rejection</h2>
+  <p>The office says improperly prepared documents cause most delays.<Src href={PAGE} /></p>
+  <ul>
+    <li>Send originals or certified copies; plain copies can’t be certified.</li>
+    <li>If a West Virginia officer can issue a certified copy (a birth, marriage or death certificate, deed, will or license), a notary isn’t allowed to certify a copy of it.</li>
+    <li>A clerk’s or registrar’s certified copy needs the original signature of the clerk or a deputy and a raised seal.</li>
+    <li>A notarized document needs the full acknowledgment statement, the notary’s original signature and the notary’s rubber stamp seal. A signature and seal alone can’t be certified. The office publishes <a href={NOTARY} target="_blank" rel="noopener">examples of acknowledgment statements (PDF)</a>.</li>
+    <li>Where no office can certify a copy, a notary may certify a true copy after comparing it with the original, using special acknowledgment language.</li>
+  </ul>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li>Get the certified copy from the right official, or have the document properly notarized in West Virginia.<Src href={PAGE} /></li>
+    <li>Complete <a href={FORM} target="_blank" rel="noopener">Form AC-1 (PDF)</a> with the destination country and number of documents.<Src href={FORM} label="Form AC-1" /></li>
+    <li>Enclose a check or money order for the exact amount.<Src href={FORM} label="Form AC-1" /></li>
+    <li>For return by anything other than regular USPS mail, enclose a prepaid envelope, such as an Express Mail packet or a FedEx or UPS packet with your account number.<Src href={PAGE} /></li>
+    <li>Mail or bring everything to the Charleston office.<Src href={FORM} label="Form AC-1" /></li>
+  </ol>
+
+  <h2>Apostille or certificate</h2>
+  <p>The destination country decides which one you receive.<Src href={PAGE} /> Check a country on our <a href="/apostille-countries/">apostille by country</a> pages, and read <a href="/apostille-vs-authentication/">apostille versus authentication</a> for what a non-Hague country may ask for next.</p>
+
+  <p>Nearby states: <a href="/virginia-apostille/">Virginia</a>, <a href="/maryland-apostille/">Maryland</a>, <a href="/pennsylvania-apostille/">Pennsylvania</a>, <a href="/kentucky-apostille/">Kentucky</a> and <a href="/district-of-columbia-apostille/">Washington, D.C.</a> All state guides are on the <a href="/">home page</a>.</p>
+
+  <HelpCTA state="West Virginia" />
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={PAGE} target="_blank" rel="noopener">West Virginia Secretary of State: Authentication of Documents for International Use</a></li>
+    <li><a href={FORM} target="_blank" rel="noopener">Apostille and Certification Request, Form AC-1 (PDF)</a></li>
+    <li><a href={HCCH_US} target="_blank" rel="noopener">HCCH: United States competent authorities</a></li>
+  </ul>
+  <p>All sources checked December 11, 2026.</p>
+</Base>

@@ -1,0 +1,74 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'How to get an apostille in Oklahoma';
+const description = 'Oklahoma apostilles cost $25 per document ($10 for international adoptions) and authentications $20 from the Secretary of State in Oklahoma City. Walk-in service while you wait, 1 to 2 business days by mail, no personal checks, and the one-year rule for court and marriage records.';
+const PAGE = 'https://oklahoma.gov/sos/businesses/business-services/apostilles.html';
+const FAQ = 'https://oklahoma.gov/sos/businesses/business-services/faqs.html';
+const COVER = 'https://oklahoma.gov/content/dam/ok/en/sos/documents/businesses/forms/ApostileSignin.pdf';
+const VITAL = 'https://oklahoma.gov/health/services/birth-and-death-certificates.html';
+const HCCH_US = 'https://www.hcch.net/en/states/authorities/details3/?aid=353';
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/oklahoma-apostille/', dateModified: '2026-12-11', citation: [PAGE, FAQ, COVER, HCCH_US], publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-11">
+  <h1>How to get an apostille in Oklahoma</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Bring or mail your Oklahoma document, a cover letter naming the destination country, and $25 per document to the Oklahoma Secretary of State, 421 NW 13th St., Suite 210, Oklahoma City, OK 73103.<Src href={PAGE} /> Walk-in requests are processed while you wait, about 10 to 15 minutes per document, and mailed requests typically take 1 to 2 business days.<Src href={FAQ} label="FAQ" /></p></div>
+  <p class="lede">The Secretary of State is Oklahoma’s competent authority under the Hague Apostille Convention.<Src href={HCCH_US} /> It issues apostilles for Hague countries and authentications for everyone else, for documents executed by Oklahoma public officials, and the certificate confirms only that the official was authorized to sign, not what the document says.<Src href={PAGE} /></p>
+
+  <h2>At a glance</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Item</th><th>What the official pages say</th></tr></thead>
+      <tbody>
+        <tr><td>Issuing office</td><td>Oklahoma Secretary of State, Certification Department; (405) 521-4211<Src href={PAGE} /></td></tr>
+        <tr><td>Apostille fee</td><td>$25 per notarial act or certified document; $10 per apostille for international adoption proceedings<Src href={PAGE} /></td></tr>
+        <tr><td>Authentication fee</td><td>$20 per notarial act, certified document or international adoption proceeding<Src href={PAGE} /></td></tr>
+        <tr><td>Payment</td><td>In person: cash, cashier’s check, money order, credit card or business check. By mail: certified cashier’s check, money order or business check. No personal checks. Cards carry a 4% convenience fee.<Src href={PAGE} /></td></tr>
+        <tr><td>Hours</td><td>Monday to Friday, 8:00 a.m. to 5:00 p.m.; documents must be in by 4:30 p.m. to be processed<Src href={PAGE} /></td></tr>
+        <tr><td>Processing</td><td>Walk-in: no appointment, about 10 to 15 minutes per document. Mail: typically 1 to 2 business days, then returned by mail.<Src href={FAQ} label="FAQ" /></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Which documents Oklahoma will certify</h2>
+  <p>Only documents issued in Oklahoma qualify. The office can’t certify a birth certificate, court document or notarization from another state.<Src href={FAQ} label="FAQ" /> The rules by document type:<Src href={PAGE} /></p>
+  <ul>
+    <li><strong>Birth and death certificates:</strong> the original or a certified copy issued by the Oklahoma State Department of Health. Order copies from <a href={VITAL} target="_blank" rel="noopener">Oklahoma vital records</a> or by phone at (405) 426-8880.</li>
+    <li><strong>Marriage licenses, divorce decrees and other court-certified documents:</strong> the certified copy must be dated within the past year. Get a current copy from the court clerk in the county that issued it.</li>
+    <li><strong>Diplomas, transcripts, powers of attorney, affidavits and background checks (state or federal):</strong> must be notarized by an Oklahoma notary public first. The Secretary of State’s office does not notarize documents.</li>
+    <li><strong>Business records filed with the Secretary of State:</strong> the office issues a certified copy at the time of the apostille, since it is the only party allowed to certify its own records. Records not filed there, such as an operating agreement, must be notarized by an Oklahoma notary. Business records filed in another state can’t be certified.</li>
+  </ul>
+  <p>For any other document, call the Certification Department at (405) 521-4211 before sending it.<Src href={PAGE} /> Our <a href="/birth-certificate-apostille/">birth certificate</a>, <a href="/diploma-transcript-apostille/">diploma and transcript</a>, <a href="/power-of-attorney-apostille/">power of attorney</a> and <a href="/corporate-documents-apostille/">business documents</a> guides compare other states.</p>
+
+  <h2>Two Oklahoma rules that catch people out</h2>
+  <p><strong>The one-year rule.</strong> A marriage license, divorce decree or court-certified copy older than a year won’t be accepted, even if it is a genuine certified copy, so order a fresh one from the county court clerk.<Src href={PAGE} /></p>
+  <p><strong>Translations for authentications.</strong> Every authentication request (for a non-Hague country) needs a complete English translation if the original isn’t in English.<Src href={PAGE} /> See <a href="/translation-apostille/">translations and apostilles</a> for how other states handle the translator’s affidavit.</p>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li>Get a certified copy from the issuing office, or have the document notarized by an Oklahoma notary.<Src href={PAGE} /></li>
+    <li>Prepare a cover letter with the destination country, your name, return address, email and phone, or print the office’s <a href={COVER} target="_blank" rel="noopener">cover page (PDF)</a>.<Src href={PAGE} /></li>
+    <li>Pay $25 per apostille or $20 per authentication by an accepted method; personal checks are refused.<Src href={PAGE} /></li>
+    <li>Walk in at 421 NW 13th St., Suite 210 before 4:30 p.m., or mail everything to Oklahoma Secretary of State, Attn: Certification Department, 421 NW 13th St., Suite 210, Oklahoma City, OK 73103.<Src href={PAGE} /> Someone else can bring your documents in for you.<Src href={FAQ} label="FAQ" /></li>
+    <li>For tracked return, include a prepaid self-addressed envelope; otherwise the office returns documents by USPS with no tracking.<Src href={FAQ} label="FAQ" /></li>
+  </ol>
+
+  <h2>Apostille or authentication</h2>
+  <p>The destination country decides which one you get, and the fees differ ($25 versus $20).<Src href={PAGE} /> Check a country on our <a href="/apostille-countries/">apostille by country</a> pages, and read <a href="/apostille-vs-authentication/">apostille versus authentication</a> for what a non-Hague country may ask for next. If your document was notarized online, the notary’s commission state decides which office certifies it; see <a href="/apostille-out-of-state-notary/">notarized in a different state</a>.</p>
+
+  <p>Nearby states: <a href="/kansas-apostille/">Kansas</a>, <a href="/missouri-apostille/">Missouri</a>, <a href="/arkansas-apostille/">Arkansas</a>, <a href="/new-mexico-apostille/">New Mexico</a>, <a href="/colorado-apostille/">Colorado</a> and <a href="/texas-apostille/">Texas</a>. All state guides are on the <a href="/">home page</a>.</p>
+
+  <HelpCTA state="Oklahoma" />
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={PAGE} target="_blank" rel="noopener">Oklahoma Secretary of State: Apostilles and Authentications</a></li>
+    <li><a href={FAQ} target="_blank" rel="noopener">Oklahoma Secretary of State: Apostille FAQs</a></li>
+    <li><a href={COVER} target="_blank" rel="noopener">Apostille/Authentication cover page (PDF)</a></li>
+    <li><a href={HCCH_US} target="_blank" rel="noopener">HCCH: United States competent authorities</a></li>
+  </ul>
+  <p>All sources checked December 11, 2026.</p>
+</Base>
