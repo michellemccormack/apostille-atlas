@@ -1,0 +1,15 @@
+.aop{display:grid;gap:14px;max-width:680px;background:#fff;border:1px solid #e3e6ea;border-radius:8px;padding:16px}
+.aop label,.aop legend{display:block;font-weight:600;font-size:15px}
+.aop select{display:block;width:100%;margin-top:4px;padding:10px;font:inherit;font-size:16px;font-weight:400;border:1px solid #b9c0c8;border-radius:6px;background:#fff;min-height:44px}
+.aop fieldset{border:0;padding:0;margin:0}
+.aop .aop-chk{font-weight:400;display:block;margin:4px 0}
+.aop .aop-hint{display:block;font-weight:400;font-size:13px;color:#5b6470;margin-top:2px}
+.aop [hidden]{display:none}
+.aop-out{max-width:680px;margin-top:14px}
+.aop-out .aop-needs{padding:12px 16px;border-left:4px solid #e0a100;background:#fff4dc;border-radius:4px}
+.aop-out .aop-sec{background:#fff;border:1px solid #e3e6ea;border-left:4px solid #6b2a3a;border-radius:6px;padding:10px 16px;margin:0 0 12px}
+.aop-out .aop-sec h3{margin:.2rem 0 .3rem;font-size:1.05rem}
+.aop-out ul{margin:.3rem 0;padding-left:1.2rem}
+.aop-out a{overflow-wrap:anywhere}
+.aop-out a.src{font-size:12px;vertical-align:super;text-decoration:none;margin-left:2px;white-space:nowrap}
+.aop-out .meta{color:#5b6470;font-size:14px}
