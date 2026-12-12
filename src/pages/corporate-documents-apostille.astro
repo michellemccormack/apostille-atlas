@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import Src from '../components/Src.astro';
 import Crumbs from '../components/Crumbs.astro';
 import HelpCTA from '../components/HelpCTA.astro';
+import Aff from '../components/Aff.astro';
 const title = 'Apostille for business documents: good standing, articles and bylaws';
 const description = 'A certificate of good standing or articles of incorporation is apostilled by the state where the company was formed, and only as a fresh certified copy from that state’s business filing office. Bylaws and minutes need a notary instead. The ordering rules in Delaware, Washington, Virginia, North Carolina, Georgia, Oregon and more.';
 const DE = 'https://corp.delaware.gov/apost_info/';
@@ -17,10 +18,10 @@ const PA = 'https://www.pa.gov/services/dos/get-document-certifications---aposti
 const MD = 'https://sos.maryland.gov/Certifications/Pages/default.aspx';
 const AL = 'https://www.sos.alabama.gov/administrative-services/authentications';
 const schema = [
-  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/corporate-documents-apostille/', dateModified: '2026-12-08', citation: [DE, WA, VA, NC, GA, OR], publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/corporate-documents-apostille/', dateModified: '2026-12-12', citation: [DE, WA, VA, NC, GA, OR], publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
 ];
 ---
-<Base title={title} description={description} schema={schema} updated="2026-12-08">
+<Base title={title} description={description} schema={schema} updated="2026-12-12">
   <Crumbs items={[{ name: 'Home', href: '/' }, { name: 'Business documents apostille' }]} />
   <h1>Apostille for business documents: good standing, articles and bylaws</h1>
   <div class="answer"><p><strong>Short answer:</strong> Documents on file with the state, such as a certificate of good standing, articles of incorporation or organization, or a certificate of merger, are apostilled by the state where the company is registered, on a certified copy ordered from that state’s business filing office. Washington won’t accept previously issued copies that have already left its office,<Src href={WA} /> and Delaware won’t accept documents certified under a single cover certification: each document must be certified separately.<Src href={DE} /> Company records that aren’t on file with the state, like bylaws and meeting minutes, have to be notarized first.<Src href={OR} /></p></div>
@@ -62,6 +63,10 @@ const schema = [
     <li>Send everything to the state’s apostille office with its form and fee. If a translation is needed, see Delaware’s rule above and the state guide.<Src href={DE} /></li>
   </ol>
   <p>Related: <a href="/power-of-attorney-apostille/">power of attorney apostille</a>, <a href="/does-an-apostille-expire/">does an apostille expire?</a></p>
+
+  <h2>Rather have a filing service order it?</h2>
+  <p>If you'd rather not order the certified copy yourself, <Aff id="corpnet" href="https://www.corpnet.com/?pid=400405" text="CorpNet" /> is a business filing service whose site lists certificates of good standing and apostille certification among its services <Src href="https://www.corpnet.com/" />. The apostille itself still comes from the state that issued the document. Check its own site for current services and prices.</p>
+  <p class="meta">The CorpNet link is an affiliate link. See our <a href="/affiliate-disclosure/">affiliate disclosure</a>.</p>
 
   <HelpCTA />
 
