@@ -437,3 +437,45 @@ New Mexico (/new-mexico-apostille/), checked 2026-12-10:
 All three: https://www.hcch.net/en/states/authorities/details3/?aid=353 (U.S. competent authorities: Secretary of State for Kansas, Indiana and New Mexico), loaded Dec 10.
 
 Not reachable December 10, 2026 (so not used): ilsos.gov (no response), ohiosos.gov (403), travel.state.gov (403). sos.ok.gov/notary/apostille.aspx redirected to the redesigned homepage; sos.ri.gov/divisions/notary-public/apostilles returned a 404 page.
+
+## December 11, 2026 batch
+
+Search Console (URL Inspection, sc-domain:apostillesteps.com, checked 2026-12-11): /kansas-apostille/, /indiana-apostille/, /new-mexico-apostille/, /louisiana-apostille/, /e-apostille/ and /translation-apostille/ all "Submitted and indexed" (verdict PASS, crawled Dec 10-11). Indexing healthy, so the full batch was published.
+
+Oklahoma (/oklahoma-apostille/), checked 2026-12-11:
+- https://oklahoma.gov/sos/businesses/business-services/apostilles.html (Secretary of State designated authority; documents executed by Oklahoma public officials; hours Mon-Fri 8:00-5:00, documents by 4:30; walk-in, no appointment, about 15 minutes per document; 421 NW 13th St., Suite 210, Oklahoma City, OK 73103, mail Attn: Certification Department; apostille $25 per notarial act or certified document, $10 international adoption; authentication $20; in person cash, cashier's check, money order, credit card, business check; by mail certified cashier's check, money order or business check; no personal checks; 4% card fee; birth/death certificates from OSDH (405) 426-8880; marriage, divorce and court certified documents dated within past year; school records, POA, affidavits, background checks notarized by an Oklahoma notary; office does not notarize; business records filed with SOS certified by SOS; English translation for all authentication requests; (405) 521-4211; page last modified Sep 28, 2026)
+- https://oklahoma.gov/sos/businesses/business-services/faqs.html (walk-in 10-15 minutes per document; mail 1-2 business days; prepaid envelope optional, otherwise USPS without tracking; no other-state birth certificates, court documents or notarizations; third parties may bring documents; last modified Oct 26, 2026)
+- https://oklahoma.gov/content/dam/ok/en/sos/documents/businesses/forms/ApostileSignin.pdf (cover page)
+
+Arkansas (/arkansas-apostille/), checked 2026-12-11:
+- https://www.sos.arkansas.gov/business-commercial-services-bcs/for-apostille-certification (BCS Division competent authority, only Arkansas official; strict standards; request form, online request, brochure, verify, templates; BCS 1401 W. Capitol Ave Suite 250, 888-233-0325 or 501-682-3409, corprequest@sos.arkansas.gov)
+- https://www.sos.arkansas.gov/uploads/bcs/2025_Apostille_brochure-folds.pdf (apostille $10, certification $5; notarized by Arkansas notary or seal and signature of Arkansas elected official; acknowledgment for every signature; English translation with notarized translator affidavit; no notary-certified photocopies of vital/public records; cannot do immigration, citizenship or sovereignty documents or U.S. Department of State documents; Elections Division State Capitol Room 026 for elected-official seals; either office may assist; BCS takes cards, Elections does not; no expedite fee; strive for 24-48 hours; prepaid air bill for express return)
+- https://www.sos.arkansas.gov/uploads/bcs/ApostilleCertificationRequestForm.pdf (ARF-01 Rev. 1/25: $10 apostille or $5 certification per document, choose one; check or money order from U.S. bank; 4% card fee; mail or deliver to 1401 W Capitol Suite 250 Little Rock 72201 or 300 N College Suite 201F Fayetteville 72701; pick-up option)
+
+Nebraska (/nebraska-apostille/), checked 2026-12-11:
+- https://sos.nebraska.gov/business-services/apostilles-and-authentications ($10 per document/notarization regardless of pages, per notarization when different notaries; online request with card via business.nebraska.gov or paper form with check/money order; documents must be issued by Nebraska officials; mail 3-5 business days; walk-ins completed that day; PO Box 95104 Lincoln NE 68509 or 1201 N Street Suite 120 Lincoln NE 68508; (402) 471-2558, sos.notary@nebraska.gov). business.nebraska.gov returned 403 to our fetch, so it is described but not linked.
+- https://sos.nebraska.gov/sites/default/files/doc/business-services/Notary/CertificationRequestForm.pdf (Revised 09/05/2023; check/money order or cash; USPS to PO Box, FedEx/UPS to street address)
+
+West Virginia (/west-virginia-apostille/), checked 2026-12-11:
+- https://sos.wv.gov/business/apostilles-and-authentications/authentication-documents-international-use (documents attested by proper WV officer; document-by-document signer rules; FBI checks go to U.S. Department of State; fee $10 each, $5 for additional documents by same official; in person 8:30-5 Mon-Fri; originals or certified copies only; notary acknowledgment rules; red-ink seal; 48 business hours target, walk-ins within minutes)
+- https://sos.wv.gov/media/225/download?inline (Form AC-1 Rev. 06/2026: $10 first document, $5 each additional; check or money order payable to WV Secretary of State; 1900 Kanawha Blvd. East Bldg. 1 Ste. 157-K Charleston WV 25305; (304) 558-8000, 1-866-767-8683; prepaid envelope for non-USPS return)
+
+District of Columbia (/district-of-columbia-apostille/), checked 2026-12-11:
+- https://os.dc.gov/service/authentications (ONCA, 899 North Capitol Street NE Suite 8100 Washington DC 20002; walk-in 9-1 Mon-Fri, same day, no appointment; $15 per document; card, check or money order payable to DC Treasurer; mail five business days; authenticates DC notaries and DC agency documents; not other-state notaries, federal documents, Guam/Puerto Rico; apostille, department head certificate, foreign certificate (then U.S. Department of State); FedEx/USPS preferred). The mail-in guide prints the street as both NE and NW; the page uses NE for mail, so NE is used.
+- https://os.dc.gov/sites/default/files/dc/sites/os/service_content/attachments/ONCA_Mail_In_Service_Request_Guide_2026_0.pdf (notification form first; card payment link after review; email status updates; no photocopies of other-state vital records or DC Superior Court clerk documents; certificates permanently attached; ONCA does not notarize)
+- https://os.dc.gov/sites/default/files/dc/sites/os/service_content/attachments/ONCA_Authentication%20Request%20Form_FY26.pdf
+
+Rhode Island (/rhode-island-apostille/), checked 2026-12-11:
+- https://www.sos.ri.gov/Divisions/NotaryPublic/Apostilles (RI official or RI notary; Hague countries need nothing further; 148 W. River St., Providence; 401-222-3040; Mon-Fri 8:30-4:30; verify and track tools)
+- https://www.sos.ri.gov/Divisions/NotaryPublic/Apostilles/GetApostille/BeforeYouBegin (cannot legalize city/town vital records, other-state records, photocopies, un-notarized personal documents, federal documents; Center for Vital Records; State Archives for older records; single status letter; BCI records with AG seal; Family Court; probate; URI/RIC/CCRI no notarization; translation and notarial certificate rules; pre-clearance by email)
+- https://www.sos.ri.gov/Divisions/NotaryPublic/Apostilles/GetApostille/SubmissionProcess ($5 per document; check or money order payable to RI Department of State; Business Services Division/Apostille, 148 West River Street, Providence, RI 02904; USPS first class default, prepaid labels only; 3-5 business days; non-Hague needs U.S. Department of State)
+- https://docs.sos.ri.gov/documents/BusinessServices/Apostille-Order-Form.pdf
+
+Mississippi (/mississippi-apostille/), checked 2026-12-11:
+- https://www.sos.ms.gov/regulation-enforcement/notaries-apostilles/apostilles-authentications (MS notary or MS public official; $5.00 per document; original documents; check or money order payable to Secretary of State; notary not employed by issuing agency may not certify copies of birth/death certificates, driver's license, passport, Social Security card; FedEx address 660 North Street Jackson MS 39202; prepaid FedEx/UPS return envelope or regular mail return; 601-359-1615)
+- https://www.sos.ms.gov/content/documents/business/Apostille_Certification_Request_form.pdf (Form 11: P.O. Box 136, Jackson MS 39205-0136; $5 per copy; certificate mailed to name and address on the form; apostille or authentication)
+- No processing time is published, shown as a dash.
+
+All seven: https://www.hcch.net/en/states/authorities/details3/?aid=353 (U.S. competent authorities list covers each state and the District of Columbia), loaded Dec 11.
+
+Not reachable December 11, 2026 (so not used): ilsos.gov (no response), ohiosos.gov (403), travel.state.gov (403).

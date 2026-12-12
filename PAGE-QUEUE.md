@@ -92,6 +92,16 @@ December 10, 2026:
 - [x] Indiana apostille (/indiana-apostille/), from the Secretary of State page, State Form 56720 and IC 33-42-15-2
 - [x] New Mexico apostille (/new-mexico-apostille/), from the Secretary of State apostille page
 
+December 11, 2026 (Search Console check first: Kansas, Indiana, New Mexico, Louisiana, e-Apostille and translation pages all "Submitted and indexed", so the full batch went ahead):
+
+- [x] Oklahoma apostille (/oklahoma-apostille/), from the Secretary of State apostille page and FAQ
+- [x] Arkansas apostille (/arkansas-apostille/), from the Secretary of State page, 2025 brochure and request form
+- [x] Nebraska apostille (/nebraska-apostille/), from the Secretary of State page and request form
+- [x] West Virginia apostille (/west-virginia-apostille/), from the Secretary of State page and Form AC-1
+- [x] Washington, D.C. apostille (/district-of-columbia-apostille/), from the ONCA authentications page and mail-in guide
+- [x] Rhode Island apostille (/rhode-island-apostille/), from the Department of State apostille pages and order form
+- [x] Mississippi apostille (/mississippi-apostille/), from the Secretary of State page and Form 11
+
 ## Queued (next first)
 
 ### Buyer-intent first (added 2026-12-07)
@@ -121,9 +131,9 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 
 - [x] Fix /texas-apostille/ source links: the Texas SOS redesigned its site, and statdoc/request.shtml, authfaqs.shtml and authinfo.shtml now 404 or redirect to a generic page (fixed Dec 6). Re-verified every Texas fact against https://www.sos.texas.gov/notary-and-apostille/request-an-apostille; the new page no longer states the "up to two weeks" mail time, so that claim was removed.
 
-- [ ] Illinois apostille (ilsos.gov unreachable from our network on Nov 22, 23, 24, 25, 27, and 28 and Dec 4, 5, 6, 7, 8 and 10, 2026; official page is https://www.ilsos.gov/departments/index/apostilles.html)
-- [ ] Ohio apostille (ohiosos.gov returned 403 Nov 23, 24, 25, and 27; on Nov 28 the redesigned site showed only a general page with no fee, address or form; 403 and fetch timeout Dec 4; 403 Dec 5, Dec 6, Dec 7, Dec 8 and Dec 10)
-- [ ] Federal documents: apostilles from the U.S. Department of State Office of Authentications (needs travel.state.gov, 403 again Nov 28, Dec 4, Dec 5, Dec 6, Dec 7, Dec 8 and Dec 10; Form DS-4194 at eforms.state.gov loads and gives $20 per document)
+- [ ] Illinois apostille (ilsos.gov unreachable from our network on Nov 22, 23, 24, 25, 27, and 28 and Dec 4, 5, 6, 7, 8, 10 and 11, 2026; official page is https://www.ilsos.gov/departments/index/apostilles.html)
+- [ ] Ohio apostille (ohiosos.gov returned 403 Nov 23, 24, 25, and 27; on Nov 28 the redesigned site showed only a general page with no fee, address or form; 403 and fetch timeout Dec 4; 403 Dec 5, Dec 6, Dec 7, Dec 8, Dec 10 and Dec 11)
+- [ ] Federal documents: apostilles from the U.S. Department of State Office of Authentications (needs travel.state.gov, 403 again Nov 28, Dec 4, Dec 5, Dec 6, Dec 7, Dec 8, Dec 10 and Dec 11; Form DS-4194 at eforms.state.gov loads and gives $20 per document)
 - [ ] FBI background check apostille (FBI Identity History Summary plus State Department; needs fbi.gov and travel.state.gov, both refused us Dec 4)
 - ~~Birth certificate apostille: which office issues it, state by state, from the official pages already cited~~ moved up to B5 (2026-12-07)
 - ~~Diploma and transcript apostilles: the notarization rule in each covered state~~ moved up to B6 (2026-12-07)
@@ -155,17 +165,17 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 - [ ] Certificate of naturalization apostille (federal: certified true copy from DHS, then the U.S. Department of State; Colorado's page explains this; needs travel.state.gov for the federal step)
 - [x] (Shipped Dec 9 as /criminal-background-check-apostille/) Criminal background check apostille: state and local checks (Georgia GBI and police, South Carolina SLED, Kentucky notarized checks; FBI checks go federal)
 - [ ] Notary good standing certificate: when a country asks for proof of the notary's appointment (Delaware and Pennsylvania official pages)
-- [ ] Arkansas apostille (Secretary of State; the HCCH e-APP chart lists an Arkansas e-Register)
-- [ ] West Virginia apostille (Secretary of State; e-Register on the HCCH chart)
-- [ ] Rhode Island apostille (Secretary of State; e-Register and a past e-Apostille pilot on the HCCH chart; sos.ri.gov/divisions/notary-public/apostilles was a 404 on Dec 10, find the current URL)
+- [x] Arkansas apostille (shipped Dec 11 as /arkansas-apostille/)
+- [x] West Virginia apostille (shipped Dec 11 as /west-virginia-apostille/)
+- [x] Rhode Island apostille (shipped Dec 11 as /rhode-island-apostille/; current pages are under sos.ri.gov/Divisions/NotaryPublic/Apostilles)
 - [x] Indiana apostille (shipped Dec 10 as /indiana-apostille/)
-- [ ] Oklahoma apostille (Secretary of State; on Dec 10 the old sos.ok.gov/notary/apostille.aspx URL redirected to the redesigned homepage, so find the new apostille page first)
+- [x] Oklahoma apostille (shipped Dec 11 as /oklahoma-apostille/; new page at oklahoma.gov/sos/businesses/business-services/apostilles.html)
 - [x] Kansas apostille (shipped Dec 10 as /kansas-apostille/)
 - [x] New Mexico apostille (shipped Dec 10 as /new-mexico-apostille/)
-- [ ] District of Columbia apostille (Office of the Secretary of the District of Columbia)
+- [x] District of Columbia apostille (shipped Dec 11 as /district-of-columbia-apostille/)
 - [ ] Adoption documents apostille: which states charge a reduced fee (Louisiana $10 per adoption document; check other states on their official pages)
 - [ ] Divorce decree apostille: certified copy from the court clerk, then the state office (official state pages)
 - [ ] Apostille fee waivers and reduced fees for vital records, adoption papers and school records (Indiana waives its fee for Indiana birth and death certificates, adoption documents and transcripts; Louisiana $10 for adoptions; check other covered states on their official pages)
 - [ ] Notarized school records: the registrar short-form statement states publish (Indiana publishes a sample; compare Kansas, Kentucky and others already cited)
-- [ ] Nebraska apostille (Secretary of State)
-- [ ] Mississippi apostille (Secretary of State)
+- [x] Nebraska apostille (shipped Dec 11 as /nebraska-apostille/)
+- [x] Mississippi apostille (shipped Dec 11 as /mississippi-apostille/)
