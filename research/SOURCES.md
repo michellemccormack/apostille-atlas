@@ -479,3 +479,42 @@ Mississippi (/mississippi-apostille/), checked 2026-12-11:
 All seven: https://www.hcch.net/en/states/authorities/details3/?aid=353 (U.S. competent authorities list covers each state and the District of Columbia), loaded Dec 11.
 
 Not reachable December 11, 2026 (so not used): ilsos.gov (no response), ohiosos.gov (403), travel.state.gov (403).
+
+## December 12, 2026
+
+Search Console check first (URL Inspection, sc-domain:apostillesteps.com): kansas, indiana and new-mexico apostille pages (Dec 10) all "Submitted and indexed"; the seven Dec 11 pages (oklahoma, arkansas, nebraska, west-virginia, district-of-columbia, rhode-island, mississippi) are "URL is unknown to Google" one day after publishing, with none "Crawled - currently not indexed", so the full cap applied.
+
+Vermont (/vermont-apostille/), checked 2026-12-12:
+- https://sos.vermont.gov/secretary-of-state-services/apostille-or-authentication (VSARA issues for the Secretary of State; $10 per apostille/authentication; no cards, no mailed cash; check/money order payable to VT Secretary of State in U.S. dollars; 1078 U.S. Route 2, Middlesex, drop box; mailing 1078 U.S. Route 2 - Middlesex, Montpelier, VT 05633-7701; preliminary review by email; standard USPS return; custodian-certified records only, no notary copies of public records; vital-records online ordering; court record rule; registrar attestation for academic documents; no federal, other-state or territory documents; 802-828-3700)
+- https://outside.vermont.gov/dept/sos/Services/Apostille/vsara-35_apostillecertificateofauthenticationrequest.pdf (Form VSARA-35 rev. 08/2021: $10 per document; checks drawn on U.S. institution; attention Authentication Services; return options)
+- No processing time is published, shown as a dash.
+
+Maine (/maine-apostille/), checked 2026-12-12:
+- https://www.maine.gov/sos/corporations-commissions/authentications-and-apostilles (10-15 business days; appointment at 207-624-7752 for more than 5 documents; $10.00 per special certification payable to Secretary of State in U.S. funds; vital records from municipal, court and state officials; notarized documents; missing notarial statement most common rejection; jurat and acknowledgment; forward vital records, VitalChek and Maine Vital Records phone numbers; US mail 101 State House Station, Augusta ME 04333-0101; courier 6 E. Chestnut Street, Augusta ME 04330)
+- https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/apos-auth-request-form.pdf (request form: check, money order, Visa, MasterCard, Discover, American Express; Division of Corporations, UCC and Commissions; return shipping label for out-of-U.S. or courier; cec.notaries@maine.gov)
+
+Idaho (/idaho-apostille/), checked 2026-12-12:
+- https://sos.idaho.gov/apostille/ (by appointment only, Mon-Fri 8-12 and 2-4, 208-334-2301; $10.00 per document statutory fee; check/money order payable to Secretary of State or card; PO Box 83720, Boise ID 83720-0080; overnight 450 N 4th Street, Boise ID 83702; Idaho officials or Idaho notaries only; school documents signed by school official and notarized; other-state notarizations no; FBI letters to U.S. Department of State; processed daily as received, first-class return; prepaid airbill for overnight)
+- https://archive.sos.idaho.gov/notary/apostille/apostille.pdf (request form revised 12/10/2026: $10 per document; card payment link by email or text; $1 Access Idaho fee per card transaction; cannot mail out of the country; prepaid airbill for overnight or out-of-country)
+
+Hawaii (/hawaii-apostille/), checked 2026-12-12:
+- https://ltgov.hawaii.gov/application-for-apostille-or-certification-of-documents/ (online application and printed Application Document; $3.00 per document by money order, cash or cashier's check unless prepaid; mail State Capitol 5th Floor, 415 S. Beretania St., Honolulu HI 96813; walk-in/drop box Mon-Fri 7:45-4:30; 7-10 business days, no expedite; USPS return or self-addressed prepaid envelope or pick-up; vital records after Jan 1, 2025 direct, older ones reordered from DOH; state documents seal and custodian signature; notarized documents need Hawaii notary and Circuit Court Legal Documents Office certification; four circuit court addresses)
+- https://ltgov.hawaii.gov/apostilles-and-certifications-faqs/ (card prepay, cash, cashier's checks, money orders, no personal checks; Circuit Court certification required, no notary registrations on file; no expedite; vital records date rule; FBI checks to U.S. Department of State; notarized copies; 808-586-0255)
+- https://ltgov.hawaii.gov/wp-content/uploads/2026/05/Title-2-chapter-2-3-apostilles-certifications.pdf (HAR 2-3-3: $3 non-refundable fee until December 31, 2026; $5 effective January 1, 2027)
+
+North Dakota (/north-dakota-apostille/), checked 2026-12-12:
+- https://www.sos.nd.gov/notary-apostille/apostille-and-certification (ND notary or certified ND official document; apostille vs certification; original documents, letter naming country; $10 per authentication plus $5 per record search per unique notary signature, with examples; 600 East Boulevard Avenue, Dept 108, Bismarck ND 58505-0500; usually within 3 business days; first-class return or prepaid label; email pre-review sosnotary@nd.gov; appointments 701-328-2900; school records acknowledgment and cover letter; document examples)
+
+Wyoming (/wyoming-apostille/), checked 2026-12-12:
+- https://sos.wyo.gov/Services/Authentication.aspx (in-person by appointment only, 307.777.7370 or Apostilles@wyo.gov; mail preferred; $20/apostille or authentication; prepaid return envelope or label; Herschler Building East, 122 W 25th St, Suites 100 and 101, Cheyenne WY 82002-0020; hours 8-5 MST; document examples)
+- https://sos.wyo.gov/Forms/Authentication/AuthenticationForm.pdf (request form revised July 1, 2026: $20 per apostille by cash, money order or check; no cards; wire instructions on request; Wyoming official certification, Wyoming notarial officer, business documents from the Secretary of State, educational records notarized by the school's registrar/notary officer; certified business documents add $20 for certificates, $10 for articles up to 10 pages, up to 15 business days)
+- https://sos.wyo.gov/Forms/Authentication/AuthenticationInformationandForm.pdf (student educational records memo: registrar certification, Wyoming notary, notarial certificate, $20 per authentication, self-addressed prepaid envelope)
+- No processing time for apostilles is published, shown as a dash.
+
+South Dakota (/south-dakota-apostille/), checked 2026-12-12:
+- https://sdsos.gov/general-services/apostilles-authentications.aspx (original seals and signatures; vital records, divorce decrees and court documents can't be notary true copies; county Register of Deeds or SD DOH Vital Records; other documents notarized by SD notary; sample certified copy template; no other-state or federal documents; country required, "USA" not valid; standard mail to U.S. addresses only; no DHL; mail within 2 business days; $25.00 per document; check/money order payable to Secretary of State, cash, major credit cards on U.S. bank; Attn: Apostille Office, 500 E. Capitol Ave., Pierre SD 57501; drop-off Suite 112 Mon-Fri 9-4, most in 1-2 business days; expedited appointments, 10-document limit, $50 expedite fee may be added; no walk-in appointments; 605-773-5008)
+- https://sdsos.gov/docs/ApostilleAuthenticationRequestForm2023.pdf (request form: $25 per document or $250 flat for 10 or more; apostille@state.sd.us; MasterCard, Visa, Discover)
+
+All seven: https://www.hcch.net/en/states/authorities/details3/?aid=353 (U.S. competent authorities list includes each state), loaded Dec 12.
+
+Not reachable December 12, 2026 (so not used): ilsos.gov (no response), ohiosos.gov (403), travel.state.gov (403), sos.iowa.gov (403), nvsos.gov apostille page and instructions packet (bot check page), sos.nh.gov (403), sosmt.gov (403), ltgov.alaska.gov (no response).
