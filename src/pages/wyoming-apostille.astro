@@ -1,0 +1,65 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'How to get an apostille in Wyoming';
+const description = 'Wyoming apostilles and authentications cost $20 each from the Secretary of State in Cheyenne. Mail is preferred and in-person service is by appointment only. Cash, check or money order (no cards), the extra fee for certified business documents, and how school records must be certified and notarized.';
+const PAGE = 'https://sos.wyo.gov/Services/Authentication.aspx';
+const FORM = 'https://sos.wyo.gov/Forms/Authentication/AuthenticationForm.pdf';
+const SCHOOL = 'https://sos.wyo.gov/Forms/Authentication/AuthenticationInformationandForm.pdf';
+const HCCH_US = 'https://www.hcch.net/en/states/authorities/details3/?aid=353';
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/wyoming-apostille/', dateModified: '2026-12-12', citation: [PAGE, FORM, SCHOOL, HCCH_US], publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-12">
+  <h1>How to get an apostille in Wyoming</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Mail the Apostille/Authentication Request form, your Wyoming document, $20 per apostille or authentication and a prepaid return envelope or shipping label to the Wyoming Secretary of State, Herschler Building East, 122 W 25th St, Ste 100, Cheyenne, WY 82002-0020.<Src href={PAGE} /><Src href={FORM} label="form" /> In-person requests are by appointment only: call 307.777.7370 or email Apostilles@wyo.gov.<Src href={PAGE} /></p></div>
+  <p class="lede">The Wyoming Secretary of State is the state’s competent authority under the Hague Apostille Convention.<Src href={HCCH_US} /> It issues apostilles and authentication certificates for records going abroad, such as birth and death certificates, marriage licenses, powers of attorney, adoption documents, divorce decrees, diplomas and transcripts.<Src href={PAGE} /></p>
+
+  <h2>At a glance</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Item</th><th>What the official pages say</th></tr></thead>
+      <tbody>
+        <tr><td>Issuing office</td><td>Wyoming Secretary of State; 307.777.7370, Apostilles@wyo.gov<Src href={FORM} label="form" /></td></tr>
+        <tr><td>Fee</td><td>$20 per apostille or authentication<Src href={PAGE} /></td></tr>
+        <tr><td>Payment</td><td>Cash, check or money order payable to the Wyoming Secretary of State. No cards; call or email for wire instructions.<Src href={FORM} label="form" /></td></tr>
+        <tr><td>Mail or courier</td><td>Herschler Building East, 122 W 25th St, Ste 100, Cheyenne, WY 82002-0020 (FedEx, UPS, USPS and others)<Src href={PAGE} /><Src href={FORM} label="form" /></td></tr>
+        <tr><td>In person</td><td>By appointment only; office hours 8:00 a.m. to 5:00 p.m. MST, Monday to Friday<Src href={PAGE} /></td></tr>
+        <tr><td>Return</td><td>Your prepaid, addressed envelope or shipping label, or pick-up when they call or email<Src href={FORM} label="form" /></td></tr>
+        <tr><td>Processing</td><td>—</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Which documents Wyoming accepts</h2>
+  <ul>
+    <li><strong>Public records</strong> must be certified by a Wyoming official, such as the State Registrar or a Clerk of Court.<Src href={FORM} label="form" /> See our <a href="/birth-certificate-apostille/">birth certificate</a> and <a href="/death-certificate-apostille/">death certificate</a> guides.</li>
+    <li><strong>Private documents</strong>, such as an operating agreement or a power of attorney, must be notarized by a Wyoming notarial officer.<Src href={FORM} label="form" /> See <a href="/power-of-attorney-apostille/">power of attorney apostille</a>, or <a href="/apostille-out-of-state-notary/">notarized in a different state</a> if your notary wasn’t a Wyoming notary.</li>
+    <li><strong>Wyoming business documents</strong> must be issued and certified by the Secretary of State’s Business Division; don’t send printed copies.<Src href={FORM} label="form" /></li>
+    <li><strong>Educational records</strong> must be notarized through the school’s registrar or notary officer.<Src href={FORM} label="form" /></li>
+  </ul>
+
+  <h2>Certified business documents cost extra</h2>
+  <p>If you need a certified business document with an apostille, add the certification fee to the $20 apostille fee: $20 more for a certificate of good standing or another business certificate, and $10 for certified articles up to 10 pages (call or email for longer filings). Business Division requests can take up to 15 business days.<Src href={FORM} label="form" /> Our <a href="/corporate-documents-apostille/">business documents guide</a> covers what foreign banks and registries usually ask for.</p>
+
+  <h2>School records step by step</h2>
+  <p>The registrar or another authorized faculty member certifies the student record with a signature and title (a school stamp or seal is accepted but not required). A Wyoming notary then notarizes that signature and attaches a notarial certificate. Mail it with the request form, $20 per authentication and a self-addressed, prepaid envelope.<Src href={SCHOOL} label="memo" /> The Secretary of State’s <a href={SCHOOL} target="_blank" rel="noopener">student records memo (PDF)</a> includes sample certification and notarial wording. More in our <a href="/diploma-transcript-apostille/">diploma and transcript guide</a>.</p>
+
+  <h2>Apostille or authentication</h2>
+  <p>You write the receiving country on the form, and the office issues the matching certificate.<Src href={FORM} label="form" /> Check the country on our <a href="/apostille-countries/">apostille by country</a> pages and see <a href="/apostille-vs-authentication/">apostille versus authentication</a>.</p>
+
+  <p>Nearby states: <a href="/colorado-apostille/">Colorado</a>, <a href="/utah-apostille/">Utah</a>, <a href="/idaho-apostille/">Idaho</a> and <a href="/nebraska-apostille/">Nebraska</a>. All state guides are on the <a href="/">home page</a>.</p>
+
+  <HelpCTA state="Wyoming" />
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={PAGE} target="_blank" rel="noopener">Wyoming Secretary of State: Apostilles / Authentications</a></li>
+    <li><a href={FORM} target="_blank" rel="noopener">Apostille/Authentication Request form (PDF)</a></li>
+    <li><a href={SCHOOL} target="_blank" rel="noopener">Student educational records memo and request form (PDF)</a></li>
+    <li><a href={HCCH_US} target="_blank" rel="noopener">HCCH: United States competent authorities</a></li>
+  </ul>
+  <p>All sources checked December 12, 2026.</p>
+</Base>

@@ -1,0 +1,67 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'How to get an apostille in North Dakota';
+const description = 'North Dakota apostilles and certifications cost $10 each plus a $5 record search for each different notary, from the Secretary of State in Bismarck, usually within 3 business days. How the fee adds up, the cover letter instead of a form, the free email pre-review, and the school-record acknowledgment.';
+const PAGE = 'https://www.sos.nd.gov/notary-apostille/apostille-and-certification';
+const HCCH_US = 'https://www.hcch.net/en/states/authorities/details3/?aid=353';
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/north-dakota-apostille/', dateModified: '2026-12-12', citation: [PAGE, HCCH_US], publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-12">
+  <h1>How to get an apostille in North Dakota</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Mail the original document, a letter naming the destination country, and $10 per authentication plus $5 for each record search to the North Dakota Office of the Secretary of State, 600 East Boulevard Avenue, Dept 108, Bismarck ND 58505-0500. Requests are usually processed within 3 business days.<Src href={PAGE} /></p></div>
+  <p class="lede">The North Dakota Secretary of State is the state’s competent authority under the Hague Apostille Convention.<Src href={HCCH_US} /> It authenticates documents notarized by a North Dakota notary public or certified copies of official North Dakota documents: an apostille for Hague Convention countries and a certification for all others.<Src href={PAGE} /></p>
+
+  <h2>At a glance</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Item</th><th>What the official pages say</th></tr></thead>
+      <tbody>
+        <tr><td>Issuing office</td><td>North Dakota Secretary of State, Licensing and Notary team; (701) 328-2900, sosnotary@nd.gov<Src href={PAGE} /></td></tr>
+        <tr><td>Fee</td><td>$10 per authentication, plus $5 per record search (one for each different notary signature)<Src href={PAGE} /></td></tr>
+        <tr><td>Form</td><td>None listed; send a letter naming the country<Src href={PAGE} /></td></tr>
+        <tr><td>Mail</td><td>North Dakota Office of the Secretary of State, 600 East Boulevard Avenue, Dept 108, Bismarck ND 58505-0500<Src href={PAGE} /></td></tr>
+        <tr><td>In person</td><td>Book online or call (701) 328-2900; appointments encouraged<Src href={PAGE} /></td></tr>
+        <tr><td>Processing</td><td>Usually within 3 business days if everything is in order<Src href={PAGE} /></td></tr>
+        <tr><td>Return</td><td>USPS first-class mail, or include a prepaid, pre-addressed label for overnight or priority return<Src href={PAGE} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>How the fee adds up</h2>
+  <p>Each authentication is $10, and the office also charges a $5 record search for each unique notary signature it has to look up.<Src href={PAGE} /> Using the office’s own examples:</p>
+  <ul>
+    <li>Two documents notarized by the same notary: $20 for the two authentications plus one $5 search, $25 in all.<Src href={PAGE} /></li>
+    <li>Two documents notarized by two different notaries: $20 plus two $5 searches ($10), $30 in all.<Src href={PAGE} /></li>
+  </ul>
+  <p>So if you have several papers to notarize, using one North Dakota notary for all of them keeps the search fee to $5.</p>
+
+  <h2>What to send</h2>
+  <ol>
+    <li><strong>Original documents</strong>: notarized by a North Dakota notary public, or a certified copy from the North Dakota entity that issued the record.<Src href={PAGE} /></li>
+    <li><strong>A letter</strong> saying which country the document is for.<Src href={PAGE} /></li>
+    <li><strong>Payment</strong> of $10 per authentication plus $5 per record search.<Src href={PAGE} /></li>
+  </ol>
+  <p>Before mailing originals, the office recommends emailing the documents and your contact information to sosnotary@nd.gov for a review, so problems are caught first.<Src href={PAGE} /></p>
+
+  <h2>School records</h2>
+  <p>For a diploma or transcript, the school’s principal (or someone with the same authority) signs an acknowledgment page before a notary listing the attached copies, such as a copy of the transcript or diploma, or an official letter with the school seal stating that the student met all the school’s requirements. Staple the acknowledgment to the copies and add a cover letter giving the destination country, a contact name and where to mail the result, plus the $10 and $5 fees.<Src href={PAGE} /> Our <a href="/diploma-transcript-apostille/">diploma and transcript guide</a> compares other states.</p>
+
+  <h2>Documents people send</h2>
+  <p>The Secretary of State lists business documents (bylaws, articles, certificates of good standing), birth, marriage and death certificates, powers of attorney, probate wills, judgments, divorce decrees, diplomas and transcripts, and overseas adoption papers.<Src href={PAGE} /> See our guides to <a href="/corporate-documents-apostille/">business documents</a>, <a href="/power-of-attorney-apostille/">power of attorney</a> and <a href="/birth-certificate-apostille/">birth certificates</a>. If your document was notarized outside North Dakota, see <a href="/apostille-out-of-state-notary/">notarized in a different state</a>.</p>
+  <p>Countries outside the Hague Convention may require more authentication after the state certification.<Src href={PAGE} /> Read <a href="/apostille-vs-authentication/">apostille versus authentication</a> and check your destination on the <a href="/apostille-countries/">apostille by country</a> pages.</p>
+
+  <p>Nearby states: <a href="/minnesota-apostille/">Minnesota</a>, <a href="/nebraska-apostille/">Nebraska</a>, <a href="/wyoming-apostille/">Wyoming</a> and <a href="/wisconsin-apostille/">Wisconsin</a>. All state guides are on the <a href="/">home page</a>.</p>
+
+  <HelpCTA state="North Dakota" />
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={PAGE} target="_blank" rel="noopener">North Dakota Secretary of State: Apostille and Certification</a></li>
+    <li><a href={HCCH_US} target="_blank" rel="noopener">HCCH: United States competent authorities</a></li>
+  </ul>
+  <p>All sources checked December 12, 2026.</p>
+</Base>
