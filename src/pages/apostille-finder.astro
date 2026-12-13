@@ -56,7 +56,7 @@ const schema = [
       <label><input type="radio" name="how" value="person" /> In person</label>
     </fieldset>
     <label>Number of documents<br/><input id="n" type="number" min="1" max="50" step="1" value="1" inputmode="numeric" style="width:100px;padding:8px;font-size:16px" /></label>
-    <label><input type="checkbox" id="same" /> All signed by the same official (changes the fee in California, Utah and Virginia)</label>
+    <label><input type="checkbox" id="same" /> All signed by the same official (changes the fee in California, North Dakota, Utah and Virginia)</label>
   </form>
 
   <div id="out" aria-live="polite" style="margin-top:1rem"><p class="note">Choose a state to see your steps.</p></div>
@@ -87,6 +87,8 @@ const schema = [
       if(f.kind==='az'){ if(how==='person') return {v:f.per*n+f.exp,t:n+' × $3 + $25 walk-in expedite fee (limit 6 documents)'}; return {v:f.per*n,t:n+' × $3'}; }
       if(f.kind==='ut'){ if(how==='person'){ if(same&&n>1) return {v:f.person+(n-1)*f.same,t:'$20 + '+(n-1)+' × $5 (same signer, in person)'}; return {v:f.person*n,t:n+' × $20 in person'}; } return {v:f.per*n,t:n+' × $5 by mail'}; }
       if(f.kind==='wi'){ if(how==='person') return {v:f.exp*n,t:n+' × $35 expedited walk-in'}; return {v:f.per*n,t:n+' × $10 standard (expedited is $35 each)'}; }
+      if(f.kind==='nd'){ var srch=same?1:n; return {v:f.per*n+f.search*srch,t:n+' × $10 + '+srch+' × $5 record search'+(same?' (same notary)':' (one per different notary)')}; }
+      if(f.kind==='sd'){ if(n>=10) return {v:f.bulk,t:'$250 flat for 10 or more documents'}; return {v:f.per*n,t:n+' × $25'}; }
       if(f.kind==='va'){ if(same&&n>1) return {v:f.per+(n-1)*f.extra,t:'$10 + '+(n-1)+' × $5 (same official, same date, same country)'}; return {v:f.per*n,t:n+' × $10'}; }
       return {v:null,t:'—'};
     }
