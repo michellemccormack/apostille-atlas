@@ -1,0 +1,68 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'How to get an apostille in Idaho';
+const description = 'Idaho apostilles and authentication certificates cost $10 per document from the Secretary of State in Boise. In-person service is by appointment only; mailed requests are processed daily as received. The request form, card payment and its $1 fee, school transcripts, and where FBI letters go instead.';
+const PAGE = 'https://sos.idaho.gov/apostille/';
+const FORM = 'https://archive.sos.idaho.gov/notary/apostille/apostille.pdf';
+const HCCH_US = 'https://www.hcch.net/en/states/authorities/details3/?aid=353';
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/idaho-apostille/', dateModified: '2026-12-12', citation: [PAGE, FORM, HCCH_US], publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-12">
+  <h1>How to get an apostille in Idaho</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Mail the certified copy or original Idaho-notarized document, the Apostille/Authentication Request form and $10 per document to Secretary of State’s Office, Attn: Notary Department, PO Box 83720, Boise ID 83720-0080.<Src href={PAGE} /> In person, apostilles are by appointment only, at (208) 334-2301 or online.<Src href={PAGE} /></p></div>
+  <p class="lede">The Idaho Secretary of State is the state’s competent authority under the Hague Apostille Convention.<Src href={HCCH_US} /> Its Notary Division issues apostilles for Hague Convention countries and authentication certificates for other countries, only for documents issued by Idaho officials or notarized by Idaho notaries.<Src href={PAGE} /></p>
+
+  <h2>At a glance</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Item</th><th>What the official pages say</th></tr></thead>
+      <tbody>
+        <tr><td>Issuing office</td><td>Idaho Secretary of State, Notary and Apostille Division; (208) 334-2301<Src href={PAGE} /><Src href={FORM} label="form" /></td></tr>
+        <tr><td>Fee</td><td>$10.00 per document (statutory fee)<Src href={PAGE} /></td></tr>
+        <tr><td>Payment</td><td>Check or money order payable to Secretary of State, or credit card. For cards, give an email or a text-capable phone number on the form and the office sends a payment link; Access Idaho adds a $1 non-refundable fee per card transaction.<Src href={FORM} label="form" /></td></tr>
+        <tr><td>Mail (USPS)</td><td>Secretary of State’s Office, Attn: Notary Department, PO Box 83720, Boise ID 83720-0080<Src href={PAGE} /></td></tr>
+        <tr><td>Overnight mail</td><td>Secretary of State’s Office, Attn: Notary Department, 450 N 4th Street, Boise ID 83702<Src href={PAGE} /></td></tr>
+        <tr><td>In person</td><td>By appointment only, Monday to Friday 8:00 a.m. to 12:00 p.m. and 2:00 to 4:00 p.m.<Src href={PAGE} /></td></tr>
+        <tr><td>Processing</td><td>Mailed requests are processed daily as received and returned by first-class mail<Src href={PAGE} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>What to send</h2>
+  <ol>
+    <li><strong>The document</strong>: a certified copy, or an original document notarized by an Idaho notary public.<Src href={PAGE} /></li>
+    <li><strong>The <a href={FORM} target="_blank" rel="noopener">Apostille/Authentication Request form (PDF)</a></strong> with the country where the document will be used, so the office uses the right certificate.<Src href={PAGE} /></li>
+    <li><strong>$10 per document.</strong><Src href={PAGE} /></li>
+    <li><strong>A pre-addressed, prepaid airbill</strong> if you want overnight return. The office can’t mail documents out of the country; for delivery abroad you must provide a prepaid airbill.<Src href={PAGE} /><Src href={FORM} label="form" /></li>
+  </ol>
+
+  <h2>Appointments in Boise</h2>
+  <p>The office doesn’t do walk-ins for apostilles: book online or call (208) 334-2301. No appointments are available between noon and 2:00 p.m. Depending on how many documents you bring, you may need to leave them and come back later. If you pay cash, don’t bring large bills; the office keeps limited change.<Src href={PAGE} /></p>
+
+  <h2>Specific documents</h2>
+  <ul>
+    <li><strong>School transcripts and diplomas</strong> must be signed by a school official and notarized, and only your school can provide that notarization.<Src href={PAGE} /> See our <a href="/diploma-transcript-apostille/">diploma and transcript guide</a>.</li>
+    <li><strong>Notarized outside Idaho?</strong> Idaho can’t help; contact the Secretary of State in the state where the notarization took place.<Src href={PAGE} /> Our <a href="/apostille-out-of-state-notary/">out-of-state notary guide</a> explains which office to use.</li>
+    <li><strong>FBI background checks</strong> go to the U.S. Department of State Office of Authentications, not the Idaho Secretary of State.<Src href={PAGE} /> See <a href="/criminal-background-check-apostille/">criminal background check apostille</a>.</li>
+    <li><strong>Several documents from one authority:</strong> the destination country decides whether each one needs its own apostille.<Src href={PAGE} /></li>
+  </ul>
+
+  <h2>Apostille or authentication</h2>
+  <p>An apostille is for countries in the Hague Convention; an authentication certificate is for those that aren’t.<Src href={PAGE} /> Check the country on our <a href="/apostille-countries/">apostille by country</a> pages and read <a href="/apostille-vs-authentication/">apostille versus authentication</a>.</p>
+
+  <p>Nearby states: <a href="/utah-apostille/">Utah</a>, <a href="/oregon-apostille/">Oregon</a>, <a href="/washington-apostille/">Washington</a> and <a href="/wyoming-apostille/">Wyoming</a>. All state guides are on the <a href="/">home page</a>.</p>
+
+  <HelpCTA state="Idaho" />
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={PAGE} target="_blank" rel="noopener">Idaho Secretary of State: Apostille &amp; Authentication</a></li>
+    <li><a href={FORM} target="_blank" rel="noopener">Apostille/Certificate of Authentication Request Form (PDF)</a></li>
+    <li><a href={HCCH_US} target="_blank" rel="noopener">HCCH: United States competent authorities</a></li>
+  </ul>
+  <p>All sources checked December 12, 2026.</p>
+</Base>

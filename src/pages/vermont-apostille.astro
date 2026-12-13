@@ -1,0 +1,67 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'How to get an apostille in Vermont';
+const description = 'Vermont apostilles and authentications cost $10 each from the Vermont State Archives and Records Administration (VSARA) in Middlesex, for the Secretary of State. Form VSARA-35, check or money order only, the registrar attestation for school records, and what VSARA won’t certify.';
+const PAGE = 'https://sos.vermont.gov/secretary-of-state-services/apostille-or-authentication';
+const FORM = 'https://outside.vermont.gov/dept/sos/Services/Apostille/vsara-35_apostillecertificateofauthenticationrequest.pdf';
+const HCCH_US = 'https://www.hcch.net/en/states/authorities/details3/?aid=353';
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/vermont-apostille/', dateModified: '2026-12-12', citation: [PAGE, FORM, HCCH_US], publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-12">
+  <h1>How to get an apostille in Vermont</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Send the Vermont document, a completed Apostille/Authentication Request Form (VSARA-35) and $10 per apostille or authentication, by check or money order payable to the Vermont Secretary of State, to the Vermont State Archives and Records Administration, 1078 U.S. Route 2 - Middlesex, Montpelier, VT 05633-7701.<Src href={PAGE} /> Cards and mailed cash aren’t accepted.<Src href={PAGE} /></p></div>
+  <p class="lede">The Vermont Secretary of State is the state’s competent authority under the Hague Apostille Convention.<Src href={HCCH_US} /> On the Secretary’s behalf, the Vermont State Archives and Records Administration (VSARA) issues apostilles and authentication certificates for Vermont notarized documents and Vermont certified public records. Which one you get depends on the country where the document will be used.<Src href={PAGE} /></p>
+
+  <h2>At a glance</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Item</th><th>What the official pages say</th></tr></thead>
+      <tbody>
+        <tr><td>Issuing office</td><td>Vermont State Archives and Records Administration (VSARA), for the Secretary of State; 802-828-3700, SOS.StatutoryFilings@vermont.gov<Src href={PAGE} /></td></tr>
+        <tr><td>Fee</td><td>$10 per apostille or authentication<Src href={PAGE} /></td></tr>
+        <tr><td>Payment</td><td>Check or money order payable to the Vermont Secretary of State, in U.S. dollars, drawn on a U.S. financial institution. No credit or debit cards; don’t mail cash.<Src href={PAGE} /><Src href={FORM} label="form" /></td></tr>
+        <tr><td>Mail</td><td>1078 U.S. Route 2 - Middlesex, Montpelier, VT 05633-7701, attention: Authentication Services<Src href={PAGE} /><Src href={FORM} label="form" /></td></tr>
+        <tr><td>In person or drop box</td><td>1078 U.S. Route 2, Middlesex (drop box available)<Src href={PAGE} /></td></tr>
+        <tr><td>Return</td><td>Standard USPS; include a prepaid label or envelope for tracked or expedited return<Src href={PAGE} /></td></tr>
+        <tr><td>Processing</td><td>—</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>What to send</h2>
+  <ol>
+    <li><strong>The document.</strong> A Vermont public record certified by its legal record custodian (original certification, not a duplicate), or a document notarized by a Vermont-commissioned notary with an original signature.<Src href={PAGE} /></li>
+    <li><strong>Form VSARA-35.</strong> The <a href={FORM} target="_blank" rel="noopener">Apostille/Certificate of Authentication Request (PDF)</a> asks for the country where the document will be used, whether it’s a certified public record or a notarized document, your contact details and the return address.<Src href={FORM} label="form" /></li>
+    <li><strong>$10 per document</strong> by check or money order.<Src href={FORM} label="form" /></li>
+  </ol>
+  <p>VSARA strongly encourages a preliminary review before you submit, because improperly notarized or certified documents are rejected. Email SOS.StatutoryFilings@vermont.gov to ask.<Src href={PAGE} /></p>
+
+  <h2>Rules that trip people up</h2>
+  <ul>
+    <li><strong>A notarized copy of a public record won’t work.</strong> VSARA won’t certify a notary’s certification of a Vermont public record; the record must be certified by its legal custodian.<Src href={PAGE} /> For a birth, marriage or death record, see our <a href="/birth-certificate-apostille/">birth certificate</a> and <a href="/marriage-certificate-apostille/">marriage certificate</a> guides.</li>
+    <li><strong>Vital records can be ordered with the authentication.</strong> Authentications can be ordered online if you order them at the same time as certified Vermont vital records through the state’s Vital Records Request Service.<Src href={PAGE} /></li>
+    <li><strong>School records need a registrar attestation.</strong> Academic documents must include a Vermont notarized attestation by the school registrar about the document’s authenticity.<Src href={PAGE} /> More on this in our <a href="/diploma-transcript-apostille/">diploma and transcript guide</a>.</li>
+    <li><strong>Court records</strong> must show the printed name of the court staff member who issued the certified copy and the date it was certified.<Src href={PAGE} /></li>
+    <li><strong>Federal and other-state documents go elsewhere.</strong> Federal documents go to the U.S. Department of State, and documents from another state are authenticated in that state.<Src href={PAGE} /> If your notary was commissioned in another state, see <a href="/apostille-out-of-state-notary/">notarized in a different state</a>.</li>
+    <li><strong>No certificates for U.S. territories,</strong> and documents about U.S. citizenship, allegiance, sovereignty or similar claims are refused.<Src href={PAGE} /></li>
+  </ul>
+
+  <h2>Apostille or authentication</h2>
+  <p>VSARA issues an apostille for countries in the Hague Convention and an authentication for others, based on the country you write on the form.<Src href={PAGE} /> Check the country on our <a href="/apostille-countries/">apostille by country</a> pages, and see <a href="/apostille-vs-authentication/">apostille versus authentication</a> for the extra embassy steps a non-Hague country may need.</p>
+
+  <p>Nearby states: <a href="/massachusetts-apostille/">Massachusetts</a>, <a href="/new-york-apostille/">New York</a>, <a href="/maine-apostille/">Maine</a> and <a href="/connecticut-apostille/">Connecticut</a>. All state guides are on the <a href="/">home page</a>.</p>
+
+  <HelpCTA state="Vermont" />
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={PAGE} target="_blank" rel="noopener">Vermont Secretary of State: Apostille or Authentication</a></li>
+    <li><a href={FORM} target="_blank" rel="noopener">VSARA-35 Apostille/Certificate of Authentication Request (PDF)</a></li>
+    <li><a href={HCCH_US} target="_blank" rel="noopener">HCCH: United States competent authorities</a></li>
+  </ul>
+  <p>All sources checked December 12, 2026.</p>
+</Base>

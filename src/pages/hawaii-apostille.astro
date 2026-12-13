@@ -1,0 +1,81 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'How to get an apostille in Hawaii';
+const description = 'Hawaii apostilles and certifications come from the Office of the Lieutenant Governor in Honolulu: $3 per document through December 31, 2026 and $5 from January 1, 2027. The online application, the Circuit Court step for notarized documents, the January 1, 2025 rule for vital records, and the 7 to 10 business day wait.';
+const PAGE = 'https://ltgov.hawaii.gov/application-for-apostille-or-certification-of-documents/';
+const FAQ = 'https://ltgov.hawaii.gov/apostilles-and-certifications-faqs/';
+const RULE = 'https://ltgov.hawaii.gov/wp-content/uploads/2026/05/Title-2-chapter-2-3-apostilles-certifications.pdf';
+const VITAL = 'https://health.hawaii.gov/vitalrecords/apostilles/';
+const HCCH_US = 'https://www.hcch.net/en/states/authorities/details3/?aid=353';
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/hawaii-apostille/', dateModified: '2026-12-12', citation: [PAGE, FAQ, RULE, HCCH_US], publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-12">
+  <h1>How to get an apostille in Hawaii</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Fill out the online application, print the Application Document it emails you, and send it with your document and $3 per document (unless you prepaid by card) to the Office of the Lieutenant Governor, State Capitol, 5th Floor, 415 S. Beretania St., Honolulu, HI 96813.<Src href={PAGE} /> The fee rises to $5 per document on January 1, 2027.<Src href={RULE} label="rule" /> Expect 7 to 10 business days; there is no expedited service.<Src href={PAGE} /></p></div>
+  <p class="lede">In Hawaii the Lieutenant Governor serves as Secretary of State and is the state’s competent authority under the Hague Apostille Convention.<Src href={HCCH_US} /> The office issues apostilles for Hague Convention countries and a certificate for countries that aren’t members.<Src href={PAGE} /></p>
+
+  <h2>At a glance</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Item</th><th>What the official pages say</th></tr></thead>
+      <tbody>
+        <tr><td>Issuing office</td><td>Office of the Lieutenant Governor; (808) 586-0255<Src href={FAQ} label="FAQ" /></td></tr>
+        <tr><td>Fee</td><td>$3 per document through December 31, 2026; $5 from January 1, 2027; non-refundable<Src href={RULE} label="rule" /><Src href={PAGE} /></td></tr>
+        <tr><td>Payment</td><td>Prepay by credit card on the online portal, or send cash, a cashier’s check or a money order. No personal checks.<Src href={FAQ} label="FAQ" /></td></tr>
+        <tr><td>Mail</td><td>Office of the Lieutenant Governor, State Capitol, 5th Floor, 415 S. Beretania St., Honolulu, HI 96813<Src href={PAGE} /></td></tr>
+        <tr><td>Walk-in or drop box</td><td>Monday to Friday, 7:45 a.m. to 4:30 p.m.<Src href={PAGE} /></td></tr>
+        <tr><td>Processing</td><td>Estimated 7 to 10 business days; no expedited service<Src href={PAGE} /></td></tr>
+        <tr><td>Return</td><td>USPS to the address on your application, unless you include a self-addressed prepaid envelope; or choose pick-up and they’ll call you<Src href={PAGE} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li><strong>Apply online.</strong> Start the application on the Lieutenant Governor’s portal. You can prepay by card or pay when you send the document. You’ll get an email receipt and, separately, a printable Application Document.<Src href={PAGE} /></li>
+    <li><strong>Print the Application Document</strong> and put it with your original document. If you prepaid, don’t send extra payment or the receipt.<Src href={PAGE} /></li>
+    <li><strong>Mail or drop off</strong> the application, the document and, if you didn’t prepay, $3 per document.<Src href={PAGE} /> The office says prepaying by card is the fastest route.<Src href={FAQ} label="FAQ" /></li>
+  </ol>
+
+  <h2>Birth, death and marriage certificates: check the date</h2>
+  <p>A certificate issued after January 1, 2025, signed by the State Registrar and embossed with the Department of Health seal, can go straight to the Lieutenant Governor.<Src href={PAGE} /> If your certificate is older, or you don’t have one, you must order a new one from the <a href={VITAL} target="_blank" rel="noopener">Hawaii Department of Health, Vital Records</a>. The Department of Health forwards it to the Lieutenant Governor for the apostille before it’s returned to you; if you prepay online, send your printed apostille application to the Department of Health with your certificate order.<Src href={PAGE} /> Our <a href="/birth-certificate-apostille/">birth certificate</a>, <a href="/marriage-certificate-apostille/">marriage certificate</a> and <a href="/death-certificate-apostille/">death certificate</a> guides cover other states.</p>
+
+  <h2>Notarized documents need a Circuit Court stop first</h2>
+  <p>Private documents such as a power of attorney, an affidavit or an educational record must be notarized by a Hawaii notary public, and then the notary’s signature must be certified by the Circuit Court Legal Documents Office in the circuit where the notary is registered. The Lieutenant Governor doesn’t keep notary registrations on file, so it won’t accept a notarized document without that court certification.<Src href={PAGE} /><Src href={FAQ} label="FAQ" /></p>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Circuit</th><th>Address</th></tr></thead>
+      <tbody>
+        <tr><td>Oʻahu (First Circuit)</td><td>777 Punchbowl Street, Honolulu HI 96813-5093<Src href={PAGE} /></td></tr>
+        <tr><td>Maui, Molokaʻi and Lānaʻi (Second Circuit)</td><td>2145 Main Street, Suite 106, Wailuku, HI 96793-1679<Src href={PAGE} /></td></tr>
+        <tr><td>Hawaiʻi Island (Third Circuit)</td><td>777 Kīlauea Avenue, Hilo, HI 96720-4212<Src href={PAGE} /></td></tr>
+        <tr><td>Kauaʻi (Fifth Circuit)</td><td>3970 Kaʻana Street, Līhuʻe, HI 96766<Src href={PAGE} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>If a document can’t be notarized directly, ask the notary about notarizing a copy, and check with the destination country that a notarized copy is acceptable.<Src href={PAGE} /><Src href={FAQ} label="FAQ" /> The notary must be a Hawaii notary public;<Src href={PAGE} /> if yours was commissioned in another state, see <a href="/apostille-out-of-state-notary/">notarized in a different state</a>.</p>
+
+  <h2>Other documents</h2>
+  <ul>
+    <li><strong>Hawaii state documents</strong> such as court orders, driving records, Bureau of Conveyances records and professional licenses need the state or department seal and the signature of the official custodian certifying the record or true copy.<Src href={PAGE} /></li>
+    <li><strong>FBI background checks</strong> are federal and go to the U.S. Department of State Office of Authentications.<Src href={FAQ} label="FAQ" /> See <a href="/criminal-background-check-apostille/">criminal background check apostille</a>.</li>
+  </ul>
+  <p>For a non-Hague country, the office issues a certificate instead of an apostille.<Src href={PAGE} /> Check your destination on our <a href="/apostille-countries/">apostille by country</a> pages and read <a href="/apostille-vs-authentication/">apostille versus authentication</a>.</p>
+
+  <p>Other western states: <a href="/california-apostille/">California</a>, <a href="/washington-apostille/">Washington</a>, <a href="/oregon-apostille/">Oregon</a> and <a href="/arizona-apostille/">Arizona</a>. All state guides are on the <a href="/">home page</a>.</p>
+
+  <HelpCTA state="Hawaii" />
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={PAGE} target="_blank" rel="noopener">Office of the Lieutenant Governor: Apostilles and Certification of Documents</a></li>
+    <li><a href={FAQ} target="_blank" rel="noopener">Apostilles and Certifications FAQs</a></li>
+    <li><a href={RULE} target="_blank" rel="noopener">Hawaii Administrative Rules, Title 2, Chapter 2-3: Apostilles and Certifications (PDF)</a></li>
+    <li><a href={HCCH_US} target="_blank" rel="noopener">HCCH: United States competent authorities</a></li>
+  </ul>
+  <p>All sources checked December 12, 2026.</p>
+</Base>
