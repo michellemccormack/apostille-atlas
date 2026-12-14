@@ -112,6 +112,12 @@ December 12, 2026 (Search Console check first: Kansas, Indiana and New Mexico "S
 - [x] Wyoming apostille (/wyoming-apostille/), from the Secretary of State page, request form and student records memo
 - [x] South Dakota apostille (/south-dakota-apostille/), from the Secretary of State page and request form
 
+December 13, 2026 (Search Console check first: Kansas, Indiana and New Mexico "Submitted and indexed"; the Dec 11 pages (Oklahoma, Arkansas, Mississippi) still "URL is unknown to Google" two days in and the Dec 12 pages (Vermont, Maine, Wyoming) one day in. None "Crawled - currently not indexed", but with only 3 of 9 checked pages indexed the night was capped at 3 pages):
+
+- [x] Delaware apostille (/delaware-apostille/), from the Division of Corporations apostille page, non-commercial request page, FAQ and August 2026 fee schedule
+- [x] Can you walk in for an apostille? (/apostille-walk-in-or-appointment/): walk-in, appointment-only and mail-only rules from 17 official state pages
+- [x] Notary good standing certificate (/notary-good-standing-certificate/), from Pennsylvania, Delaware, Virginia and Maryland official pages and the HCCH Convention text
+
 ## Queued (next first)
 
 ### Buyer-intent first (added 2026-12-07)
@@ -141,9 +147,9 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 
 - [x] Fix /texas-apostille/ source links: the Texas SOS redesigned its site, and statdoc/request.shtml, authfaqs.shtml and authinfo.shtml now 404 or redirect to a generic page (fixed Dec 6). Re-verified every Texas fact against https://www.sos.texas.gov/notary-and-apostille/request-an-apostille; the new page no longer states the "up to two weeks" mail time, so that claim was removed.
 
-- [ ] Illinois apostille (ilsos.gov unreachable from our network on Nov 22, 23, 24, 25, 27, and 28 and Dec 4, 5, 6, 7, 8, 10, 11 and 12, 2026; official page is https://www.ilsos.gov/departments/index/apostilles.html)
-- [ ] Ohio apostille (ohiosos.gov returned 403 Nov 23, 24, 25, and 27; on Nov 28 the redesigned site showed only a general page with no fee, address or form; 403 and fetch timeout Dec 4; 403 Dec 5, Dec 6, Dec 7, Dec 8, Dec 10, Dec 11 and Dec 12)
-- [ ] Federal documents: apostilles from the U.S. Department of State Office of Authentications (needs travel.state.gov, 403 again Nov 28, Dec 4, Dec 5, Dec 6, Dec 7, Dec 8, Dec 10, Dec 11 and Dec 12; Form DS-4194 at eforms.state.gov loads and gives $20 per document)
+- [ ] Illinois apostille (ilsos.gov unreachable from our network on Nov 22, 23, 24, 25, 27, and 28 and Dec 4, 5, 6, 7, 8, 10, 11, 12 and 13, 2026; official page is https://www.ilsos.gov/departments/index/apostilles.html)
+- [ ] Ohio apostille (ohiosos.gov returned 403 Nov 23, 24, 25, and 27; on Nov 28 the redesigned site showed only a general page with no fee, address or form; 403 and fetch timeout Dec 4; 403 Dec 5, Dec 6, Dec 7, Dec 8, Dec 10, Dec 11, Dec 12 and Dec 13)
+- [ ] Federal documents: apostilles from the U.S. Department of State Office of Authentications (needs travel.state.gov, 403 again Nov 28, Dec 4, Dec 5, Dec 6, Dec 7, Dec 8, Dec 10, Dec 11, Dec 12 and Dec 13; Form DS-4194 at eforms.state.gov loads and gives $20 per document)
 - [ ] FBI background check apostille (FBI Identity History Summary plus State Department; needs fbi.gov and travel.state.gov, both refused us Dec 4)
 - ~~Birth certificate apostille: which office issues it, state by state, from the official pages already cited~~ moved up to B5 (2026-12-07)
 - ~~Diploma and transcript apostilles: the notarization rule in each covered state~~ moved up to B6 (2026-12-07)
@@ -157,12 +163,12 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 - [ ] Apostille fees and processing times compared across covered states
 - ~~Apostille on a copy of a U.S. passport (notary-certified copy rules by state)~~ moved up to B7 (2026-12-07)
 - [ ] Single status affidavit / certificate of no impediment for marriage abroad
-- [ ] Nevada apostille (Secretary of State; e-Register listed by the HCCH; nvsos.gov served a bot check Dec 4 and Dec 12; the official request form PDF on bizhub.nv.gov loads but the fee and processing page does not)
+- [ ] Nevada apostille (Secretary of State; e-Register listed by the HCCH; nvsos.gov served a bot check Dec 4, Dec 12 and Dec 13; the official request form PDF on bizhub.nv.gov loads but the fee and processing page does not)
 - [x] (Shipped Dec 9 as /e-apostille/) e-Apostilles: which U.S. states issue them and whether the destination must accept them (HCCH e-APP chart and Notice on the Acceptance of e-Apostilles)
 - [ ] Apostille for documents going to India (official Indian embassy or consulate pages)
 - [ ] Apostille for a U.S. document going to the Philippines (HCCH status plus Philippine embassy page)
 - ~~Apostilling a document notarized in a different state from where you live (which state's office handles it)~~ moved up to B8 (2026-12-07)
-- [ ] Iowa apostille (Secretary of State; sos.iowa.gov returned 403 Dec 6 and Dec 12)
+- [ ] Iowa apostille (Secretary of State; sos.iowa.gov returned 403 Dec 6, Dec 12 and Dec 13)
 - [x] Louisiana apostille (shipped Dec 9 as /louisiana-apostille/)
 - [ ] Apostille for a document going to Germany (HCCH status plus official German mission pages on U.S. documents)
 - [ ] Apostille for a U.S. document going to Brazil (HCCH status plus Brazilian consulate pages)
@@ -170,11 +176,11 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 - [ ] Apostille for documents going to South Korea (HCCH status plus official Korean embassy or consulate pages)
 - [x] (Shipped Dec 9 as /death-certificate-apostille/) Death certificate apostille for estates abroad: which office signs and which state apostilles it (official state pages; several already note state-registrar signature rules)
 - [ ] School transcript from an out-of-state school: which state apostilles it (Washington, Virginia, Connecticut and Georgia pages already address this)
-- [ ] Delaware apostille (Division of Corporations; https://corp.delaware.gov/apost_info/ loaded Dec 8: Delaware notaries and officials only, no remote or electronic notarizations, no photocopies; still need fee and address from an official page)
+- [x] Delaware apostille (shipped Dec 13 as /delaware-apostille/; Division of Corporations; https://corp.delaware.gov/apost_info/ loaded Dec 8: Delaware notaries and officials only, no remote or electronic notarizations, no photocopies; still need fee and address from an official page)
 - [ ] Driver's license copy apostille (skipped Dec 9: only WA, TX and GA address it, and it would mostly repeat /passport-copy-apostille/; fold into that page instead; Washington: notarized copy or a Department of Licensing abstract within 30 days; Texas and Georgia copy rules; official pages already cited)
 - [ ] Certificate of naturalization apostille (federal: certified true copy from DHS, then the U.S. Department of State; Colorado's page explains this; needs travel.state.gov for the federal step)
 - [x] (Shipped Dec 9 as /criminal-background-check-apostille/) Criminal background check apostille: state and local checks (Georgia GBI and police, South Carolina SLED, Kentucky notarized checks; FBI checks go federal)
-- [ ] Notary good standing certificate: when a country asks for proof of the notary's appointment (Delaware and Pennsylvania official pages)
+- [x] (Shipped Dec 13 as /notary-good-standing-certificate/) Notary good standing certificate: when a country asks for proof of the notary's appointment (Delaware and Pennsylvania official pages)
 - [x] Arkansas apostille (shipped Dec 11 as /arkansas-apostille/)
 - [x] West Virginia apostille (shipped Dec 11 as /west-virginia-apostille/)
 - [x] Rhode Island apostille (shipped Dec 11 as /rhode-island-apostille/; current pages are under sos.ri.gov/Divisions/NotaryPublic/Apostilles)
@@ -189,9 +195,12 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 - [ ] Notarized school records: the registrar short-form statement states publish (Indiana publishes a sample; compare Kansas, Kentucky and others already cited)
 - [x] Nebraska apostille (shipped Dec 11 as /nebraska-apostille/)
 - [x] Mississippi apostille (shipped Dec 11 as /mississippi-apostille/)
-- [ ] New Hampshire apostille (Secretary of State; sos.nh.gov returned 403 Dec 12)
-- [ ] Montana apostille (Secretary of State; sosmt.gov returned 403 Dec 12)
-- [ ] Alaska apostille (Lieutenant Governor; ltgov.alaska.gov gave no response Dec 12; HCCH lists the Lieutenant Governor, Attorney General and Clerk of the Appellate Courts)
+- [ ] New Hampshire apostille (Secretary of State; sos.nh.gov returned 403 Dec 12 and Dec 13)
+- [ ] Montana apostille (Secretary of State; sosmt.gov returned 403 Dec 12 and Dec 13)
+- [ ] Alaska apostille (Lieutenant Governor; ltgov.alaska.gov gave no response Dec 12 and Dec 13; HCCH lists the Lieutenant Governor, Attorney General and Clerk of the Appellate Courts)
 - [ ] Hawaii vital records apostille before and after January 1, 2025: reorder rule from the Department of Health apostille page (only if a reader question shows up; otherwise fold into /birth-certificate-apostille/)
 - [ ] Record search and per-notary fees: states that charge by notary or signer rather than by document (North Dakota $5 search, Nebraska per notarization; official pages already cited)
-- [ ] Apostille appointment-only states: where you can't walk in (Idaho, Wyoming, South Dakota expedited, North Dakota encouraged; official pages already cited)
+- [x] (Shipped Dec 13 as /apostille-walk-in-or-appointment/) Apostille appointment-only states: where you can't walk in (Idaho, Wyoming, South Dakota expedited, North Dakota encouraged; official pages already cited)
+- [ ] Apostille for adoption paperwork: states with special adoption pricing (Oklahoma $10 per adoption apostille, Delaware's $30 personal-use total, Louisiana $10, Indiana free; official pages already cited) (added Dec 13)
+- [ ] Same-day apostille: which state offices finish mailed requests within a day (Delaware typically same business day by mail, Missouri handbook same-day or next-day; official pages only) (added Dec 13)
+- [ ] Apostille drop boxes: states with a drop box instead of a counter (Virginia 400 East Cary Street, Hawaii State Capitol, Vermont Middlesex, Texas bulk drop box; official pages already cited) (added Dec 13)

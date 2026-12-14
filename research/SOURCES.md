@@ -518,3 +518,43 @@ South Dakota (/south-dakota-apostille/), checked 2026-12-12:
 All seven: https://www.hcch.net/en/states/authorities/details3/?aid=353 (U.S. competent authorities list includes each state), loaded Dec 12.
 
 Not reachable December 12, 2026 (so not used): ilsos.gov (no response), ohiosos.gov (403), travel.state.gov (403), sos.iowa.gov (403), nvsos.gov apostille page and instructions packet (bot check page), sos.nh.gov (403), sosmt.gov (403), ltgov.alaska.gov (no response).
+
+## December 13, 2026
+
+Search Console check first (URL Inspection, sc-domain:apostillesteps.com, checked 2026-12-13): kansas, indiana and new-mexico apostille pages (Dec 10) "Submitted and indexed" (crawled Dec 11); oklahoma, arkansas and mississippi (Dec 11) still "URL is unknown to Google" two days after publishing; vermont, maine and wyoming (Dec 12) "URL is unknown to Google" after one day. None "Crawled - currently not indexed". Only 3 of 9 checked pages indexed (below the ~90% guide), so tonight was capped at 3 pages.
+
+Delaware (/delaware-apostille/), checked 2026-12-13:
+- https://corp.delaware.gov/apost_info/ (apostille vs authentication; Notary Good Standing certificate; commercial vs non-commercial definitions; Delaware notary or Delaware public official; English translation, both versions notarized; English-only certificates; each Secretary of State filing certified separately, no one-cover certification; no remote or electronic notarizations; publicly recorded documents must be official copies, never notarized; no out-of-state, federal, photocopied, foreign or U.S.-domestic-use documents, territories excepted)
+- https://corp.delaware.gov/submitting-non-commercial-documents-for-apostille-or-authentication/ (mail to John G. Townsend Bldg., 401 Federal Street, Suite 4, Dover, DE 19901 with cover memo stating purpose and country; mail typically same business day; first-class return unless prepaid Priority USPS, FedEx or UPS envelope; (302) 739-3073; in person by appointment (302) 739-3077, personal documents typically same business day; $30 for any documents presented simultaneously for personal use; commercial $30 per document with expedite option; may refuse citizenship/sovereignty-type documents)
+- https://corpfiles.delaware.gov/Fee_Schedule/AugustFee2026.pdf (revised August 1, 2026: apostille/authentication commercial $30 each, same day $50, 24-hour $40; natural person non-commercial $30 for 1 or more, expedite exempt; Priority 1 (1-hour) $1000 and Priority 2 (2-hour) $500 per document/request)
+- https://corp.delaware.gov/faqs/ (Delaware notary, certified Delaware vital records, official state documents such as background checks; $30 personal-use pricing for adoptions; mailed requests typically same business day; hand-delivered completed within 2 hours)
+- https://www.hcch.net/en/states/authorities/details3/?aid=353 (Delaware: Secretary of State; Acting Secretary of State; e-Register listed)
+- The validate URL in our data (icis.corp.delaware.gov/ecorp2/services/validate) loaded with no readable text (script page), so the page links our verify guide instead.
+
+Can you walk in for an apostille? (/apostille-walk-in-or-appointment/), checked 2026-12-13:
+- https://www.pa.gov/services/dos/get-document-certifications---apostilles (walk-ins 8:30-4:30 Mon-Fri, processed while you wait, arrive by 4 p.m.; 10-document walk-in limit, drop-off 1-3 hours; North Office Building, 401 North Street, Room 201, Harrisburg)
+- https://oklahoma.gov/sos/businesses/business-services/apostilles.html (no appointment; walk-in, while you wait, about 15 minutes per document) and https://oklahoma.gov/sos/businesses/business-services/faqs.html (no appointment; 10-15 minutes per document)
+- https://sos.nebraska.gov/business-services/apostilles-and-authentications (walk-ins handled immediately and completed that day)
+- https://sos.wv.gov/business/apostilles-and-authentications/authentication-documents-international-use (in person 8:30-5 Mon-Fri; walk-ins usually within minutes)
+- https://os.dc.gov/service/authentications (ONCA Walk In Service Center 9-1 Mon-Fri, no appointment, same day, same cost as mail)
+- https://ltgov.hawaii.gov/application-for-apostille-or-certification-of-documents/ (walk-in or drop box Mon-Fri 7:45-4:30; 7 to 10 business days; no expedite)
+- https://www.sos.texas.gov/notary-and-apostille/request-an-apostille (appointments Tue-Thu, walk-in Mon and Fri, 8-5 Central; same day; 10 documents per day; bulk drop box up to 72 hours)
+- https://www.in.gov/sos/business/apostilleauthentication/ (appointment: up to 10 documents while you wait; without: up to 5; 2 North Meridian Street, Indianapolis)
+- https://www.sos.nd.gov/notary-apostille/apostille-and-certification (book online, call (701) 328-2900 or stop by; appointment encouraged)
+- https://www.maine.gov/sos/corporations-commissions/authentications-and-apostilles (appointment at 207-624-7752 for more than 5 documents; 10-15 business days)
+- https://www.commonwealth.virginia.gov/official-documents/authentications/how-to-submit/ (appointment only Mon-Thu, booked online Fridays 10:00 a.m. for next week; 10 documents; no appointment, not seen; drop box at 400 East Cary Street, 5-7 business days)
+- https://sos.maryland.gov/Certifications/Pages/default.aspx (walk-in service for certifications no longer available; no further appointments due to construction; "Apostilles are mail in only")
+- https://sos.idaho.gov/apostille/ (appointment only; book online or (208) 334-2301; 8-12 and 2-4, none 12-2)
+- https://sos.wyo.gov/Services/Authentication.aspx (in-person by appointment only; 307.777.7370, Apostilles@wyo.gov)
+- https://corp.delaware.gov/submitting-non-commercial-documents-for-apostille-or-authentication/ and https://corp.delaware.gov/faqs/ (as above)
+- https://sdsos.gov/general-services/apostilles-authentications.aspx (drop-off/pick-up 9-4 Mon-Fri, most 1-2 business days; expedited appointments only, 10-document limit, $50 expedite fee may be added; no walk-in appointments)
+
+Notary good standing certificate (/notary-good-standing-certificate/), checked 2026-12-13:
+- https://www.pa.gov/services/dos/get-document-certifications---apostilles (Certificate of Good Standing for Notary Public: proof of a PA notary's appointment for another state or country; check requirements first; letter with notary's full name, commission ID if known, requester name and address, $15 per certificate; apostilles not issued for U.S.-only use)
+- https://www.pa.gov/agencies/dos/programs/document-certification (mail address Apostilles & Certifications, North Office Building, Room 201, 401 North Street, Harrisburg, PA 17120-0029; (717) 787-5280; RA-CERTIFICATIONS@pa.gov; $15 good standing per certificate)
+- https://corp.delaware.gov/apost_info/ (Notary Good Standing signed by the Secretary of State; proof of appointment; check with the territory or country first; no fee shown on the page, so no fee given)
+- https://www.commonwealth.virginia.gov/official-documents/authentications/ (authentication not necessary or valid within the U.S. and territories; contact the courthouse where the notary took the oath for a Notary Certification of Good Standing)
+- https://sos.maryland.gov/Certifications/Pages/default.aspx (notarized document to the Clerk of the Circuit Court in the notary's county, then Secretary of State in Annapolis; school-records steps describe the Clerk certifying the notary is in good standing)
+- https://www.hcch.net/en/instruments/conventions/full-text/?cid=41 (Article 5: apostille certifies signature, capacity of signer and seal or stamp)
+
+Not reachable December 13, 2026 (so not used): ilsos.gov (no response), ohiosos.gov (403), travel.state.gov (403), sos.iowa.gov (403), nvsos.gov apostille page (Incapsula bot check), sos.nh.gov (403), sosmt.gov (403), ltgov.alaska.gov (no response).
