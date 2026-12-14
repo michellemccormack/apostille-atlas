@@ -622,4 +622,18 @@ export const STATES = {
     },
     nonHague: 'An authentication, from the same office for the same fee.',
   },
+  'Delaware': {
+    page: '/delaware-apostille/', src: 'https://corp.delaware.gov/submitting-non-commercial-documents-for-apostille-or-authentication/',
+    office: 'Delaware Department of State, Division of Corporations',
+    fee: { kind: 'de', per: 30, text: '$30 for all personal-use documents presented together; $30 per document for commercial use' },
+    mail: { ok: true, addr: 'Division of Corporations, John G. Townsend Bldg., 401 Federal Street, Suite 4, Dover, DE 19901', time: 'Typically the same business day', notes: 'Include a cover memo stating the purpose of the request and the destination country. Returned by first-class mail unless you include a prepaid Priority USPS, FedEx or UPS envelope.' },
+    person: { ok: true, where: 'Dover, by appointment: call (302) 739-3077', time: 'Personal documents: typically the same business day', notes: '' },
+    general: 'Documents signed by a Delaware notary or a Delaware public official, and documents filed with the Secretary of State. No remote or electronic notarizations, photocopies, out-of-state or federal documents.',
+    docs: {
+      notarized: 'Notarized on paper by a Delaware notary; remotely or electronically notarized documents are refused. Foreign-language documents need an English translation, and both versions must be notarized.',
+      vital: 'A certified copy of a Delaware vital record; publicly recorded documents must be official copies from the issuing Delaware official and are never notarized.',
+      business: 'Each document filed with the Secretary of State must be certified separately; one-cover certifications are not accepted.',
+    },
+    nonHague: 'An authentication, from the same office; some countries then require the U.S. Department of State.',
+  },
 };
