@@ -1,0 +1,112 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Can you walk in for an apostille? Same-day and appointment rules by state';
+const description = 'Some state apostille offices take walk-ins and finish while you wait; others are appointment-only or drop-off only. What 17 official state pages say, from Pennsylvania’s while-you-wait counter to Virginia’s Friday booking window and Maryland’s mail-only rule.';
+const S = {
+  ok: 'https://oklahoma.gov/sos/businesses/business-services/apostilles.html',
+  okfaq: 'https://oklahoma.gov/sos/businesses/business-services/faqs.html',
+  ne: 'https://sos.nebraska.gov/business-services/apostilles-and-authentications',
+  wv: 'https://sos.wv.gov/business/apostilles-and-authentications/authentication-documents-international-use',
+  dc: 'https://os.dc.gov/service/authentications',
+  tx: 'https://www.sos.texas.gov/notary-and-apostille/request-an-apostille',
+  in: 'https://www.in.gov/sos/business/apostilleauthentication/',
+  de: 'https://corp.delaware.gov/submitting-non-commercial-documents-for-apostille-or-authentication/',
+  defaq: 'https://corp.delaware.gov/faqs/',
+  id: 'https://sos.idaho.gov/apostille/',
+  wy: 'https://sos.wyo.gov/Services/Authentication.aspx',
+  sd: 'https://sdsos.gov/general-services/apostilles-authentications.aspx',
+  nd: 'https://www.sos.nd.gov/notary-apostille/apostille-and-certification',
+  me: 'https://www.maine.gov/sos/corporations-commissions/authentications-and-apostilles',
+  pa: 'https://www.pa.gov/services/dos/get-document-certifications---apostilles',
+  va: 'https://www.commonwealth.virginia.gov/official-documents/authentications/how-to-submit/',
+  md: 'https://sos.maryland.gov/Certifications/Pages/default.aspx',
+  hi: 'https://ltgov.hawaii.gov/application-for-apostille-or-certification-of-documents/',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-walk-in-or-appointment/', dateModified: '2026-12-13', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-13">
+  <h1>Can you walk in for an apostille?</h1>
+  <div class="answer"><p><strong>Short answer:</strong> It depends on the state. Pennsylvania, Oklahoma, Nebraska, West Virginia and Washington, D.C. take walk-ins and usually finish the same day, often while you wait.<Src href={S.pa} /><Src href={S.okfaq} /><Src href={S.ne} /><Src href={S.wv} /><Src href={S.dc} /> Virginia, Idaho and Wyoming see in-person customers by appointment only, South Dakota takes no walk-in appointments, and Maryland’s walk-in service is no longer available.<Src href={S.va} /><Src href={S.id} /><Src href={S.wy} /><Src href={S.sd} /><Src href={S.md} /> Check your state’s rule before you drive to the capital.</p></div>
+  <p class="lede">In every state, the apostille comes from one state office, usually in the capital, and only that state can apostille its own documents (see <a href="/apostille-out-of-state-notary/">notarized in a different state?</a>). If you’re short on time, the in-person rules below decide whether you can leave with the apostille the same day. Everything here is from each office’s own page, checked December 13, 2026.</p>
+
+  <h2>Walk in, no appointment</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>State</th><th>Where</th><th>What the office says</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/pennsylvania-apostille/">Pennsylvania</a></td><td>Office of Notaries, Commissions and Legislation, North Office Building, 401 North Street, Room 201, Harrisburg</td><td>Walk-ins 8:30 a.m. to 4:30 p.m. Monday to Friday, processed while you wait; arrive by 4 p.m. Limit of 10 documents per walk-in customer; more than that are dropped off and ready in 1 to 3 hours.<Src href={S.pa} /></td></tr>
+        <tr><td><a href="/oklahoma-apostille/">Oklahoma</a></td><td>Secretary of State, Oklahoma City</td><td>No appointment needed; processed while you wait, typically about 15 minutes per document.<Src href={S.ok} /> The FAQ says 10 to 15 minutes per document, depending on the line.<Src href={S.okfaq} label="FAQ" /></td></tr>
+        <tr><td><a href="/nebraska-apostille/">Nebraska</a></td><td>Secretary of State, Lincoln</td><td>Walk-in requests are handled immediately by a staff member and completed that day.<Src href={S.ne} /></td></tr>
+        <tr><td><a href="/west-virginia-apostille/">West Virginia</a></td><td>Secretary of State, Charleston</td><td>In person 8:30 a.m. to 5 p.m. Monday to Friday; walk-in customers are usually served within minutes, depending on the number of documents.<Src href={S.wv} /></td></tr>
+        <tr><td><a href="/district-of-columbia-apostille/">Washington, D.C.</a></td><td>ONCA Walk In Service Center</td><td>9 a.m. to 1 p.m. Monday to Friday except holidays; no appointment, same-day service, same price as mail.<Src href={S.dc} /></td></tr>
+        <tr><td><a href="/hawaii-apostille/">Hawaii</a></td><td>Lieutenant Governor, State Capitol, Honolulu</td><td>Walk-in or drop box, Monday to Friday 7:45 a.m. to 4:30 p.m., but processing is estimated at 7 to 10 business days and there’s no expedited service.<Src href={S.hi} /> Walking in here saves postage, not time.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Walk in on some days, or with a smaller limit</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>State</th><th>Where</th><th>What the office says</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/austin-apostille/">Texas</a></td><td>Secretary of State, Austin</td><td>Appointments required Tuesday, Wednesday and Thursday; walk in without one on Monday and Friday, 8:00 a.m. to 5:00 p.m. Central. Same-day service, up to 10 documents per person, company or transaction a day; for more, use the bulk drop box (up to 72 hours).<Src href={S.tx} /></td></tr>
+        <tr><td><a href="/indiana-apostille/">Indiana</a></td><td>Secretary of State, Indianapolis</td><td>With an appointment, up to 10 documents while you wait; without one, up to 5. For more, book an appointment or leave a self-addressed, stamped envelope.<Src href={S.in} /></td></tr>
+        <tr><td><a href="/north-dakota-apostille/">North Dakota</a></td><td>Secretary of State, Bismarck</td><td>You can book online, call (701) 328-2900, or stop by during business hours; the office encourages an appointment if you plan to visit.<Src href={S.nd} /></td></tr>
+        <tr><td><a href="/maine-apostille/">Maine</a></td><td>Secretary of State, Augusta</td><td>Call 207-624-7752 for an appointment if you have more than five documents.<Src href={S.me} /> The page gives 10 to 15 business days as the processing time for apostilles and authentications.<Src href={S.me} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Appointment only, or no walk-ins</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>State</th><th>Where</th><th>What the office says</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/virginia-apostille/">Virginia</a></td><td>Secretary of the Commonwealth, Richmond</td><td>Appointment only, Monday to Thursday, booked online only on Fridays at 10:00 a.m. for the next week; up to 10 documents. Without an appointment you won’t be seen, but you can use the drop box at 400 East Cary Street (returned in 5 to 7 business days).<Src href={S.va} /></td></tr>
+        <tr><td><a href="/maryland-apostille/">Maryland</a></td><td>Secretary of State, Annapolis</td><td>The page says walk-in service for certifications is no longer available and no further appointments are being offered because of building construction, and it states that apostilles are mail-in only.<Src href={S.md} /></td></tr>
+        <tr><td><a href="/idaho-apostille/">Idaho</a></td><td>Secretary of State, Boise</td><td>By appointment only; book online or call (208) 334-2301. Appointments 8:00 a.m. to 12:00 p.m. and 2:00 to 4:00 p.m., none between noon and 2.<Src href={S.id} /></td></tr>
+        <tr><td><a href="/wyoming-apostille/">Wyoming</a></td><td>Secretary of State, Cheyenne</td><td>In-person requests by appointment only: call 307.777.7370 or email Apostilles@wyo.gov.<Src href={S.wy} /></td></tr>
+        <tr><td><a href="/delaware-apostille/">Delaware</a></td><td>Division of Corporations, Dover</td><td>Make an appointment at (302) 739-3077 to hand-deliver documents; personal documents are typically processed the same business day.<Src href={S.de} /> The FAQ says hand-delivered personal requests are completed within 2 hours.<Src href={S.defaq} label="FAQ" /></td></tr>
+        <tr><td><a href="/south-dakota-apostille/">South Dakota</a></td><td>Secretary of State, Pierre</td><td>Drop-off and pick-up Monday to Friday, 9:00 a.m. to 4:00 p.m., most orders done in 1 to 2 business days. Same-visit service is by expedited appointment only (10 documents per request, a $50 expedite fee may be added); no walk-in appointments.<Src href={S.sd} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Before you go</h2>
+  <ul>
+    <li><strong>Get the document right first.</strong> A walk-in counter can’t fix a missing notarial certificate or an uncertified copy; it will just hand the document back. Check the document rules on your <a href="/">state’s guide</a>, and the <a href="/birth-certificate-apostille/">birth certificate</a> or <a href="/diploma-transcript-apostille/">diploma and transcript</a> guides if that’s what you’re bringing.</li>
+    <li><strong>Notarize before you travel.</strong> If your document needs a notary, have it notarized by a notary commissioned in the same state as the apostille office. Some states accept remote online notarizations and some don’t; our <a href="/online-notarization-for-apostille/">online notarization guide</a> and <a href="/power-of-attorney-apostille/">power of attorney guide</a> cover which.</li>
+    <li><strong>Check the fee and payment rules.</strong> Fees and accepted payments vary by state; see <a href="/apostille-fees-and-processing-times-by-state/">apostille fees and processing times by state</a> or the <a href="/apostille-finder/">apostille finder</a>.</li>
+    <li><strong>Know whether you need an apostille or an authentication.</strong> That depends on the destination country; see <a href="/apostille-vs-authentication/">apostille versus authentication</a>.</li>
+  </ul>
+
+  <h2>Can’t get to the capital?</h2>
+  <p>Every office on this page also takes requests by mail. If the deadline is tight or the capital is far away, an apostille service can handle the trip for you.</p>
+
+  <HelpCTA />
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.pa} target="_blank" rel="noopener">Pennsylvania Department of State: Get document certifications (apostilles)</a></li>
+    <li><a href={S.va} target="_blank" rel="noopener">Virginia Secretary of the Commonwealth: How to submit authentications</a></li>
+    <li><a href={S.md} target="_blank" rel="noopener">Maryland Secretary of State: Certifications</a></li>
+    <li><a href={S.ok} target="_blank" rel="noopener">Oklahoma Secretary of State: Apostilles</a> and <a href={S.okfaq} target="_blank" rel="noopener">FAQs</a></li>
+    <li><a href={S.ne} target="_blank" rel="noopener">Nebraska Secretary of State: Apostilles and Authentications</a></li>
+    <li><a href={S.wv} target="_blank" rel="noopener">West Virginia Secretary of State: Authentication of documents for international use</a></li>
+    <li><a href={S.dc} target="_blank" rel="noopener">D.C. Office of the Secretary: Authentications</a></li>
+    <li><a href={S.hi} target="_blank" rel="noopener">Hawaii Lieutenant Governor: Application for apostille or certification</a></li>
+    <li><a href={S.tx} target="_blank" rel="noopener">Texas Secretary of State: Request an apostille</a></li>
+    <li><a href={S.in} target="_blank" rel="noopener">Indiana Secretary of State: Apostille and authentication</a></li>
+    <li><a href={S.nd} target="_blank" rel="noopener">North Dakota Secretary of State: Apostille and certification</a></li>
+    <li><a href={S.me} target="_blank" rel="noopener">Maine Secretary of State: Authentications and apostilles</a></li>
+    <li><a href={S.id} target="_blank" rel="noopener">Idaho Secretary of State: Apostille</a></li>
+    <li><a href={S.wy} target="_blank" rel="noopener">Wyoming Secretary of State: Apostilles / Authentications</a></li>
+    <li><a href={S.de} target="_blank" rel="noopener">Delaware Division of Corporations: Non-commercial apostille requests</a> and <a href={S.defaq} target="_blank" rel="noopener">FAQ</a></li>
+    <li><a href={S.sd} target="_blank" rel="noopener">South Dakota Secretary of State: Apostilles and authentications</a></li>
+  </ul>
+  <p>All sources checked December 13, 2026.</p>
+</Base>

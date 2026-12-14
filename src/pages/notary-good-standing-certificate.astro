@@ -1,0 +1,65 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Notary good standing certificate: what it is and when you need one';
+const description = 'Asked for proof that your notary was commissioned? A notary good standing certificate comes from the state, or in some states the county court. How Pennsylvania, Delaware, Virginia and Maryland handle it, and when an apostille already covers it.';
+const PA = 'https://www.pa.gov/services/dos/get-document-certifications---apostilles';
+const PA_PROG = 'https://www.pa.gov/agencies/dos/programs/document-certification';
+const DE = 'https://corp.delaware.gov/apost_info/';
+const VA = 'https://www.commonwealth.virginia.gov/official-documents/authentications/';
+const MD = 'https://sos.maryland.gov/Certifications/Pages/default.aspx';
+const HCCH_TEXT = 'https://www.hcch.net/en/instruments/conventions/full-text/?cid=41';
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/notary-good-standing-certificate/', dateModified: '2026-12-13', citation: [PA, PA_PROG, DE, VA, MD, HCCH_TEXT], publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-13">
+  <h1>Notary good standing certificate: what it is and when you need one</h1>
+  <div class="answer"><p><strong>Short answer:</strong> A notary good standing certificate is a state’s written proof that the notary who signed your document holds a valid commission. Another state or a foreign country may ask for one when you file a notarized document there.<Src href={PA} /> In Pennsylvania you request it by letter for $15 per certificate.<Src href={PA} /> If the document is going to a Hague Convention country, the apostille itself already certifies the notary’s signature and capacity.<Src href={HCCH_TEXT} label="HCCH" /></p></div>
+  <p class="lede">People usually run into this when a receiving office says it needs “proof of the notary’s appointment” or a “notary certification.” Here’s how it differs from an apostille, and what the state pages we checked on December 13, 2026 say about getting one.</p>
+
+  <h2>Good standing certificate or apostille?</h2>
+  <ul>
+    <li><strong>An apostille</strong> certifies the authenticity of the signature on a public document, the capacity in which the signer acted, and the seal or stamp, so that a Hague Convention country can accept it without embassy legalization.<Src href={HCCH_TEXT} label="HCCH" /> For a notarized document, that means the apostille already vouches for the notary. See <a href="/hague-apostille-convention/">what is the Hague Apostille Convention?</a></li>
+    <li><strong>Apostilles aren’t for use inside the United States.</strong> Pennsylvania doesn’t issue apostilles or certifications for documents used only within the U.S., and Delaware won’t apostille documents that will be used within the individual states.<Src href={PA} /><Src href={DE} /> Virginia says the same and points people to a notary good standing certificate instead.<Src href={VA} /></li>
+    <li><strong>A good standing certificate</strong> is narrower: it confirms the notary’s commission. Pennsylvania describes it as the proof another state or country may require when a Pennsylvania notary’s document is filed there.<Src href={PA} /> Delaware says some territories or countries require it as proof of the notary’s appointment.<Src href={DE} /></li>
+  </ul>
+  <p>Both Pennsylvania and Delaware tell you to check with the receiving state or country before you order one.<Src href={PA} /><Src href={DE} /> If the receiving office wants an apostille, a good standing certificate won’t replace it, and the reverse is also true for use inside the U.S.</p>
+
+  <h2>State by state</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>State</th><th>Who issues proof of the notary</th><th>How to ask, and the fee</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/pennsylvania-apostille/">Pennsylvania</a></td><td>Department of State, Office of Notaries, Commissions and Legislation<Src href={PA} /></td><td>Write a letter asking for a Certificate of Good Standing for Notary Public, with the notary’s full name and commission ID if known, your name and full mailing address, and $15 per certificate.<Src href={PA} /> Mail to Pennsylvania Department of State, Apostilles &amp; Certifications, North Office Building, Room 201, 401 North Street, Harrisburg, PA 17120-0029; questions to (717) 787-5280 or RA-CERTIFICATIONS@pa.gov.<Src href={PA_PROG} /></td></tr>
+        <tr><td><a href="/delaware-apostille/">Delaware</a></td><td>Secretary of State, Division of Corporations<Src href={DE} /></td><td>The Secretary of State signs a Notary Good Standing certificate for a Delaware notary.<Src href={DE} /> The fee isn’t listed on the apostille page; contact the Division of Corporations.</td></tr>
+        <tr><td><a href="/virginia-apostille/">Virginia</a></td><td>The courthouse where the notary took their oath<Src href={VA} /></td><td>For use within the U.S. and its territories, ask that courthouse for a Notary Certification of Good Standing; a Virginia authentication isn’t necessary or valid there.<Src href={VA} /></td></tr>
+        <tr><td><a href="/maryland-apostille/">Maryland</a></td><td>Clerk of the Circuit Court in the county where the notary was commissioned<Src href={MD} /></td><td>For an apostille, take the notarized document to that Clerk first (the county is on the notary’s seal), then to the Secretary of State in Annapolis. The page’s school-records steps describe this as the Clerk certifying that the notary is in good standing.<Src href={MD} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Tips</h2>
+  <ul>
+    <li><strong>Get the notary’s details.</strong> Pennsylvania asks for the notary’s full name and, if you have it, the commission ID.<Src href={PA} /></li>
+    <li><strong>Check that the notarization will be accepted at all.</strong> Delaware, for example, won’t apostille documents notarized remotely or electronically.<Src href={DE} /> Our <a href="/online-notarization-for-apostille/">online notarization guide</a> covers which states accept them.</li>
+    <li><strong>Notarized in a different state?</strong> Proof of the notary, like the apostille, comes from the state that commissioned the notary. See <a href="/apostille-out-of-state-notary/">notarized in a different state?</a></li>
+    <li><strong>Going abroad?</strong> Check whether the country takes apostilles on our <a href="/apostille-countries/">apostille by country</a> pages, and see <a href="/apostille-vs-authentication/">apostille versus authentication</a> if it doesn’t.</li>
+  </ul>
+
+  <p>More guides: <a href="/power-of-attorney-apostille/">power of attorney apostille</a>, <a href="/apostille-walk-in-or-appointment/">walk-in and appointment rules</a>, and all state guides on the <a href="/">home page</a>.</p>
+
+  <HelpCTA />
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={PA} target="_blank" rel="noopener">Pennsylvania Department of State: Get document certifications (apostilles)</a></li>
+    <li><a href={PA_PROG} target="_blank" rel="noopener">Pennsylvania Department of State: Document certification program</a></li>
+    <li><a href={DE} target="_blank" rel="noopener">Delaware Division of Corporations: Certifications, Apostilles and Authentication of Documents</a></li>
+    <li><a href={VA} target="_blank" rel="noopener">Virginia Secretary of the Commonwealth: Authentications</a></li>
+    <li><a href={MD} target="_blank" rel="noopener">Maryland Secretary of State: Certifications</a></li>
+    <li><a href={HCCH_TEXT} target="_blank" rel="noopener">HCCH: Apostille Convention full text</a></li>
+  </ul>
+  <p>All sources checked December 13, 2026.</p>
+</Base>
