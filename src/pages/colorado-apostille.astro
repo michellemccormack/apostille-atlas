@@ -1,9 +1,10 @@
 ---
 import Base from '../layouts/Base.astro';
+import HelpCTATop from '../components/HelpCTATop.astro';
 import HelpCTA from '../components/HelpCTA.astro';
 import Src from '../components/Src.astro';
-const title = 'How to get an apostille in Colorado';
-const description = 'Colorado apostilles from the Secretary of State in Denver: $5 per apostille by mail or drop-off, $15 for expedited walk-in service that is generally done in under an hour, check or money order only, plus a free document review by email before you submit.';
+const title = "Colorado Apostille 2026: $5 Fee, $15 Expedited Walk-In";
+const description = "Colorado apostille (2026): $5 by mail or drop-off, $15 for expedited walk-in service in Denver, check or money order only, free email document review.";
 const PAGE = 'https://www.coloradosos.gov/pubs/apostilles/general.html';
 const HOME = 'https://www.coloradosos.gov/pubs/apostilles/home.html';
 const FORM = 'https://www.coloradosos.gov/pubs/notary/forms/NAUTH.pdf';
@@ -12,9 +13,10 @@ const BIZ = 'https://www.coloradosos.gov/pubs/apostilles/business.html';
 const CONTACT = 'https://www.coloradosos.gov/pubs/info_center/contact.html';
 const VERIFY = 'https://www.coloradosos.gov/auth/VerifyApostilleSearch.do';
 ---
-<Base title={title} description={description} updated="2026-11-27">
-  <h1>How to get an apostille in Colorado</h1>
+<Base title={title} noSuffix description={description} updated="2026-11-27">
+  <h1>Colorado apostille: how to get one in 2026</h1>
   <div class="answer"><p><strong>Short answer:</strong> The Colorado Secretary of State, 1700 Broadway, Suite 550, Denver, charges $5 per apostille when you mail or drop off your documents, and $15 per apostille for expedited walk-in service. Pay by check or money order to “Colorado Secretary of State”; cards aren’t accepted. There’s no online apostille.<Src href={FORM} /><Src href={PAGE} /></p></div>
+  <HelpCTATop state="Colorado" />
   <p class="lede">Since April 2, 2018, Colorado has issued one combined certificate of authentication. For a country in the Hague Apostille Convention, that certificate serves as the apostille.<Src href={PAGE} /> Colorado won’t issue one for use in the United States or its territories (American Samoa, Guam, the Northern Mariana Islands, Puerto Rico, and the U.S. Virgin Islands).<Src href={FORM} /></p>
 
   <h2>Fees, speed, and contact</h2>

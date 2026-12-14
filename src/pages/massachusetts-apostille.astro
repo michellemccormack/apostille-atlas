@@ -1,13 +1,15 @@
 ---
 import Base from '../layouts/Base.astro';
+import HelpCTATop from '../components/HelpCTATop.astro';
 import HelpCTA from '../components/HelpCTA.astro';
 import Src from '../components/Src.astro';
-const title = 'How to get an apostille in Massachusetts';
-const description = 'Massachusetts apostille and certification: the official $6 fee, Boston counter limits, Springfield and Fall River offices, and the two-to-three-week mail time from the Secretary of the Commonwealth.';
+const title = "Massachusetts Apostille (MA) 2026: $6 Fee, Boston Counter";
+const description = "Massachusetts apostille (2026): $6 per document from the Secretary of the Commonwealth, Boston counter limits, Springfield, Fall River, 2-3 weeks by mail.";
 ---
-<Base title={title} description={description} updated="2026-11-22">
-  <h1>How to get an apostille in Massachusetts</h1>
+<Base title={title} noSuffix description={description} updated="2026-11-22">
+  <h1>Massachusetts apostille: how to get one in 2026</h1>
   <div class="answer"><p><strong>Short answer:</strong> Massachusetts apostilles come from the Secretary of the Commonwealth's Commissions Section and cost $6 per document, paid by check or money order. Mailed requests are processed within two to three weeks. The Boston counter at One Ashburton Place does up to three documents per customer; Springfield and Fall River also have offices. <Src href="https://www.sec.state.ma.us/divisions/commissions/apostilles.htm" /></p></div>
+  <HelpCTATop state="Massachusetts" />
   <p class="lede">The Secretary of the Commonwealth, Public Records Division, Commissions Section, is the office in Massachusetts authorized to issue an apostille or certification for a document going to a foreign country. If the destination country is a signatory to the Hague Convention, the certificate is called an apostille.</p>
 
   <h2>At a glance</h2>

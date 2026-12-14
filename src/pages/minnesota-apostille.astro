@@ -1,17 +1,19 @@
 ---
 import Base from '../layouts/Base.astro';
+import HelpCTATop from '../components/HelpCTATop.astro';
 import HelpCTA from '../components/HelpCTA.astro';
 import Src from '../components/Src.astro';
-const title = 'How to get an apostille in Minnesota';
-const description = 'Minnesota apostilles from the Secretary of State in Saint Paul: $5 per document, by mail or by in-person appointment. Minnesota issues only apostilles, whatever the destination country, and notarized documents must show all six elements Minnesota law requires.';
+const title = "Apostille in Minnesota 2026: $5 Fee, Mail or Appointment";
+const description = "Minnesota apostille (2026): $5 per document from the Secretary of State in Saint Paul, by mail or appointment, plus the notarization rules.";
 const INFO = 'https://www.sos.mn.gov/media/2264/authentication-mail-form.pdf';
 const OLDFORM = 'https://www.sos.mn.gov/media/4253/authentication-mail-form.pdf';
 const BOOK = 'https://sos.mn.gov/appointment';
 const HCCH_US = 'https://www.hcch.net/en/states/authorities/details3/?aid=353';
 ---
-<Base title={title} description={description} updated="2026-11-27">
-  <h1>How to get an apostille in Minnesota</h1>
+<Base title={title} noSuffix description={description} updated="2026-11-27">
+  <h1>Minnesota apostille: how to get one in 2026</h1>
   <div class="answer"><p><strong>Short answer:</strong> The Minnesota Secretary of State charges $5 per document for an apostille. Mail the documents with the request form and payment to the First National Bank Building, 332 Minnesota Street, Suite N201, Saint Paul, MN 55101, or book an in-person appointment. Birth, marriage, and other certified records go as they are; everything else must be notarized by a Minnesota notary first.<Src href={INFO} /></p></div>
+  <HelpCTATop state="Minnesota" />
   <p class="lede">Minnesota issues only one kind of certificate: the <strong>apostille</strong>, whatever the destination country. If the receiving country doesn’t accept an apostille, contact that country’s embassy or consulate about your options.<Src href={INFO} /> An apostille is for international use only and can’t be used in the United States or its territories.<Src href={INFO} /></p>
 
   <h2>Fees and contact</h2>

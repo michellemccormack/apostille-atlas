@@ -1,9 +1,9 @@
 ---
 import KitCTA from '../components/KitCTA.astro';
-const { title, description, updated = '2026-11-22', schema, noindex = false } = Astro.props;
+const { title, description, updated = '2026-11-22', schema, noindex = false, noSuffix = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const siteName = 'Apostille Atlas';
-const fullTitle = title === siteName ? title : `${title} | ${siteName}`;
+const fullTitle = (title === siteName || noSuffix) ? title : `${title} | ${siteName}`;
 // AEO_LD: site-wide JSON-LD graph (Organization, WebSite, WebPage, BreadcrumbList, Article).
 const origin = new URL(Astro.site).origin;
 const pathname = Astro.url.pathname;
@@ -95,6 +95,8 @@ const prettyDate = (d) => { const t = new Date(`${d}T12:00:00Z`); return isNaN(t
     .card p{margin:0;color:#333;font-size:15px}
     blockquote{margin:1rem 0;padding:.6rem 1rem;border-left:4px solid var(--line);color:#333;background:#fff}
     code{background:#eef1f4;padding:1px 4px;border-radius:3px;font-size:.92em}
+    .helpcta-top{background:#f1f5f9;border-left:4px solid var(--brand);padding:10px 16px;border-radius:4px;margin:1.2rem 0}
+    .helpcta-top p{margin:.25rem 0}
     .helpcta{background:#fff;border:2px solid var(--brand);border-radius:8px;padding:16px 20px;margin:2rem 0}
     .helpcta p{margin:.3rem 0}
     .helpcta-h{font-weight:700;font-size:1.1rem}

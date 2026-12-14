@@ -1,18 +1,20 @@
 ---
 import Base from '../layouts/Base.astro';
+import HelpCTATop from '../components/HelpCTATop.astro';
 import HelpCTA from '../components/HelpCTA.astro';
 import Src from '../components/Src.astro';
-const title = 'How to get an apostille in Arizona';
-const description = 'Arizona apostilles from the Secretary of State: $3 per document, 10 to 20 business days by mail, or a $25 expedite fee for walk-in service in Phoenix or Tucson (up to 6 documents). Check or money order by mail, no electronic apostilles.';
+const title = "Arizona Apostille (AZ) 2026: $3 Fee, Mail or Walk-In";
+const description = "Arizona apostille (2026): $3 per document, 10 to 20 business days by mail, or a $25 expedite fee for walk-in in Phoenix or Tucson (up to 6 documents).";
 const PAGE = 'https://azsos.gov/business/authentication';
 const SERV = 'https://azsos.gov/services/apostille-document-authentication';
 const FORM = 'https://azsos.gov/media/138';
 const HCCH_US = 'https://www.hcch.net/en/states/authorities/details3/?aid=353';
 const CHART = 'https://assets.hcch.net/docs/e8e7549d-e34a-452f-9fa3-cf2241aa4197.pdf';
 ---
-<Base title={title} description={description} updated="2026-11-28">
-  <h1>How to get an apostille in Arizona</h1>
+<Base title={title} noSuffix description={description} updated="2026-11-28">
+  <h1>Arizona apostille: how to get one in 2026</h1>
   <div class="answer"><p><strong>Short answer:</strong> Send the original notarized or certified document, the Apostille/Certificate of Authentication Request form, $3 per document, and return postage to the Arizona Secretary of State, Attn: Apostille Dept., 1700 W. Washington Street, Fl. 7, Phoenix, AZ 85007-2808. Mail takes 10 to 20 business days. If you can’t wait, walk-in service costs an extra $25 expedite fee and is limited to 6 documents.<Src href={PAGE} /></p></div>
+  <HelpCTATop state="Arizona" />
   <p class="lede">The Arizona Secretary of State issues an apostille, or for other countries a certificate of authentication, to certify an Arizona notary public, court clerk, or state document custodian. Which one you get depends on the country that asked for it.<Src href={PAGE} /> The Secretary of State and the Assistant Secretary of State are the officers designated to sign Arizona apostilles under the U.S. designation filed with the Hague Conference.<Src href={HCCH_US} /></p>
 
   <h2>Fees, speed, and contact</h2>

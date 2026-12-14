@@ -1,9 +1,10 @@
 ---
 import Base from '../layouts/Base.astro';
+import HelpCTATop from '../components/HelpCTATop.astro';
 import HelpCTA from '../components/HelpCTA.astro';
 import Src from '../components/Src.astro';
-const title = 'How to get an apostille in Utah';
-const description = 'Utah apostilles come from the Lieutenant Governor, not a Secretary of State: $5 per document by mail (order online first, processed in 1 to 3 business days), or $20 per document at a same-day appointment in Salt Lake City, with $5 for each extra document from the same signer. Digital e-Apostilles are available for most documents except Utah birth and death records.';
+const title = "Utah Apostille 2026: $5 by Mail, $20 Same-Day Appointment";
+const description = "Utah apostille (2026) from the Lieutenant Governor: $5 per document by mail (1 to 3 business days) or $20 at a same-day Salt Lake City appointment.";
 const PAGE = 'https://authentications.utah.gov/process-from-home-page/';
 const FAQ = 'https://authentications.utah.gov/frequently-asked-questions/';
 const JULY = 'https://authentications.utah.gov/updates/changes-effective-july-1st-2026/';
@@ -12,9 +13,10 @@ const VERIFY = 'https://verifyapostille.utah.gov/';
 const HCCH_US = 'https://www.hcch.net/en/states/authorities/details3/?aid=353';
 const CHART = 'https://assets.hcch.net/docs/e8e7549d-e34a-452f-9fa3-cf2241aa4197.pdf';
 ---
-<Base title={title} description={description} updated="2026-12-04">
-  <h1>How to get an apostille in Utah</h1>
+<Base title={title} noSuffix description={description} updated="2026-12-04">
+  <h1>Utah apostille: how to get one in 2026</h1>
   <div class="answer"><p><strong>Short answer:</strong> In Utah, apostilles come from the Office of the Lieutenant Governor. Place the request online first, then mail the original with the printed order delivery form and $5 per document; mail-in requests are processed within 1 to 3 business days of arrival. For same-day service, book an appointment at the State Capitol in Salt Lake City: $20 for the first document, and $5 for each extra document signed by the same official or notary.<Src href={PAGE} /><Src href={FAQ} label="FAQ" /></p></div>
+  <HelpCTATop state="Utah" />
   <p class="lede">Utah is one of the few states where the apostille authority isn’t a Secretary of State. The U.S. filing with the Hague Conference names the Lieutenant Governor, the Deputy Lieutenant Governor, and an Administrative Assistant as Utah’s designated signers.<Src href={HCCH_US} /> Utah uses one <strong>universal certificate</strong>: it serves as an apostille for Hague Convention countries and as a certificate of authentication for every other country.<Src href={PAGE} /></p>
 
   <h2>Fees</h2>

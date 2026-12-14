@@ -1,17 +1,19 @@
 ---
 import Base from '../layouts/Base.astro';
+import HelpCTATop from '../components/HelpCTATop.astro';
 import HelpCTA from '../components/HelpCTA.astro';
 import Src from '../components/Src.astro';
-const title = 'How to get an apostille in Maryland';
-const description = 'Maryland apostilles from the Secretary of State in Annapolis: $5 per document, by mail or by scheduled appointment, with notarized documents certified first by the Clerk of the Circuit Court in the county where the notary is commissioned.';
+const title = "Maryland Apostille 2026: $5 Fee, Annapolis by Mail";
+const description = "Maryland apostille (2026): $5 per document from the Secretary of State in Annapolis, by mail or appointment; notarized papers need the county clerk first.";
 const PAGE = 'https://sos.maryland.gov/Certifications/Pages/default.aspx';
 const CHECK = 'https://sos.maryland.gov/Certifications/SiteAssets/Pages/default/check%20list%20FOR%20DOCUMENTS%20to%20be%20certified1.pdf';
 const BOOK = 'https://outlook.office.com/book/SecretaryofStateFrontDesk%40stateofmaryland.onmicrosoft.com/?ismsaljsauthenabled';
 const MOCO = 'https://www.montgomerycountymd.gov/circuit-court/how-do-i/apostille-standard-certification-documents-international-use';
 ---
-<Base title={title} description={description} updated="2026-11-25">
-  <h1>How to get an apostille in Maryland</h1>
+<Base title={title} noSuffix description={description} updated="2026-11-25">
+  <h1>Maryland apostille: how to get one in 2026</h1>
   <div class="answer"><p><strong>Short answer:</strong> The Maryland Secretary of State’s Certification Desk in Annapolis charges $5 per document for an apostille or a standard certification. Mail is the dependable route right now: walk-in service is not available, scheduled appointments are subject to change because of building construction, and the office says it will move to mail-in only once construction begins. If the document is notarized, take it to the Clerk of the Circuit Court in the notary’s county first.<Src href={PAGE} /></p></div>
+  <HelpCTATop state="Maryland" />
   <p class="lede">Maryland issues an <strong>apostille</strong> for countries in the Hague Convention and a <strong>standard certification</strong> for all others. A standard certification then goes to the U.S. Department of State, Office of Authentications, before the destination country’s embassy.<Src href={PAGE} /></p>
 
   <h2>Fees, speed, and contact</h2>

@@ -1,9 +1,10 @@
 ---
 import Base from '../layouts/Base.astro';
+import HelpCTATop from '../components/HelpCTATop.astro';
 import HelpCTA from '../components/HelpCTA.astro';
 import Src from '../components/Src.astro';
-const title = 'How to get an apostille in Washington State';
-const description = 'Washington State apostilles from the Secretary of State: $15 per document, standard (7 to 10 business days), expedited ($100 per 10 documents, 2 to 3 days), and same-day in-person service in Tumwater or Cheney ($150 for the first 10), plus the document rules for vital records, school records, and background checks.';
+const title = "Washington State Apostille 2026: $15 Fee and Speeds";
+const description = "Washington apostille (2026): $15 per document; standard 7 to 10 business days, expedited $100 per 10 documents, same-day in Tumwater or Cheney.";
 const RES = 'https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page';
 const FEES = 'https://www.sos.wa.gov/corporations-charities/frequently-asked-questions-faqs/fee-schedules-priority-services';
 const FAQ = 'https://www.sos.wa.gov/corporations-charities/apostilles-program/apostille-frequently-asked-questions';
@@ -12,9 +13,10 @@ const FORM = 'https://www.sos.wa.gov/sites/default/files/2025-06/6.2025%20-%20Ap
 const SEARCH = 'https://www.sos.wa.gov/corporations-charities/apostilles-program/apostille-and-certificate-authenticity-search';
 const DOS = 'https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html';
 ---
-<Base title={title} description={description} updated="2026-11-24">
-  <h1>How to get an apostille in Washington State</h1>
+<Base title={title} noSuffix description={description} updated="2026-11-24">
+  <h1>Washington apostille: how to get one in 2026</h1>
   <div class="answer"><p><strong>Short answer:</strong> The Washington Secretary of State charges $15 per document. Standard mail service typically takes 7 to 10 business days; expedited service adds $100 per 10 documents and typically takes 2 to 3 business days; same-day service in person at Tumwater or Cheney adds $150 for the first 10 documents. <Src href={RES} /><Src href={FEES} /></p></div>
+  <HelpCTATop state="Washington" />
   <p class="lede">The Corporations &amp; Charities Division of the Washington Secretary of State certifies documents signed by a Washington state official or a Washington notary public for use in another country. Washington issues one “universal certificate” that works as an apostille for Hague Convention countries or as an authentication for other countries.<Src href={RES} /></p>
 
   <h2>Fees and speed</h2>

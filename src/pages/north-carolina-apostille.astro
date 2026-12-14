@@ -1,9 +1,10 @@
 ---
 import Base from '../layouts/Base.astro';
+import HelpCTATop from '../components/HelpCTATop.astro';
 import HelpCTA from '../components/HelpCTA.astro';
 import Src from '../components/Src.astro';
-const title = 'How to get an apostille in North Carolina';
-const description = 'North Carolina apostille, authentication, and authority certificates: the $10 fee, the Raleigh mailing and walk-in addresses, the wet-signature translation rule, school-document notarization, and the post-April-2000 signature rule.';
+const title = "North Carolina Apostille 2026: $10 Fee, Raleigh Walk-In";
+const description = "North Carolina apostille (2026): $10 per document from the Secretary of State in Raleigh. Walk in with no appointment or mail it; no online filing.";
 const HOME = 'https://www.sosnc.gov/divisions/authentications';
 const APO = 'https://www.sosnc.gov/divisions/authentications/Apostille_Certificates';
 const FEES = 'https://www.sosnc.gov/fees/by_title/_authentications';
@@ -12,9 +13,10 @@ const TAT = 'https://www.sosnc.gov/divisions/authentications/TurnAround_Times';
 const COURIER = 'https://www.sosnc.gov/divisions/authentications/Courier_Policies';
 const FORMS = 'https://www.sosnc.gov/forms/by_title/_Authentications';
 ---
-<Base title={title} description={description} updated="2026-11-23">
-  <h1>How to get an apostille in North Carolina</h1>
+<Base title={title} noSuffix description={description} updated="2026-11-23">
+  <h1>North Carolina apostille: how to get one in 2026</h1>
   <div class="answer"><p><strong>Short answer:</strong> The North Carolina Secretary of State's Authentication Office in Raleigh charges $10 per document and issues an Apostille, an Authentication or an Authority certificate, depending on the country and the document. There is no online filing. Walk in at 2 South Salisbury Street with no appointment, or mail it; mail generally takes five business days longer. <Src href={FEES} /><Src href={APO} /><Src href={TAT} /></p></div>
+  <HelpCTATop state="North Carolina" />
   <p class="lede">The North Carolina Secretary of State’s Authentication Office in Raleigh issues apostilles, authentications, and certificates for North Carolina documents, including birth and marriage certificates, statements of marital status, corporate documents, powers of attorney, diplomas, school transcripts, and deeds.<Src href={HOME} /></p>
 
   <h2>At a glance</h2>

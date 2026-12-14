@@ -1,18 +1,20 @@
 ---
 import Base from '../layouts/Base.astro';
+import HelpCTATop from '../components/HelpCTATop.astro';
 import HelpCTA from '../components/HelpCTA.astro';
 import Src from '../components/Src.astro';
-const title = 'How to get an apostille in Texas';
-const description = 'Texas universal apostille: the official $15 fee, adoption fee cap, Austin in-person rules, and mail instructions, from the Secretary of State.';
+const title = "Texas Apostille 2026: $15 Fee, Austin Walk-In and Mail";
+const description = "Apostille in Texas, 2026: $15 per document from the Secretary of State in Austin. Appointment and walk-in days, same-day service and mail instructions.";
 const REQ = 'https://www.sos.texas.gov/notary-and-apostille/request-an-apostille';
 const FORM = 'https://www.sos.texas.gov/sites/default/files/form-library/documents/2102new.pdf';
 const FORM2103 = 'https://www.sos.texas.gov/sites/default/files/form-library/documents/2103.pdf';
 const GUIDE = 'https://www.sos.texas.gov/sites/default/files/form-library/documents/apostilleguide.pdf';
 const APPT = 'https://www.sos.texas.gov/sites/default/files/2026-08/appointmentguide.pdf';
 ---
-<Base title={title} description={description} updated="2026-12-06">
-  <h1>How to get an apostille in Texas</h1>
+<Base title={title} noSuffix description={description} updated="2026-12-06">
+  <h1>Texas apostille: how to get one in 2026</h1>
   <div class="answer"><p><strong>Short answer:</strong> The Texas Secretary of State’s Authentications Unit in Austin charges $15 per document for a Request for Universal Apostille ($10 per document for an international adoption, up to $100 per child). In-person service is same-day for up to 10 documents: appointments are required Tuesday through Thursday, and walk-in service is Monday and Friday, 8:00 a.m. to 5:00 p.m. Central Time. Mail is accepted; the official request page does not publish a mail processing time. <Src href={REQ} /></p></div>
+  <HelpCTATop state="Texas" />
   <p class="lede">The office issues a “universal apostille.” Its official guide says that certificate “will work for any foreign country, even for those that request an authentication certificate,” though countries that request an authentication certificate “may need to be further authenticated by the U.S. Department of State.”<Src href={GUIDE} label="official guide" /></p>
 
   <h2>At a glance</h2>

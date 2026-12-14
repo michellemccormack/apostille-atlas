@@ -1,9 +1,10 @@
 ---
 import Base from '../layouts/Base.astro';
+import HelpCTATop from '../components/HelpCTATop.astro';
 import HelpCTA from '../components/HelpCTA.astro';
 import Src from '../components/Src.astro';
-const title = 'How to get an apostille in Connecticut';
-const description = 'Connecticut apostilles from the Secretary of the State: every order starts in the online apostille system, paper apostilles take 5 to 7 business days and e-Apostilles about 24 hours, documents must be signed or notarized in Connecticut within the last 10 years, and vital records still need a paper apostille.';
+const title = "Connecticut Apostille (CT) 2026: $40 Fee, Online Order";
+const description = "Apostille in Connecticut (2026): required online order, $40 per document, paper apostille in 5 to 7 business days or e-Apostille in about 24 hours.";
 const PAGE = 'https://portal.ct.gov/sots/legislative-services/authentication-of-documents-and-the-apostille';
 const PORTAL = 'https://sots.service.ct.gov/apostille/';
 const VERIFY = 'https://sots.service.ct.gov/apostille/apostilleverification';
@@ -11,9 +12,10 @@ const ACT = 'https://prdext2.cga.ct.gov/2026/sum/pdf/2026SUM00081-R01SB-00294-SU
 const NOTARY = 'https://portal.ct.gov/sots/business-services/notary/notary-public-licensing';
 const DPH = 'https://portal.ct.gov/DPH/Vital-Records/How-to-Obtain-a-Record';
 ---
-<Base title={title} description={description} updated="2026-11-25">
-  <h1>How to get an apostille in Connecticut</h1>
+<Base title={title} noSuffix description={description} updated="2026-11-25">
+  <h1>Connecticut apostille: how to get one in 2026</h1>
   <div class="answer"><p><strong>Short answer:</strong> Order online through the Connecticut Secretary of the State’s apostille system; paper order forms are no longer accepted. For a paper apostille you then mail or courier the original to Hartford, and regular orders are processed within 5 to 7 business days of arrival. Eligible documents can get an e-Apostille instead, processed within 24 hours.<Src href={PAGE} /> The fee set by law is $40 per document, or $15 for documents connected with a child’s adoption, and an e-Apostille costs the same as paper.<Src href={ACT} /></p></div>
+  <HelpCTATop state="Connecticut" />
   <p class="lede">The Secretary of the State issues an <strong>apostille</strong> for Hague Apostille Convention countries and an <strong>authentication</strong> for other countries, which may then need the U.S. Department of State or the destination country’s embassy. Since July 21, 2025, Connecticut uses a single authentication certificate for all legalization requests.<Src href={PAGE} /></p>
 
   <h2>Fees and processing times</h2>

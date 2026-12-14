@@ -1,17 +1,19 @@
 ---
 import Base from '../layouts/Base.astro';
+import HelpCTATop from '../components/HelpCTATop.astro';
 import HelpCTA from '../components/HelpCTA.astro';
 import Src from '../components/Src.astro';
-const title = 'How to get an apostille in Pennsylvania';
-const description = 'Pennsylvania apostilles and certifications from the Department of State in Harrisburg: the $15 per-document fee, the North Office Building walk-in counter, the mailing address, current mail processing, and the signer rules that get documents rejected.';
+const title = "Pennsylvania Apostille Services 2026: $15 Fee, Harrisburg";
+const description = "Pennsylvania apostille (2026): $15 per document from the Department of State in Harrisburg, walk-in counter, mailing address, 5 to 7 business days by mail.";
 const SVC = 'https://www.pa.gov/services/dos/get-document-certifications---apostilles';
 const PROG = 'https://www.pa.gov/agencies/dos/programs/document-certification';
 const FORM = 'https://www.pa.gov/content/dam/copapwp-pagov/en/dos/programs/document-certification/apostilles-and-authentication.pdf';
 const DOS = 'https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html';
 ---
-<Base title={title} description={description} updated="2026-11-24">
-  <h1>How to get an apostille in Pennsylvania</h1>
+<Base title={title} noSuffix description={description} updated="2026-11-24">
+  <h1>Pennsylvania apostille: how to get one in 2026</h1>
   <div class="answer"><p><strong>Short answer:</strong> The Pennsylvania Department of State’s Office of Notaries, Commissions and Legislation in Harrisburg charges $15 per document (not per page). Walk-in requests at Room 201 of the North Office Building are processed while you wait; by mail, the services page says 5 to 7 business days after receipt, not counting mailing time. <Src href={SVC} /></p></div>
+  <HelpCTATop state="Pennsylvania" />
   <p class="lede">The Secretary of the Commonwealth authenticates the signatures of Pennsylvania public officials on documents that will be used outside the United States. The destination country decides whether you get an apostille or a certification, and neither is issued for documents used only inside the U.S.<Src href={PROG} /></p>
 
   <h2>At a glance</h2>

@@ -1,14 +1,16 @@
 ---
 import Base from '../layouts/Base.astro';
+import HelpCTATop from '../components/HelpCTATop.astro';
 import HelpCTA from '../components/HelpCTA.astro';
 import Src from '../components/Src.astro';
 import Aff from '../components/Aff.astro';
-const title = 'How to get an apostille in Florida';
-const description = 'Florida apostille and notarial certification: the official $10 or $20 fee, Tallahassee walk-in service, mail addresses, and current processing dates from the Division of Corporations.';
+const title = "Florida Apostille 2026: $10 Fee, Tallahassee Walk-In or Mail";
+const description = "Florida apostille (2026): $10 per document, $20 if certified by a county clerk, from the Division of Corporations in Tallahassee. Walk-in, mail, payment.";
 ---
-<Base title={title} description={description} updated="2026-11-22">
-  <h1>How to get an apostille in Florida</h1>
+<Base title={title} noSuffix description={description} updated="2026-11-22">
+  <h1>Florida apostille: how to get one in 2026</h1>
   <div class="answer"><p><strong>Short answer:</strong> Only the Florida Department of State's Division of Corporations in Tallahassee issues apostilles: $10 per document, or $20 for documents certified by a county clerk of court. Pay by check or money order; cash and cards aren't accepted. Walk-in requests are usually finished while you wait, and mail is processed in the order received. <Src href="https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification" /></p></div>
+  <HelpCTATop state="Florida" />
   <p class="lede">The Florida Secretary of State is the only competent authority authorized to issue notarial and apostille certifications in Florida. The Division of Corporations issues them from its Tallahassee office.</p>
 
   <h2>At a glance</h2>

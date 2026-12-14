@@ -1,15 +1,17 @@
 ---
 import Base from '../layouts/Base.astro';
+import HelpCTATop from '../components/HelpCTATop.astro';
 import HelpCTA from '../components/HelpCTA.astro';
 import Src from '../components/Src.astro';
-const title = 'How to get an apostille in New Jersey';
-const description = 'New Jersey apostille and certification: the $25 standard and $40 expedited fees, the required online order, 12 to 20 business day mail processing, and Trenton walk-in service from the Division of Revenue and Enterprise Services.';
+const title = "New Jersey Apostille Services 2026: $25 Fee, Online Order";
+const description = "New Jersey apostille (2026): $25 standard or $40 expedited per document, required online order, 12 to 20 business days by mail, Trenton walk-in service.";
 const ORDER = 'https://www.njportal.com/dor/apostille';
 const INFO = 'https://www.nj.gov/treasury/revenue/apostilles.shtml';
 ---
-<Base title={title} description={description} updated="2026-11-23">
-  <h1>How to get an apostille in New Jersey</h1>
+<Base title={title} noSuffix description={description} updated="2026-11-23">
+  <h1>New Jersey apostille: how to get one in 2026</h1>
   <div class="answer"><p><strong>Short answer:</strong> In New Jersey, apostilles come from the Treasury's Division of Revenue and Enterprise Services, not a Secretary of State. Every request starts with a prepaid online order: $25 per document for standard service (12 to 20 business days) or $40 expedited (about 8.5 business hours), plus a card or e-check fee. Then send the original. <Src href={ORDER} /><Src href={INFO} /></p></div>
+  <HelpCTATop state="New Jersey" />
   <p class="lede">In New Jersey, apostilles and certifications come from the Department of the Treasury, Division of Revenue and Enterprise Services, not from a Secretary of State. Every request starts with an online order that you prepay, and you then mail or hand-deliver the original document with the printed order confirmation.<Src href={INFO} /><Src href={ORDER} /></p>
 
   <h2>At a glance</h2>

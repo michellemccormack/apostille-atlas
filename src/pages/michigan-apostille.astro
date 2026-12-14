@@ -1,9 +1,10 @@
 ---
 import Base from '../layouts/Base.astro';
+import HelpCTATop from '../components/HelpCTATop.astro';
 import HelpCTA from '../components/HelpCTA.astro';
 import Src from '../components/Src.astro';
-const title = 'How to get an apostille in Michigan';
-const description = 'Michigan apostilles and certificates of authority from the Office of the Great Seal: $1 per document, by mail to Lansing or by appointment at nine offices, no expedited service, plus the true copy statement rules for diplomas, transcripts, court papers, and background checks.';
+const title = "Michigan Apostille 2026: $1 Fee, Mail to Lansing or Office";
+const description = "Michigan apostille (2026) from the Office of the Great Seal: $1 per document, by mail to Lansing or an office visit, with no expedited service.";
 const PAGE = 'https://www.michigan.gov/sos/all-services/document-authentication-and-apostille';
 const FAQ = 'https://www.michigan.gov/sos/faqs/office-of-the-great-seal/document-authentication';
 const M = 'https://www.michigan.gov/sos/-/media/Project/Websites/sos/Notary/';
@@ -18,9 +19,10 @@ const BANNED = M + 'Prohibited-Documents.pdf?rev=88ec2c61cdd844a28645943f3fb4578
 const APPT = 'https://dsvsesvc.sos.state.mi.us/TAP/?Link=APPOINTMENT';
 const VITAL = 'https://www.michigan.gov/mdhhs/doing-business/vitalrecords';
 ---
-<Base title={title} description={description} updated="2026-11-25">
-  <h1>How to get an apostille in Michigan</h1>
+<Base title={title} noSuffix description={description} updated="2026-11-25">
+  <h1>Michigan apostille: how to get one in 2026</h1>
   <div class="answer"><p><strong>Short answer:</strong> Michigan apostilles come from the Office of the Great Seal, part of the Michigan Department of State. The fee is $1 per document, paid by check or money order to “State of Michigan.” You can mail the request to Lansing or book an office visit. There is no online filing and no expedited service.<Src href={PAGE} /><Src href={FAQ} /></p></div>
+  <HelpCTATop state="Michigan" />
   <p class="lede">Michigan issues an <strong>apostille</strong> for countries in the Hague Apostille Convention and a <strong>Certificate of Authority</strong> for every other country. Both have the same requirements, fee, and instructions. Michigan won’t issue either one for a document that will be used in the United States.<Src href={PAGE} /></p>
 
   <h2>Fee, speed, and how to submit</h2>
