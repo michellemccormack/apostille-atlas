@@ -1,0 +1,63 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Apostille drop boxes: the state offices where you can leave documents without an appointment';
+const description = 'Virginia, Hawaii, Vermont, Texas and Georgia have apostille drop boxes, and South Dakota runs a drop-off counter. Where each one is, what to put in the envelope, how you pay and how long it takes, from official state pages checked December 14, 2026.';
+const S = {
+  va: 'https://www.commonwealth.virginia.gov/official-documents/authentications/how-to-submit/',
+  hi: 'https://ltgov.hawaii.gov/application-for-apostille-or-certification-of-documents/',
+  vt: 'https://sos.vermont.gov/secretary-of-state-services/apostille-or-authentication',
+  tx: 'https://www.sos.texas.gov/notary-and-apostille/request-an-apostille',
+  ga: 'https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information',
+  sd: 'https://sdsos.gov/general-services/apostilles-authentications.aspx',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-drop-box/', dateModified: '2026-12-14', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-14">
+  <h1>Apostille drop boxes by state</h1>
+  <div class="answer"><p><strong>Short answer:</strong> A few state apostille offices have a drop box, so you can leave your documents without an appointment or a wait at the counter. Virginia, Hawaii, Vermont, Texas and Georgia publish one on their official pages, and South Dakota has a drop-off and pick-up counter.<Src href={S.va} /><Src href={S.hi} /><Src href={S.vt} /><Src href={S.tx} /><Src href={S.ga} /><Src href={S.sd} /> A drop box saves you an appointment, not processing time: the documents join the queue and usually come back by mail days later.</p></div>
+  <p class="lede">A drop box is most useful when the office is appointment-only (Virginia), when you have more documents than the counter will take (Texas), or when you’re nearby but can’t wait. Treat a drop box like mailing your request: put in everything a mailed request needs, including the form, payment and a return envelope. Everything below is from each office’s own page, checked December 14, 2026. For walk-in and appointment rules, see <a href="/apostille-walk-in-or-appointment/">can you walk in for an apostille?</a></p>
+
+  <h2>States with an apostille drop box</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>State</th><th>Where the box is</th><th>What to include and how it comes back</th><th>Time</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/virginia-apostille/">Virginia</a></td><td>At the Secretary of the Commonwealth’s office, 400 East Cary Street, Richmond<Src href={S.va} /></td><td>In-person service is by appointment only and you won’t be seen without one, so the drop box is the no-appointment option. Couriers and authentication companies must use the drop box. Include a cover letter and a self-addressed, prepaid return mailer (UPS, FedEx, USPS or similar); drop-box documents are returned by mail only, with no pick-up. Missing information, missing fees or improper notarizations get the documents sent back, with no notice beforehand.<Src href={S.va} /></td><td>Processed and returned within 5 to 7 business days<Src href={S.va} /></td></tr>
+        <tr><td><a href="/texas-apostille/">Texas</a></td><td>Bulk drop box near the front entrance of the Secretary of State’s Authentications Unit, 400 West 15th Street, Austin<Src href={S.tx} /></td><td>For more than 10 documents (the counter limit per person, company or transaction a day). Complete a Drop-Box Request Form and include payment ($15 per document). You can pick the documents up or have them mailed back.<Src href={S.tx} /></td><td>Up to 72 hours to be ready for pickup<Src href={S.tx} /></td></tr>
+        <tr><td><a href="/georgia-apostille/">Georgia</a></td><td>GSCCCA drop box; the office is at 1875 Century Blvd NE, Suite 100, Atlanta<Src href={S.ga} /></td><td>Drop-box and mail orders must be paid by credit card through the GSCCCA Apostille Pre-Payment Voucher system ($3 per document). Include the voucher, or a cover letter with the voucher order ID and the destination country, plus a prepaid, self-addressed return envelope or airbill. FedEx and UPS labels must be computer-generated, not handwritten.<Src href={S.ga} /></td><td>Normally 2 to 3 business days<Src href={S.ga} /></td></tr>
+        <tr><td><a href="/hawaii-apostille/">Hawaii</a></td><td>Office of the Lieutenant Governor, State Capitol, 5th Floor, 415 S. Beretania St., Honolulu; walk-in or drop box Monday to Friday, 7:45 a.m. to 4:30 p.m.<Src href={S.hi} /></td><td>Start the application on the office’s online portal and print it to go with your document. The fee is $3 per document by money order, cash or cashier’s check, or pre-pay online by card; the office says pre-paying gives the fastest processing. Documents are returned by USPS to the address on your application unless you include a prepaid envelope, or you can choose pick-up and the office will phone you.<Src href={S.hi} /></td><td>Estimated 7 to 10 business days; no expedited service<Src href={S.hi} /></td></tr>
+        <tr><td><a href="/vermont-apostille/">Vermont</a></td><td>Vermont State Archives and Records Administration (VSARA), 1078 U.S. Route 2, Middlesex (physical address, drop box available)<Src href={S.vt} /></td><td>Include the Apostille/Authentication Request Form and $10 per apostille by check or money order payable to the VT Secretary of State; credit and debit cards aren’t accepted. Documents come back by standard USPS unless you include a prepaid label or shipping envelope for tracked or faster shipping.<Src href={S.vt} /></td><td>—</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Vermont’s page doesn’t give a processing time, so none is shown.</p>
+
+  <h2>A drop-off counter instead of a box: South Dakota</h2>
+  <p>The <a href="/south-dakota-apostille/">South Dakota</a> Secretary of State offers drop-off and pick-up Monday to Friday, 9:00 a.m. to 4:00 p.m. Dropped-off documents are worked on in the order received and most orders are done within 1 to 2 business days; the office phones you when they’re ready, or mails them if you can’t pick up. Bring the request form, the certified documents and $25 per document (check, money order, cash or major credit card), and a prepaid return envelope or label if you want them mailed. Drop-off is at 500 East Capitol Avenue, Suite 112, on the first floor of the Capitol in Pierre. Faster service is by expedited appointment only, up to 10 documents per request, and a $50 expedite fee may be added.<Src href={S.sd} /></p>
+
+  <h2>Before you drop documents off</h2>
+  <ul>
+    <li><strong>Make sure the document is ready.</strong> Nobody checks it in front of you, so a missing notarial certificate or an uncertified copy only shows up when it’s mailed back. Check your state guide and the <a href="/birth-certificate-apostille/">birth certificate</a>, <a href="/divorce-decree-apostille/">divorce decree</a> or <a href="/diploma-transcript-apostille/">diploma and transcript</a> guides.</li>
+    <li><strong>Name the destination country.</strong> The office needs it to decide between an apostille and an authentication; see <a href="/apostille-vs-authentication/">apostille versus authentication</a>.</li>
+    <li><strong>Include a trackable return envelope.</strong> Every office above returns by mail if you don’t pick up. Vermont and South Dakota send documents back by standard USPS, which South Dakota notes isn’t trackable, unless you supply a prepaid label.<Src href={S.vt} /><Src href={S.sd} /></li>
+    <li><strong>Only the issuing state can apostille.</strong> A drop box in Richmond can’t help with a Maryland document; see <a href="/apostille-out-of-state-notary/">notarized in a different state?</a></li>
+  </ul>
+  <p>Compare fees and turnaround elsewhere on <a href="/apostille-fees-and-processing-times-by-state/">apostille fees and processing times by state</a>.</p>
+
+  <HelpCTA />
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.va} target="_blank" rel="noopener">Virginia Secretary of the Commonwealth: How to submit authentications</a></li>
+    <li><a href={S.tx} target="_blank" rel="noopener">Texas Secretary of State: Request an apostille</a></li>
+    <li><a href={S.ga} target="_blank" rel="noopener">GSCCCA (Georgia): General apostille information</a></li>
+    <li><a href={S.hi} target="_blank" rel="noopener">Hawaii Lieutenant Governor: Application for apostille or certification</a></li>
+    <li><a href={S.vt} target="_blank" rel="noopener">Vermont Secretary of State: Apostille or authentication</a></li>
+    <li><a href={S.sd} target="_blank" rel="noopener">South Dakota Secretary of State: Apostilles and authentications</a></li>
+  </ul>
+  <p>All sources checked December 14, 2026.</p>
+</Base>
