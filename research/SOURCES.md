@@ -558,3 +558,64 @@ Notary good standing certificate (/notary-good-standing-certificate/), checked 2
 - https://www.hcch.net/en/instruments/conventions/full-text/?cid=41 (Article 5: apostille certifies signature, capacity of signer and seal or stamp)
 
 Not reachable December 13, 2026 (so not used): ilsos.gov (no response), ohiosos.gov (403), travel.state.gov (403), sos.iowa.gov (403), nvsos.gov apostille page (Incapsula bot check), sos.nh.gov (403), sosmt.gov (403), ltgov.alaska.gov (no response).
+
+## December 14, 2026
+
+Search Console check first (URL Inspection, sc-domain:apostillesteps.com, checked 2026-12-14): oklahoma, arkansas, mississippi (Dec 11), vermont, maine, wyoming (Dec 12), delaware, apostille-walk-in-or-appointment and notary-good-standing-certificate (Dec 13) all "Submitted and indexed" (verdict PASS, last crawled Dec 14); idaho (Dec 12) "Discovered - currently not indexed". None "Crawled - currently not indexed". 9 of 10 indexed (90%), so indexing is healthy and the cap returned to 8; five pages were built in the time available.
+
+Apostilles for international adoption paperwork (/adoption-documents-apostille/), checked 2026-12-14:
+- https://www.njportal.com/dor/apostille (standard non-adoption $25 + $2.50 card/$1.00 e-check service fee; adoption $5 per document, no service fee; expedited $40 / adoption $20; standard 12-20 business days; expedited 8.5 business hours; separate request per country)
+- https://oklahoma.gov/sos/businesses/business-services/apostilles.html ($25 per notarial act or certified document; $10 per apostille for international adoption proceedings; authentication $20 including adoption; no personal checks; court-certified documents dated within the past year)
+- https://www.sos.la.gov/certifications/apostilles-authentications ($20 per document; $10 if adoption-related; may require corroborating evidence)
+- https://www.sos.texas.gov/notary-and-apostille/request-an-apostille (Form 2102 $15 per document; adoption Form 2103 $10 per document, up to $100 per child)
+- https://www.sos.mo.gov/Business/Notary/notary/certify ($10 per certification counted per notary; adoption fee limited to $100 per child per adoption or per children adopted at the same time)
+- https://www.in.gov/sos/business/apostilleauthentication/ ($2 per authentication; no fee for birth and death certificates, adoption documents, student transcripts and diplomas)
+- https://corp.delaware.gov/faqs/ (personal use such as adoption: $30 for any documents presented simultaneously; mail typically same business day, hand delivery within 2 hours; cover memo stating purpose)
+- https://corp.delaware.gov/submitting-non-commercial-documents-for-apostille-or-authentication/ (commercial $30 per document)
+- https://www.sosnc.gov/fees/by_title/_authentications (adoption: $10 original, $5 duplicate original ordered at the same time, $10 later; non-adoption $10 and $10; originals required for duplicates)
+- https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information (adoptive parents encouraged to contact the office first; $3 per document)
+- https://sos.nebraska.gov/business-services/apostilles-and-authentications and https://www.sos.nd.gov/notary-apostille/apostille-and-certification (documentation for overseas adoptions listed)
+
+Divorce decree apostille (/divorce-decree-apostille/), checked 2026-12-14:
+- Oklahoma page above (divorce decrees and court-certified documents dated within the past year; County Court Clerk; Oklahoma-issued documents only; $25)
+- Texas page above (divorce decrees are recordable documents, cannot be notarized or made certified copies by a notary; guaranteed under 5 years old; red stamp; $15)
+- GSCCCA page above (certified copy from county Clerk of Superior Court, preferably since 2000; pre-2010 documents: get a new copy; eCertification printed digital copies accepted; never notarized; $3)
+- Missouri page above (certified copy from the Circuit Clerk of the county where the divorce is recorded)
+- Indiana page above (copy of final decree from the county where entered; divorce certificates need no notarization; $2)
+- https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification ($10 per document or $20 for documents certified by a county Clerk of the Court; circuit court, clerk and marriage/divorce certificates accepted)
+- https://sdsos.gov/general-services/apostilles-authentications.aspx (divorce decrees and court documents cannot be certified as true copies by a notary; raised or stamped court seal; $25 per document)
+- Louisiana page above (clerk-of-court documents need no notarization; no photocopies; $20)
+- https://sos.vermont.gov/secretary-of-state-services/apostille-or-authentication (court records must show the printed name of the court staff and date certified; $10)
+- https://www.michigan.gov/sos/faqs/office-of-the-great-seal/document-authentication (certified divorce records from county clerk or State Registrar, not originals; court-clerk documents must be notarized)
+- https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page (divorce certificate is a vital record apostilled by the issuing state; letter of single status from the time of divorce to present; $15 per document)
+- https://www.pa.gov/services/dos/get-document-certifications---apostilles (marriage and divorce records from the county office where filed, typically Register of Wills or equivalent)
+- https://ltgov.hawaii.gov/application-for-apostille-or-certification-of-documents/ (Hawaii court orders are official state documents; $3 per document)
+- Nebraska and North Dakota pages above (divorce decrees listed)
+
+Apostille drop boxes (/apostille-drop-box/), checked 2026-12-14:
+- https://www.commonwealth.virginia.gov/official-documents/authentications/how-to-submit/ (drop box at 400 East Cary Street, returned in 5 to 7 business days; couriers must use the drop box; mail return only; cover letter and prepaid mailer)
+- Texas page above (bulk drop box near front entrance for over 10 documents; Drop-Box Request Form and payment; up to 72 hours; pickup or mail)
+- GSCCCA page above (GSCCCA drop box; 1875 Century Blvd NE, Ste. 100, Atlanta, GA 30345; credit-card Pre-Payment Voucher required; computer-generated airbills; normally 2 to 3 business days)
+- Hawaii page above (State Capitol, 5th Floor, 415 S. Beretania St.; walk-in or drop box Mon-Fri 7:45-4:30; online application; $3; 7 to 10 business days; no expedite)
+- Vermont page above (1078 U.S. Route 2, Middlesex, drop box; Form VSARA-35; $10 check or money order, no cards; standard USPS return unless prepaid label; no processing time published, shown as a dash)
+- South Dakota page above (drop-off and pick-up Mon-Fri 9-4 at 500 East Capitol Avenue, Suite 112, Pierre; most in 1 to 2 business days; standard untracked USPS without a prepaid label; expedited appointments, 10 documents, $50 fee may be added)
+
+Is the apostille fee per document, page or signature? (/apostille-fee-per-document-or-per-signature/), checked 2026-12-14:
+- Missouri page above (worked examples: same notary on one document $10; per document; different notaries $10 each)
+- Nebraska page above ($10 per document/notarization regardless of pages; each different notary charged)
+- North Dakota page above ($10 per authentication plus $5 record search per unique notary signature, with examples)
+- https://www.sos.ca.gov/notary/apostille-faqs ($20 per apostille plus $6 special handling per different official's signature, in person only; example totals $26, $46, $52, $106, $130)
+- Oklahoma, Pennsylvania ($15 per document, not per page), Texas, Washington (expedite per 10 documents), Vermont, Indiana and North Carolina pages above
+- Delaware FAQ, non-commercial page and https://corp.delaware.gov/apost_info/ (each Secretary of State filing certified separately; no one-cover certification)
+
+Expedited apostille (/expedited-apostille/), checked 2026-12-14:
+- https://corpfiles.delaware.gov/Fee_Schedule/AugustFee2026.pdf (apostille commercial $30 each, same day $50, 24-hour $40; non-commercial $30 for 1 or more, expedite exempt; Priority 1 (1-hour) $1000, Priority 2 (2-hour) $500 per document/request) and Delaware FAQ above
+- New Jersey portal above (expedited $40 / adoption $20, 8.5 business hours; in-person 8:30-2:00 wait up to 2.5 hours; accelerated 1 or 2 business hours at substantially higher fees, 609-292-9292)
+- Washington page above (standard 7 to 10 business days; expedited +$100 per 10 documents, 2 to 3 business days; same day in person at Tumwater or Cheney +$150 first 10 documents)
+- South Dakota page above (expedited appointments, $50 fee may be added)
+- https://www.sos.ca.gov/notary/request-apostille (mail processed in order received, cannot be pulled for expedite; same-day at Sacramento, Los Angeles and Pop-Up Shops) and California FAQ above (overnight shipping does not expedite processing)
+- Indiana page above (mailed requests processed daily; in person up to 5 while you wait, 10 with appointment; larger requests mailed next business day if received by noon, within two business days after noon)
+- North Dakota page above (usually within 3 business days)
+- Hawaii page above (7 to 10 business days; no expedited service)
+
+Not reachable December 14, 2026 (so not used): dos.ny.gov apostille page (403), ilsos.gov (no response), ohiosos.gov (403), travel.state.gov (403), sos.iowa.gov (403), nvsos.gov apostille page (Incapsula bot check), sos.nh.gov (403), sosmt.gov (403), ltgov.alaska.gov (no response).

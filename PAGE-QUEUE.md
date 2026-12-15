@@ -118,6 +118,14 @@ December 13, 2026 (Search Console check first: Kansas, Indiana and New Mexico "S
 - [x] Can you walk in for an apostille? (/apostille-walk-in-or-appointment/): walk-in, appointment-only and mail-only rules from 17 official state pages
 - [x] Notary good standing certificate (/notary-good-standing-certificate/), from Pennsylvania, Delaware, Virginia and Maryland official pages and the HCCH Convention text
 
+December 14, 2026 (Search Console check first: of the ten pages from Dec 11 to 13 that were inspected, nine are "Submitted and indexed" (Oklahoma, Arkansas, Mississippi, Vermont, Maine, Wyoming, Delaware, walk-in, notary good standing, all crawled Dec 14); Idaho is "Discovered - currently not indexed"; none "Crawled - currently not indexed". 90% indexed, so indexing is healthy and the cap went back up to 8. Five pages were built in the time available):
+
+- [x] Apostilles for international adoption paperwork (/adoption-documents-apostille/): reduced adoption fees from New Jersey, Oklahoma, Louisiana, Texas, Missouri, Indiana, Delaware and North Carolina official pages
+- [x] Divorce decree apostille (/divorce-decree-apostille/): court-clerk certified copy rules and age limits from 15 official state pages
+- [x] Apostille drop boxes (/apostille-drop-box/): Virginia, Texas, Georgia, Hawaii and Vermont drop boxes and South Dakota's drop-off counter
+- [x] Is the apostille fee per document, page or signature? (/apostille-fee-per-document-or-per-signature/): Missouri, Nebraska, North Dakota and California counting rules, per-document states, Delaware's batch fee
+- [x] Expedited apostille (/expedited-apostille/): Delaware, New Jersey, Washington and South Dakota rush tiers; California, Indiana, North Dakota and Hawaii (new idea, added and shipped Dec 14)
+
 ## Queued (next first)
 
 ### Buyer-intent first (added 2026-12-07)
@@ -189,8 +197,8 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 - [x] Kansas apostille (shipped Dec 10 as /kansas-apostille/)
 - [x] New Mexico apostille (shipped Dec 10 as /new-mexico-apostille/)
 - [x] District of Columbia apostille (shipped Dec 11 as /district-of-columbia-apostille/)
-- [ ] Adoption documents apostille: which states charge a reduced fee (Louisiana $10 per adoption document; check other states on their official pages)
-- [ ] Divorce decree apostille: certified copy from the court clerk, then the state office (official state pages)
+- [x] (Shipped Dec 14 as /adoption-documents-apostille/) Adoption documents apostille: which states charge a reduced fee (Louisiana $10 per adoption document; check other states on their official pages)
+- [x] (Shipped Dec 14 as /divorce-decree-apostille/) Divorce decree apostille: certified copy from the court clerk, then the state office (official state pages)
 - [ ] Apostille fee waivers and reduced fees for vital records, adoption papers and school records (Indiana waives its fee for Indiana birth and death certificates, adoption documents and transcripts; Louisiana $10 for adoptions; check other covered states on their official pages)
 - [ ] Notarized school records: the registrar short-form statement states publish (Indiana publishes a sample; compare Kansas, Kentucky and others already cited)
 - [x] Nebraska apostille (shipped Dec 11 as /nebraska-apostille/)
@@ -199,11 +207,14 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 - [ ] Montana apostille (Secretary of State; sosmt.gov returned 403 Dec 12 and Dec 13)
 - [ ] Alaska apostille (Lieutenant Governor; ltgov.alaska.gov gave no response Dec 12 and Dec 13; HCCH lists the Lieutenant Governor, Attorney General and Clerk of the Appellate Courts)
 - [ ] Hawaii vital records apostille before and after January 1, 2025: reorder rule from the Department of Health apostille page (only if a reader question shows up; otherwise fold into /birth-certificate-apostille/)
-- [ ] Record search and per-notary fees: states that charge by notary or signer rather than by document (North Dakota $5 search, Nebraska per notarization; official pages already cited)
+- [x] (Shipped Dec 14 as /apostille-fee-per-document-or-per-signature/) Record search and per-notary fees: states that charge by notary or signer rather than by document (North Dakota $5 search, Nebraska per notarization; official pages already cited)
 - [x] (Shipped Dec 13 as /apostille-walk-in-or-appointment/) Apostille appointment-only states: where you can't walk in (Idaho, Wyoming, South Dakota expedited, North Dakota encouraged; official pages already cited)
-- [ ] Apostille for adoption paperwork: states with special adoption pricing (Oklahoma $10 per adoption apostille, Delaware's $30 personal-use total, Louisiana $10, Indiana free; official pages already cited) (added Dec 13)
+- [x] (Shipped Dec 14 as /adoption-documents-apostille/) Apostille for adoption paperwork: states with special adoption pricing (Oklahoma $10 per adoption apostille, Delaware's $30 personal-use total, Louisiana $10, Indiana free; official pages already cited) (added Dec 13)
 - [ ] Same-day apostille: which state offices finish mailed requests within a day (Delaware typically same business day by mail, Missouri handbook same-day or next-day; official pages only) (added Dec 13)
-- [ ] Apostille drop boxes: states with a drop box instead of a counter (Virginia 400 East Cary Street, Hawaii State Capitol, Vermont Middlesex, Texas bulk drop box; official pages already cited) (added Dec 13)
+- [x] (Shipped Dec 14 as /apostille-drop-box/) Apostille drop boxes: states with a drop box instead of a counter (Virginia 400 East Cary Street, Hawaii State Capitol, Vermont Middlesex, Texas bulk drop box; official pages already cited) (added Dec 13)
+
+- [ ] Court judgments and court orders (other than divorce): clerk certification and age rules for apostilles (Oklahoma one-year rule, Texas five-year guarantee, Vermont court-staff name and date; official pages already cited) (added Dec 14)
+- [ ] Mailing an apostille request: return envelope, tracking and payment rules by state (Vermont and South Dakota untracked USPS by default, Georgia computer-generated labels only, Virginia prepaid mailer; official pages already cited) (added Dec 14)
 
 ## Page ideas from the Search Console CTR audit (2026-12-13; ideas only, not built)
 - /apostille-service-vs-doing-it-yourself/: when a paid apostille service is worth it versus filing with the state office ourselves. Targets the many "[state] apostille services" queries (for example New Jersey, Michigan, Pennsylvania and Virginia, each 13 to 25 impressions at positions 83 to 92). Use state fees from our own state guides and only figures published on Apostille-USA's own pages; no invented prices or rankings. Apostille-USA is an approved affiliate.
