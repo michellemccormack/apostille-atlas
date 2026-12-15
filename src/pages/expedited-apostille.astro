@@ -1,0 +1,76 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Expedited apostille: which states sell rush service, what it costs, and which don’t';
+const description = 'Rush apostille options straight from state offices: Delaware’s 1-hour, 2-hour, same-day and 24-hour tiers, New Jersey’s 8.5-hour expedite, Washington’s 2-to-3-day and same-day fees, South Dakota’s $50 appointment, and the states (California, Hawaii) that won’t expedite mail. Checked December 14, 2026.';
+const S = {
+  defee: 'https://corpfiles.delaware.gov/Fee_Schedule/AugustFee2026.pdf',
+  defaq: 'https://corp.delaware.gov/faqs/',
+  nj: 'https://www.njportal.com/dor/apostille',
+  wa: 'https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page',
+  sd: 'https://sdsos.gov/general-services/apostilles-authentications.aspx',
+  ca: 'https://www.sos.ca.gov/notary/request-apostille',
+  cafaq: 'https://www.sos.ca.gov/notary/apostille-faqs',
+  in: 'https://www.in.gov/sos/business/apostilleauthentication/',
+  hi: 'https://ltgov.hawaii.gov/application-for-apostille-or-certification-of-documents/',
+  nd: 'https://www.sos.nd.gov/notary-apostille/apostille-and-certification',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/expedited-apostille/', dateModified: '2026-12-14', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-14">
+  <h1>Expedited apostille: rush options by state</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Only some state offices sell faster processing. Delaware has 1-hour, 2-hour, same-day and 24-hour tiers for business documents,<Src href={S.defee} /> New Jersey’s expedited service is 8.5 business hours for $40 a document,<Src href={S.nj} /> Washington charges $100 per 10 documents for 2 to 3 business days or $150 for same-day service in person,<Src href={S.wa} /> and South Dakota may add a $50 fee for an expedited appointment.<Src href={S.sd} /> California won’t expedite mailed requests, and Hawaii offers no expedited service at all.<Src href={S.ca} /><Src href={S.hi} /> Overnight shipping speeds up the mail, not the office.</p></div>
+  <p class="lede">If you’re up against a visa, court or closing deadline, the real choices are: pay a state’s rush fee where one exists, go to the counter in person, or use a state whose standard turnaround is already fast. Everything here is from each office’s own page, checked December 14, 2026. For in-person counters, see <a href="/apostille-walk-in-or-appointment/">can you walk in for an apostille?</a></p>
+
+  <h2>States that sell expedited service</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>State</th><th>Standard</th><th>Rush options and fees</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/delaware-apostille/">Delaware</a></td><td>Personal-use requests: $30 for all documents presented together; mailed requests typically done the same business day, hand-delivered within 2 hours.<Src href={S.defaq} /></td><td>Business (commercial) apostilles are $30 each, plus $50 for same-day or $40 for 24-hour service; Priority 1 (1-hour) costs $1,000 and Priority 2 (2-hour) $500 per document or request. Personal (non-commercial) requests are exempt from the expedite fees.<Src href={S.defee} /></td></tr>
+        <tr><td><a href="/new-jersey-apostille/">New Jersey</a></td><td>$25 per document; 12 to 20 business days from when the document is received and entered.<Src href={S.nj} /></td><td>Expedited: $40 per document ($20 for adoption documents), 8.5 business hours from receipt and entry. Delivering in person between 8:30 a.m. and 2:00 p.m. with your order confirmation lets you wait, up to 2.5 hours. Accelerated 1- or 2-business-hour service exists at substantially higher fees; call 609-292-9292.<Src href={S.nj} /></td></tr>
+        <tr><td><a href="/washington-apostille/">Washington</a></td><td>$15 per document; typically 7 to 10 business days.<Src href={S.wa} /></td><td>Expedited: an extra $100 per 10 documents, typically 2 to 3 business days. Same-day in person at Tumwater or Cheney: an extra $150 for the first 10 documents (plus $100 per further 10), processed while you wait.<Src href={S.wa} /></td></tr>
+        <tr><td><a href="/south-dakota-apostille/">South Dakota</a></td><td>$25 per document; drop-off orders mostly done in 1 to 2 business days.<Src href={S.sd} /></td><td>Expedited service appointments Monday to Friday, 9:00 a.m. to 4:00 p.m., up to 10 documents per request; a $50 expedite fee may be added.<Src href={S.sd} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>States with no paid rush, but other ways to go faster</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>State</th><th>What the office says</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/california-apostille/">California</a></td><td>Mailed requests are processed in the order received and can’t be pulled for expedited service. For speed, use same-day in-person service at the Sacramento or Los Angeles office or a Pop-Up Shop.<Src href={S.ca} /> Overnight shipping with a prepaid return label shortens the time in transit, but not the processing.<Src href={S.cafaq} /></td></tr>
+        <tr><td><a href="/indiana-apostille/">Indiana</a></td><td>No rush fee. Mailed requests are processed daily. At the counter, up to 5 documents are done while you wait (10 with an appointment); larger requests left with a stamped envelope are mailed back the next business day if received by noon, or within two business days if received after noon.<Src href={S.in} /></td></tr>
+        <tr><td><a href="/north-dakota-apostille/">North Dakota</a></td><td>Mailed requests are usually processed within 3 business days if everything is in order.<Src href={S.nd} /></td></tr>
+        <tr><td><a href="/hawaii-apostille/">Hawaii</a></td><td>Estimated 7 to 10 business days, with no expedited service available; the office says pre-paying online gives the fastest processing.<Src href={S.hi} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Before paying for speed</h2>
+  <ul>
+    <li><strong>Fix the document first.</strong> A rush fee doesn’t help if the office rejects the document. Make sure it’s a certified copy or properly notarized, as your <a href="/">state guide</a> describes.</li>
+    <li><strong>Count the whole trip.</strong> Turnaround is measured from when the office receives and enters your request. Add shipping both ways, and use a prepaid, trackable return label.</li>
+    <li><strong>Check whether you need more than an apostille.</strong> Countries outside the Hague Convention also need embassy legalization, which takes its own time; see <a href="/apostille-vs-authentication/">apostille versus authentication</a>.</li>
+  </ul>
+  <p>Compare standard turnaround across states on <a href="/apostille-fees-and-processing-times-by-state/">apostille fees and processing times by state</a>, or see <a href="/apostille-drop-box/">apostille drop boxes</a> if you can get to the capital but not to an appointment.</p>
+
+  <HelpCTA />
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.defee} target="_blank" rel="noopener">Delaware Division of Corporations: Fee schedule (revised August 1, 2026)</a> and <a href={S.defaq} target="_blank" rel="noopener">FAQ</a></li>
+    <li><a href={S.nj} target="_blank" rel="noopener">New Jersey Division of Revenue: Apostille online request (fee table)</a></li>
+    <li><a href={S.wa} target="_blank" rel="noopener">Washington Secretary of State: Apostille services information</a></li>
+    <li><a href={S.sd} target="_blank" rel="noopener">South Dakota Secretary of State: Apostilles and authentications</a></li>
+    <li><a href={S.ca} target="_blank" rel="noopener">California Secretary of State: Request an apostille</a> and <a href={S.cafaq} target="_blank" rel="noopener">Apostille FAQs</a></li>
+    <li><a href={S.in} target="_blank" rel="noopener">Indiana Secretary of State: Apostille and authentication</a></li>
+    <li><a href={S.nd} target="_blank" rel="noopener">North Dakota Secretary of State: Apostille and certification</a></li>
+    <li><a href={S.hi} target="_blank" rel="noopener">Hawaii Lieutenant Governor: Application for apostille or certification</a></li>
+  </ul>
+  <p>All sources checked December 14, 2026.</p>
+</Base>

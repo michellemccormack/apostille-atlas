@@ -1,0 +1,92 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Is the apostille fee per document, per page or per signature? How states count';
+const description = 'Most states charge per document, not per page, but Missouri and Nebraska charge per notary, North Dakota adds a $5 search for each different notary, and California adds $6 for each official’s signature at the counter. Worked examples from official state pages, checked December 14, 2026.';
+const S = {
+  pa: 'https://www.pa.gov/services/dos/get-document-certifications---apostilles',
+  ne: 'https://sos.nebraska.gov/business-services/apostilles-and-authentications',
+  mo: 'https://www.sos.mo.gov/Business/Notary/notary/certify',
+  nd: 'https://www.sos.nd.gov/notary-apostille/apostille-and-certification',
+  cafaq: 'https://www.sos.ca.gov/notary/apostille-faqs',
+  ok: 'https://oklahoma.gov/sos/businesses/business-services/apostilles.html',
+  defaq: 'https://corp.delaware.gov/faqs/',
+  deinfo: 'https://corp.delaware.gov/apost_info/',
+  de: 'https://corp.delaware.gov/submitting-non-commercial-documents-for-apostille-or-authentication/',
+  wa: 'https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page',
+  tx: 'https://www.sos.texas.gov/notary-and-apostille/request-an-apostille',
+  in: 'https://www.in.gov/sos/business/apostilleauthentication/',
+  vt: 'https://sos.vermont.gov/secretary-of-state-services/apostille-or-authentication',
+  nc: 'https://www.sosnc.gov/fees/by_title/_authentications',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-fee-per-document-or-per-signature/', dateModified: '2026-12-14', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-14">
+  <h1>Is the apostille fee per document, per page or per signature?</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Almost never per page. Most state offices charge once per document, however many pages it has; Pennsylvania says so outright ($15 per document, not per page) and Nebraska charges regardless of the number of pages.<Src href={S.pa} /><Src href={S.ne} /> What changes the total is signatures: Missouri and Nebraska charge for each different notary on a document,<Src href={S.mo} /><Src href={S.ne} /> North Dakota adds a $5 record search for each different notary,<Src href={S.nd} /> and California adds a $6 handling fee for each different official’s signature on in-person requests.<Src href={S.cafaq} /></p></div>
+  <p class="lede">An apostille certifies one official’s signature and seal, so some offices price by the signature they have to check rather than by the paper. If your document has several notarizations, or a stack of documents all signed by the same notary, the counting rule matters. Here is how the states that spell it out count, from each office’s own page, checked December 14, 2026. For the base fee in every covered state, see <a href="/apostille-fees-and-processing-times-by-state/">apostille fees and processing times by state</a>.</p>
+
+  <h2>States that count by notary or signature</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>State</th><th>How the fee is counted</th><th>Worked example from the official page</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/missouri-apostille/">Missouri</a></td><td>$10 per certification or authentication, counted per notary on each document.<Src href={S.mo} /></td><td>One document with several notarizations by the same notary: $10. Several documents notarized by the same notary: $10 per document. One document notarized by different notaries: $10 per notary.<Src href={S.mo} /></td></tr>
+        <tr><td><a href="/nebraska-apostille/">Nebraska</a></td><td>$10 per document or notarization, regardless of the number of pages.<Src href={S.ne} /></td><td>A document with signatures notarized by different notaries is charged $10 for each notarization. Over- or underpayments delay processing and can get the documents returned.<Src href={S.ne} /></td></tr>
+        <tr><td><a href="/north-dakota-apostille/">North Dakota</a></td><td>$10 per authentication plus a $5 record search for each unique notary signature.<Src href={S.nd} /></td><td>Two documents notarized by two different notaries: $10 in search fees. Two documents notarized by the same notary: $5 in search fees. Each authentication is $10 on top.<Src href={S.nd} /></td></tr>
+        <tr><td><a href="/california-apostille/">California</a></td><td>$20 per apostille, plus a $6 special handling fee for each different public official’s signature, for in-person requests only; mail requests don’t pay the $6.<Src href={S.cafaq} /></td><td>In person: 1 document, 1 official $26; 2 documents, 1 official $46; 2 documents, 2 officials $52; 5 documents, 1 official $106; 5 documents, 5 officials $130.<Src href={S.cafaq} /></td></tr>
+        <tr><td><a href="/oklahoma-apostille/">Oklahoma</a></td><td>$25 per notarial act or certified document ($10 for international adoption proceedings).<Src href={S.ok} /></td><td>The page prices by notarial act or certified document. If your document has more than one notarization, ask the office how it will be counted.<Src href={S.ok} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>States that charge per document</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>State</th><th>Fee</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/pennsylvania-apostille/">Pennsylvania</a></td><td>$15 per document</td><td>The mail instructions say per document, not per page.<Src href={S.pa} /></td></tr>
+        <tr><td><a href="/texas-apostille/">Texas</a></td><td>$15 per document</td><td>$10 per document for adoption, up to $100 per child.<Src href={S.tx} /></td></tr>
+        <tr><td><a href="/washington-apostille/">Washington</a></td><td>$15 per document</td><td>Expedite fees are counted per 10 documents: $100 for 1 to 10, $200 for 11 to 20, and so on.<Src href={S.wa} /></td></tr>
+        <tr><td><a href="/vermont-apostille/">Vermont</a></td><td>$10 per apostille or authentication</td><td><Src href={S.vt} /></td></tr>
+        <tr><td><a href="/indiana-apostille/">Indiana</a></td><td>$2 per authentication</td><td>No fee for birth and death certificates, adoption documents, and student transcripts and diplomas.<Src href={S.in} /></td></tr>
+        <tr><td><a href="/north-carolina-apostille/">North Carolina</a></td><td>$10 per original</td><td>Duplicate originals cost $10 each ($5 if adoption-related and ordered with the first).<Src href={S.nc} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>One fee for the whole batch: Delaware</h2>
+  <p>For personal (non-commercial) use, such as an adoption, the <a href="/delaware-apostille/">Delaware</a> Division of Corporations charges $30 for all the documents presented at the same time.<Src href={S.defaq} /> Commercial documents are $30 each.<Src href={S.de} /> Documents filed with the Secretary of State must each be certified separately; a one-cover certification isn’t accepted for an apostille.<Src href={S.deinfo} /></p>
+
+  <h2>Ways to keep the count down</h2>
+  <ul>
+    <li><strong>Use one notary for everything</strong> in Missouri, Nebraska, North Dakota and California, where each extra notary or official adds to the bill. Several signatures notarized by the same notary on one Missouri document cost $10 in total.<Src href={S.mo} /></li>
+    <li><strong>Don’t split one document into several.</strong> Where the fee is per document, a 20-page contract costs the same as a one-page letter, as long as it’s kept together as one notarized document.</li>
+    <li><strong>Send everything in one request</strong> in Delaware, where personal-use documents presented together cost $30 total.<Src href={S.defaq} /></li>
+    <li><strong>Mail instead of walking in</strong> in California, if you have time: the $6 per-signature handling fee applies only to in-person requests.<Src href={S.cafaq} /></li>
+    <li><strong>Pay the exact amount.</strong> Nebraska warns that over- or underpayment delays processing.<Src href={S.ne} /> Our <a href="/apostille-finder/">apostille finder</a> shows the fee for each covered state.</li>
+  </ul>
+  <p>Remember that the state fee is only part of the cost: certified copies, notary fees, translations and shipping are extra. If your documents need a notary first, see <a href="/online-notarization-for-apostille/">online notarization for apostille documents</a> for which states accept a remote notary.</p>
+
+  <HelpCTA />
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.mo} target="_blank" rel="noopener">Missouri Secretary of State: Certifications and authentications</a></li>
+    <li><a href={S.ne} target="_blank" rel="noopener">Nebraska Secretary of State: Apostilles and authentications</a></li>
+    <li><a href={S.nd} target="_blank" rel="noopener">North Dakota Secretary of State: Apostille and certification</a></li>
+    <li><a href={S.cafaq} target="_blank" rel="noopener">California Secretary of State: Apostille FAQs</a></li>
+    <li><a href={S.ok} target="_blank" rel="noopener">Oklahoma Secretary of State: Apostilles</a></li>
+    <li><a href={S.pa} target="_blank" rel="noopener">Pennsylvania Department of State: Get document certifications (apostilles)</a></li>
+    <li><a href={S.tx} target="_blank" rel="noopener">Texas Secretary of State: Request an apostille</a></li>
+    <li><a href={S.wa} target="_blank" rel="noopener">Washington Secretary of State: Apostille services information</a></li>
+    <li><a href={S.vt} target="_blank" rel="noopener">Vermont Secretary of State: Apostille or authentication</a></li>
+    <li><a href={S.in} target="_blank" rel="noopener">Indiana Secretary of State: Apostille and authentication</a></li>
+    <li><a href={S.nc} target="_blank" rel="noopener">North Carolina Secretary of State: Authentication fees</a></li>
+    <li><a href={S.defaq} target="_blank" rel="noopener">Delaware Division of Corporations: FAQ</a> <a href={S.deinfo} target="_blank" rel="noopener">apostille information</a> and <a href={S.de} target="_blank" rel="noopener">non-commercial requests</a></li>
+  </ul>
+  <p>All sources checked December 14, 2026.</p>
+</Base>
