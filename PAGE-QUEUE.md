@@ -126,6 +126,12 @@ December 14, 2026 (Search Console check first: of the ten pages from Dec 11 to 1
 - [x] Is the apostille fee per document, page or signature? (/apostille-fee-per-document-or-per-signature/): Missouri, Nebraska, North Dakota and California counting rules, per-document states, Delaware's batch fee
 - [x] Expedited apostille (/expedited-apostille/): Delaware, New Jersey, Washington and South Dakota rush tiers; California, Indiana, North Dakota and Hawaii (new idea, added and shipped Dec 14)
 
+December 15, 2026 (Search Console check first: of ten recent pages inspected, eight are "Submitted and indexed" (adoption-documents, divorce-decree, drop-box, expedited from Dec 14; Delaware, walk-in, notary good standing from Dec 13; Vermont from Dec 12). Two are "Discovered - currently not indexed": apostille-fee-per-document-or-per-signature (Dec 14) and Idaho (Dec 12, still). None "Crawled - currently not indexed". 80% indexed is under the 90% line, so the night was capped at 3 pages):
+
+- [x] Apostille for court documents (/court-documents-apostille/): clerk-certified copies, age and signature rules from 12 state offices
+- [x] Mailing an apostille request (/mailing-an-apostille-request/): return envelope, tracking and payment-by-mail rules from 21 state offices
+- [x] Single status affidavit apostille (/single-status-affidavit-apostille/): notarized affidavit vs. state single status records (Georgia, Washington, Kentucky; Alabama, North Carolina, South Dakota)
+
 ## Queued (next first)
 
 ### Buyer-intent first (added 2026-12-07)
@@ -170,7 +176,7 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 - [x] Translations and apostilles: which comes first, by state (shipped Dec 9 as /translation-apostille/)
 - [ ] Apostille fees and processing times compared across covered states
 - ~~Apostille on a copy of a U.S. passport (notary-certified copy rules by state)~~ moved up to B7 (2026-12-07)
-- [ ] Single status affidavit / certificate of no impediment for marriage abroad
+- [x] (Shipped Dec 15 as /single-status-affidavit-apostille/) Single status affidavit / certificate of no impediment for marriage abroad
 - [ ] Nevada apostille (Secretary of State; e-Register listed by the HCCH; nvsos.gov served a bot check Dec 4, Dec 12 and Dec 13; the official request form PDF on bizhub.nv.gov loads but the fee and processing page does not)
 - [x] (Shipped Dec 9 as /e-apostille/) e-Apostilles: which U.S. states issue them and whether the destination must accept them (HCCH e-APP chart and Notice on the Acceptance of e-Apostilles)
 - [ ] Apostille for documents going to India (official Indian embassy or consulate pages)
@@ -210,11 +216,14 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 - [x] (Shipped Dec 14 as /apostille-fee-per-document-or-per-signature/) Record search and per-notary fees: states that charge by notary or signer rather than by document (North Dakota $5 search, Nebraska per notarization; official pages already cited)
 - [x] (Shipped Dec 13 as /apostille-walk-in-or-appointment/) Apostille appointment-only states: where you can't walk in (Idaho, Wyoming, South Dakota expedited, North Dakota encouraged; official pages already cited)
 - [x] (Shipped Dec 14 as /adoption-documents-apostille/) Apostille for adoption paperwork: states with special adoption pricing (Oklahoma $10 per adoption apostille, Delaware's $30 personal-use total, Louisiana $10, Indiana free; official pages already cited) (added Dec 13)
-- [ ] Same-day apostille: which state offices finish mailed requests within a day (Delaware typically same business day by mail, Missouri handbook same-day or next-day; official pages only) (added Dec 13)
+- [ ] (Dec 15: held back; much of it now overlaps /expedited-apostille/ and /apostille-walk-in-or-appointment/, so only build it if it can answer something those don't) Same-day apostille: which state offices finish mailed requests within a day (Delaware typically same business day by mail, Missouri handbook same-day or next-day; official pages only) (added Dec 13)
 - [x] (Shipped Dec 14 as /apostille-drop-box/) Apostille drop boxes: states with a drop box instead of a counter (Virginia 400 East Cary Street, Hawaii State Capitol, Vermont Middlesex, Texas bulk drop box; official pages already cited) (added Dec 13)
 
-- [ ] Court judgments and court orders (other than divorce): clerk certification and age rules for apostilles (Oklahoma one-year rule, Texas five-year guarantee, Vermont court-staff name and date; official pages already cited) (added Dec 14)
-- [ ] Mailing an apostille request: return envelope, tracking and payment rules by state (Vermont and South Dakota untracked USPS by default, Georgia computer-generated labels only, Virginia prepaid mailer; official pages already cited) (added Dec 14)
+- [x] (Shipped Dec 15 as /court-documents-apostille/) Court judgments and court orders (other than divorce): clerk certification and age rules for apostilles (Oklahoma one-year rule, Texas five-year guarantee, Vermont court-staff name and date; official pages already cited) (added Dec 14)
+- [x] (Shipped Dec 15 as /mailing-an-apostille-request/) Mailing an apostille request: return envelope, tracking and payment rules by state (Vermont and South Dakota untracked USPS by default, Georgia computer-generated labels only, Virginia prepaid mailer; official pages already cited) (added Dec 14)
+- [ ] Certificate of incumbency for court clerks: why Florida adds a $10 certificate of incumbency to apostilles on clerk-certified documents, and whether other states do something similar (official pages only) (added Dec 15)
+- [ ] Professional license apostille (physicians, nurses, CPAs, teachers): Georgia's custodian copy affidavit and other states' rules for licensing-board documents (added Dec 15)
+- [ ] Apostille on a copy of a foreign passport held by a U.S. resident (Georgia's Foreign Passport Affidavit; check other states) (added Dec 15)
 
 ## Page ideas from the Search Console CTR audit (2026-12-13; ideas only, not built)
 - /apostille-service-vs-doing-it-yourself/: when a paid apostille service is worth it versus filing with the state office ourselves. Targets the many "[state] apostille services" queries (for example New Jersey, Michigan, Pennsylvania and Virginia, each 13 to 25 impressions at positions 83 to 92). Use state fees from our own state guides and only figures published on Apostille-USA's own pages; no invented prices or rankings. Apostille-USA is an approved affiliate.
