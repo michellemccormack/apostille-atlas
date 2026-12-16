@@ -1,0 +1,77 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+const title = 'Single status affidavit apostille: proving you are free to marry abroad';
+const description = 'Getting married in another country and asked for a certificate of no impediment or single status letter? What U.S. states actually issue, when a notarized affidavit is used instead, and which office apostilles each, from official state pages checked December 15, 2026.';
+const S = {
+  ga: 'https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information',
+  wa: 'https://www.sos.wa.gov/corporations-charities/apostilles-program/apostille-frequently-asked-questions',
+  ky: 'https://www.sos.ky.gov/bus/apostilles/Pages/default.aspx',
+  al: 'https://www.sos.alabama.gov/administrative-services/authentications',
+  nc: 'https://www.sosnc.gov/divisions/authentications',
+  sd: 'https://sdsos.gov/general-services/apostilles-authentications.aspx',
+  tx: 'https://www.sos.texas.gov/notary-and-apostille/request-an-apostille',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/single-status-affidavit-apostille/', dateModified: '2026-12-15', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-15">
+  <h1>Single status affidavit apostille</h1>
+  <div class="answer"><p><strong>Short answer:</strong> The United States has no standard “certificate of freedom to marry,” so the usual substitute is a sworn single status affidavit signed in front of a notary, which is then apostilled by the state that commissioned the notary.<Src href={S.ga} /> If the country insists on a government record instead, some states issue one: Washington’s Center for Vital Statistics issues a letter of single status, and Kentucky’s State Registrar issues single status certificates. Those are apostilled by the state that issued them.<Src href={S.wa} /><Src href={S.ky} /></p></div>
+  <p class="lede">Countries call this document different things: a certificate of no impediment, a single status letter, a certificate of freedom to marry or a statement of marital status. Ask the registry or officiant abroad exactly what it accepts before you start, because the two routes below lead to different offices. Everything below is from official state pages, checked December 15, 2026.</p>
+
+  <h2>Route 1: a notarized single status affidavit</h2>
+  <p>Georgia’s apostille office explains that, unlike many other countries, the U.S. has no standard certificate of freedom to marry, and that a notarized, sworn affidavit often suffices; it publishes sample single status affidavit language in its notary forms.<Src href={S.ga} /></p>
+  <ol>
+    <li><strong>Get the wording the destination wants.</strong> Some registries supply their own form or want specific statements (never married, or divorced or widowed with dates).</li>
+    <li><strong>Sign it in front of a notary</strong> who completes a full notarial certificate. The apostille certifies the notary’s signature and seal, not your marital status, so the notarization has to meet that state’s rules.<Src href={S.tx} /></li>
+    <li><strong>Send it to the apostille office of the notary’s state</strong>, not your home state or the state where you were born. See <a href="/apostille-out-of-state-notary/">notarized in a different state?</a> Some states first need a county certification of the notary, as covered in the <a href="/power-of-attorney-apostille/">power of attorney guide</a>.</li>
+  </ol>
+  <p>Several state offices list marital status statements among the documents they apostille, including Alabama (“statements of marital status”), North Carolina (“statements of marital status”) and South Dakota (“letters relating to … marital status”).<Src href={S.al} /><Src href={S.nc} /><Src href={S.sd} /></p>
+
+  <h2>Route 2: a government-issued single status record</h2>
+  <p>If the destination wants a record search from a government office rather than your own sworn statement, check whether the state where you live or married offers one:</p>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>State</th><th>What the state offers</th><th>Then apostille it at</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/washington-apostille/">Washington</a></td><td>A letter of single status from the Center for Vital Statistics in Tumwater. If you’re divorced, order it to cover the time from your divorce to the present.<Src href={S.wa} /></td><td>Washington Secretary of State<Src href={S.wa} /></td></tr>
+        <tr><td><a href="/kentucky-apostille/">Kentucky</a></td><td>Single status certificates from the Kentucky State Registrar of Vital Statistics. For an apostille they must bear the signature of the current State Registrar, so order a current certified copy from the Office of Vital Statistics, (502) 564-4212.<Src href={S.ky} /></td><td>Kentucky Secretary of State<Src href={S.ky} /></td></tr>
+        <tr><td><a href="/georgia-apostille/">Georgia</a></td><td>If the country requires a marriage records search issued by a government agency, contact the Georgia Department of Community Health (404-679-4702) or the county probate court. The document needs the signature and seal of the issuing official.<Src href={S.ga} /></td><td>GSCCCA<Src href={S.ga} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">Most states’ apostille pages don’t mention a single status record. For a state not listed, ask its vital records office whether it issues a no-record or single status letter, then check the state guide from the <a href="/apostille-offices-by-state/">list of apostille offices by state</a>.</p>
+
+  <h2>If you were married before</h2>
+  <p>Registries abroad often also ask for proof that an earlier marriage ended. Those documents need their own apostilles from the state that issued them; see <a href="/divorce-decree-apostille/">divorce decree apostille</a> and <a href="/death-certificate-apostille/">death certificate apostille</a>. Like other court records, divorce decrees must be certified by the issuing court, not by a notary.<Src href={S.sd} /><Src href={S.tx} /></p>
+
+  <h2>Signing from abroad</h2>
+  <p>If you’re already overseas, a U.S. state can only apostille a notarization done by its own notary. A remote online notary commissioned in a U.S. state can notarize the affidavit, but check two things first: whether that state’s apostille office accepts online notarizations (see which states do in the <a href="/power-of-attorney-apostille/">power of attorney guide</a>), and whether the registry abroad accepts them. Two services we work with: <Aff id="notarize" href="https://app.proof.com/referral?campaign=813d4b9c-eab9-4604-8f1b-99eb28ff49b8" text="Notarize (Proof)" /> and <Aff id="bluenotary" href="https://app.bluenotary.us/business/register?referralCode=ve5sumc1gl" text="BlueNotary" />. More in <a href="/online-notarization-for-apostille/">online notarization for apostille documents</a> and the <a href="/affiliate-disclosure/">affiliate disclosure</a>.</p>
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/marriage-certificate-apostille/">Marriage certificate apostille</a> (for after the wedding)</li>
+    <li><a href="/translation-apostille/">Translations and apostilles: which comes first</a></li>
+    <li><a href="/apostille-vs-authentication/">Apostille versus authentication</a> (for countries outside the Hague Convention)</li>
+    <li><a href="/mailing-an-apostille-request/">Mailing an apostille request</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <HelpCTA />
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.ga} target="_blank" rel="noopener">GSCCCA (Georgia): General apostille information</a></li>
+    <li><a href={S.wa} target="_blank" rel="noopener">Washington Secretary of State: Apostille frequently asked questions</a></li>
+    <li><a href={S.ky} target="_blank" rel="noopener">Kentucky Secretary of State: Apostilles</a></li>
+    <li><a href={S.al} target="_blank" rel="noopener">Alabama Secretary of State: Authentications</a></li>
+    <li><a href={S.nc} target="_blank" rel="noopener">North Carolina Secretary of State: Authentications</a></li>
+    <li><a href={S.sd} target="_blank" rel="noopener">South Dakota Secretary of State: Apostilles and authentications</a></li>
+    <li><a href={S.tx} target="_blank" rel="noopener">Texas Secretary of State: Request an apostille</a></li>
+  </ul>
+  <p>All sources checked December 15, 2026.</p>
+</Base>
