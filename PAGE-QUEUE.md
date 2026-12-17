@@ -147,7 +147,7 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 - [x] B6. (Shipped Dec 8 as /diploma-transcript-apostille/) Diploma and transcript apostilles (moved up): the notarization rule in each covered state; notary links where a notarized copy is required.
 - [x] B7. (Shipped Dec 8 as /passport-copy-apostille/) Apostille on a copy of a U.S. passport (moved up): notary-certified copy rules by state; notary links where allowed.
 - [x] B8. (Shipped Dec 7 as /apostille-out-of-state-notary/) Apostilling a document notarized in a different state from where you live (moved up): which state's office handles it, from official pages.
-- [ ] B9. More country guides like the ones that get clicks, using official embassy pages: Germany, Brazil, Philippines, India, South Korea, Mexico/Spain/Italy (already queued below; do them in this order once B1 to B8 are done).
+- [ ] B9. More country guides like the ones that get clicks, using official embassy pages: Germany, Brazil, Philippines, India, South Korea, Mexico/Spain/Italy (already queued below; do them in this order once B1 to B8 are done). (Dec 16: China, India, Philippines and Germany shipped as /apostille-for-<country>/ step-by-step guides, linked from each country page; Brazil, South Korea, Mexico, Spain and Italy remain.)
 
 ### Then the rest, in this order
 
@@ -171,7 +171,7 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 - ~~Power of attorney apostille (notarize, then apostille)~~ moved up to B2 (2026-12-07)
 - [x] Corporate documents apostille (shipped Dec 8 as /corporate-documents-apostille/)
 - [ ] Non-Hague countries: authentication plus embassy legalization
-- [ ] Apostille for documents going to China (HCCH status table plus official Chinese embassy page)
+- [x] (Shipped Dec 16 as /apostille-for-china/) Apostille for documents going to China (HCCH status table plus official Chinese embassy page)
 - [ ] Apostille for documents going to Mexico, Spain, and Italy (official consulate pages)
 - [x] Translations and apostilles: which comes first, by state (shipped Dec 9 as /translation-apostille/)
 - [ ] Apostille fees and processing times compared across covered states
@@ -179,12 +179,12 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 - [x] (Shipped Dec 15 as /single-status-affidavit-apostille/) Single status affidavit / certificate of no impediment for marriage abroad
 - [ ] Nevada apostille (Secretary of State; e-Register listed by the HCCH; nvsos.gov served a bot check Dec 4, Dec 12 and Dec 13; the official request form PDF on bizhub.nv.gov loads but the fee and processing page does not)
 - [x] (Shipped Dec 9 as /e-apostille/) e-Apostilles: which U.S. states issue them and whether the destination must accept them (HCCH e-APP chart and Notice on the Acceptance of e-Apostilles)
-- [ ] Apostille for documents going to India (official Indian embassy or consulate pages)
-- [ ] Apostille for a U.S. document going to the Philippines (HCCH status plus Philippine embassy page)
+- [x] (Shipped Dec 16 as /apostille-for-india/) Apostille for documents going to India (official Indian embassy or consulate pages)
+- [x] (Shipped Dec 16 as /apostille-for-philippines/) Apostille for a U.S. document going to the Philippines (HCCH status plus Philippine embassy page)
 - ~~Apostilling a document notarized in a different state from where you live (which state's office handles it)~~ moved up to B8 (2026-12-07)
 - [ ] Iowa apostille (Secretary of State; sos.iowa.gov returned 403 Dec 6, Dec 12 and Dec 13)
 - [x] Louisiana apostille (shipped Dec 9 as /louisiana-apostille/)
-- [ ] Apostille for a document going to Germany (HCCH status plus official German mission pages on U.S. documents)
+- [x] (Shipped Dec 16 as /apostille-for-germany/) Apostille for a document going to Germany (HCCH status plus official German mission pages on U.S. documents)
 - [ ] Apostille for a U.S. document going to Brazil (HCCH status plus Brazilian consulate pages)
 - [ ] Houston and Dallas apostille searches: explain that Texas has no local apostille office and point to Austin by mail, courier or appointment (only if Search Console shows the queries; official Texas SOS sources only)
 - [ ] Apostille for documents going to South Korea (HCCH status plus official Korean embassy or consulate pages)
@@ -224,6 +224,21 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 - [ ] Certificate of incumbency for court clerks: why Florida adds a $10 certificate of incumbency to apostilles on clerk-certified documents, and whether other states do something similar (official pages only) (added Dec 15)
 - [ ] Professional license apostille (physicians, nurses, CPAs, teachers): Georgia's custodian copy affidavit and other states' rules for licensing-board documents (added Dec 15)
 - [ ] Apostille on a copy of a foreign passport held by a U.S. resident (Georgia's Foreign Passport Affidavit; check other states) (added Dec 15)
+
+- [x] (Shipped Dec 16 as /apostille-request-form-by-state/) Apostille request forms by state, with online ordering portals (Arkansas, Hawaii, Nebraska, New Jersey, New Mexico, Utah, Wisconsin) (added Dec 16)
+- [x] (Shipped Dec 16 as /documents-that-cannot-be-apostilled/) Documents a state can't apostille and where to send them instead (added Dec 16)
+- [x] (Shipped Dec 16 as /can-you-remove-an-apostille/) Can you remove or unstaple an apostille (Indiana, Oregon, New Jersey, New Mexico eyelet, Virginia staples) (added Dec 16)
+- [x] (Shipped Dec 16 as /apostille-for-puerto-rico/) Apostille for Puerto Rico and other U.S. territories, both directions (Puerto Rico Department of State page) (added Dec 16)
+- [ ] Apostille for a U.S. document going to South Korea (HCCH status plus official Korean embassy or consulate pages on U.S. documents) (added Dec 16)
+- [ ] Apostille for a U.S. document going to Mexico (official Mexican consulate pages; Mexico is a Hague country) (added Dec 16)
+- [ ] Apostille for a U.S. document going to Spain (official Spanish consulate pages; translation by a sworn translator) (added Dec 16)
+- [ ] Apostille for a U.S. document going to Italy (official Italian consulate pages; citizenship-by-descent document sets) (added Dec 16)
+- [ ] Apostille for a U.S. document going to the United Arab Emirates (non-Hague: state authentication, U.S. Department of State, UAE embassy; official UAE embassy pages) (added Dec 16)
+- [ ] Apostille for a U.S. document going to Vietnam (Viet Nam acceded; HCCH status table shows the Convention in force there from September 11, 2026; official Vietnamese embassy pages on the switch from legalization) (added Dec 16)
+- [ ] Apostille for a U.S. document going to Canada (Canada joined the Convention; in force January 11, 2024 per HCCH; official Global Affairs Canada page) (added Dec 16)
+- [ ] Employment verification letter apostille for a foreign work visa: notarize the employer's letter, then the state (official state pages on notarized letters) (added Dec 16)
+- [ ] Bank letter and bank statement apostille (notarized by a bank officer; official state pages only) (added Dec 16)
+- [ ] Medical records and doctor's letter apostille (notarized custodian statement; official state pages only) (added Dec 16)
 
 ## Page ideas from the Search Console CTR audit (2026-12-13; ideas only, not built)
 - /apostille-service-vs-doing-it-yourself/: when a paid apostille service is worth it versus filing with the state office ourselves. Targets the many "[state] apostille services" queries (for example New Jersey, Michigan, Pennsylvania and Virginia, each 13 to 25 impressions at positions 83 to 92). Use state fees from our own state guides and only figures published on Apostille-USA's own pages; no invented prices or rankings. Apostille-USA is an approved affiliate.

@@ -649,3 +649,84 @@ Single status affidavit apostille (/single-status-affidavit-apostille/), checked
 - Texas request page above (apostille certifies only signature and seal, not contents)
 
 Not reachable December 15, 2026 (so not used): dos.ny.gov apostille page (403), travel.state.gov marriage abroad page (403), fam.state.gov (no response). Illinois, Ohio, Iowa, Nevada, New Hampshire, Montana and Alaska were not retried tonight (3-page cap). sos.mo.gov notary certify page redirected (302) and was not used.
+
+## December 16, 2026
+
+Search Console check first (URL Inspection, sc-domain:apostillesteps.com, checked 2026-12-16): idaho (Dec 12), hawaii (Dec 12), adoption-documents-apostille, divorce-decree-apostille, apostille-drop-box, expedited-apostille and apostille-fee-per-document-or-per-signature (Dec 14) all "Submitted and indexed" (verdict PASS). Idaho and the fee-per-document page, "Discovered - currently not indexed" on Dec 15, are now indexed. court-documents-apostille, mailing-an-apostille-request and single-status-affidavit-apostille (Dec 15) are "URL is unknown to Google" one day after publishing, which is normal. None "Crawled - currently not indexed". 7 of 7 pages older than one day are indexed (7 of 10 including the one-day-old pages), so indexing is healthy and the cap stayed at 8; eight pages were published.
+
+Apostille request form by state (/apostille-request-form-by-state/), checked 2026-12-16. Each form link was opened and returned 200:
+- Alabama https://www.sos.alabama.gov/administrative-services/authentications (submittal form https://www.sos.alabama.gov/sites/default/files/form-files/trademark-files/AUTHENTICATION-SUBMITTAL-FORM.pdf)
+- Arkansas https://www.sos.arkansas.gov/business-commercial-services-bcs/for-apostille-certification (request form PDF; online preparation at https://bcs.sos.arkansas.gov/forms/new/9464)
+- California https://www.sos.ca.gov/notary/request-apostille and https://www.sos.ca.gov/notary/apostille-faqs (mail request cover sheet; Sacramento and Los Angeles counter cover sheets in English and Spanish; own cover sheet allowed)
+- Colorado https://www.coloradosos.gov/pubs/apostilles/general.html (request form NAUTH.pdf; no online apostilles)
+- Delaware https://corp.delaware.gov/submitting-non-commercial-documents-for-apostille-or-authentication/ (cover memo with purpose and country)
+- Washington, D.C. https://os.dc.gov/service/authentications (Authentication Request Form FY26 PDF; mail-in online notification form)
+- Florida https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification (Apostille and Notarial Certificate Request Form)
+- Hawaii https://ltgov.hawaii.gov/application-for-apostille-or-certification-of-documents/ (online application at apostille.ehawaii.gov, card prepay)
+- Idaho https://sos.idaho.gov/apostille/ (request form PDF; appointments booked online)
+- Indiana https://www.in.gov/sos/business/apostilleauthentication/ (Authentication Request Form; name the country)
+- Kansas https://www.sos.ks.gov/general-services/apostilles-authentications.html (Form DC, English and Spanish; section 6 for FedEx return)
+- Kentucky https://www.sos.ky.gov/bus/apostilles/Pages/default.aspx (request form, $5 per document; electronic portal only for Kentucky online-notarized PDFs)
+- Louisiana https://www.sos.la.gov/certifications/apostilles-authentications (authentication request form)
+- Maryland https://sos.maryland.gov/Certifications/Pages/default.aspx (mailing checklist form)
+- Michigan https://www.michigan.gov/sos/all-services/document-authentication-and-apostille (signed Authentication Request Form; no online authentication) and https://www.michigan.gov/sos/faqs/office-of-the-great-seal/document-authentication (cover letter with destination country)
+- Mississippi https://www.sos.ms.gov/regulation-enforcement/notaries-apostilles/apostilles-authentications (request form)
+- Missouri https://www.sos.mo.gov/Business/Notary/notary/certify (cover letter; credit card payment sheet)
+- Nebraska https://sos.nebraska.gov/business-services/apostilles-and-authentications (Certification Request Form or online request with card payment; mail documents with receipt)
+- New Jersey https://www.njportal.com/dor/apostille and https://www.nj.gov/treasury/revenue/apostilles.shtml (online request and prepay; separate request per country; convenience fee may apply)
+- New Mexico https://www.sos.nm.gov/notary-and-apostille/apostille-authentications/ (authentication requests must be filed online at enterprise.sos.nm.gov; card or e-check)
+- North Dakota https://www.sos.nd.gov/notary-apostille/apostille-and-certification (cover letter: country, contact, mailing instructions)
+- Oklahoma https://oklahoma.gov/sos/businesses/business-services/apostilles.html (cover letter template)
+- Oregon https://sos.oregon.gov/business/pages/how-to-get-authentication-apostille.aspx (Request for Authentication Form; one form for several listed documents)
+- Pennsylvania https://www.pa.gov/services/dos/get-document-certifications---apostilles (Request for Legalization of Documents form)
+- South Carolina https://www.sos.sc.gov/services-and-filings/apostilles (Authentication Cover Letter 2026 PDF)
+- South Dakota https://sdsos.gov/general-services/apostilles-authentications.aspx (request form; originals mailed, no email or fax)
+- Tennessee https://sos.tn.gov/businesses/guides/apostille-authentication-guide (Form SS-4504)
+- Texas https://www.sos.texas.gov/notary-and-apostille/request-an-apostille (Form 2102, $15; Form 2103 adoption, $10 up to $100 per child)
+- Utah https://authentications.utah.gov/frequently-asked-questions/ (ApostilleXpress online ordering; digital apostilles except Utah Vital Records birth and death records; remove staples before scanning)
+- Vermont https://sos.vermont.gov/secretary-of-state-services/apostille-or-authentication (Form VSARA-35; online only with certified Vermont vital records)
+- Virginia https://www.commonwealth.virginia.gov/official-documents/authentications/how-to-submit/ (cover letter via authentications.solutions.virginia.gov; staple or paperclip each document)
+- Washington https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page (fillable request form; corporation/LLC documents needing apostilles can't be ordered online)
+- West Virginia https://sos.wv.gov/business/apostilles-and-authentications/authentication-documents-international-use (Form AC-1; FBI checks go to the U.S. Department of State)
+- Wisconsin https://sos.wi.gov/Pages/Apostilles/howto.aspx (online portal with MyWisconsinID, documents still mailed, 60-day cancellation; paper order form; wet-ink notarizations only; can't process federal or other states' or countries' documents)
+- Wyoming https://sos.wyo.gov/Services/Authentication.aspx (request form, $20 per apostille)
+
+Documents a state can't apostille (/documents-that-cannot-be-apostilled/), checked 2026-12-16:
+- https://www.hcch.net/en/instruments/conventions/full-text/?cid=41 (Article 1: scope and exclusions)
+- https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information (list of documents GSCCCA cannot apostille: out-of-state, federal incl. CRBA, photocopies unless properly notary-certified, foreign-issued, non-Convention countries, use within the U.S.)
+- Wisconsin, South Dakota, Nebraska, New Jersey Treasury, Oklahoma FAQ, Indiana, Oregon FAQ (https://sos.oregon.gov/business/Pages/authenticating-documents-faq.aspx), West Virginia, Kentucky, California request page and FAQ, Florida, Michigan FAQ, Louisiana, Alabama, Pennsylvania and Maryland pages listed above or on earlier dates
+
+Can you remove an apostille? (/can-you-remove-an-apostille/), checked 2026-12-16:
+- Indiana (two staples, front of signature page; removal invalidates; add a page by authenticating it or resubmitting); Oregon FAQ (removal invalidates); New Jersey Treasury (stapled to signature page; don't remove); New Mexico (eyelet; tearing invalidates; documents usually not returned); Virginia https://www.commonwealth.virginia.gov/official-documents/authentications/ (staples; 2003 Special Commission on acceptable attachment methods); Virginia how-to-submit (staple or paperclip); Georgia (single sheet attached); Tennessee (attached); Utah FAQ (remove staples before scanning)
+
+Apostilles and Puerto Rico (/apostille-for-puerto-rico/), checked 2026-12-16:
+- https://www.estado.pr.gov/apostillas (Puerto Rico Department of State: apostille or certification; listed documents; originals; birth certificates from July 1, 2010; $3.00 internal revenue stamp code R5120 per document via Colecturía Digital; letter naming country; prepaid return envelope; Apartado 9023271, San Juan, PR 00902; email certificaciones@estado.pr.gov; Real Intendencia building first floor)
+- https://www.hcch.net/en/states/authorities/details3/?aid=353 (U.S. competent authorities incl. Puerto Rico, Guam, Northern Mariana Islands, American Samoa; U.S. Virgin Islands "no authority designated"; page updated 2 September 2026)
+- California FAQ (no apostilles for Puerto Rico and other territories; notarial act generally sufficient), Indiana (Puerto Rico domestic under the Convention), Georgia, Louisiana, Michigan FAQ
+
+Sending a U.S. document to China (/apostille-for-china/), checked 2026-12-16:
+- https://us.china-embassy.gov.cn/eng/lsfw/zj/notice/202310/t20231025_11167576.htm (accession March 8, 2023; in force with U.S. November 7, 2023; consular authentication stopped; Hong Kong and Macao; acceptance not guaranteed)
+- https://newyork.china-consulate.gov.cn/eng/xbwz/zjfw/authentication/ap/202412/t20241220_11508374.htm (steps; document types; use directly after apostille)
+- https://losangeles.china-consulate.gov.cn/lbqw/lszj/gzhfjzms/202506/t20250624_11655614.htm (government-issued records apostilled directly; federal documents such as FBI checks to the State Department; English apostille, translation notarized in China; mainland plus Hong Kong and Macao)
+- https://www.hcch.net/en/instruments/conventions/status-table/?cid=41 (China A**, 8-III-2023, in force 7-XI-2023)
+
+Sending a U.S. document to the Philippines (/apostille-for-philippines/), checked 2026-12-16:
+- https://philippineembassy-dc.org/apostille/ (Embassy doesn't apostille or red ribbon; two options; three steps)
+- https://philippineembassy-dc.org/wp-content/uploads/2026/02/20260226-Notarials.pdf (consular notarization checklist revised 26 February 2026: four conditions, USD 25 per document, USD 10 next-day, USD 11.95 Priority Mail flat rate envelope, payment methods, what it won't notarize, own witness, 1617 Massachusetts Avenue NW)
+- https://newyorkpcg.org/pcgny/consular-services/legalization-notarization/authentication-of-a-public-document-through-apostille/ (no authentication from May 15, 2019; federal and federal court documents; State Department won't apostille state documents)
+- HCCH status table (Philippines in force 14-V-2019). dfa.gov.ph returned 403 and was not used.
+
+Sending a U.S. document to India (/apostille-for-india/), checked 2026-12-16:
+- https://in.usembassy.gov/authenticate-a-u-s-document-for-use-in-india/ (apostille from the issuing state; examples; no further certification)
+- https://www.indianembassyusa.gov.in/pages/Mjg (VFS Global since 1 August 2025; US$19 service charge plus US$2 ICWF; jurisdiction; no commercial documents attested; U.S. government documents apostilled before attestation; Indian documents apostilled in India)
+- https://www.indianembassyusa.gov.in/extra?id=13 (attestation: other nationalities apostille first)
+- HCCH status table (India in force 14-VII-2005); Oregon FAQ (federal documents to the State Department)
+
+Sending a U.S. document to Germany (/apostille-for-germany/), checked 2026-12-16:
+- https://www.germany.info/us-en/service/08-documents-certificationsandapostille/apostille-authorities-us-902204 (U.S. party since October 15, 1981; German missions no longer legalize; Secretary of State apostille; typical documents; request by signer or bearer)
+- https://www.germany.info/us-en/service/08-documents-certificationsandapostille/2437220-2437220 (letter stating use in Germany and asking for the Hague apostille)
+- https://www.germany.info/us-en/service/08-documents-certificationsandapostille/apostille-authorities-924626 (German missions can't issue apostilles)
+- https://www.auswaertiges-amt.de/en/urkundenverkehrteilb/231968 (original submitted; no need to contact the German mission; Convention exclusions; translations by sworn translator in Germany; translations can't be apostilled)
+- HCCH status table (Germany in force 13-II-1966; U.S. 15-X-1981); Florida apostille page (original certified copies, full notarial statement, no photocopies)
+
+Not reachable December 16, 2026 (so not used): dos.ny.gov apostille page (403), ilsos.gov (no response), ohiosos.gov (403), travel.state.gov (403), sos.iowa.gov (403), sos.nh.gov (403), sosmt.gov (403), fbi.gov (403), azsos.gov apostille page (403), dfa.gov.ph (403). The Massachusetts apostille page returned no readable text.
