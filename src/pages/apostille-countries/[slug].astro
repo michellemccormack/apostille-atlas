@@ -16,6 +16,7 @@ const nAuth = c.authority_pages.reduce((n, p) => n + (p.authorities.length || 1)
 const title = c.in_force
   ? `Apostille for ${c.name}: Hague status, U.S. documents, and ${c.name}'s issuing office`
   : `Apostille for ${c.name}: joins the Hague Convention ${fmt(c.entry_into_force)}`;
+const conventionInTitle = ['brazil', 'switzerland'].includes(c.slug);
 const description = c.in_force
   ? `${c.name} has applied the Hague Apostille Convention since ${fmt(c.entry_into_force)}. Which U.S. office apostilles your document, and who issues apostilles in ${c.name}, with fees from the HCCH.`
   : `${c.name} has joined the Hague Apostille Convention, effective ${fmt(c.entry_into_force)}. What that means for U.S. documents now, and who will issue apostilles in ${c.name}.`;
@@ -31,7 +32,7 @@ const schema = [
       citation: [STATUS_URL, ...c.authority_pages.map(p => p.source_url)] },
 ];
 ---
-<Base title={title} description={description} schema={schema} updated={CHECKED}>
+<Base title={conventionInTitle && c.in_force ? `Apostille Convention: ${c.name} Hague status, U.S. documents, and ${c.name}'s issuing office` : title} description={description} schema={schema} updated={CHECKED}>
   <Crumbs items={[{ name: 'Home', href: '/' }, { name: 'Apostille by country', href: '/apostille-countries/' }, { name: c.name }]} />
   <h1>Apostille for {c.name}</h1>
   {c.in_force ? (
@@ -112,6 +113,7 @@ const schema = [
   <h2>Related</h2>
   <ul>
     <li><a href="/apostille-countries/">All Hague Apostille Convention countries</a></li>
+    <li><a href="/hague-apostille-convention/">What the Hague Apostille Convention is</a>: what the treaty covers and how to check a country</li>
     <li><a href="/apostille-offices-by-state/">Apostille offices by U.S. state</a></li>
     <li><a href="/apostille-vs-authentication/">Apostille versus authentication</a></li>
     <li><a href="/online-notarization-for-apostille/">Online notarization for documents that need an apostille</a></li>
