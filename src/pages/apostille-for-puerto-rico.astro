@@ -1,0 +1,78 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Do you need an apostille for Puerto Rico? And how to apostille a Puerto Rico document';
+const description = 'A U.S. document going to Puerto Rico, Guam or another U.S. territory doesn’t get an apostille. A Puerto Rico birth certificate or diploma going abroad does, from Puerto Rico’s Department of State: $3 stamp per document, mail-in steps, and the post-July 2010 birth certificate rule. Official sources checked December 16, 2026.';
+const S = {
+  cafaq: 'https://www.sos.ca.gov/notary/apostille-faqs',
+  in: 'https://www.in.gov/sos/business/apostilleauthentication/',
+  ga: 'https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information',
+  la: 'https://www.sos.la.gov/certifications/apostilles-authentications',
+  mifaq: 'https://www.michigan.gov/sos/faqs/office-of-the-great-seal/document-authentication',
+  pr: 'https://www.estado.pr.gov/apostillas',
+  hcchus: 'https://www.hcch.net/en/states/authorities/details3/?aid=353',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-for-puerto-rico/', dateModified: '2026-12-16', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Do I need an apostille for a document going to Puerto Rico?', acceptedAnswer: { '@type': 'Answer', text: 'No. Puerto Rico is a U.S. territory, so state offices such as California, Indiana and Georgia do not issue apostilles for documents to be used there. California says the notarial act is generally enough for use in a U.S. territory.' } },
+    { '@type': 'Question', name: 'Who apostilles a Puerto Rico birth certificate?', acceptedAnswer: { '@type': 'Answer', text: 'The Puerto Rico Department of State. It needs the original certificate (birth certificates issued from July 1, 2010 onward) and a $3.00 internal revenue stamp for each document.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-16">
+  <h1>Apostilles and Puerto Rico</h1>
+  <div class="answer"><p><strong>Short answer:</strong> A document from any U.S. state that’s going to Puerto Rico doesn’t need an apostille, and state offices won’t issue one, because Puerto Rico is part of the United States.<Src href={S.cafaq} /><Src href={S.in} /> The other direction is different: a Puerto Rico document going to another country gets its apostille from the Puerto Rico Department of State, at $3.00 per document.<Src href={S.pr} /></p></div>
+
+  <h2>A U.S. document going to Puerto Rico</h2>
+  <p>Apostilles are only for documents used in another country. California says it doesn’t issue apostilles for Puerto Rico, Guam, the U.S. Virgin Islands, the Northern Mariana Islands, American Samoa or any other U.S. territory or possession, and that the notarial act is generally enough for use there.<Src href={S.cafaq} /> Indiana explains why: under State Department policy Puerto Rico is a U.S. territory, so it counts as domestic under the Hague Convention, and an apostille can’t be issued for use within a domestic state.<Src href={S.in} /> Georgia, Louisiana and Michigan likewise don’t issue apostilles for use in the United States.<Src href={S.ga} /><Src href={S.la} /><Src href={S.mifaq} /></p>
+  <p>What usually works instead: send the certified copy (for a birth, marriage or court record) or the notarized original as it is. If a Puerto Rico agency asks for an “apostille” on a mainland document, ask exactly what certification it wants, since the state office will refuse an apostille request for Puerto Rico.</p>
+
+  <h2>A Puerto Rico document going to another country</h2>
+  <p>Puerto Rico has its own apostille office. The HCCH list of U.S. competent authorities names Puerto Rico’s Under Secretary of State, Assistant Secretaries of State and the Chief of the Certifications Office, among others.<Src href={S.hcchus} /> The Department of State issues an apostille for countries in the Hague Convention and a certification for countries that aren’t.<Src href={S.pr} /></p>
+  <div class="tablewrap">
+    <table>
+      <tbody>
+        <tr><th scope="row">Office</th><td>Departamento de Estado de Puerto Rico, Oficina de Certificaciones y Reglamentos<Src href={S.pr} /></td></tr>
+        <tr><th scope="row">Fee</th><td>A $3.00 internal revenue stamp (code R5120) for each document<Src href={S.pr} /></td></tr>
+        <tr><th scope="row">Documents it lists</th><td>Birth, marriage and death certificates; transfer of remains, birds, animals and medicines; transcripts; diplomas; criminal record certificates; powers of attorney; deeds<Src href={S.pr} /></td></tr>
+        <tr><th scope="row">Original required</th><td>Yes. For deeds, a certified copy issued by the notary with the stamps canceled.<Src href={S.pr} /></td></tr>
+        <tr><th scope="row">Birth certificates</th><td>Must be issued on or after July 1, 2010<Src href={S.pr} /></td></tr>
+        <tr><th scope="row">In person</th><td>Certifications Division, first floor of the Real Intendencia building, by appointment through the Department’s page<Src href={S.pr} /></td></tr>
+        <tr><th scope="row">By mail</th><td>Departamento de Estado, Oficina de Certificaciones y Reglamentos, Apartado 9023271, San Juan, Puerto Rico 00902<Src href={S.pr} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Requesting by mail from outside Puerto Rico</h3>
+  <p>These steps are from the Department of State’s apostille page, which is in Spanish.<Src href={S.pr} /></p>
+  <ol>
+    <li>Send the original documents. A birth certificate must be one issued from July 1, 2010 onward.</li>
+    <li>Buy one $3.00 internal revenue stamp (code R5120) per document through the Colecturía Digital mobile app, under the Department of State option. Print the stamp you receive by email and include it.</li>
+    <li>Include a letter saying where the documents will be used.</li>
+    <li>Include a pre-addressed return envelope with the correct postage. The Department won’t process a request with incomplete postage, so check the amount with the post office.</li>
+    <li>Mail everything to the San Juan post office box above.</li>
+    <li>Then email certificaciones@estado.pr.gov with the name of the person on the documents as the subject, and in the body that full name and two phone numbers. You’ll get a reply with a request number for follow-up. Without the email, the request is still processed when it arrives, just without a tracking number.</li>
+  </ol>
+
+  <h2>Other U.S. territories</h2>
+  <p>The same split applies: no apostille for use in a territory, but territory documents going abroad have their own competent authorities. The HCCH list names the Director of the Department of Administration for Guam; the Attorney General and the Commonwealth Trial Court clerk for the Northern Mariana Islands; the Secretary of American Samoa and its Attorney General; and, for the U.S. Virgin Islands, it says no authority has been designated.<Src href={S.hcchus} /></p>
+
+  <HelpCTA />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/documents-that-cannot-be-apostilled/">Documents a state office can’t apostille</a></li>
+    <li><a href="/birth-certificate-apostille/">Birth certificate apostille</a></li>
+    <li><a href="/which-apostille-office/">Which apostille office do I use?</a></li>
+    <li><a href="/hague-apostille-convention/">Hague Apostille Convention countries</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    {Object.values(S).map((u) => <li><a href={u} target="_blank" rel="noopener">{u.replace(/^https:\/\//, '')}</a></li>)}
+  </ul>
+  <p>All sources checked December 16, 2026.</p>
+</Base>

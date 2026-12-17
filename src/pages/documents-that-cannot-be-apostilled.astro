@@ -1,0 +1,83 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Documents a state can’t apostille, and where to send them instead';
+const description = 'Why a state apostille office sends documents back: out-of-state and federal documents, plain photocopies, foreign-issued records, stamped signatures, and documents meant for use in the U.S. or Puerto Rico. What to do for each, from official state pages and the Hague Convention, checked December 16, 2026.';
+const S = {
+  hcch: 'https://www.hcch.net/en/instruments/conventions/full-text/?cid=41',
+  ga: 'https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information',
+  wi: 'https://sos.wi.gov/Pages/Apostilles/howto.aspx',
+  sd: 'https://sdsos.gov/general-services/apostilles-authentications.aspx',
+  ne: 'https://sos.nebraska.gov/business-services/apostilles-and-authentications',
+  nj: 'https://www.nj.gov/treasury/revenue/apostilles.shtml',
+  okfaq: 'https://oklahoma.gov/sos/businesses/business-services/faqs.html',
+  in: 'https://www.in.gov/sos/business/apostilleauthentication/',
+  or: 'https://sos.oregon.gov/business/Pages/authenticating-documents-faq.aspx',
+  wv: 'https://sos.wv.gov/business/apostilles-and-authentications/authentication-documents-international-use',
+  ky: 'https://www.sos.ky.gov/bus/apostilles/Pages/default.aspx',
+  ca: 'https://www.sos.ca.gov/notary/request-apostille',
+  cafaq: 'https://www.sos.ca.gov/notary/apostille-faqs',
+  fl: 'https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification',
+  mifaq: 'https://www.michigan.gov/sos/faqs/office-of-the-great-seal/document-authentication',
+  la: 'https://www.sos.la.gov/certifications/apostilles-authentications',
+  al: 'https://www.sos.alabama.gov/administrative-services/authentications',
+  pa: 'https://www.pa.gov/services/dos/get-document-certifications---apostilles',
+  md: 'https://sos.maryland.gov/Certifications/Pages/default.aspx',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/documents-that-cannot-be-apostilled/', dateModified: '2026-12-16', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-16">
+  <h1>Documents a state can’t apostille</h1>
+  <div class="answer"><p><strong>Short answer:</strong> A state apostille office can only certify the signature of one of its own officials or notaries, on an original or properly certified document, for use in another country. Documents from another state or a federal agency, plain photocopies, foreign-issued records, and anything meant for use inside the United States (Puerto Rico included) get sent back. Most of these have a fix: a different office, a certified copy, or a notarization.</p></div>
+  <p class="lede">The Hague Apostille Convention covers public documents executed in one member country that have to be produced in another, and it excludes documents executed by diplomatic or consular agents.<Src href={S.hcch} /> State offices apply that through their own rules. Below are the reasons they give for refusing a document, with what to do instead, all from official pages checked December 16, 2026.</p>
+
+  <h2>Refused documents and what to do instead</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Document</th><th>Why the state office won’t apostille it</th><th>What to do instead</th></tr></thead>
+      <tbody>
+        <tr><td>A document issued or notarized in another state</td><td>Each office certifies only its own officials’ and notaries’ signatures. Georgia, Wisconsin, South Dakota and Nebraska say so directly; New Jersey can’t apostille other states’ vital records; Oklahoma won’t take another state’s birth certificates, court documents or notarizations.<Src href={S.ga} /><Src href={S.wi} /><Src href={S.sd} /><Src href={S.ne} /><Src href={S.nj} /><Src href={S.okfaq} /></td><td>Send it to the state where it was issued or notarized. See <a href="/apostille-out-of-state-notary/">documents notarized in another state</a> and the <a href="/which-apostille-office/">office finder</a>.</td></tr>
+        <tr><td>Federal documents (FBI background checks, USCIS papers, federal court documents, consular reports of birth abroad)</td><td>They carry a federal signature, so no state can certify them. Georgia lists federal agency and federal court documents, including the consular report of birth abroad; Indiana, Oregon and West Virginia say FBI checks must go to the U.S. Department of State.<Src href={S.ga} /><Src href={S.in} /><Src href={S.or} /><Src href={S.wv} /></td><td>The U.S. Department of State authenticates documents issued under the seal of a federal agency.<Src href={S.or} /> See <a href="/criminal-background-check-apostille/">background check apostille</a>.</td></tr>
+        <tr><td>A plain photocopy</td><td>California, Florida and Georgia require an original or a certified copy; Florida says a photocopy of a notarized document isn’t acceptable either.<Src href={S.ca} /><Src href={S.fl} /><Src href={S.ga} /></td><td>Order a certified copy from the issuing office. Some states let a notary certify a copy of certain documents (Georgia does, if done properly), but South Dakota says birth, marriage and death certificates, divorce decrees and court documents can’t be notary-certified copies, and Michigan notaries can’t certify copies at all.<Src href={S.ga} /><Src href={S.sd} /><Src href={S.mifaq} /> See <a href="/passport-copy-apostille/">passport copy apostille</a>.</td></tr>
+        <tr><td>An original vital record that isn’t a certified copy</td><td>Michigan can’t authenticate original birth, death, marriage or divorce records; it needs a certified copy from the county clerk or the state registrar.<Src href={S.mifaq} /></td><td>Order a new certified copy. See <a href="/birth-certificate-apostille/">birth certificate apostille</a>.</td></tr>
+        <tr><td>A document issued by a foreign country</td><td>Georgia lists foreign birth and marriage certificates among documents it can’t apostille.<Src href={S.ga} /> Wisconsin can’t process vital records or other documents issued by another country.<Src href={S.wi} /></td><td>The country that issued it has to apostille or legalize it. A form or contract signed before a Georgia notary can still get a Georgia apostille.<Src href={S.ga} /></td></tr>
+        <tr><td>Anything to be used in the U.S., including Puerto Rico and other territories</td><td>Georgia, Louisiana and Michigan don’t issue apostilles for use in the United States; California doesn’t issue them for Puerto Rico, Guam, the U.S. Virgin Islands, the Northern Mariana Islands or American Samoa.<Src href={S.ga} /><Src href={S.la} /><Src href={S.mifaq} /><Src href={S.cafaq} /></td><td>California says the notarial act is generally enough for use in a U.S. territory.<Src href={S.cafaq} /> See <a href="/apostille-for-puerto-rico/">do you need an apostille for Puerto Rico?</a></td></tr>
+        <tr><td>A document for a country that isn’t in the Hague Convention</td><td>Georgia doesn’t issue apostilles for countries outside the Convention.<Src href={S.ga} /></td><td>Ask for an authentication certificate instead, then embassy legalization. See <a href="/apostille-vs-authentication/">apostille vs. authentication</a>.</td></tr>
+        <tr><td>A notarized document with a stamped, copied or electronic signature</td><td>Michigan requires original signatures and refuses stamped, photocopied, carbon-copied or facsimile signatures.<Src href={S.mifaq} /> Wisconsin accepts only wet-ink notarizations with a stamp or embossed seal, not digital or electronic ones.<Src href={S.wi} /></td><td>Have the document signed and notarized again in ink. Some states do apostille remote online notarizations; see <a href="/online-notarization-for-apostille/">online notarization for apostille</a>.</td></tr>
+        <tr><td>School records signed only by the registrar</td><td>Alabama won’t accept a document with just the school official’s signature and seal; it has to be notarized by an Alabama notary first.<Src href={S.al} /></td><td>Get the registrar’s signature notarized. See <a href="/diploma-transcript-apostille/">diploma and transcript apostille</a>.</td></tr>
+        <tr><td>County records signed by a deputy clerk</td><td>Pennsylvania won’t accept county documents signed by an assistant or deputy clerk; the clerk in charge must sign.<Src href={S.pa} /></td><td>Ask the county office for a copy signed by the clerk in charge. See <a href="/court-documents-apostille/">court documents apostille</a>.</td></tr>
+        <tr><td>Court background checks without a notarized signature</td><td>Kentucky says background checks from the Administrative Office of the Courts lack the signatures needed, so they can’t be apostilled directly.<Src href={S.ky} /></td><td>Ask for a notarized background check; Kentucky then needs the county clerk to certify the notary’s signature.<Src href={S.ky} /></td></tr>
+        <tr><td>Naturalization and immigration documents brought to a notary</td><td>Maryland says these can’t be notarized, whether originals or copies.<Src href={S.md} /></td><td>These are federal documents, so they follow the federal route above.</td></tr>
+        <tr><td>Documents sent by email or fax</td><td>South Dakota can’t process emailed or faxed documents, and Michigan doesn’t accept documents received by fax.<Src href={S.sd} /><Src href={S.mifaq} /></td><td>Mail or bring the original. Only states that issue e-Apostilles work from electronic files; see <a href="/e-apostille/">e-Apostille</a>.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Before you mail anything</h2>
+  <ol>
+    <li><strong>Check who signed the document.</strong> That person’s state (or the federal government) decides the office, not where you live. The <a href="/which-apostille-office/">office finder</a> walks through it.</li>
+    <li><strong>Check it’s an original or certified copy</strong> with an original signature and a clear seal.</li>
+    <li><strong>Check the destination country</strong> is in the Convention; if not, you need an authentication certificate. The <a href="/hague-apostille-convention/">Hague Convention country list</a> shows which.</li>
+    <li><strong>Use the state’s own form.</strong> See <a href="/apostille-request-form-by-state/">apostille request form by state</a>.</li>
+  </ol>
+
+  <HelpCTA />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/which-apostille-office/">Which apostille office do I use?</a></li>
+    <li><a href="/apostille-vs-authentication/">Apostille vs. authentication</a></li>
+    <li><a href="/apostille-out-of-state-notary/">Apostille for a document notarized in another state</a></li>
+    <li><a href="/apostille-request-form-by-state/">Apostille request form by state</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    {Object.values(S).map((u) => <li><a href={u} target="_blank" rel="noopener">{u.replace(/^https:\/\//, '')}</a></li>)}
+  </ul>
+  <p>All sources checked December 16, 2026.</p>
+</Base>

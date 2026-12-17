@@ -1,0 +1,130 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Apostille request form by state: the official forms, cover letters and online order portals';
+const description = 'Which request form or cover letter each state apostille office wants with your documents, with a direct link to the official form, and which states let you start or pay for the request online. From 38 official pages checked December 16, 2026.';
+const S = {
+  al: 'https://www.sos.alabama.gov/administrative-services/authentications',
+  ar: 'https://www.sos.arkansas.gov/business-commercial-services-bcs/for-apostille-certification',
+  ca: 'https://www.sos.ca.gov/notary/request-apostille',
+  cafaq: 'https://www.sos.ca.gov/notary/apostille-faqs',
+  co: 'https://www.coloradosos.gov/pubs/apostilles/general.html',
+  dc: 'https://os.dc.gov/service/authentications',
+  de: 'https://corp.delaware.gov/submitting-non-commercial-documents-for-apostille-or-authentication/',
+  fl: 'https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification',
+  hi: 'https://ltgov.hawaii.gov/application-for-apostille-or-certification-of-documents/',
+  id: 'https://sos.idaho.gov/apostille/',
+  in: 'https://www.in.gov/sos/business/apostilleauthentication/',
+  ks: 'https://www.sos.ks.gov/general-services/apostilles-authentications.html',
+  ky: 'https://www.sos.ky.gov/bus/apostilles/Pages/default.aspx',
+  la: 'https://www.sos.la.gov/certifications/apostilles-authentications',
+  md: 'https://sos.maryland.gov/Certifications/Pages/default.aspx',
+  mi: 'https://www.michigan.gov/sos/all-services/document-authentication-and-apostille',
+  mifaq: 'https://www.michigan.gov/sos/faqs/office-of-the-great-seal/document-authentication',
+  ms: 'https://www.sos.ms.gov/regulation-enforcement/notaries-apostilles/apostilles-authentications',
+  mo: 'https://www.sos.mo.gov/Business/Notary/notary/certify',
+  ne: 'https://sos.nebraska.gov/business-services/apostilles-and-authentications',
+  nj: 'https://www.njportal.com/dor/apostille',
+  njt: 'https://www.nj.gov/treasury/revenue/apostilles.shtml',
+  nm: 'https://www.sos.nm.gov/notary-and-apostille/apostille-authentications/',
+  nd: 'https://www.sos.nd.gov/notary-apostille/apostille-and-certification',
+  ok: 'https://oklahoma.gov/sos/businesses/business-services/apostilles.html',
+  or: 'https://sos.oregon.gov/business/pages/how-to-get-authentication-apostille.aspx',
+  pa: 'https://www.pa.gov/services/dos/get-document-certifications---apostilles',
+  sc: 'https://www.sos.sc.gov/services-and-filings/apostilles',
+  sd: 'https://sdsos.gov/general-services/apostilles-authentications.aspx',
+  tn: 'https://sos.tn.gov/businesses/guides/apostille-authentication-guide',
+  tx: 'https://www.sos.texas.gov/notary-and-apostille/request-an-apostille',
+  ut: 'https://authentications.utah.gov/frequently-asked-questions/',
+  vt: 'https://sos.vermont.gov/secretary-of-state-services/apostille-or-authentication',
+  va: 'https://www.commonwealth.virginia.gov/official-documents/authentications/how-to-submit/',
+  wa: 'https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page',
+  wv: 'https://sos.wv.gov/business/apostilles-and-authentications/authentication-documents-international-use',
+  wi: 'https://sos.wi.gov/Pages/Apostilles/howto.aspx',
+  wy: 'https://sos.wyo.gov/Services/Authentication.aspx',
+};
+const F = (href, text) => ({ href, text });
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-request-form-by-state/', dateModified: '2026-12-16', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-16">
+  <h1>Apostille request form by state</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Most state apostille offices publish their own request form, and a few ask for a cover letter instead. Whichever it is, it tells the office the country where the document will be used, which decides whether you get an apostille or an authentication certificate. A growing number of states let you start the request and pay online, but you still mail or deliver the paper document unless the state issues e-Apostilles.</p></div>
+  <p class="lede">The table links straight to each office’s current form, so you don’t fill out an outdated copy from a third-party site. Every form link was opened and every rule comes from the office’s own page, checked December 16, 2026. Each office only apostilles documents signed by its own state’s officials and notaries; if you’re not sure which state that is, start with <a href="/which-apostille-office/">which apostille office do I use?</a></p>
+
+  <h2>Official request forms and online options, state by state</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>State</th><th>What to send with your documents</th><th>Online option</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/alabama-apostille/">Alabama</a></td><td><a href="https://www.sos.alabama.gov/sites/default/files/form-files/trademark-files/AUTHENTICATION-SUBMITTAL-FORM.pdf" target="_blank" rel="noopener">Authentication submittal form</a> (PDF), sent with the document to the Secretary of State<Src href={S.al} /></td><td>—</td></tr>
+        <tr><td><a href="/arkansas-apostille/">Arkansas</a></td><td><a href="https://www.sos.arkansas.gov/uploads/bcs/ApostilleCertificationRequestForm.pdf" target="_blank" rel="noopener">Apostille/Certification Request form</a> (PDF)<Src href={S.ar} /></td><td>You can <a href="https://bcs.sos.arkansas.gov/forms/new/9464" target="_blank" rel="noopener">prepare the request online</a><Src href={S.ar} /></td></tr>
+        <tr><td><a href="/california-apostille/">California</a></td><td><a href="https://notary.cdn.sos.ca.gov/forms/apostille-request-form.pdf" target="_blank" rel="noopener">Apostille Mail Request Cover Sheet</a> (PDF) for mail. The Sacramento and Los Angeles counters have their own cover sheets in English and Spanish, which you can also fill out by hand when you arrive. You may write your own cover sheet if it includes everything the office lists.<Src href={S.ca} /><Src href={S.cafaq} /></td><td>—</td></tr>
+        <tr><td><a href="/colorado-apostille/">Colorado</a></td><td><a href="https://www.coloradosos.gov/pubs/notary/forms/NAUTH.pdf" target="_blank" rel="noopener">Apostilles and authentications request form</a> (PDF); mail everything to the address at the top of the form<Src href={S.co} /></td><td>No. The office says it can’t provide online apostilles or authentications.<Src href={S.co} /></td></tr>
+        <tr><td><a href="/delaware-apostille/">Delaware</a></td><td>A cover memo stating the purpose of the request and the country where the document will be used<Src href={S.de} /></td><td>—</td></tr>
+        <tr><td><a href="/district-of-columbia-apostille/">Washington, D.C.</a></td><td><a href="https://os.dc.gov/sites/default/files/dc/sites/os/service_content/attachments/ONCA_Authentication%20Request%20Form_FY26.pdf" target="_blank" rel="noopener">Authentication Request Form</a> (PDF), a hard copy of which goes in with mailed documents<Src href={S.dc} /></td><td>Mail-in requests also use an online notification form; the office emails updates to the address you give there<Src href={S.dc} /></td></tr>
+        <tr><td><a href="/florida-apostille/">Florida</a></td><td><a href="https://dos.fl.gov/media/702388/1-apostille_and_notarial_certificate_request_form-10-19-2023.pdf" target="_blank" rel="noopener">Apostille and Notarial Certificate Request Form</a> (PDF)<Src href={S.fl} /></td><td>—</td></tr>
+        <tr><td><a href="/hawaii-apostille/">Hawaii</a></td><td>The application printed from the online portal, with payment unless you prepaid<Src href={S.hi} /></td><td>Yes: fill out the <a href="https://apostille.ehawaii.gov" target="_blank" rel="noopener">application online</a> and prepay by credit card, or send payment with the document<Src href={S.hi} /></td></tr>
+        <tr><td><a href="/idaho-apostille/">Idaho</a></td><td><a href="https://archive.sos.idaho.gov/notary/apostille/apostille.pdf" target="_blank" rel="noopener">Apostille/Authentication Request Form</a> (PDF)<Src href={S.id} /></td><td>Appointments are booked online; the request itself is on paper<Src href={S.id} /></td></tr>
+        <tr><td><a href="/indiana-apostille/">Indiana</a></td><td><a href="https://forms.in.gov/Download.aspx?id=16676" target="_blank" rel="noopener">Authentication Request Form</a>, naming the country the documents are going to<Src href={S.in} /></td><td>—</td></tr>
+        <tr><td><a href="/kansas-apostille/">Kansas</a></td><td><a href="https://www.sos.ks.gov/forms/administration/DC.pdf" target="_blank" rel="noopener">Form DC</a> (PDF, also in Spanish). For court documents, the court official’s printed name goes on the form; for FedEx return, complete section 6 with card details.<Src href={S.ks} /></td><td>—</td></tr>
+        <tr><td><a href="/kentucky-apostille/">Kentucky</a></td><td><a href="https://www.sos.ky.gov/admin/Documents/ApostilleAuthentication.pdf" target="_blank" rel="noopener">Request form</a> (PDF), mailed with the fee of $5 per document to the address on the form<Src href={S.ky} /></td><td>Only for PDFs electronically notarized by a Kentucky online notary, which go through the <a href="https://web.sos.ky.gov/apostille/eapostillerequest.aspx" target="_blank" rel="noopener">electronic request portal</a><Src href={S.ky} /></td></tr>
+        <tr><td><a href="/louisiana-apostille/">Louisiana</a></td><td><a href="https://www.sos.la.gov/media/vdag5if3/authentication-request-form.pdf" target="_blank" rel="noopener">Authentication request form</a> (PDF)<Src href={S.la} /></td><td>—</td></tr>
+        <tr><td><a href="/maryland-apostille/">Maryland</a></td><td>Mailing checklist form for certification/apostille<Src href={S.md} /></td><td>—</td></tr>
+        <tr><td><a href="/michigan-apostille/">Michigan</a></td><td><a href="https://www.michigan.gov/sos/-/media/Project/Websites/sos/Notary/OGS_AUTHENTICATION_REQUEST_FORM.pdf" target="_blank" rel="noopener">Authentication Request Form</a>, completed and signed<Src href={S.mi} />; the FAQ also asks for a cover letter naming the destination country<Src href={S.mifaq} /></td><td>No. The Office of the Great Seal says documents can’t be authenticated or apostilled online.<Src href={S.mi} /></td></tr>
+        <tr><td><a href="/mississippi-apostille/">Mississippi</a></td><td><a href="https://www.sos.ms.gov/content/documents/business/Apostille_Certification_Request_form.pdf" target="_blank" rel="noopener">Apostille Certification Request Form</a> (PDF)<Src href={S.ms} /></td><td>—</td></tr>
+        <tr><td><a href="/missouri-apostille/">Missouri</a></td><td>The office’s <a href="https://www.sos.mo.gov/CMSImages/Business/Notary/CoverLetterComplete.pdf" target="_blank" rel="noopener">cover letter</a> (PDF), plus the credit card payment sheet if you pay by card<Src href={S.mo} /></td><td>—</td></tr>
+        <tr><td><a href="/nebraska-apostille/">Nebraska</a></td><td><a href="https://sos.nebraska.gov/sites/default/files/doc/business-services/Notary/CertificationRequestForm.pdf" target="_blank" rel="noopener">Certification Request Form</a> (PDF) with a check or money order, or the receipt from an online request<Src href={S.ne} /></td><td>Yes: submit the request and pay by credit or debit card online, then mail or bring the documents with the receipt<Src href={S.ne} /></td></tr>
+        <tr><td><a href="/new-jersey-apostille/">New Jersey</a></td><td>The confirmation page from the online service, mailed with the documents<Src href={S.nj} /></td><td>Yes: request and prepay through the <a href="https://www.njportal.com/dor/apostille" target="_blank" rel="noopener">Online Apostille and Certification Service</a> (a convenience fee may apply). Make a separate online request for each country.<Src href={S.nj} /><Src href={S.njt} /></td></tr>
+        <tr><td><a href="/new-mexico-apostille/">New Mexico</a></td><td>The authentication request, filed online, included with the original documents<Src href={S.nm} /></td><td>Required: authentication requests must be filed online at the Secretary of State’s <a href="https://enterprise.sos.nm.gov/" target="_blank" rel="noopener">enterprise portal</a>; pay by credit card or e-check<Src href={S.nm} /></td></tr>
+        <tr><td><a href="/north-dakota-apostille/">North Dakota</a></td><td>A cover letter stating the country, a contact person, and where to mail the documents<Src href={S.nd} /></td><td>—</td></tr>
+        <tr><td><a href="/oklahoma-apostille/">Oklahoma</a></td><td>A cover letter; the office publishes a <a href="https://oklahoma.gov/content/dam/ok/en/sos/documents/businesses/forms/ApostileSignin.pdf" target="_blank" rel="noopener">cover letter template</a> (PDF)<Src href={S.ok} /></td><td>—</td></tr>
+        <tr><td><a href="/oregon-apostille/">Oregon</a></td><td><a href="https://sos.oregon.gov/business/Documents/notary-forms/notary-request-for-authentication.pdf" target="_blank" rel="noopener">Request for Authentication Form</a> (PDF); one form covers several documents if you list them clearly<Src href={S.or} /></td><td>—</td></tr>
+        <tr><td><a href="/pennsylvania-apostille/">Pennsylvania</a></td><td><a href="https://www.pa.gov/content/dam/copapwp-pagov/en/dos/programs/document-certification/apostilles-and-authentication.pdf" target="_blank" rel="noopener">Request for Legalization of Documents form</a> (PDF)<Src href={S.pa} /></td><td>—</td></tr>
+        <tr><td><a href="/south-carolina-apostille/">South Carolina</a></td><td><a href="https://www.sos.sc.gov/sites/sos/files/Documents/Mail%20In%20Service/Apostilles/AuthenticationCoverLetter2026.pdf" target="_blank" rel="noopener">South Carolina Authentication Cover Letter</a> (PDF)<Src href={S.sc} /></td><td>—</td></tr>
+        <tr><td><a href="/south-dakota-apostille/">South Dakota</a></td><td><a href="https://sdsos.gov/docs/ApostilleAuthenticationRequestForm.pdf" target="_blank" rel="noopener">Apostille/Authentication Request Form</a> (PDF)<Src href={S.sd} /></td><td>No for the documents themselves: originals must be mailed; emailed or faxed documents aren’t processed<Src href={S.sd} /></td></tr>
+        <tr><td><a href="/tennessee-apostille/">Tennessee</a></td><td><a href="https://sos-prod.tnsosgovfiles.com/s3fs-public/division/Businesses/document/SS-4504.pdf" target="_blank" rel="noopener">Apostille or Authentication Request Form (SS-4504)</a> (PDF)<Src href={S.tn} /></td><td>—</td></tr>
+        <tr><td><a href="/texas-apostille/">Texas</a></td><td><a href="https://www.sos.texas.gov/node/60681" target="_blank" rel="noopener">Request for Universal Apostille (Form 2102)</a>, $15 per document; for adoptions, <a href="https://www.sos.texas.gov/sites/default/files/form-library/documents/2103.pdf" target="_blank" rel="noopener">Form 2103</a>, $10 per document up to $100 per child. At the office, the form is provided.<Src href={S.tx} /></td><td>—</td></tr>
+        <tr><td><a href="/utah-apostille/">Utah</a></td><td>A request form, online or on paper for in-person requests<Src href={S.ut} /></td><td>Yes: through ApostilleXpress, the platform the Lieutenant Governor’s office uses, you upload scans, choose physical or digital delivery and pay online<Src href={S.ut} /></td></tr>
+        <tr><td><a href="/vermont-apostille/">Vermont</a></td><td><a href="https://outside.vermont.gov/dept/sos/VSARA/Forms_Procedures/Form_VSARA-35.pdf" target="_blank" rel="noopener">Apostille/Authentication Request Form (VSARA-35)</a> (PDF)<Src href={S.vt} /></td><td>Only when ordered at the same time as certified Vermont vital records, through the state’s vital records request service<Src href={S.vt} /></td></tr>
+        <tr><td><a href="/virginia-apostille/">Virginia</a></td><td>A cover letter, created by registering or logging in on the state’s <a href="https://authentications.solutions.virginia.gov/" target="_blank" rel="noopener">authentications site</a>, plus the fee and a prepaid return mailer<Src href={S.va} /></td><td>The cover letter is made online; documents are still submitted on paper<Src href={S.va} /></td></tr>
+        <tr><td><a href="/washington-apostille/">Washington</a></td><td><a href="https://www.sos.wa.gov/sites/default/files/2025-06/6.2025%20-%20Apostilles%20request%20form.pdf" target="_blank" rel="noopener">Apostille Authentication Request</a> (fillable PDF)<Src href={S.wa} /></td><td>Corporation and LLC documents that need apostilles can’t be ordered online<Src href={S.wa} /></td></tr>
+        <tr><td><a href="/west-virginia-apostille/">West Virginia</a></td><td><a href="https://sos.wv.gov/media/225/download?inline" target="_blank" rel="noopener">Apostille and Certification Request (Form AC-1)</a><Src href={S.wv} /></td><td>—</td></tr>
+        <tr><td><a href="/wisconsin-apostille/">Wisconsin</a></td><td>A <a href="https://sos.wi.gov/Pages/Apostilles/OrderForm.aspx" target="_blank" rel="noopener">paper order form</a>, or an online order<Src href={S.wi} /></td><td>Yes: start and pay through the <a href="https://sos-services.wi.gov/" target="_blank" rel="noopener">online services portal</a> (MyWisconsinID login), then mail the documents with a prepaid return envelope. Online orders can be cancelled if the documents don’t arrive within 60 days.<Src href={S.wi} /></td></tr>
+        <tr><td><a href="/wyoming-apostille/">Wyoming</a></td><td><a href="https://sos.wyo.gov/Forms/Authentication/AuthenticationForm.pdf" target="_blank" rel="noopener">Apostille/Authentication Request Form</a> (PDF), with $20 per apostille or authentication and a prepaid return envelope or label<Src href={S.wy} /></td><td>—</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">A dash means the office’s page doesn’t mention an online option. States not in the table aren’t covered on this page yet; New York’s, Illinois’s and Ohio’s official pages didn’t load for us on December 16, 2026. For every state’s office, see the <a href="/apostille-offices-by-state/">list of apostille offices by state</a>.</p>
+
+  <h2>Starting online is not the same as an e-Apostille</h2>
+  <p>In most of the states above, the online step only replaces the paper form and the check. Wisconsin says plainly that you can begin an order and pay online, but the documents must still be mailed or delivered for review.<Src href={S.wi} /> Nebraska and New Jersey work the same way: pay online, then send the original with your receipt or confirmation.<Src href={S.ne} /><Src href={S.nj} /> Utah’s portal is different because Utah also issues digital apostilles, delivered electronically, though not for birth and death records from Utah Vital Records.<Src href={S.ut} /> For which states issue electronic certificates, see <a href="/e-apostille/">e-Apostille: which U.S. states issue them</a>.</p>
+
+  <h2>What every form or cover letter should say</h2>
+  <ul>
+    <li><strong>The destination country.</strong> Indiana asks you to name the country the documents will be sent to, Delaware wants it in the cover memo, and North Dakota’s cover letter must state it.<Src href={S.in} /><Src href={S.de} /><Src href={S.nd} /> The country decides whether you get an apostille or an authentication certificate; see <a href="/apostille-vs-authentication/">apostille vs. authentication</a>.</li>
+    <li><strong>A contact name and phone or email</strong>, so the office can reach you instead of sending the package back. North Dakota requires a contact person on the cover letter.<Src href={S.nd} /></li>
+    <li><strong>Return instructions</strong> that match the envelope or label you enclose. See <a href="/mailing-an-apostille-request/">mailing an apostille request</a> for each state’s envelope rules.</li>
+    <li><strong>One request per country where the state asks for it.</strong> New Jersey requires a separate online request for each country where you’ll present documents.<Src href={S.nj} /></li>
+    <li><strong>The right fee.</strong> Fees are usually charged per document; see <a href="/apostille-fee-per-document-or-per-signature/">per document, page or signature?</a> and <a href="/apostille-fees-and-processing-times-by-state/">fees and processing times by state</a>.</li>
+  </ul>
+
+  <HelpCTA />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/mailing-an-apostille-request/">Mailing an apostille request</a></li>
+    <li><a href="/apostille-walk-in-or-appointment/">Can you walk in for an apostille?</a></li>
+    <li><a href="/e-apostille/">e-Apostille: which U.S. states issue them</a></li>
+    <li><a href="/documents-that-cannot-be-apostilled/">Documents a state office can’t apostille</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    {Object.values(S).map((u) => <li><a href={u} target="_blank" rel="noopener">{u.replace(/^https:\/\//, '')}</a></li>)}
+  </ul>
+  <p>All sources checked December 16, 2026.</p>
+</Base>
