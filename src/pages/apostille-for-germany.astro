@@ -1,0 +1,73 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Sending a U.S. document to Germany: apostille from the state, translation in Germany';
+const description = 'German missions in the U.S. don’t legalize American documents and can’t issue apostilles: a U.S. birth certificate, transcript or power of attorney for Germany gets an apostille from the issuing state. Why the translation should be done in Germany, and what to put in your request letter. From the German Foreign Office and German missions in the U.S., checked December 16, 2026.';
+const S = {
+  deus: 'https://www.germany.info/us-en/service/08-documents-certificationsandapostille/apostille-authorities-us-902204',
+  dechi: 'https://www.germany.info/us-en/service/08-documents-certificationsandapostille/2437220-2437220',
+  deauth: 'https://www.germany.info/us-en/service/08-documents-certificationsandapostille/apostille-authorities-924626',
+  aa: 'https://www.auswaertiges-amt.de/en/urkundenverkehrteilb/231968',
+  status: 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41',
+  fl: 'https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-for-germany/', dateModified: '2026-12-16', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Can the German consulate legalize or apostille my U.S. document?', acceptedAnswer: { '@type': 'Answer', text: 'No. German missions in the U.S. no longer legalize American public documents for use in Germany and cannot issue apostilles. The apostille comes from the Secretary of State of the U.S. state the document comes from.' } },
+    { '@type': 'Question', name: 'Can a translation get an apostille for Germany?', acceptedAnswer: { '@type': 'Answer', text: 'The German Federal Foreign Office says translations cannot receive an apostille or be legalized, and that translations German authorities require should be done by a sworn or certified translator in Germany.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-16">
+  <h1>Apostille for a U.S. document going to Germany</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Get an apostille from the Secretary of State of the state your document comes from. Because the U.S. has been part of the Hague Apostille Convention since October 15, 1981, the German missions in the U.S. no longer legalize American public documents for use in Germany.<Src href={S.deus} /> They can’t issue apostilles either.<Src href={S.deauth} /> If a German office needs a translation, have it done by a sworn or certified translator in Germany.<Src href={S.aa} /></p></div>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li><strong>Get the right original.</strong> The German missions list birth, death and marriage certificates, marriage licenses, school transcripts and powers of attorney as typical documents.<Src href={S.deus} /> The original has to be submitted to the apostille office.<Src href={S.aa} /> Florida, for example, requires an original certified copy of a public record, and a notarized document with a full notarial statement and the notary’s original signature, stamp and seal; photocopies aren’t accepted.<Src href={S.fl} /> See <a href="/birth-certificate-apostille/">birth certificate</a>, <a href="/diploma-transcript-apostille/">diploma and transcript</a> and <a href="/power-of-attorney-apostille/">power of attorney</a> apostilles.</li>
+    <li><strong>Send it to the state office.</strong> The apostille is issued by the Secretary of State of the state where the document comes from, at the request of the person who signed it or anyone holding it.<Src href={S.deus} /> You don’t need to contact a German mission.<Src href={S.aa} /> Use the <a href="/which-apostille-office/">office finder</a> and <a href="/apostille-request-form-by-state/">request forms by state</a>.</li>
+    <li><strong>Say it’s for Germany.</strong> The German Consulate General in Chicago says the documents must come with a letter stating they’ll be used in Germany and explicitly asking for the apostille under the Hague Convention.<Src href={S.dechi} /></li>
+    <li><strong>Translate in Germany.</strong> The Federal Foreign Office says translations German authorities require should be done by a sworn or certified translator in Germany, and that translations can’t get an apostille or be legalized because translators don’t produce public documents.<Src href={S.aa} /></li>
+  </ol>
+  <p>The German missions recommend checking the state office’s own page for the current procedure and fees.<Src href={S.deus} /> Official fees are in our <a href="/apostille-fees-and-processing-times-by-state/">fees and processing times by state</a> table.</p>
+
+  <h2>Documents the apostille doesn’t cover</h2>
+  <p>The Convention doesn’t apply to documents executed by consular officers, or to administrative documents relating directly to commerce or customs.<Src href={S.aa} /> Federal documents, such as an FBI background check, are apostilled by the U.S. Department of State rather than a state; see <a href="/criminal-background-check-apostille/">background check apostille</a> and <a href="/documents-that-cannot-be-apostilled/">documents a state can’t apostille</a>.</p>
+
+  <h2>Quick facts</h2>
+  <div class="tablewrap">
+    <table>
+      <tbody>
+        <tr><th scope="row">Germany in the Hague Apostille Convention</th><td>In force since February 13, 1966<Src href={S.status} /></td></tr>
+        <tr><th scope="row">U.S. in the Convention</th><td>Since October 15, 1981<Src href={S.deus} /><Src href={S.status} /></td></tr>
+        <tr><th scope="row">German mission legalization of U.S. documents</th><td>No longer done<Src href={S.deus} /></td></tr>
+        <tr><th scope="row">Who issues the apostille</th><td>Authorities of the country that issued the document; German missions can’t<Src href={S.aa} /><Src href={S.deauth} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>For Germany’s own apostille offices (German documents going abroad), see the <a href="/apostille-countries/germany/">Germany country page</a>.</p>
+
+  <HelpCTA />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/apostille-countries/germany/">Apostille for Germany: Hague status and issuing offices</a></li>
+    <li><a href="/translation-apostille/">Translations and apostilles</a></li>
+    <li><a href="/single-status-affidavit-apostille/">Single status affidavit apostille</a></li>
+    <li><a href="/apostille-for-china/">Sending a U.S. document to China</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.deus} target="_blank" rel="noopener">German Missions in the U.S.: US apostille authorities</a></li>
+    <li><a href={S.dechi} target="_blank" rel="noopener">German Consulate General Chicago: Apostille authorities</a></li>
+    <li><a href={S.deauth} target="_blank" rel="noopener">German Missions in the U.S.: Apostille authorities</a></li>
+    <li><a href={S.aa} target="_blank" rel="noopener">Federal Foreign Office: Foreign public documents for use in Germany</a></li>
+    <li><a href={S.status} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+    <li><a href={S.fl} target="_blank" rel="noopener">Florida Department of State: Apostille and notarial certification</a></li>
+  </ul>
+  <p>All sources checked December 16, 2026.</p>
+</Base>

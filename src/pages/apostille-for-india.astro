@@ -1,0 +1,79 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Sending a U.S. document to India: apostille first, and when the Indian Embassy also attests';
+const description = 'A U.S. birth certificate, degree, court record or company document for use in India needs an apostille from the U.S. state that issued it. When the Indian Embassy or a consulate also has to attest a U.S. document, it must be apostilled first, and commercial documents aren’t attested at all. From the U.S. Mission in India and the Embassy of India, checked December 16, 2026.';
+const S = {
+  usind: 'https://in.usembassy.gov/authenticate-a-u-s-document-for-use-in-india/',
+  emb: 'https://www.indianembassyusa.gov.in/pages/Mjg',
+  att: 'https://www.indianembassyusa.gov.in/extra?id=13',
+  status: 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41',
+  or: 'https://sos.oregon.gov/business/Pages/authenticating-documents-faq.aspx',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-for-india/', dateModified: '2026-12-16', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Who apostilles a U.S. birth certificate for India?', acceptedAnswer: { '@type': 'Answer', text: 'The state that issued it. The U.S. Mission in India gives the example that a California birth certificate must be authenticated with a California apostille.' } },
+    { '@type': 'Question', name: 'Does the Indian Embassy attest U.S. commercial documents?', acceptedAnswer: { '@type': 'Answer', text: 'No. The Embassy of India in Washington says no commercial documents are attested by the Embassy or consulates; they should be apostilled by U.S. government authorities for use in India.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-16">
+  <h1>Apostille for a U.S. document going to India</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Get an apostille from the U.S. state that issued the document. A California birth certificate gets a California apostille, a New York death certificate a New York one.<Src href={S.usind} /> With the apostille, the document needs no further certification by the U.S. Department of State and no legalization by a U.S. embassy or consulate.<Src href={S.usind} /> India has applied the Hague Apostille Convention since July 14, 2005.<Src href={S.status} /></p></div>
+  <p class="lede">The U.S. Mission in India lists the usual documents: court documents, birth, death and marriage records, educational documents, incorporation papers and other legal papers.<Src href={S.usind} /> Below is how to route each one, and the cases where the Embassy of India in Washington also gets involved.</p>
+
+  <h2>Which U.S. office apostilles it</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Document</th><th>Where to get the apostille</th></tr></thead>
+      <tbody>
+        <tr><td>Birth, death or marriage record</td><td>The state that issued it, on a certified copy<Src href={S.usind} />; see <a href="/birth-certificate-apostille/">birth certificate apostille</a> and <a href="/marriage-certificate-apostille/">marriage certificate apostille</a></td></tr>
+        <tr><td>Degree or transcript</td><td>The state where the school is; whether it must be notarized first differs by state, see <a href="/diploma-transcript-apostille/">diploma and transcript apostille</a></td></tr>
+        <tr><td>Court documents</td><td>The state where the court is; see <a href="/court-documents-apostille/">court documents apostille</a></td></tr>
+        <tr><td>Incorporation papers and other company documents</td><td>The state where the company is registered; see <a href="/corporate-documents-apostille/">corporate documents apostille</a>. The Indian Embassy won’t attest commercial documents, so the apostille is the route.<Src href={S.emb} /></td></tr>
+        <tr><td>Power of attorney or affidavit you sign</td><td>Notarize it, then get the apostille in the notary’s state; see <a href="/power-of-attorney-apostille/">power of attorney apostille</a></td></tr>
+        <tr><td>Federal documents (FBI background check, federal agency records)</td><td>The U.S. Department of State, which authenticates documents under a federal agency’s seal<Src href={S.or} />; see <a href="/criminal-background-check-apostille/">background check apostille</a></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>When the Indian Embassy also attests</h2>
+  <p>Some Indian consular services, such as attestation of documents, still go through the Embassy or a consulate. For those, the Embassy of India in Washington says it is mandatory for documents issued by U.S. government authorities to be apostilled in the U.S. before they’re presented for attestation.<Src href={S.emb} /><Src href={S.att} /> Its attestation page adds that applicants who aren’t Indian nationals should get their documents apostilled first, and the Embassy attests them only after that.<Src href={S.att} /></p>
+  <ul>
+    <li><strong>Commercial documents:</strong> not attested by the Embassy or consulates at all; apostille them through U.S. government authorities for use in India.<Src href={S.emb} /></li>
+    <li><strong>Who handles it:</strong> since August 1, 2025, miscellaneous consular services for the Embassy’s jurisdiction (Bermuda, Washington, D.C., Kentucky, Maryland, North Carolina, Virginia and West Virginia) go through VFS Global, which charges US$19 on top of the Government of India fee, plus a US$2 contribution to the Indian Community Welfare Fund.<Src href={S.emb} /> If you live elsewhere, check the Indian consulate for your area.</li>
+    <li><strong>Documents issued in India</strong> for use in the U.S. aren’t attested by the Embassy; they must be apostilled in India.<Src href={S.emb} /></li>
+  </ul>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li>Ask the office in India exactly which document it wants and whether it needs an embassy attestation as well as an apostille.</li>
+    <li>Get a certified copy or notarize the document, depending on type (table above).</li>
+    <li>Send it to the right state office. Use the <a href="/which-apostille-office/">office finder</a>, the <a href="/apostille-request-form-by-state/">request forms by state</a> and the <a href="/apostille-fees-and-processing-times-by-state/">fees and processing times</a>.</li>
+    <li>If an embassy service is also needed, take the apostilled document to the Indian Embassy or consulate process for your area.<Src href={S.emb} /></li>
+  </ol>
+  <p>India’s own apostille office, for Indian documents going abroad, is on the <a href="/apostille-countries/india/">India country page</a>.</p>
+
+  <HelpCTA />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/apostille-countries/india/">Apostille for India: Hague status and issuing office</a></li>
+    <li><a href="/apostille-for-philippines/">Sending a U.S. document to the Philippines</a></li>
+    <li><a href="/apostille-for-china/">Sending a U.S. document to China</a></li>
+    <li><a href="/which-apostille-office/">Which apostille office do I use?</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.usind} target="_blank" rel="noopener">U.S. Embassy and Consulates in India: Authenticate a U.S. document for use in India</a></li>
+    <li><a href={S.emb} target="_blank" rel="noopener">Embassy of India, Washington, D.C.: Miscellaneous consular services</a></li>
+    <li><a href={S.att} target="_blank" rel="noopener">Embassy of India, Washington, D.C.: Attestation of documents</a></li>
+    <li><a href={S.status} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+    <li><a href={S.or} target="_blank" rel="noopener">Oregon Secretary of State: Authenticating documents FAQ</a></li>
+  </ul>
+  <p>All sources checked December 16, 2026.</p>
+</Base>

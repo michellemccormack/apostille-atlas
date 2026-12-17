@@ -1,0 +1,93 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Sending a U.S. document to the Philippines: apostille or notarization at the Philippine Embassy';
+const description = 'Since May 2019, a U.S. document for use in the Philippines needs only a U.S. apostille, with no “red ribbon” from a Philippine embassy or consulate. For a special power of attorney or affidavit you can instead sign it at the Philippine Embassy in Washington ($25 per document). Steps from the Philippine Embassy and Consulate General pages, checked December 16, 2026.';
+const S = {
+  dc: 'https://philippineembassy-dc.org/apostille/',
+  dccheck: 'https://philippineembassy-dc.org/wp-content/uploads/2026/02/20260226-Notarials.pdf',
+  ny: 'https://newyorkpcg.org/pcgny/consular-services/legalization-notarization/authentication-of-a-public-document-through-apostille/',
+  status: 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-for-philippines/', dateModified: '2026-12-16', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Does a U.S. document still need a red ribbon for the Philippines?', acceptedAnswer: { '@type': 'Answer', text: 'No. The Philippine Consulate General in New York stopped authenticating U.S. public documents on May 15, 2019. A U.S. apostille is enough, and the Philippine Embassy in Washington says it does not apostille documents or issue red ribbon certificates.' } },
+    { '@type': 'Question', name: 'Can the Philippine Embassy notarize my special power of attorney?', acceptedAnswer: { '@type': 'Answer', text: 'Yes, if the document is not government-issued, has not been notarized, will be used only in the Philippines, and every signer appears in person at the Embassy in Washington, D.C. The fee is USD 25 per document.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-16">
+  <h1>Apostille for a U.S. document going to the Philippines</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Get a U.S. apostille and send the document. The Philippines applies the Hague Apostille Convention, the Philippine Consulate General in New York stopped authenticating U.S. public documents on May 15, 2019, and an apostilled document needs no further legalization.<Src href={S.ny} /> The Philippine Embassy in Washington doesn’t issue apostilles or “red ribbon” certificates itself.<Src href={S.dc} /> For a special power of attorney or affidavit, you can either notarize it locally and apostille it, or sign it in person at the Embassy.<Src href={S.dc} /></p></div>
+
+  <h2>Which U.S. office apostilles it</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Your document</th><th>Apostille from</th></tr></thead>
+      <tbody>
+        <tr><td>Notarized by a U.S. notary (SPA, affidavit, contract), or a state or county record (birth, marriage, death certificate, court record)</td><td>The state’s competent authority, usually the Secretary of State. The State Department won’t apostille state-issued documents, and a state apostille needs nothing more from the State Department or a Philippine post.<Src href={S.ny} /> Find yours with the <a href="/which-apostille-office/">office finder</a>.</td></tr>
+        <tr><td>Signed by a U.S. federal official, a U.S. consular officer, a military notary or judge advocate, or a foreign consul registered with the State Department’s Office of Protocol</td><td>The U.S. Department of State<Src href={S.ny} /></td></tr>
+        <tr><td>Federal court documents</td><td>The federal court’s clerk or deputy clerk; alternatively, the Department of Justice authenticates the court seal and the State Department then places an apostille over it<Src href={S.ny} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Option 1: notarize locally, then apostille</h2>
+  <p>The Embassy describes the general process for private documents such as a special power of attorney or an affidavit:<Src href={S.dc} /></p>
+  <ol>
+    <li>Have the document notarized by a local notary public. If you’d rather not go in person, some states accept a remote online notarization for an apostille; check your state first in <a href="/online-notarization-for-apostille/">online notarization for apostille</a>.</li>
+    <li>Submit it to the competent authority for an apostille. Requirements and costs vary from state to state.<Src href={S.dc} /> See <a href="/apostille-request-form-by-state/">request forms by state</a> and <a href="/apostille-fees-and-processing-times-by-state/">fees and processing times</a>.</li>
+    <li>Use the document in the Philippines for its intended purpose.<Src href={S.dc} /></li>
+  </ol>
+
+  <h2>Option 2: sign it at the Philippine Embassy</h2>
+  <p>The Embassy in Washington can notarize your document only if all four apply: it wasn’t issued by a government agency, it hasn’t already been notarized, it will be used only in the Philippines, and you and every other signer appear in person at the Embassy.<Src href={S.dccheck} /> From its checklist revised February 26, 2026:<Src href={S.dccheck} /></p>
+  <div class="tablewrap">
+    <table>
+      <tbody>
+        <tr><th scope="row">Fee</th><td>USD 25 per document; USD 10 more per document for next-day release<Src href={S.dccheck} /></td></tr>
+        <tr><th scope="row">Payment</th><td>Cash, debit or credit card, or money order to the Embassy of the Philippines<Src href={S.dccheck} /></td></tr>
+        <tr><th scope="row">Bring</th><td>The unsigned original and enclosures (you sign in front of the consular officer), each signer’s original ID plus a photocopy per set, one extra unsigned set for the Embassy’s records, and a self-addressed USPS Priority Mail Flat Rate envelope with USD 11.95 in stamps<Src href={S.dccheck} /></td></tr>
+        <tr><th scope="row">Appointment</th><td>Required; booked through the Embassy’s appointment link<Src href={S.dccheck} /></td></tr>
+        <tr><th scope="row">Won’t notarize</th><td>Government-issued documents (birth, marriage and death certificates, court records, transcripts, IDs), photocopies, corporate documents, and documents for any country other than the Philippines or for use in the U.S.<Src href={S.dccheck} /></td></tr>
+        <tr><th scope="row">Witnesses</th><td>Bring your own; the Embassy doesn’t provide them<Src href={S.dccheck} /></td></tr>
+        <tr><th scope="row">Address</th><td>1617 Massachusetts Avenue NW, Washington, D.C. 20036<Src href={S.dccheck} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>The Embassy itself calls the apostille route the faster and more cost-effective choice if you can’t travel to Washington.<Src href={S.dc} /></p>
+
+  <h2>Quick facts</h2>
+  <div class="tablewrap">
+    <table>
+      <tbody>
+        <tr><th scope="row">Philippine Consulate General in New York stopped authenticating U.S. documents</th><td>May 15, 2019<Src href={S.ny} /></td></tr>
+        <tr><th scope="row">Philippines in the Hague Apostille Convention</th><td>In force since May 14, 2019<Src href={S.status} /></td></tr>
+        <tr><th scope="row">What an apostille needs after it’s issued</th><td>Nothing further; the document can be sent and used directly in the Philippines<Src href={S.ny} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>For the Philippines’ own apostille office and fees (for Philippine documents going abroad), see the <a href="/apostille-countries/philippines/">Philippines country page</a>.</p>
+
+  <HelpCTA />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/power-of-attorney-apostille/">Power of attorney apostille</a></li>
+    <li><a href="/apostille-countries/philippines/">Apostille for the Philippines: Hague status and issuing office</a></li>
+    <li><a href="/apostille-for-china/">Sending a U.S. document to China</a></li>
+    <li><a href="/which-apostille-office/">Which apostille office do I use?</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.dc} target="_blank" rel="noopener">Embassy of the Philippines, Washington, D.C.: Apostille</a></li>
+    <li><a href={S.dccheck} target="_blank" rel="noopener">Embassy of the Philippines: Consular notarization checklist (revised February 26, 2026, PDF)</a></li>
+    <li><a href={S.ny} target="_blank" rel="noopener">Philippine Consulate General in New York: Authentication of a public document through apostille</a></li>
+    <li><a href={S.status} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+  </ul>
+  <p>All sources checked December 16, 2026.</p>
+</Base>
