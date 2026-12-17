@@ -8,6 +8,8 @@ export function getStaticPaths() {
   return sorted.map((c, i) => ({ params: { slug: c.slug }, props: { c, prev: sorted[i - 1] || null, next: sorted[i + 1] || null } }));
 }
 const { c, prev, next } = Astro.props;
+const COUNTRY_GUIDES = { china: '/apostille-for-china/', india: '/apostille-for-india/', philippines: '/apostille-for-philippines/', germany: '/apostille-for-germany/' };
+const countryGuide = COUNTRY_GUIDES[c.slug];
 const rel = usRelation(c);
 const typeLabel = c.type_label;
 const nAuth = c.authority_pages.reduce((n, p) => n + (p.authorities.length || 1), 0);
@@ -61,6 +63,7 @@ const schema = [
   )}
 
   <h2>Sending a U.S. document to {c.name}</h2>
+  {countryGuide && <p><strong>Step-by-step guide:</strong> <a href={countryGuide}>sending a U.S. document to {c.name}</a>, from {c.name}’s own embassy and consulate pages.</p>}
   {c.in_force ? (
     <>
       <p>The apostille comes from the U.S. jurisdiction that issued or notarized the document, not from {c.name}. Under the U.S. designation filed with the Hague Conference:<Src href={US_AUTH_URL} /></p>
