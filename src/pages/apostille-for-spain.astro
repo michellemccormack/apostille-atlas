@@ -1,0 +1,75 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Sending a U.S. document to Spain: state or federal apostille and sworn translation';
+const description = 'Spanish consulates in the U.S. do not legalize or apostille American documents. Get an apostille on the original or official certified copy from the issuing U.S. state (or the U.S. Department of State for FBI checks), keep the staples and seals intact, and use a sworn translator registered in Spain. From Spain’s Ministry of Foreign Affairs and consulates in Washington, Miami and Houston, checked December 17, 2026.';
+const S = {
+  dc: 'https://www.exteriores.gob.es/Consulados/washington/es/ServiciosConsulares/Paginas/index.aspx?scca=Legalizaci%C3%B3n+o+Apostilla.+Compulsa+y+Registro&scco=Estados+Unidos&scd=288&scs=Legalizaci%C3%B3n+y+apostilla+de+la+Haya',
+  mia: 'https://www.exteriores.gob.es/Consulados/miami/es/ServiciosConsulares/Paginas/index.aspx?scca=Legalizaci%C3%B3n+o+Apostilla.+Compulsa+y+Registro&scco=Estados+Unidos&scd=196&scs=Legalizaci%C3%B3n+y+apostilla+de+la+Haya',
+  hou: 'https://www.exteriores.gob.es/Consulados/houston/en/ServiciosConsulares/Paginas/Consular/Apostille-of-The-Hague-to-legalize-U-S--documentscertificates.aspx',
+  trad: 'https://www.exteriores.gob.es/Consulados/londres/es/Informacion-servicios-consulares/Paginas/Tr%C3%A1mites/Traductores-Int%C3%A9rpretes-Jurados.aspx',
+  status: 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-for-spain/', dateModified: '2026-12-17', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Can a Spanish consulate in the U.S. apostille or legalize my U.S. document?', acceptedAnswer: { '@type': 'Answer', text: 'No. Spain’s Consular Section in Washington and the Consulate General in Miami state that Spanish consulates cannot legalize or apostille U.S. documents. Once a U.S. document carries a Hague Apostille from the competent U.S. authority, it can be presented directly in Spain with no consular step.' } },
+    { '@type': 'Question', name: 'Does a sworn translation into Spanish need consular legalization?', acceptedAnswer: { '@type': 'Answer', text: 'No. Spain’s Ministry of Foreign Affairs consular guidance states that translations into Spanish for use in Spain must be done by a sworn translator (Traductor-Intérprete Jurado) registered in Spain, and those translations are valid without consular legalization.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-17">
+  <h1>Apostille for a U.S. document going to Spain</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Get a Hague Apostille from the U.S. authority that covers your document — the issuing state’s Secretary of State for state records (such as birth or marriage certificates), or the U.S. Department of State for federal records (such as an FBI background check).<Src href={S.mia} /><Src href={S.hou} /> Spanish consulates in the U.S. do not legalize or apostille American documents; once apostilled, the document goes directly to Spain with no consular step.<Src href={S.dc} /><Src href={S.mia} /></p></div>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li><strong>Start with an original or official certified copy.</strong> Spain’s Consular Section in Washington states that only originals — or authentic copies issued by the same body that issued the original — are accepted with an apostille; apostilled photocopies cannot substitute for the original.<Src href={S.dc} /> See <a href="/birth-certificate-apostille/">birth certificate</a>, <a href="/marriage-certificate-apostille/">marriage certificate</a> and <a href="/criminal-background-check-apostille/">criminal background check</a> apostilles.</li>
+    <li><strong>Send it to the right U.S. apostille office.</strong> State documents (birth, marriage and death certificates, court judgments, state criminal record checks) are apostilled by the Secretary of State of the state that issued them; federal documents (including FBI background checks) go to the U.S. Department of State in Washington, D.C.<Src href={S.mia} /><Src href={S.hou} /> Use the <a href="/which-apostille-office/">office finder</a> and <a href="/apostille-request-form-by-state/">request forms by state</a>.</li>
+    <li><strong>Leave the staples, rivets and seals untouched.</strong> The Consulate General of Spain in Houston warns in bold not to remove the apostille staples, rivets or security seals from the document, because removing them invalidates the authentication.<Src href={S.hou} /> See <a href="/can-you-remove-an-apostille/">can you remove an apostille?</a></li>
+    <li><strong>Translate with a sworn translator registered in Spain.</strong> Spanish consulates do not perform translations for third parties.<Src href={S.trad} /> For documents used in Spain, Spain’s Ministry of Foreign Affairs consular guidance directs applicants to a registered <em>Traductor-Intérprete Jurado</em> in Spain, whose translations are valid without consular legalization.<Src href={S.trad} /></li>
+  </ol>
+
+  <h2>Rules Spain’s consulates flag</h2>
+  <ul>
+    <li><strong>Validity and expiration:</strong> Spain’s consular pages note that an apostille itself does not expire, but if the underlying document has limited validity, the apostille is limited along with it.<Src href={S.dc} /><Src href={S.mia} /> See <a href="/does-an-apostille-expire/">does an apostille expire?</a></li>
+    <li><strong>Consular documents can’t be apostilled:</strong> Documents issued by embassies and consulates are excluded and cannot receive an apostille.<Src href={S.dc} /><Src href={S.mia} /></li>
+    <li><strong>Spanish documents going to the U.S.:</strong> Spanish consulates in the U.S. do not apostille or legalize documents issued in Spain; those are apostilled by the competent authorities in Spain.<Src href={S.dc} /></li>
+  </ul>
+
+  <h2>Quick facts</h2>
+  <div class="tablewrap">
+    <table>
+      <tbody>
+        <tr><th scope="row">Spain in the Hague Apostille Convention</th><td>In force since September 25, 1978<Src href={S.status} /></td></tr>
+        <tr><th scope="row">U.S. in the Convention</th><td>Since October 15, 1981<Src href={S.status} /></td></tr>
+        <tr><th scope="row">Spanish consulate legalization of U.S. documents</th><td>Not done; apostilled documents go directly to Spain<Src href={S.dc} /><Src href={S.mia} /></td></tr>
+        <tr><th scope="row">Translation into Spanish</th><td>By a registered <em>Traductor-Intérprete Jurado</em> in Spain; no consular legalization needed<Src href={S.trad} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>For Spain’s own HCCH-registered apostille authorities (for Spanish documents going abroad), see the <a href="/apostille-countries/spain/">Spain country page</a>.</p>
+
+  <HelpCTA />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/apostille-countries/spain/">Apostille for Spain: Hague status and issuing offices</a></li>
+    <li><a href="/can-you-remove-an-apostille/">Can you remove or unstaple an apostille?</a></li>
+    <li><a href="/does-an-apostille-expire/">Does an apostille expire?</a></li>
+    <li><a href="/translation-apostille/">Translations and apostilles</a></li>
+    <li><a href="/apostille-for-brazil/">Sending a U.S. document to Brazil</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.dc} target="_blank" rel="noopener">Embassy of Spain in Washington, D.C. (Consular Section): Legalización y apostilla de la Haya</a></li>
+    <li><a href={S.mia} target="_blank" rel="noopener">Consulate General of Spain in Miami: Legalización y apostilla de la Haya</a></li>
+    <li><a href={S.hou} target="_blank" rel="noopener">Consulate General of Spain in Houston: Apostille of The Hague to legalize U.S. documents/certificates</a></li>
+    <li><a href={S.trad} target="_blank" rel="noopener">Spain Ministry of Foreign Affairs (Consular Services): Traductores-Intérpretes Jurados</a></li>
+    <li><a href={S.status} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+  </ul>
+  <p>All sources checked December 17, 2026.</p>
+</Base>

@@ -1,0 +1,86 @@
+---
+import Base from '../layouts/Base.astro';
+import Aff from '../components/Aff.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Sending a U.S. document to South Korea: state or federal apostille, no consular legalization';
+const description = 'South Korea has applied the Hague Apostille Convention since July 14, 2007, so Korean consulates in the U.S. do not issue apostilles or verify U.S. public documents covered by the treaty. Which office apostilles state, notarized and federal records, plus what to put on the cover sheet. From the Korean Embassy and Consulates General in San Francisco and Seattle, checked December 17, 2026.';
+const S = {
+  dc: 'https://overseas.mofa.go.kr/us-en/brd/m_4507/view.do?seq=4',
+  sf: 'https://overseas.mofa.go.kr/us-sanfrancisco-en/brd/m_24318/view.do?page=1&seq=5',
+  sea: 'https://overseas.mofa.go.kr/us-seattle-ko/brd/m_4726/view.do?seq=770184',
+  status: 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-for-south-korea/', dateModified: '2026-12-17', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Can a South Korean consulate in the U.S. issue an apostille?', acceptedAnswer: { '@type': 'Answer', text: 'No. The Korean Embassy in Washington and the Consulates General in San Francisco and Seattle all state that Korean consulates in the U.S. do not provide apostille services. The apostille comes from the U.S. state government (for state-issued or notarized documents) or the U.S. Department of State (for federal documents).' } },
+    { '@type': 'Question', name: 'Which office apostilles an FBI background check for South Korea?', acceptedAnswer: { '@type': 'Answer', text: 'The Korean Consulate General in San Francisco and the Embassy in Washington state that U.S. federal documents, including an FBI criminal background check, are apostilled by the U.S. Department of State Office of Authentications with no advance notarization.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-17">
+  <h1>Apostille for a U.S. document going to South Korea</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Get the apostille from the U.S. office that covers the document — the state government for state-issued or notarized documents, or the U.S. Department of State for federal records such as an FBI background check.<Src href={S.dc} /><Src href={S.sf} /> South Korea has applied the Hague Apostille Convention since July 14, 2007, so Korean consulates in the U.S. do not issue apostilles and no longer perform consular verification on U.S. documents covered by the Convention.<Src href={S.sf} /><Src href={S.sea} /></p></div>
+
+  <h2>Three tracks by document type</h2>
+  <p>The Consulate General of the Republic of Korea in San Francisco separates U.S. documents into three paths:<Src href={S.sf} /></p>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Your document</th><th>Notarization first?</th><th>Where the apostille comes from</th></tr></thead>
+      <tbody>
+        <tr><td>Private document or signed affidavit (for example, a power of attorney, signature certificate or school record requiring notarization)</td><td>Yes — sign before a U.S. Notary Public first (not a Korean consulate).<Src href={S.sf} /><Src href={S.sea} /></td><td>The state government where the notary is commissioned.<Src href={S.sf} /></td></tr>
+        <tr><td>State-issued and certified record (birth, death or marriage certificate, state court decree)</td><td>No advance notarization needed.<Src href={S.sf} /></td><td>The issuing state’s apostille office (usually the Secretary of State).<Src href={S.sf} /></td></tr>
+        <tr><td>Federal document (such as an FBI criminal background check)</td><td>No advance notarization needed.<Src href={S.sf} /></td><td>U.S. Department of State Office of Authentications.<Src href={S.dc} /><Src href={S.sf} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li><strong>Check whether your state adds a county step.</strong> The Korean Embassy in Washington notes that in Maryland, a notarized document must first be certified by the Circuit Court before going to the Maryland Secretary of State.<Src href={S.dc} /> Check your state’s page in <a href="/apostille-offices-by-state/">apostille offices by state</a> before mailing.</li>
+    <li><strong>Notarize private documents in the right state.</strong> If your document is a private letter, affidavit or copy that requires notarization, some states accept remote online notarization for an apostille; check <a href="/online-notarization-for-apostille/">online notarization for apostille</a> first. Two online notary services we work with are <Aff id="notarize" href="https://app.proof.com/referral?campaign=813d4b9c-eab9-4604-8f1b-99eb28ff49b8" text="Notarize (Proof)" /> and <Aff id="bluenotary" href="https://app.bluenotary.us/business/register?referralCode=ve5sumc1gl" text="BlueNotary" />.</li>
+    <li><strong>Include a complete mail-in packet.</strong> The Embassy lists the standard mail-in items: the document, a cover letter or request form with your name, phone number, document type and destination country, the state fee, and a self-addressed stamped return envelope.<Src href={S.dc} /> The Seattle Consulate notes writing <strong>Republic of Korea</strong> as the destination country on the cover sheet.<Src href={S.sea} /> See <a href="/apostille-request-form-by-state/">request forms by state</a> and <a href="/mailing-an-apostille-request/">mailing an apostille request</a>.</li>
+    <li><strong>Send it directly to Korea.</strong> Once the U.S. apostille is attached, no Korean consular stamp is needed.<Src href={S.sea} /></li>
+  </ol>
+
+  <h2>Two notes from the Korean consulates</h2>
+  <ul>
+    <li><strong>Civil registrations filed by Korean nationals at a consulate:</strong> The Consulate General in Seattle notes that when overseas Korean nationals file civil status reports (such as birth, marriage or death registrations) through a Korean consulate, those filings still follow consular verification under Korea’s Overseas Consular Notarization Act rather than the apostille route.<Src href={S.sea} /></li>
+    <li><strong>Driver’s license exchange example:</strong> The Seattle Consulate notes that exchanging a Washington driver’s license for a Korean license requires a U.S. notarized copy plus a state apostille, presented together with the original license.<Src href={S.sea} /></li>
+  </ul>
+
+  <h2>Quick facts</h2>
+  <div class="tablewrap">
+    <table>
+      <tbody>
+        <tr><th scope="row">South Korea in the Hague Apostille Convention</th><td>In force since July 14, 2007<Src href={S.dc} /><Src href={S.status} /></td></tr>
+        <tr><th scope="row">U.S. in the Convention</th><td>Since October 15, 1981<Src href={S.status} /></td></tr>
+        <tr><th scope="row">Korean consulates in the U.S.</th><td>Do not issue apostilles<Src href={S.sf} /><Src href={S.sea} /></td></tr>
+        <tr><th scope="row">Korean documents going to the U.S.</th><td>Apostilled in Korea (the Embassy directs applicants to the Overseas Koreans Agency)<Src href={S.dc} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>For South Korea’s own HCCH-registered apostille offices (for Korean documents going abroad), see the <a href="/apostille-countries/south-korea/">South Korea country page</a>.</p>
+
+  <HelpCTA />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/apostille-countries/south-korea/">Apostille for South Korea: Hague status and issuing offices</a></li>
+    <li><a href="/criminal-background-check-apostille/">Criminal background check apostille</a></li>
+    <li><a href="/diploma-transcript-apostille/">Diploma and transcript apostille</a></li>
+    <li><a href="/which-apostille-office/">Which apostille office do I use?</a></li>
+    <li><a href="/apostille-for-china/">Sending a U.S. document to China</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.dc} target="_blank" rel="noopener">Embassy of the Republic of Korea in the USA: Where to get an Apostille</a></li>
+    <li><a href={S.sf} target="_blank" rel="noopener">Consulate General of the Republic of Korea in San Francisco: Information about Apostille</a></li>
+    <li><a href={S.sea} target="_blank" rel="noopener">Consulate General of the Republic of Korea in Seattle: Apostille guide</a></li>
+    <li><a href={S.status} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+  </ul>
+  <p>All sources checked December 17, 2026.</p>
+</Base>
