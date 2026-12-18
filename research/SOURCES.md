@@ -730,3 +730,34 @@ Sending a U.S. document to Germany (/apostille-for-germany/), checked 2026-12-16
 - HCCH status table (Germany in force 13-II-1966; U.S. 15-X-1981); Florida apostille page (original certified copies, full notarial statement, no photocopies)
 
 Not reachable December 16, 2026 (so not used): dos.ny.gov apostille page (403), ilsos.gov (no response), ohiosos.gov (403), travel.state.gov (403), sos.iowa.gov (403), sos.nh.gov (403), sosmt.gov (403), fbi.gov (403), azsos.gov apostille page (403), dfa.gov.ph (403). The Massachusetts apostille page returned no readable text.
+
+### Nightly batch — December 17, 2026
+
+Search Console check (2026-12-17, sc-domain:apostillesteps.com): inspected 11 recent pages from Dec 15 and Dec 16.
+- Submitted and indexed (8): /court-documents-apostille/, /single-status-affidavit-apostille/, /apostille-for-china/, /apostille-for-germany/, /apostille-for-india/, /apostille-for-philippines/, /apostille-request-form-by-state/, /can-you-remove-an-apostille/
+- Discovered - currently not indexed (2): /mailing-an-apostille-request/, /apostille-for-puerto-rico/
+- URL is unknown to Google (1): /documents-that-cannot-be-apostilled/
+- Crawled - currently not indexed (0)
+Indexed share: 8/11 (72.7%, below 90%), so tonight was capped at 3 pages.
+
+Sending a U.S. document to Brazil (/apostille-for-brazil/), checked 2026-12-17:
+- https://www.gov.br/mre/pt-br/consulado-washington/apostila-da-haia (Decree No. 8.660/2016; in force August 14, 2016; consular legalization eliminated; consulates do not apostille U.S. or Brazilian documents; U.S. state Secretary of State or U.S. Department of State Office of Authentications; sworn translation by tradutor juramentado in Brazil, lists via each state's Junta Comercial; direct registration of U.S. birth/marriage/death certificates at a Brazilian cartório; Brazilian documents apostilled in Brazil by CNJ-authorized cartórios)
+- https://www.gov.br/mre/pt-br/consulado-atlanta/servicos-consulares/autenticacao-de-copias-assinatura-e-apostilamento/documentos-emitido-nos-estados-unidos (consulate does not authenticate copies of foreign documents; apostille from U.S. state office, then sworn translation in Brazil; no consular legalization)
+- https://www.gov.br/mre/pt-br/consulado-houston/informacoes-uteis/apostilamento (document-by-document rules for public records, private documents including Portuguese vs. English drafting, school records signed by Principal/Assistant Principal/Registrar before a Notary Public, flight-school records and funeral-home certificates; no consular legalization since August 14, 2016)
+- https://www.gov.br/mre/pt-br/consulado-chicago/servicos-consulares/legalizacao-de-documentos-apostilamento (no consular legalization since August 14, 2016; consulates still recognize signatures of Brazilian citizens or CRNM/RNE holders and authenticate copies of Brazilian documents; CNJ-authorized cartórios for Brazilian documents)
+- https://www.hcch.net/en/instruments/conventions/status-table/?cid=41 (Brazil in force 14-VIII-2016; U.S. 15-X-1981)
+
+Sending a U.S. document to South Korea (/apostille-for-south-korea/), checked 2026-12-17:
+- https://overseas.mofa.go.kr/us-en/brd/m_4507/view.do?seq=4 (Convention in force July 14, 2007; state government for state-issued/notarized documents, U.S. Department of State for federal documents; Maryland Circuit Court step; mail-in checklist; Korean documents apostilled by Overseas Koreans Agency in Korea)
+- https://overseas.mofa.go.kr/us-sanfrancisco-en/brd/m_24318/view.do?page=1&seq=5 (Korean consulates in the U.S. do not issue apostilles; three tracks: private documents/affidavits notarized then state apostille, state-issued records direct to state with no advance notarization, federal documents such as FBI background checks direct to U.S. Department of State with no advance notarization)
+- https://overseas.mofa.go.kr/us-seattle-ko/brd/m_4726/view.do?seq=770184 (consulates not apostille authorities; typical documents; write "Republic of Korea" as destination country on cover sheet; consular verification exception for overseas Korean nationals filing civil status reports under Overseas Consular Notarization Act; Washington driver's license exchange requires notarized copy + state apostille with original)
+- https://www.hcch.net/en/instruments/conventions/status-table/?cid=41 (Republic of Korea in force 14-VII-2007; U.S. 15-X-1981)
+
+Sending a U.S. document to Spain (/apostille-for-spain/), checked 2026-12-17:
+- https://www.exteriores.gob.es/Consulados/washington/es/ServiciosConsulares/Paginas/index.aspx?scca=Legalizaci%C3%B3n+o+Apostilla.+Compulsa+y+Registro&scco=Estados+Unidos&scd=288&scs=Legalizaci%C3%B3n+y+apostilla+de+la+Haya (U.S. documents need Hague Apostille from U.S. authorities, generally Secretary of State; Spanish Consular Section does not issue apostilles or legalize U.S. documents; originals or authentic copies issued by the same body only, no apostilled photocopies; apostille does not expire unless underlying document has limited validity; embassy/consulate documents cannot be apostilled; consulate does not apostille Spanish documents)
+- https://www.exteriores.gob.es/Consulados/miami/es/ServiciosConsulares/Paginas/index.aspx?scca=Legalizaci%C3%B3n+o+Apostilla.+Compulsa+y+Registro&scco=Estados+Unidos&scd=196&scs=Legalizaci%C3%B3n+y+apostilla+de+la+Haya (state documents to Secretary of State, federal documents to U.S. Department of State; consulate cannot legalize or apostille foreign documents)
+- https://www.exteriores.gob.es/Consulados/houston/en/ServiciosConsulares/Paginas/Consular/Apostille-of-The-Hague-to-legalize-U-S--documentscertificates.aspx (FBI background checks go to U.S. Department of State; U.S. birth/marriage certificates apostilled by issuing state; warning not to remove apostille staples, rivets or security seals because removal invalidates authentication)
+- https://www.exteriores.gob.es/Consulados/londres/es/Informacion-servicios-consulares/Paginas/Tr%C3%A1mites/Traductores-Int%C3%A9rpretes-Jurados.aspx (consulates do not translate for third parties; translations into Spanish for use in Spain must be done by a Traductor-Intérprete Jurado registered in Spain and need no consular legalization)
+- https://www.hcch.net/en/instruments/conventions/status-table/?cid=41 (Spain in force 25-IX-1978; U.S. 15-X-1981)
+
+Not used December 17, 2026: Brazil Washington English page timed out (used the updated Portuguese page plus Atlanta, Houston and Chicago instead); Mexican consulate pages found in search were older 2010–2018 PDFs/pages with outdated state fees, so Spain was published ahead of Mexico and Mexico remains queued.
