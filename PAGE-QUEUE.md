@@ -138,6 +138,12 @@ December 17, 2026 (Search Console check first: of eleven recent pages from Dec 1
 - [x] Sending a U.S. document to South Korea (/apostille-for-south-korea/): Korean Embassy in Washington and Consulates General in San Francisco and Seattle plus HCCH status table
 - [x] Sending a U.S. document to Spain (/apostille-for-spain/): Spanish Embassy in Washington, Consulates General in Miami and Houston, Ministry of Foreign Affairs sworn-translator guidance and HCCH status table
 
+December 18, 2026 (Search Console check first: of twelve recent pages from Dec 15–17 inspected, nine are "Submitted and indexed" (all eight Dec 16 pages plus Dec 15's mailing-an-apostille-request: 9 of 9 older than 24h); the three Dec 17 pages (apostille-for-brazil, apostille-for-south-korea, apostille-for-spain) are "URL is unknown to Google"; none "Crawled - currently not indexed". At 9 of 12 (75.0%, below 90%), the night was capped at 3 pages):
+
+- [x] Sending a U.S. document to Italy (/apostille-for-italy/): Embassy of Italy in Washington (apostille + two-phase translation conformity), Consulates General in New York and Chicago, MAECI and HCCH status table
+- [x] Sending a U.S. document to Vietnam (/apostille-for-vietnam/): Embassy of Vietnam Sept 10, 2026 notice on the Sept 11, 2026 Hague Apostille switch, legalization page, HCCH accession notice and status table
+- [x] Sending a U.S. document to the UAE (/apostille-for-uae/): non-Hague authentication and UAE Embassy attestation via VFS Global (effective Aug 21, 2025), CHEA accreditation rule for degrees, corporate and commercial-invoice tracks
+
 ## Queued (next first)
 
 ### Buyer-intent first (added 2026-12-07)
@@ -153,7 +159,7 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 - [x] B6. (Shipped Dec 8 as /diploma-transcript-apostille/) Diploma and transcript apostilles (moved up): the notarization rule in each covered state; notary links where a notarized copy is required.
 - [x] B7. (Shipped Dec 8 as /passport-copy-apostille/) Apostille on a copy of a U.S. passport (moved up): notary-certified copy rules by state; notary links where allowed.
 - [x] B8. (Shipped Dec 7 as /apostille-out-of-state-notary/) Apostilling a document notarized in a different state from where you live (moved up): which state's office handles it, from official pages.
-- [ ] B9. More country guides like the ones that get clicks, using official embassy pages: Germany, Brazil, Philippines, India, South Korea, Mexico/Spain/Italy (already queued below; do them in this order once B1 to B8 are done). (Dec 16: China, India, Philippines and Germany shipped; Dec 17: Brazil, South Korea and Spain shipped as /apostille-for-<country>/ step-by-step guides, linked from each country page; Mexico and Italy remain.)
+- [ ] B9. More country guides like the ones that get clicks, using official embassy pages: Germany, Brazil, Philippines, India, South Korea, Mexico/Spain/Italy (already queued below; do them in this order once B1 to B8 are done). (Dec 16: China, India, Philippines and Germany shipped; Dec 17: Brazil, South Korea and Spain shipped as /apostille-for-<country>/ step-by-step guides, linked from each country page; Dec 18: Italy shipped as /apostille-for-italy/; Mexico remains.)
 
 ### Then the rest, in this order
 
@@ -238,9 +244,9 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 - [x] (Shipped Dec 17 as /apostille-for-south-korea/) Apostille for a U.S. document going to South Korea (HCCH status plus official Korean embassy or consulate pages on U.S. documents) (added Dec 16)
 - [ ] Apostille for a U.S. document going to Mexico (official Mexican consulate pages; Mexico is a Hague country) (added Dec 16)
 - [x] (Shipped Dec 17 as /apostille-for-spain/) Apostille for a U.S. document going to Spain (official Spanish consulate pages; translation by a sworn translator) (added Dec 16)
-- [ ] Apostille for a U.S. document going to Italy (official Italian consulate pages; citizenship-by-descent document sets) (added Dec 16)
-- [ ] Apostille for a U.S. document going to the United Arab Emirates (non-Hague: state authentication, U.S. Department of State, UAE embassy; official UAE embassy pages) (added Dec 16)
-- [ ] Apostille for a U.S. document going to Vietnam (Viet Nam acceded; HCCH status table shows the Convention in force there from September 11, 2026; official Vietnamese embassy pages on the switch from legalization) (added Dec 16)
+- [x] (Shipped Dec 18 as /apostille-for-italy/) Apostille for a U.S. document going to Italy (official Italian consulate pages; citizenship-by-descent document sets) (added Dec 16)
+- [x] (Shipped Dec 18 as /apostille-for-uae/) Apostille for a U.S. document going to the United Arab Emirates (non-Hague: state authentication, U.S. Department of State, UAE embassy; official UAE embassy pages) (added Dec 16)
+- [x] (Shipped Dec 18 as /apostille-for-vietnam/) Apostille for a U.S. document going to Vietnam (Viet Nam acceded; HCCH status table shows the Convention in force there from September 11, 2026; official Vietnamese embassy pages on the switch from legalization) (added Dec 16)
 - [ ] Apostille for a U.S. document going to Canada (Canada joined the Convention; in force January 11, 2024 per HCCH; official Global Affairs Canada page) (added Dec 16)
 - [ ] Employment verification letter apostille for a foreign work visa: notarize the employer's letter, then the state (official state pages on notarized letters) (added Dec 16)
 - [ ] Bank letter and bank statement apostille (notarized by a bank officer; official state pages only) (added Dec 16)
