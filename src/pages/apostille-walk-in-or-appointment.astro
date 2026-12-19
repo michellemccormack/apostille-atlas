@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import HelpCTA from '../components/HelpCTA.astro';
+import ServiceLineTop from '../components/ServiceLineTop.astro';
 import Src from '../components/Src.astro';
 const title = 'Can you walk in for an apostille? Same-day and appointment rules by state';
 const description = 'Some state apostille offices take walk-ins and finish while you wait; others are appointment-only or drop-off only. What 17 official state pages say, from Pennsylvania’s while-you-wait counter to Virginia’s Friday booking window and Maryland’s mail-only rule.';
@@ -31,6 +32,7 @@ const schema = [
 <Base title={title} description={description} schema={schema} updated="2026-12-13">
   <h1>Can you walk in for an apostille?</h1>
   <div class="answer"><p><strong>Short answer:</strong> It depends on the state. Pennsylvania, Oklahoma, Nebraska, West Virginia and Washington, D.C. take walk-ins and usually finish the same day, often while you wait.<Src href={S.pa} /><Src href={S.okfaq} /><Src href={S.ne} /><Src href={S.wv} /><Src href={S.dc} /> Virginia, Idaho and Wyoming see in-person customers by appointment only, South Dakota takes no walk-in appointments, and Maryland’s walk-in service is no longer available.<Src href={S.va} /><Src href={S.id} /><Src href={S.wy} /><Src href={S.sd} /><Src href={S.md} /> Check your state’s rule before you drive to the capital.</p></div>
+  <ServiceLineTop />
   <p class="lede">In every state, the apostille comes from one state office, usually in the capital, and only that state can apostille its own documents (see <a href="/apostille-out-of-state-notary/">notarized in a different state?</a>). If you’re short on time, the in-person rules below decide whether you can leave with the apostille the same day. Everything here is from each office’s own page, checked December 13, 2026.</p>
 
   <h2>Walk in, no appointment</h2>

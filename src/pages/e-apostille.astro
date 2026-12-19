@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import Src from '../components/Src.astro';
 import Crumbs from '../components/Crumbs.astro';
 import HelpCTA from '../components/HelpCTA.astro';
+import ServiceLineTop from '../components/ServiceLineTop.astro';
 const title = 'e-Apostille: which U.S. states issue electronic apostilles';
 const description = 'An e-Apostille is a digitally signed apostille delivered as a file. Which U.S. states issue them (Connecticut, Kentucky, Montana, Utah and Wisconsin’s DFI), which ran pilots, what documents qualify, and why a Hague country cannot refuse one for being electronic.';
 const CHART = 'https://assets.hcch.net/docs/e8e7549d-e34a-452f-9fa3-cf2241aa4197.pdf';
@@ -21,6 +22,7 @@ const schema = [
   <Crumbs items={[{ name: 'Home', href: '/' }, { name: 'e-Apostille' }]} />
   <h1>e-Apostille: which U.S. states issue electronic apostilles</h1>
   <div class="answer"><p><strong>Short answer:</strong> An e-Apostille is an official apostille issued in digital form, signed electronically and linked to a secure digital certificate. It is as valid as a paper apostille, and a country that belongs to the Hague Apostille Convention cannot refuse it just because it is electronic.<Src href={SEC} label="HCCH" /> In the United States only a handful of offices issue them today: Connecticut, Kentucky, Montana and Utah are listed by the Hague Conference, and Wisconsin’s Department of Financial Institutions offers them too.<Src href={CHART} label="HCCH chart" /><Src href={WI} /> Vital records generally still get paper.</p></div>
+  <ServiceLineTop />
   <p class="lede">The e-Apostille is one half of the Hague Conference’s electronic Apostille Programme (e-APP), launched in 2006. The other half is the e-Register, an online list where anyone can check an apostille.<Src href={SEC} label="HCCH" /> Far more U.S. states run an e-Register than issue e-Apostilles, so it is easy to mix the two up. This page covers issuing; <a href="/how-to-verify-an-apostille/">how to verify an apostille</a> covers the registers.</p>
 
   <h2>Can the receiving country refuse an e-Apostille?</h2>

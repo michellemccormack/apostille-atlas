@@ -1,11 +1,12 @@
 ---
 // Compact "get it done for me" call near the top of a state guide. Same destinations as HelpCTA
-// (our free request form and the approved Apostille-USA links), nothing new.
+// (our free request form and the approved Apostille-USA links). Pass ags to also offer
+// Apostille Global Services on that page.
 import Aff from './Aff.astro';
-const { state = '' } = Astro.props;
+const { state = '', ags = false } = Astro.props;
 const href = state ? `/get-it-done/?state=${encodeURIComponent(state)}` : '/get-it-done/';
 ---
 <aside class="helpcta-top" data-helpcta-top>
-  <p><strong>Rather not file it yourself?</strong> <a href={href}>Ask for a quote</a> (free, no obligation), or start with Apostille-USA: <Aff id="apostille-usa" href="https://apstl.us/0RTwQf" text="original document" /> · <Aff id="apostille-usa" href="https://apstl.us/Qu73QB" text="true (certified) copy" />.</p>
-  <p class="meta">We may earn a commission from the Apostille-USA links. <a href="/affiliate-disclosure/">Affiliate disclosure</a>.</p>
+  <p><strong>Rather not file it yourself?</strong> <a href={href}>Ask for a quote</a> (free, no obligation), or start with Apostille-USA: <Aff id="apostille-usa" href="https://apstl.us/0RTwQf" text="original document" /> · <Aff id="apostille-usa" href="https://apstl.us/Qu73QB" text="true (certified) copy" />{ags && <>, or <Aff id="apostille-global-services" href="https://apostilleglobalservices.com/?ref=APOSTILLESTEPS" text="Apostille Global Services" /></>}.</p>
+  <p class="meta">We may earn a commission from the Apostille-USA links{ags && <> and the Apostille Global Services link</>}. <a href="/affiliate-disclosure/">Affiliate disclosure</a>.</p>
 </aside>

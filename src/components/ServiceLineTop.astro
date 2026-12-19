@@ -1,0 +1,10 @@
+---
+// Compact service line for non-state guides. Approved Apostille-USA and
+// Apostille Global Services links, plus the free get-it-done form.
+import Aff from './Aff.astro';
+const { lead = 'Rather not file it yourself?' } = Astro.props;
+---
+<aside class="helpcta-top" data-helpcta-top>
+  <p><strong>{lead}</strong> <a href="/get-it-done/">Get it done for me</a>, or start with <Aff id="apostille-usa" href="https://apstl.us/0RTwQf" text="Apostille-USA" /> or <Aff id="apostille-global-services" href="https://apostilleglobalservices.com/?ref=APOSTILLESTEPS" text="Apostille Global Services" />.</p>
+  <p class="meta">We may earn a commission from the Apostille-USA and Apostille Global Services links. <a href="/affiliate-disclosure/">Affiliate disclosure</a>.</p>
+</aside>

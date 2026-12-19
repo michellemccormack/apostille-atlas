@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import Src from '../../components/Src.astro';
 import Crumbs from '../../components/Crumbs.astro';
+import Aff from '../../components/Aff.astro';
 import { sorted, fmt, usRelation, STATUS_URL, US_AUTH_URL, SITE, CHECKED, GUIDES } from '../../lib/hague.js';
 
 export function getStaticPaths() {
@@ -17,6 +18,10 @@ const title = c.in_force
   ? `Apostille for ${c.name}: Hague status, U.S. documents, and ${c.name}'s issuing office`
   : `Apostille for ${c.name}: joins the Hague Convention ${fmt(c.entry_into_force)}`;
 const conventionInTitle = ['brazil', 'switzerland'].includes(c.slug);
+const brazilTitle = 'Apostille Convention: Is Brazil a Member? U.S. Document Rules';
+const pageTitle = c.slug === 'brazil' && c.in_force
+  ? brazilTitle
+  : (conventionInTitle && c.in_force ? `Apostille Convention: ${c.name} Hague status, U.S. documents, and ${c.name}'s issuing office` : title);
 const description = c.in_force
   ? `${c.name} has applied the Hague Apostille Convention since ${fmt(c.entry_into_force)}. Which U.S. office apostilles your document, and who issues apostilles in ${c.name}, with fees from the HCCH.`
   : `${c.name} has joined the Hague Apostille Convention, effective ${fmt(c.entry_into_force)}. What that means for U.S. documents now, and who will issue apostilles in ${c.name}.`;
@@ -27,16 +32,22 @@ const schema = [
       { '@type': 'ListItem', position: 2, name: 'Apostille by country', item: `${SITE}/apostille-countries/` },
       { '@type': 'ListItem', position: 3, name: c.name, item: url },
     ] },
-    { '@type': 'Article', headline: title, description, url, dateModified: CHECKED, about: { '@type': 'Country', name: c.name },
+    { '@type': 'Article', headline: c.slug === 'brazil' && c.in_force ? brazilTitle : title, description, url, dateModified: CHECKED, about: { '@type': 'Country', name: c.name },
       publisher: { '@type': 'Organization', name: 'Atlas Guides' },
       citation: [STATUS_URL, ...c.authority_pages.map(p => p.source_url)] },
 ];
 ---
-<Base title={conventionInTitle && c.in_force ? `Apostille Convention: ${c.name} Hague status, U.S. documents, and ${c.name}'s issuing office` : title} description={description} schema={schema} updated={CHECKED}>
+<Base title={pageTitle} noSuffix={c.slug === 'brazil'} description={description} schema={schema} updated={CHECKED}>
   <Crumbs items={[{ name: 'Home', href: '/' }, { name: 'Apostille by country', href: '/apostille-countries/' }, { name: c.name }]} />
   <h1>Apostille for {c.name}</h1>
+  {c.slug === 'brazil' && (
+    <aside class="helpcta-top" data-helpcta-top>
+      <p><strong>Need a U.S. document apostilled for Brazil?</strong> Start with <Aff id="apostille-usa" href="https://apstl.us/0RTwQf" text="Apostille-USA" /> or <Aff id="apostille-global-services" href="https://apostilleglobalservices.com/?ref=APOSTILLESTEPS" text="Apostille Global Services" />, or <a href="/get-it-done/">get it done for me</a>.</p>
+      <p class="meta">We may earn a commission from the Apostille-USA and Apostille Global Services links. <a href="/affiliate-disclosure/">Affiliate disclosure</a>.</p>
+    </aside>
+  )}
   {c.in_force ? (
-    <p class="lede">{c.name} is a Contracting Party to the 1961 Hague Apostille Convention, in force there since {fmt(c.entry_into_force)}.<Src href={STATUS_URL} /> A U.S. public document headed to {c.name} generally needs an apostille from the U.S. office that covers the document, not embassy legalization.</p>
+    <p class="lede">{c.name} is a Contracting Party to the 1961 {c.slug === 'brazil' ? <a href="/hague-apostille-convention/">Hague Apostille Convention</a> : 'Hague Apostille Convention'}, in force there since {fmt(c.entry_into_force)}.<Src href={STATUS_URL} /> A U.S. public document headed to {c.name} generally needs an apostille from the U.S. office that covers the document, not embassy legalization.</p>
   ) : (
     <p class="lede">{c.name} has joined the 1961 Hague Apostille Convention, but the HCCH status table gives {fmt(c.entry_into_force)} as the date it takes effect for {c.name}.<Src href={STATUS_URL} /> Until then, plan on the authentication and legalization route for U.S. documents.</p>
   )}

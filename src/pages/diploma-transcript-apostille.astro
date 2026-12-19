@@ -3,7 +3,9 @@ import Base from '../layouts/Base.astro';
 import Src from '../components/Src.astro';
 import Crumbs from '../components/Crumbs.astro';
 import HelpCTA from '../components/HelpCTA.astro';
-const title = 'Diploma and transcript apostille: the notary rule in each state';
+import Aff from '../components/Aff.astro';
+import ServiceLineTop from '../components/ServiceLineTop.astro';
+const title = 'Diploma & Transcript Apostille: Notary Rules by State (2026)';
 const description = 'Most states won’t apostille a diploma or transcript on the school’s signature alone: a school official’s signature has to be notarized first, or a notary certifies a copy. What 14 state apostille offices require, and why only the school’s state can do it.';
 const AL = 'https://www.sos.alabama.gov/administrative-services/authentications';
 const CT = 'https://portal.ct.gov/sots/legislative-services/authentication-of-documents-and-the-apostille';
@@ -21,13 +23,15 @@ const WA = 'https://www.sos.wa.gov/corporations-charities/apostilles-program/apo
 const WAR = 'https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page';
 const WI = 'https://sos.wi.gov/Pages/Apostilles/howto.aspx';
 const schema = [
-  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/diploma-transcript-apostille/', dateModified: '2026-12-08', citation: [WAR, WI, GA, MD], publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/diploma-transcript-apostille/', dateModified: '2026-12-19', citation: [WAR, WI, GA, MD], publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
 ];
 ---
-<Base title={title} description={description} schema={schema} updated="2026-12-08">
+<Base title={title} noSuffix description={description} schema={schema} updated="2026-12-19">
   <Crumbs items={[{ name: 'Home', href: '/' }, { name: 'Diploma and transcript apostille' }]} />
   <h1>Diploma and transcript apostille: the notary rule in each state</h1>
   <div class="answer"><p><strong>Short answer:</strong> A diploma or transcript is apostilled by the state where the school is, and in most states only after a notary is involved: either a school official signs the record in front of a notary, or a notary certifies a copy. Alabama says plainly that a record with only the registrar’s signature and the school seal is not acceptable; it must be notarized by an Alabama notary first.<Src href={AL} /> Washington is the main exception: official transcripts from its public schools and state colleges need no notary.<Src href={WA} /></p></div>
+  <ServiceLineTop lead="Need the diploma or transcript apostilled?" />
+  <p>If the school record still needs a notary, <Aff id="onenotary" href="https://app.onenotary.us/acts/no_account/90d3b880-df41-415a-9361-12f3585e1b35" text="OneNotary" /> is one online notarization option. Whether an online notarization is accepted depends on the state and on the school or document type; check the state row below and the apostille office before you book. See <a href="/online-notarization-for-apostille/">online notarization for apostille documents</a> and the <a href="/affiliate-disclosure/">affiliate disclosure</a>.</p>
   <p class="lede">School officials’ signatures aren’t on file with the state the way a county clerk’s or registrar’s are, so the apostille office usually certifies the notary instead. That is why the notarization has to follow that state’s rules exactly. The table below shows what each state’s own apostille page says, checked December 8, 2026.</p>
 
   <h2>Two rules that apply almost everywhere</h2>
