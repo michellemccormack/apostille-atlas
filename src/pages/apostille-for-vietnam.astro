@@ -1,0 +1,75 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Sending a U.S. document to Vietnam: Hague Apostille rules since September 11, 2026';
+const description = 'Vietnam joined the Hague Apostille Convention effective September 11, 2026, and the Embassy of Vietnam in Washington stopped legalizing covered U.S. public documents. Get a U.S. state or federal apostille, add a certified Vietnamese translation, and know which commercial and consular documents still need legalization. Checked December 18, 2026.';
+const S = {
+  notice: 'https://vietnamembassy-usa.org/news/2026/09/notice-application-apostille-place-consular-legalisation-11-september-2026',
+  leg: 'https://vietnamembassy-usa.org/consular/legalization',
+  hcchNews: 'https://www.hcch.net/en/news-archive/details/?varevent=1132',
+  status: 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-for-vietnam/', dateModified: '2026-12-18', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Does a U.S. document going to Vietnam still need Vietnamese embassy legalization?', acceptedAnswer: { '@type': 'Answer', text: 'No, for public documents covered by the 1961 Hague Apostille Convention. The Convention entered into force for Vietnam on September 11, 2026, and as of that date the Embassy of Vietnam in Washington stopped accepting consular legalization applications for covered U.S. public documents. A valid U.S. apostille is sufficient.' } },
+    { '@type': 'Question', name: 'Are U.S. documents legalized or apostilled before September 11, 2026 still valid in Vietnam?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. The Embassy of Vietnam’s September 10, 2026 notice confirms that documents legalized through consular channels before September 11, 2026 remain valid with no need to redo them as apostilles, and U.S. apostilles issued before September 11, 2026 are also accepted.' } },
+    { '@type': 'Question', name: 'Does an English U.S. document need a Vietnamese translation?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. The Embassy of Vietnam states that where a document is not drawn up in Vietnamese, a Vietnamese translation — notarized or certified in accordance with the law of Vietnam — is required.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-18">
+  <h1>Apostille for a U.S. document going to Vietnam</h1>
+  <div class="answer"><p><strong>Short answer:</strong> As of <strong>September 11, 2026</strong>, Vietnam is in the 1961 Hague Apostille Convention.<Src href={S.hcchNews} /><Src href={S.notice} /> For U.S. public documents covered by the Convention, you no longer go to the Vietnamese embassy: get a Hague Apostille from the competent U.S. authority (the issuing state’s Secretary of State, or the U.S. Department of State for federal records), and attach a Vietnamese translation notarized or certified under Vietnamese law.<Src href={S.notice} /><Src href={S.leg} /></p></div>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li><strong>Check whether your document is covered by the Apostille Convention.</strong> Standard U.S. public documents — vital records, court judgments, notarized private documents (such as powers of attorney or diplomas) and federal records — use an apostille.<Src href={S.notice} /> Only a narrow set of excluded documents (see below) still goes through consular legalization.<Src href={S.notice} /><Src href={S.leg} /></li>
+    <li><strong>Get the Hague Apostille from the competent U.S. authority.</strong> The Embassy of Vietnam directs applicants to the local Secretary of State or competent authority corresponding to where the document was issued.<Src href={S.notice} /> Use the <a href="/which-apostille-office/">office finder</a> and <a href="/apostille-request-form-by-state/">request forms by state</a>. If your private document needs notarization first, see <a href="/online-notarization-for-apostille/">online notarization for apostille documents</a>.</li>
+    <li><strong>Skip Vietnamese embassy legalization.</strong> Since September 11, 2026, the Embassy of Vietnam in Washington, D.C. no longer accepts applications for consular legalization of U.S. public documents covered by the Convention; a document bearing a valid U.S. apostille may be used in Vietnam without any further certification.<Src href={S.notice} /><Src href={S.leg} /></li>
+    <li><strong>Arrange a certified Vietnamese translation.</strong> If the document is not written in Vietnamese, the Embassy states that a Vietnamese translation — notarized or certified in accordance with the law of Vietnam — is required.<Src href={S.notice} /><Src href={S.leg} /></li>
+  </ol>
+
+  <h2>Transition rules and exceptions the Embassy flags</h2>
+  <ul>
+    <li><strong>Documents handled before September 11, 2026:</strong> Documents legalized through consular channels before September 11, 2026 remain valid in Vietnam and do not need to be redone with an apostille. U.S. apostilles issued before September 11, 2026 are likewise accepted for use in Vietnam.<Src href={S.notice} /></li>
+    <li><strong>Documents that still require consular legalization:</strong> The Embassy of Vietnam continues to process traditional consular legalization for documents outside the Apostille Convention — specifically (a) documents executed by diplomatic or consular agents, and (b) administrative documents dealing directly with commercial or customs operations (where domestic law excludes them from apostille eligibility).<Src href={S.notice} /><Src href={S.leg} /></li>
+    <li><strong>Vietnamese documents going to the U.S.:</strong> The Embassy of Vietnam in Washington does not issue apostilles. Vietnamese public documents must be submitted to Vietnam’s designated apostille authority (information at <code>apostille.lanhsuvietnam.gov.vn</code>).<Src href={S.notice} /><Src href={S.leg} /></li>
+    <li><strong>Embassy contact for apostille questions:</strong> Consular Section, Embassy of Viet Nam, 1233 20th Street NW, Suite 400, Washington, DC 20036; phone (+1) 202-436-6889; email <code>authorization.vnembassy@vietnamembassy.us</code>.<Src href={S.notice} /></li>
+  </ul>
+
+  <h2>Quick facts</h2>
+  <div class="tablewrap">
+    <table>
+      <tbody>
+        <tr><th scope="row">Vietnam in the Hague Apostille Convention</th><td>Acceded December 31, 2025; in force September 11, 2026<Src href={S.hcchNews} /><Src href={S.status} /></td></tr>
+        <tr><th scope="row">U.S. in the Convention</th><td>Since October 15, 1981<Src href={S.status} /></td></tr>
+        <tr><th scope="row">Vietnamese embassy legalization of U.S. public documents</th><td>Ended September 11, 2026 for Convention-covered documents<Src href={S.notice} /><Src href={S.leg} /></td></tr>
+        <tr><th scope="row">Translation into Vietnamese</th><td>Required when not in Vietnamese; must be notarized or certified under Vietnamese law<Src href={S.notice} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>For Vietnam’s HCCH status and issuing authority details, see the <a href="/apostille-countries/vietnam/">Vietnam country page</a>.</p>
+
+  <HelpCTA />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/apostille-countries/vietnam/">Apostille for Vietnam: Hague status and issuing offices</a></li>
+    <li><a href="/apostille-vs-authentication/">Apostille versus authentication</a></li>
+    <li><a href="/translation-apostille/">Translations and apostilles</a></li>
+    <li><a href="/apostille-for-philippines/">Sending a U.S. document to the Philippines</a></li>
+    <li><a href="/apostille-for-china/">Sending a U.S. document to China</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.notice} target="_blank" rel="noopener">Embassy of the Socialist Republic of Vietnam in the U.S.: Notice on the Application of the Apostille in Place of Consular Legalisation as from 11 September 2026 (published Sept 10, 2026)</a></li>
+    <li><a href={S.leg} target="_blank" rel="noopener">Embassy of the Socialist Republic of Vietnam in the U.S.: Legalization</a></li>
+    <li><a href={S.hcchNews} target="_blank" rel="noopener">HCCH: Viet Nam accedes to the 1961 Apostille Convention (Jan 14, 2026)</a></li>
+    <li><a href={S.status} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+  </ul>
+  <p>All sources checked December 18, 2026.</p>
+</Base>
