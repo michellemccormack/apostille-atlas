@@ -1,0 +1,79 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Transcript or diploma from a school in another state: which state apostilles it?';
+const description = 'A school record is normally apostilled by the state where the school is. Connecticut, Virginia, Georgia and Wisconsin say out-of-state school records go to the school’s state, while Washington accepts notarized copies of out-of-state school documents. What each official page says, checked December 19, 2026.';
+const S = {
+  ct: 'https://portal.ct.gov/sots/legislative-services/authentication-of-documents-and-the-apostille',
+  va: 'https://www.commonwealth.virginia.gov/official-documents/authentications/types-of-documents/',
+  ga: 'https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information',
+  wi: 'https://sos.wi.gov/Pages/Apostilles/howto.aspx',
+  wa: 'https://www.sos.wa.gov/corporations-charities/apostilles-program/apostille-frequently-asked-questions',
+  wa2: 'https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/out-of-state-school-transcript-apostille/', dateModified: '2026-12-19', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Can my home state apostille a transcript from a school in another state?', acceptedAnswer: { '@type': 'Answer', text: 'Usually no. Connecticut says out-of-state school transcripts must be authenticated by the state in which the school is located, Virginia says out-of-state school transcripts or diplomas must be certified by the state of origin, Georgia apostilles only transcripts and grades from Georgia schools, and Wisconsin will not process documents for schools outside Wisconsin.' } },
+    { '@type': 'Question', name: 'Does any state apostille school records from another state?', acceptedAnswer: { '@type': 'Answer', text: 'Washington is an exception for copies. The Washington Secretary of State says it can only process official transcripts from Washington State schools, colleges or universities, but that copies of out-of-state school documents, including transcripts, diplomas and letters of enrollment, may be accepted if the copy is notarized by a Washington notary public.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-19">
+  <h1>Transcript or diploma from an out-of-state school: which state apostilles it?</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Send it to the state where the school is, not the state where you live now. Connecticut says out-of-state school transcripts must be authenticated by the state in which the school is located,<Src href={S.ct} /> and Virginia says out-of-state school transcripts or diplomas cannot be certified in Virginia and must be certified by the state of origin.<Src href={S.va} /> Washington is a narrow exception: it accepts <em>copies</em> of out-of-state school documents if a Washington notary public notarizes the copy.<Src href={S.wa2} /></p></div>
+
+  <h2>What each state office says</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th scope="col">State</th><th scope="col">Out-of-state school records</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/connecticut-apostille/">Connecticut</a></td><td>Out-of-state school transcripts must be authenticated by the state in which the school is located.<Src href={S.ct} /></td></tr>
+        <tr><td><a href="/virginia-apostille/">Virginia</a></td><td>Out-of-state school transcripts or diplomas cannot be certified in Virginia; they must be certified by the state of origin.<Src href={S.va} /></td></tr>
+        <tr><td><a href="/georgia-apostille/">Georgia</a></td><td>Only transcripts and grades from Georgia schools can be apostilled in Georgia.<Src href={S.ga} /></td></tr>
+        <tr><td><a href="/wisconsin-apostille/">Wisconsin</a></td><td>The Secretary of State’s office will not process documents for schools outside Wisconsin.<Src href={S.wi} /></td></tr>
+        <tr><td><a href="/washington-apostille/">Washington</a></td><td>Can only process official transcripts from Washington State schools, colleges or universities, but copies of out-of-state school documents, including transcripts, diplomas and letters of enrollment, may be accepted if notarized by a Washington notary public.<Src href={S.wa2} /><Src href={S.wa} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Other states’ official apostille pages don’t say anything specific about school records from another state. The general rule that a state office certifies only its own officials and notaries is covered in <a href="/documents-that-cannot-be-apostilled/">documents a state can’t apostille</a>.</p>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li><strong>Identify the school’s state.</strong> That is the state whose apostille office handles the record, unless you are using Washington’s copy exception.<Src href={S.ct} /><Src href={S.va} /></li>
+    <li><strong>Prepare the record the way that state requires.</strong> Most states want a school official’s signature notarized first; the rules differ by state. See <a href="/diploma-transcript-apostille/">diploma and transcript apostille</a>.</li>
+    <li><strong>Use a notary commissioned in the state that will apostille it.</strong> If you live elsewhere, you may need the school or someone in the school’s state to arrange the notarization. See <a href="/apostille-out-of-state-notary/">notarized in a different state?</a></li>
+    <li><strong>Send it to that state’s apostille office</strong> with its request form. See <a href="/apostille-request-form-by-state/">request forms by state</a> and <a href="/mailing-an-apostille-request/">mailing an apostille request</a>.</li>
+  </ol>
+
+  <h2>The Washington exception, in detail</h2>
+  <ul>
+    <li>Washington’s FAQ says the Secretary of State can only process official transcripts from Washington State schools, colleges and universities, with one exception for diplomas: it can process copies of out-of-state diplomas if the copy is notarized by a Washington notary public.<Src href={S.wa} /></li>
+    <li>The same FAQ says Washington can process notarized copies of private school, private college and out-of-state school documents, including transcripts, diplomas and letters of enrollment, and the copy must be notarized by a Washington notary public.<Src href={S.wa} /></li>
+    <li>Washington’s resource page repeats that copies of out-of-state school documents may be accepted if notarized by a Washington State notary public.<Src href={S.wa2} /></li>
+  </ul>
+  <p>Because this route apostilles a notarized copy rather than the school’s own record, check with the office abroad that will receive it whether a notarized copy is acceptable.</p>
+
+  <HelpCTA />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/diploma-transcript-apostille/">Diploma and transcript apostille: the notary rule in each state</a></li>
+    <li><a href="/apostille-out-of-state-notary/">Notarized in a different state?</a></li>
+    <li><a href="/documents-that-cannot-be-apostilled/">Documents a state can’t apostille</a></li>
+    <li><a href="/which-apostille-office/">Which apostille office do I need?</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.ct} target="_blank" rel="noopener">Connecticut Secretary of the State: Authentication of documents and the apostille</a></li>
+    <li><a href={S.va} target="_blank" rel="noopener">Commonwealth of Virginia: Types of documents for authentication</a></li>
+    <li><a href={S.ga} target="_blank" rel="noopener">GSCCCA: General apostille information</a></li>
+    <li><a href={S.wi} target="_blank" rel="noopener">Wisconsin Secretary of State: How to request an apostille</a></li>
+    <li><a href={S.wa} target="_blank" rel="noopener">Washington Secretary of State: Apostille frequently asked questions</a></li>
+    <li><a href={S.wa2} target="_blank" rel="noopener">Washington Secretary of State: Apostilles services information resource page</a></li>
+  </ul>
+  <p>All sources checked December 19, 2026.</p>
+</Base>

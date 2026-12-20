@@ -1,0 +1,96 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Sending a U.S. document to France: apostille rules by document type';
+const description = 'France’s foreign ministry table marks U.S. documents for an apostille in almost every category, with legalization for documents issued by diplomatic or consular agents and for some commercial or customs papers. Plus the French consulates’ apostille and translation rules for U.S. civil status records. Checked December 19, 2026.';
+const S = {
+  table: 'https://www.diplomatie.gouv.fr/files/files/services/demarches-a-letranger/tableau_recap_droit_conventionnel_171025.pdf',
+  meae: 'https://www.diplomatie.gouv.fr/fr/services-aux-francaises-et-aux-francais/formalites-avant-le-depart/certificat-copie-legalisation-notariat/legaliser-un-document-etranger-a-destination-de-la-france',
+  sp: 'https://www.service-public.gouv.fr/particuliers/vosdroits/F1402',
+  birth: 'https://us.diplomatie.gouv.fr/fr/etat-civil/naissance-9',
+  status: 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-for-france/', dateModified: '2026-12-19', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Does a U.S. document need an apostille for France?', acceptedAnswer: { '@type': 'Answer', text: 'For almost every document type, yes. The French Ministry for Europe and Foreign Affairs table of legalization rules, updated October 17, 2025, marks an apostille for U.S. civil status records, court and notarial documents, affidavits and private documents bearing an official certification. Administrative documents directly tied to a commercial or customs operation need legalization, and documents drawn up by diplomatic or consular agents need legalization.' } },
+    { '@type': 'Question', name: 'Do U.S. birth or marriage certificates in English need a French translation for a French consulate?', acceptedAnswer: { '@type': 'Answer', text: 'Not for the French consulates in the United States handling civil status matters: they state that civil status records written in English, whatever the country of origin, do not have to be translated, while records in a language other than English or French need an official translation by a professional translator.' } },
+    { '@type': 'Question', name: 'Which U.S. birth certificate format do French consulates want?', acceptedAnswer: { '@type': 'Answer', text: 'The French consulates in the United States say the original foreign record to be transcribed must bear an apostille, and they describe the long-form copy for birth and marriage records. They recommend requesting it from the vital records office by mail or online.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-19">
+  <h1>Apostille for a U.S. document going to France</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Get a U.S. apostille. The French Ministry for Europe and Foreign Affairs publishes a table of legalization rules, updated October 17, 2025, and for documents from the United States it marks an apostille for civil status records, court documents, affidavits, notarial acts and most other categories.<Src href={S.table} /> Two exceptions: documents drawn up by diplomatic or consular agents need legalization, and administrative documents directly tied to a commercial or customs operation (such as a health certificate or free-sale certificate) need legalization.<Src href={S.table} /></p></div>
+
+  <h2>What France’s table says for U.S. documents</h2>
+  <p>The table covers documents issued by a foreign authority that must be presented in France. Its columns are document categories; “A” means apostille and “L” means legalization.<Src href={S.table} /></p>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th scope="col">Document category</th><th scope="col">United States</th></tr></thead>
+      <tbody>
+        <tr><td>Civil status records (birth, marriage, death, recognition)</td><td>Apostille<Src href={S.table} /></td></tr>
+        <tr><td>Court and extra-judicial documents (judgments and similar)</td><td>Apostille<Src href={S.table} /></td></tr>
+        <tr><td>Affidavits, written declarations, documents recorded or filed in courts</td><td>Apostille<Src href={S.table} /></td></tr>
+        <tr><td>Notarial acts</td><td>Apostille<Src href={S.table} /></td></tr>
+        <tr><td>Administrative documents (diplomas, criminal records, nationality certificates)</td><td>Apostille, except legalization for administrative documents directly tied to a commercial or customs operation<Src href={S.table} /></td></tr>
+        <tr><td>Life certificates for annuitants</td><td>Apostille<Src href={S.table} /></td></tr>
+        <tr><td>Certificates of the French industrial property institute (INPI)</td><td>Apostille<Src href={S.table} /></td></tr>
+        <tr><td>Documents drawn up or certified by diplomatic or consular agents</td><td>Legalization<Src href={S.table} /></td></tr>
+        <tr><td>Private documents bearing an official statement (such as a signature certification)</td><td>Apostille<Src href={S.table} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li><strong>Find your document’s category in the table above</strong> and confirm what the French office receiving it asks for. France’s public service site notes that international agreements can replace legalization with an apostille, and points readers to the ministry’s table or the French embassy or consulate in the document’s country of origin.<Src href={S.sp} /></li>
+    <li><strong>Get the right version of the document.</strong> For civil status records, the French consulates in the United States recommend the long-form copy for birth and marriage records, requested from the vital records office by mail or online.<Src href={S.birth} /> See <a href="/birth-certificate-apostille/">birth certificate apostille</a> and <a href="/marriage-certificate-apostille/">marriage certificate apostille</a>.</li>
+    <li><strong>Get the apostille from the U.S. authority for that document.</strong> The French consulates note that the procedure differs by U.S. state: in some states the apostille can be requested when the civil status record is issued, and in others you first obtain the record and then send it to the competent state’s Department of State.<Src href={S.birth} /> Use the <a href="/which-apostille-office/">office finder</a>.</li>
+    <li><strong>Check translation.</strong> See below.</li>
+  </ol>
+
+  <h2>Civil status records at the French consulates in the U.S.</h2>
+  <ul>
+    <li>For transcription, the original foreign record (long-form copy) must bear an apostille. For transcription of a marriage record, it must be accompanied by a copy of the marriage certificate, also apostilled.<Src href={S.birth} /></li>
+    <li>Civil status records written in English, whatever the country of origin, do not have to be translated. Records in a language other than English or French need an official translation by a professional translator.<Src href={S.birth} /></li>
+    <li>Transcription requests are handled by mail; the civil status service does not receive transcription requests by appointment.<Src href={S.birth} /></li>
+  </ul>
+  <p>Other French offices can set their own translation rules, so confirm with the office that will receive your document. See <a href="/translation-apostille/">translations and apostilles</a>.</p>
+
+  <h2>Quick facts</h2>
+  <div class="tablewrap">
+    <table>
+      <tbody>
+        <tr><th scope="row">France in the Hague Apostille Convention</th><td>In force since January 24, 1965<Src href={S.status} /></td></tr>
+        <tr><th scope="row">U.S. in the Convention</th><td>Since October 15, 1981<Src href={S.status} /></td></tr>
+        <tr><th scope="row">U.S. documents for France</th><td>Apostille in nearly all categories in the ministry table<Src href={S.table} /></td></tr>
+        <tr><th scope="row">English-language U.S. civil status records</th><td>No translation needed at the French consulates in the U.S.<Src href={S.birth} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>For France’s own apostille authorities (for French documents going abroad), see the <a href="/apostille-countries/france/">France country page</a>.</p>
+
+  <HelpCTA />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/apostille-countries/france/">Apostille for France: Hague status and issuing offices</a></li>
+    <li><a href="/birth-certificate-apostille/">Birth certificate apostille, state by state</a></li>
+    <li><a href="/apostille-for-spain/">Sending a U.S. document to Spain</a></li>
+    <li><a href="/apostille-for-italy/">Sending a U.S. document to Italy</a></li>
+    <li><a href="/translation-apostille/">Translations and apostilles</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.table} target="_blank" rel="noopener">French Ministry for Europe and Foreign Affairs: Summary table of the current treaty rules on legalization (updated October 17, 2025)</a></li>
+    <li><a href={S.meae} target="_blank" rel="noopener">French Ministry for Europe and Foreign Affairs: Legalizing a foreign document for use in France</a></li>
+    <li><a href={S.sp} target="_blank" rel="noopener">Service-Public.fr: Legalization of a public document issued by a foreign authority</a></li>
+    <li><a href={S.birth} target="_blank" rel="noopener">France in the United States: Birth (civil status FAQ on apostilles and translation)</a></li>
+    <li><a href={S.status} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+  </ul>
+  <p>All sources checked December 19, 2026.</p>
+</Base>
