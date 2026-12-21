@@ -1,0 +1,69 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Sending a U.S. document to the Dominican Republic: apostille and translation';
+const description = 'The Dominican foreign ministry (MIREX) says a document from a country that is party to the Apostille Convention must be apostilled in its country of origin before it is presented in the Dominican Republic, and that a translation of a foreign document must itself be legalised or apostilled. Checked December 20, 2026.';
+const S = {
+  norma: 'https://servicios.mirex.gob.do/assets/norma-legalizar-apostillar-documentos-publicos.pdf',
+  portal: 'https://servicios360.mirex.gob.do/apostillas-legalizaciones/',
+  status: 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-for-dominican-republic/', dateModified: '2026-12-20', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Does a U.S. document need an apostille for the Dominican Republic?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. The Dominican Ministry of Foreign Affairs (MIREX) rules say that if the document comes from a state party to the Apostille Convention, it must be apostilled in its country of origin. The MIREX services portal likewise says documents drawn up by public authorities of a Convention state are apostilled by the competent authority of the state those authorities come from.' } },
+    { '@type': 'Question', name: 'Does a translation of a U.S. document for the Dominican Republic need its own apostille?', acceptedAnswer: { '@type': 'Answer', text: 'The MIREX rules say every document of foreign origin must be apostilled or legalised depending on whether it comes from a member or non-member country, and that consequently the translation must likewise come legalised or apostilled as the case may be.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-20">
+  <h1>Apostille for a U.S. document going to the Dominican Republic</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Get a U.S. apostille. The Dominican Ministry of Foreign Affairs (MIREX) publishes rules on legalising or apostilling documents, which say that for documents to be presented in the Dominican Republic, if the document comes from a state party to the Apostille Convention, it has to be apostilled in its country of origin.<Src href={S.norma} /> The MIREX services portal says the same: documents drawn up by public authorities of a Convention state are apostilled by the competent authority designated by the state those authorities come from.<Src href={S.portal} /></p></div>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li><strong>Ask the Dominican office receiving the document what it needs</strong>, including whether it wants a Spanish translation.</li>
+    <li><strong>Get the document in the form the U.S. office accepts.</strong> See <a href="/birth-certificate-apostille/">birth certificate apostille</a>, <a href="/marriage-certificate-apostille/">marriage certificate apostille</a> and <a href="/single-status-affidavit-apostille/">single status affidavit apostille</a>.</li>
+    <li><strong>Get the apostille from the U.S. authority for that document</strong>: the state that issued or notarized it, or the U.S. Department of State for federal documents. Use the <a href="/which-apostille-office/">office finder</a>.</li>
+    <li><strong>If a translation is needed, deal with it as described below.</strong></li>
+  </ol>
+
+  <h2>Translations</h2>
+  <p>The MIREX rules include a section on translating documents that come from abroad: every document of foreign origin must be apostilled or legalised, depending on whether it is from a member or non-member country of the Apostille Convention, and consequently the translation must likewise come legalised or apostilled, as the case may be, following the procedures explained earlier in the rules.<Src href={S.norma} /> Ask the receiving office whether it wants the translation done in the Dominican Republic, and see <a href="/translation-apostille/">translations and apostilles</a> for how U.S. states handle notarized translations.</p>
+
+  <h2>Documents from countries outside the Convention</h2>
+  <p>For a document from a state that is not party to the Convention, the MIREX rules describe a longer chain: the document is legalised by the competent authorities, then taken to the Dominican embassy or consulate to legalise the signature of those authorities, and finally brought to MIREX’s Document Legalization Directorate to authenticate the consular officer’s capacity, signature and seal.<Src href={S.norma} /> This does not apply to U.S. documents, because the United States is a party.<Src href={S.status} /></p>
+
+  <h2>Quick facts</h2>
+  <div class="tablewrap">
+    <table>
+      <tbody>
+        <tr><th scope="row">Dominican Republic in the Hague Apostille Convention</th><td>In force since August 30, 2009<Src href={S.status} /></td></tr>
+        <tr><th scope="row">U.S. in the Convention</th><td>Since October 15, 1981<Src href={S.status} /></td></tr>
+        <tr><th scope="row">U.S. documents for the Dominican Republic</th><td>Apostilled in the country of origin<Src href={S.norma} /><Src href={S.portal} /></td></tr>
+        <tr><th scope="row">Translation of a foreign document</th><td>Must also come legalised or apostilled, as the case may be<Src href={S.norma} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>For the Dominican Republic’s own apostille authority (for Dominican documents going abroad), see the <a href="/apostille-countries/dominican-republic/">Dominican Republic country page</a>.</p>
+
+  <HelpCTA />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/apostille-countries/dominican-republic/">Apostille for the Dominican Republic: Hague status and issuing offices</a></li>
+    <li><a href="/apostille-for-colombia/">Sending a U.S. document to Colombia</a></li>
+    <li><a href="/apostille-for-chile/">Sending a U.S. document to Chile</a></li>
+    <li><a href="/translation-apostille/">Translations and apostilles</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.norma} target="_blank" rel="noopener">MIREX: Rules and procedures for legalising or apostilling public documents (PDF)</a></li>
+    <li><a href={S.portal} target="_blank" rel="noopener">MIREX services portal: Apostilles / Legalisations</a></li>
+    <li><a href={S.status} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+  </ul>
+  <p>Dominican pages checked December 20, 2026. HCCH status table checked December 19, 2026.</p>
+</Base>

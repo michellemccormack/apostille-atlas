@@ -1,0 +1,77 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Sending a U.S. document to Chile: apostille in the U.S., no Chilean legalization';
+const description = 'Chile’s Ministry of Foreign Affairs says every document issued abroad in a Hague Apostille Convention country must carry the apostille of the competent authority in the country of origin, and Chilean authorities cannot apostille foreign documents. Chile’s migration service adds that apostilled foreign documents do not need legalization by the Chilean foreign ministry. Checked December 20, 2026.';
+const S = {
+  cl: 'https://www.consulado.gob.cl/apostilla-de-documentos-extranjeros',
+  sermig: 'https://serviciomigraciones.cl/guia/apostilla-legalizacion/',
+  status: 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-for-chile/', dateModified: '2026-12-20', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Does a U.S. document need an apostille for Chile?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. Chile’s Ministry of Foreign Affairs consular site says every document issued abroad that comes from a country party to the Hague Apostille Convention must carry the apostille granted by the competent authority of the country of origin. The United States is a party.' } },
+    { '@type': 'Question', name: 'Can Chile apostille or legalize my U.S. document?', acceptedAnswer: { '@type': 'Answer', text: 'No. Chile’s consular site says Chilean national authorities cannot apostille foreign documents. Chile’s National Migration Service says foreign documents that are apostilled must not be legalized by Chile’s Ministry of Foreign Affairs.' } },
+    { '@type': 'Question', name: 'What if a document comes from a country outside the Apostille Convention?', acceptedAnswer: { '@type': 'Answer', text: 'Chile’s National Migration Service describes legalization for those documents: in the country of origin the document is certified by the competent authority and then legalized by the corresponding Chilean consulate, and in Chile it is then presented to the Ministry of Foreign Affairs.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-20">
+  <h1>Apostille for a U.S. document going to Chile</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Get a U.S. apostille. The consular site of Chile’s Ministry of Foreign Affairs says every document issued abroad that comes from a country party to the Hague Apostille Convention must carry the apostille granted by the competent authority of the country of origin, and that in Chile the national authorities cannot apostille foreign documents.<Src href={S.cl} /> Chile’s National Migration Service (SERMIG) adds that documents apostilled in countries that are party to the Convention do not need an additional certification, and that apostilled foreign documents must not be legalized by Chile’s Ministry of Foreign Affairs.<Src href={S.sermig} /></p></div>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li><strong>Ask the Chilean office receiving the document what it needs</strong>, including whether it wants a Spanish translation. The official pages cited here cover the apostille itself.</li>
+    <li><strong>Prepare the document in the form the U.S. office accepts.</strong> See the guides for <a href="/birth-certificate-apostille/">birth certificates</a>, <a href="/marriage-certificate-apostille/">marriage certificates</a>, <a href="/diploma-transcript-apostille/">diplomas and transcripts</a> and <a href="/criminal-background-check-apostille/">criminal background checks</a>.</li>
+    <li><strong>Get the apostille from the U.S. authority for that document</strong>: the state that issued or notarized it, or the U.S. Department of State for federal documents. Use the <a href="/which-apostille-office/">office finder</a>.</li>
+    <li><strong>Don’t send it to a Chilean consulate or ministry for legalization.</strong> Apostilled foreign documents do not need that step.<Src href={S.sermig} /></li>
+  </ol>
+
+  <h2>Apostille or legalization? It depends on the country of origin</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th scope="col">Document’s country of origin</th><th scope="col">In the country of origin</th><th scope="col">In Chile</th></tr></thead>
+      <tbody>
+        <tr><td>Member of the Apostille Convention (such as the United States)</td><td>Apostilled by the country that issued the document<Src href={S.sermig} /></td><td>No additional certification needed<Src href={S.sermig} /></td></tr>
+        <tr><td>Not a member</td><td>Certified by the competent authority, then legalized by the corresponding Chilean consulate<Src href={S.sermig} /></td><td>Presented to Chile’s Ministry of Foreign Affairs<Src href={S.sermig} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>SERMIG says all documents from abroad that you present to it must be legalized or apostilled, and explains that legalization is the procedure that validates in Chile documents issued by countries that are not party to the Apostille Convention.<Src href={S.sermig} /> SERMIG’s guide notes that documents must be apostilled by the country that issued them, and that Chilean authorities do not apostille documents issued in other countries.<Src href={S.sermig} /></p>
+
+  <h2>Quick facts</h2>
+  <div class="tablewrap">
+    <table>
+      <tbody>
+        <tr><th scope="row">Chile in the Hague Apostille Convention</th><td>In force since August 30, 2016<Src href={S.status} /></td></tr>
+        <tr><th scope="row">U.S. in the Convention</th><td>Since October 15, 1981<Src href={S.status} /></td></tr>
+        <tr><th scope="row">U.S. documents for Chile</th><td>Apostille from the competent U.S. authority<Src href={S.cl} /></td></tr>
+        <tr><th scope="row">Chilean legalization of an apostilled U.S. document</th><td>Not required<Src href={S.sermig} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>For Chile’s own apostille authorities (for Chilean documents going abroad), see the <a href="/apostille-countries/chile/">Chile country page</a>.</p>
+
+  <HelpCTA />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/apostille-countries/chile/">Apostille for Chile: Hague status and issuing offices</a></li>
+    <li><a href="/apostille-for-colombia/">Sending a U.S. document to Colombia</a></li>
+    <li><a href="/apostille-for-brazil/">Sending a U.S. document to Brazil</a></li>
+    <li><a href="/apostille-for-spain/">Sending a U.S. document to Spain</a></li>
+    <li><a href="/which-apostille-office/">Which apostille office do I need?</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.cl} target="_blank" rel="noopener">Consulado.gob.cl (Chile’s Ministry of Foreign Affairs): Apostille of foreign documents</a></li>
+    <li><a href={S.sermig} target="_blank" rel="noopener">Servicio Nacional de Migraciones (Chile): Differences between apostille and legalization (updated May 5, 2026)</a></li>
+    <li><a href={S.status} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+  </ul>
+  <p>Chilean pages checked December 20, 2026. HCCH status table checked December 19, 2026.</p>
+</Base>

@@ -1,0 +1,74 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+const title = 'Professional license apostille: Georgia, Hawaii, Texas and West Virginia rules';
+const description = 'How to get an apostille on a professional license, such as a physician, nurse or CPA license. Georgia uses a photocopy plus the holder’s affidavit before a Georgia notary; Hawaii treats state-issued professional licenses as official state documents that need the seal and custodian’s signature; Texas lists a copy of a license or certification as a non-recordable document a Texas notary can notarize; West Virginia says a notary may not certify a copy when a certified copy can be obtained from a West Virginia officer. Checked December 20, 2026.';
+const S = {
+  ga: 'https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information',
+  hi: 'https://ltgov.hawaii.gov/application-for-apostille-or-certification-of-documents/',
+  tx: 'https://www.sos.texas.gov/notary-and-apostille/request-an-apostille',
+  txg: 'https://www.sos.texas.gov/sites/default/files/form-library/documents/apostilleguide.pdf',
+  wv: 'https://sos.wv.gov/business/apostilles-and-authentications/authentication-documents-international-use',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/professional-license-apostille/', dateModified: '2026-12-20', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'How do I get an apostille on a professional license in Georgia?', acceptedAnswer: { '@type': 'Answer', text: 'The Georgia Superior Court Clerks’ Cooperative Authority says the holder of the license makes a photocopy of the document and must sign an affidavit in the presence of a Georgia notary stating that this is a true and exact copy of the license, and points to its Copy Certification by Document Custodian sample language.' } },
+    { '@type': 'Question', name: 'How does Hawaii apostille a professional license?', acceptedAnswer: { '@type': 'Answer', text: 'Hawaii’s Lieutenant Governor lists professional licenses among official documents issued by the State of Hawaii. They must carry the Hawaii State Seal or a Hawaii state department seal, and must be certified by the signature of the official administrator of that document, such as the document custodian or record clerk, attesting that it is an official record or a true copy.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-20">
+  <h1>Apostille on a professional license</h1>
+  <div class="answer"><p><strong>Short answer:</strong> It depends on the state, and on whether the license can be sent as an official state copy or only as a notarized copy. Georgia’s apostille office says the license holder makes a photocopy and signs an affidavit in the presence of a Georgia notary stating it is a true and exact copy of the license.<Src href={S.ga} /> Hawaii treats professional licenses issued by the state as official state documents, which need the state or department seal and the signature of the document custodian or record clerk.<Src href={S.hi} /> Ask the licensing board whether it issues a certified copy or letter of good standing, and ask the country receiving it which form it accepts.</p></div>
+
+  <h2>State by state</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th scope="col">State</th><th scope="col">What the official apostille page says</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/georgia-apostille/">Georgia</a></td><td>For a professional license (physicians, CPA, adoption agencies, etc.), the holder makes a photocopy and signs an affidavit in the presence of a Georgia notary stating that it is a true and exact copy of the license. The office points to “Copy Certification by Document Custodian” sample language in its notary forms.<Src href={S.ga} /></td></tr>
+        <tr><td><a href="/hawaii-apostille/">Hawaii</a></td><td>Professional licenses are listed with other official documents issued by the State of Hawaii, such as court orders and driving records. They carry the Hawaii State Seal or a state department seal, and must be certified by the signature of the official administrator, such as the document custodian or record clerk, attesting that the document is an official record or a true copy of the original. If a document has no seal or signature, the office asks you to contact it.<Src href={S.hi} /></td></tr>
+        <tr><td><a href="/texas-apostille/">Texas</a></td><td>A “copy of a license or certification” is listed among non-recordable documents, which are not recorded with a state or county official and can be notarized by a Texas notary public.<Src href={S.tx} /> For notarized copies of personal documents, the Texas guide shows the owner’s statement: “I, (document owner’s name) certify this is a true and accurate copy of my (name of document),” with the owner’s signature, plus a complete notarial certificate.<Src href={S.txg} /></td></tr>
+        <tr><td><a href="/west-virginia-apostille/">West Virginia</a></td><td>If a certified copy of a document can be obtained from an officer in West Virginia (the page’s examples include a license), a notary is not authorized to certify a copy. Plain copies cannot be certified.<Src href={S.wv} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Two different routes</h2>
+  <ul>
+    <li><strong>Official copy from the licensing authority.</strong> Hawaii’s rule for state-issued documents relies on the seal and the custodian’s signature.<Src href={S.hi} /> West Virginia’s rule points the same way when a certified copy is available from a state officer.<Src href={S.wv} /></li>
+    <li><strong>Notarized copy sworn by the holder.</strong> Georgia uses the holder’s affidavit before a Georgia notary,<Src href={S.ga} /> and Texas allows a notarized copy of a license or certification.<Src href={S.tx} /></li>
+  </ul>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li>Ask the foreign employer, licensing body or visa office whether it wants the original license, a certified copy from the licensing board, a letter of good standing, or a notarized copy.</li>
+    <li>Check your state’s apostille page for that document type. Start with the <a href="/which-apostille-office/">office finder</a> or your <a href="/apostille-offices-by-state/">state office</a>.</li>
+    <li>If your state uses a notarized copy, have the copy notarized the way that state describes. If you can’t get to a notary in person, check whether your state accepts <a href="/online-notarization-for-apostille/">online notarization</a> for apostille documents; <Aff id="notarize" href="https://app.proof.com/referral?campaign=813d4b9c-eab9-4604-8f1b-99eb28ff49b8" text="Notarize (Proof)" /> and <Aff id="bluenotary" href="https://app.bluenotary.us/business/register?referralCode=ve5sumc1gl" text="BlueNotary" /> are online notary services.</li>
+    <li>Send the document to the apostille office with its request form; see <a href="/apostille-request-form-by-state/">apostille request forms by state</a>.</li>
+  </ol>
+
+  <HelpCTA />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/diploma-transcript-apostille/">Diploma and transcript apostille</a></li>
+    <li><a href="/passport-copy-apostille/">Apostille on a copy of a U.S. passport</a></li>
+    <li><a href="/corporate-documents-apostille/">Business documents apostille</a></li>
+    <li><a href="/criminal-background-check-apostille/">Criminal background check apostille</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.ga} target="_blank" rel="noopener">Georgia Superior Court Clerks’ Cooperative Authority: General apostille information</a></li>
+    <li><a href={S.hi} target="_blank" rel="noopener">Hawaii Lieutenant Governor: Application for apostille or certification of documents</a></li>
+    <li><a href={S.tx} target="_blank" rel="noopener">Texas Secretary of State: Request an apostille</a></li>
+    <li><a href={S.txg} target="_blank" rel="noopener">Texas Secretary of State: Apostille/Authentication Certificate Guide (revised March 2025)</a></li>
+    <li><a href={S.wv} target="_blank" rel="noopener">West Virginia Secretary of State: Authentication of documents for international use</a></li>
+  </ul>
+  <p>All sources checked December 20, 2026.</p>
+</Base>

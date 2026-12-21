@@ -1,0 +1,112 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Sending a U.S. document to Thailand: legalization now, apostilles from February 28, 2027';
+const description = 'Thailand’s Ministry of Foreign Affairs says its accession to the Apostille Convention takes full effect on February 28, 2027. Until then, the Royal Thai Embassy and consulates in the U.S. legalize U.S. documents that bear the U.S. Department of State seal and do not accept apostilles. Which Thai mission covers your state, fees and mail rules. Checked December 20, 2026.';
+const S = {
+  mfa: 'https://mfa.go.th/en/content/apostille-convention-eng',
+  dc: 'https://washingtondc.thaiembassy.org/en/page/certify-us-documents-2',
+  ny: 'https://newyork.thaiembassy.org/en/page/legalization',
+  chi: 'https://cgchicago.thaiembassy.org/en/page/consular-services-legalization',
+  la: 'https://thaiconsulatela.thaiembassy.org/en/publicservice/authentication-of-us-documents',
+  status: 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-for-thailand/', dateModified: '2026-12-20', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Is an apostille accepted for a U.S. document going to Thailand?', acceptedAnswer: { '@type': 'Answer', text: 'Not yet, according to the Thai missions in the United States. The Royal Thai Embassy in Washington and the Consulates-General in New York, Chicago and Los Angeles each state that they legalize documents bearing the seal of the U.S. Department of State only and do not accept apostilles. Thailand’s Ministry of Foreign Affairs says Thailand’s accession to the Apostille Convention takes full effect on February 28, 2027.' } },
+    { '@type': 'Question', name: 'When does the Apostille Convention take effect for Thailand?', acceptedAnswer: { '@type': 'Answer', text: 'On February 28, 2027. Thailand deposited its instrument of accession on June 30, 2026, and the Thai Ministry of Foreign Affairs says Thailand then entered an eight-month objection period before its accession takes full effect on February 28, 2027.' } },
+    { '@type': 'Question', name: 'How much does Thai legalization of a U.S. document cost?', acceptedAnswer: { '@type': 'Answer', text: 'The Royal Thai Embassy in Washington, D.C. and the Consulates-General in New York and Los Angeles list $15 per document (per U.S. Department of State seal), and Chicago lists $15 per set of original documents. Payment methods differ by mission.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-20">
+  <h1>Apostille or legalization for a U.S. document going to Thailand</h1>
+  <div class="answer"><p><strong>Short answer:</strong> For now, legalization, not an apostille. The Royal Thai Embassy in Washington, D.C. says it is authorized to legalize documents bearing the seal of the U.S. Department of State only, and does not accept apostilles; the Thai consulates in New York, Chicago and Los Angeles say the same.<Src href={S.dc} /><Src href={S.ny} /><Src href={S.chi} /><Src href={S.la} /> That is changing: Thailand’s Ministry of Foreign Affairs says Thailand deposited its accession to the Apostille Convention on June 30, 2026, and that the accession takes full effect on February 28, 2027.<Src href={S.mfa} /></p></div>
+
+  <h2>The February 28, 2027 change</h2>
+  <p>The Thai Ministry of Foreign Affairs reported that on June 30, 2026 Thailand’s ambassador to the Netherlands deposited Thailand’s instrument of accession to the Apostille Convention with the Dutch Ministry of Foreign Affairs, the depositary. It added that Thailand would then enter an eight-month objection period for States Parties before its accession takes full effect on February 28, 2027.<Src href={S.mfa} /> The HCCH status table lists Thailand’s accession on June 30, 2026 and entry into force on February 28, 2027.<Src href={S.status} /></p>
+  <p>The Thai mission pages checked for this guide still describe the legalization route and say apostilles are not accepted. If your document will be used in Thailand on or after February 28, 2027, ask the Thai office receiving it, or the Thai mission for your state, which certificate it will require.</p>
+
+  <h2>Step by step (current legalization route)</h2>
+  <ol>
+    <li><strong>State level.</strong> Have the document authenticated at the state level, at the Secretary of State’s office in the state where it was issued.<Src href={S.dc} /> For non-Hague destinations, states generally issue an authentication rather than an apostille; see <a href="/apostille-vs-authentication/">apostille versus authentication</a> and <a href="/apostille-offices-by-state/">apostille offices by state</a>.</li>
+    <li><strong>Federal level.</strong> Have the state-authenticated document further authenticated by the U.S. Department of State.<Src href={S.dc} /></li>
+    <li><strong>Thai mission.</strong> Submit the document, authenticated at both levels, to the Royal Thai Embassy or consulate whose jurisdiction covers the state where it was issued.<Src href={S.dc} /><Src href={S.ny} /></li>
+  </ol>
+
+  <h2>Which Thai mission covers your state</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th scope="col">Thai mission</th><th scope="col">Jurisdiction (documents issued there)</th><th scope="col">Fee</th><th scope="col">Payment</th></tr></thead>
+      <tbody>
+        <tr><td>Royal Thai Embassy, Washington, D.C.<Src href={S.dc} /></td><td>Alabama, District of Columbia, Delaware, Florida, Georgia, Louisiana, Maryland, Mississippi, North Carolina, South Carolina, Tennessee, Texas, Virginia, West Virginia and Puerto Rico</td><td>$15.00 per document (per U.S. Department of State seal)</td><td>Money order or cashier’s check payable to Royal Thai Embassy, issued within the last three months; cash, personal checks and credit cards not accepted</td></tr>
+        <tr><td>Royal Thai Consulate-General, New York<Src href={S.ny} /></td><td>Connecticut, New York, New Jersey, New Hampshire, Maine, Massachusetts, Ohio, Pennsylvania, Rhode Island and Vermont</td><td>$15.00 per document (per U.S. Department of State seal)</td><td>Cash only</td></tr>
+        <tr><td>Royal Thai Consulate-General, Chicago<Src href={S.chi} /></td><td>Arkansas, Illinois, Indiana, Iowa, Kansas, Kentucky, Michigan, Minnesota, Missouri, Nebraska, North Dakota, Oklahoma, South Dakota and Wisconsin</td><td>$15.00 per set of original documents</td><td>Money order or cashier’s check payable to “Royal Thai Consulate-General, Chicago”; personal or company checks not accepted</td></tr>
+        <tr><td>Royal Thai Consulate-General, Los Angeles<Src href={S.la} /></td><td>Alaska, Arizona, California, Colorado, Hawaii, Idaho, Montana, Nevada, New Mexico, Oregon, Utah, Washington and Wyoming, and the unincorporated U.S. territories in the Pacific such as Guam</td><td>$15 per official seal</td><td>Money order or cashier’s check payable to the Royal Thai Consulate General, Los Angeles; no cash, personal check or credit/debit card</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Each mission says it can legalize only documents issued in its own jurisdiction.<Src href={S.dc} /><Src href={S.chi} /><Src href={S.la} /></p>
+
+  <h2>What to send, by mission</h2>
+  <h3>Washington, D.C.</h3>
+  <ul>
+    <li>The legalization application form, the U.S. documents authenticated by the Secretary of State and the U.S. Department of State, a copy of a valid U.S. driver’s license of the owner of the documents, and a copy of every page of the original documents with the U.S. Department of State seal. Do not staple the documents; use paper clips only.<Src href={S.dc} /></li>
+    <li>By mail: 2300 Kalorama Rd. NW, Washington, D.C. 20008, Attn: Legalization, with a self-addressed return envelope with sufficient postage and a tracking number, or a USPS Priority Mail Flat Rate envelope. Metered stamps are not accepted.<Src href={S.dc} /></li>
+    <li>The embassy says that after it receives mailed documents it takes 15 business days to process them, not including mailing time, and that it does not offer expedited service.<Src href={S.dc} /></li>
+  </ul>
+  <h3>New York</h3>
+  <ul>
+    <li>The legalization form, the U.S. documents authenticated by the Secretary of State and the U.S. Department of State, a copy of every page of the original documents with the U.S. Department of State seal, and a copy of a valid passport, identification card or driver’s license of the owner or preparer.<Src href={S.ny} /></li>
+    <li>By mail, a self-addressed envelope with a prepaid stamp is required to return the documents (USPS Express Mail only). Address: 351 East 52nd Street, New York, NY 10022.<Src href={S.ny} /></li>
+  </ul>
+  <h3>Chicago</h3>
+  <ul>
+    <li>Accepts documents in person or by mail. For personal use, fill out the consulate’s form and attach a copy of a driver’s license in the mail; for company use, a request letter on company letterhead signed by an authorized officer, listing the enclosed documents and their purpose.<Src href={S.chi} /></li>
+    <li>Original documents must be legalized. Chicago’s page says each set needs to be acknowledged, notarized and sealed by a notary public, the notary’s seal and signature verified by the Secretary of State in the state where the notary is located, and the document then authenticated by the Office of Authentications, U.S. Department of State.<Src href={S.chi} /></li>
+    <li>Include a photocopy of all pages, including the certified letter from the Secretary of State and the U.S. Department of State, and a self-addressed envelope with a prepaid stamp (USPS Domestic Express Mail only). Mailed applications are usually processed within 10 business days from receipt, not including mailing time.<Src href={S.chi} /></li>
+  </ul>
+  <h3>Los Angeles</h3>
+  <ul>
+    <li>Online legalization application, the original document already certified by the U.S. Department of State, ID (a state-issued ID, driver’s license or valid passport for non-Thai citizens), and a return self-addressed USPS Express Mail envelope.<Src href={S.la} /></li>
+    <li>By mail, the consulate also asks for your signature notarized by a notary public, or its notary public form; a notarized copy of the ID is accepted if you do not wish to send the original. Mailed documents take 5 to 7 business days from receipt.<Src href={S.la} /></li>
+    <li>In-person drop-off is marked “Temporary Suspended” on the consulate’s page.<Src href={S.la} /></li>
+  </ul>
+
+  <h2>Quick facts</h2>
+  <div class="tablewrap">
+    <table>
+      <tbody>
+        <tr><th scope="row">Thailand and the Hague Apostille Convention</th><td>Acceded June 30, 2026; entry into force February 28, 2027<Src href={S.status} /><Src href={S.mfa} /></td></tr>
+        <tr><th scope="row">U.S. in the Convention</th><td>Since October 15, 1981<Src href={S.status} /></td></tr>
+        <tr><th scope="row">What Thai missions in the U.S. accept now</th><td>Documents bearing the U.S. Department of State seal; apostilles not accepted<Src href={S.dc} /><Src href={S.ny} /><Src href={S.chi} /><Src href={S.la} /></td></tr>
+        <tr><th scope="row">Thai legalization fee</th><td>$15 per document or seal (Chicago: per set of original documents)<Src href={S.dc} /><Src href={S.la} /><Src href={S.chi} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>For Thailand’s own legalization offices (for Thai documents going abroad), see the <a href="/apostille-countries/thailand/">Thailand country page</a>.</p>
+
+  <HelpCTA federal />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/apostille-countries/thailand/">Thailand: Hague status and issuing offices</a></li>
+    <li><a href="/apostille-for-uae/">Sending a U.S. document to the UAE</a> (another non-Hague route)</li>
+    <li><a href="/apostille-for-vietnam/">Sending a U.S. document to Vietnam</a> (a recent switch to apostilles)</li>
+    <li><a href="/apostille-vs-authentication/">Apostille versus authentication</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.mfa} target="_blank" rel="noopener">Thai Ministry of Foreign Affairs: Department of Consular Affairs witnesses the deposit of Thailand’s instrument of accession to the Apostille Convention (July 6, 2026)</a></li>
+    <li><a href={S.dc} target="_blank" rel="noopener">Royal Thai Embassy, Washington, D.C.: Authentication of U.S. Documents</a></li>
+    <li><a href={S.ny} target="_blank" rel="noopener">Royal Thai Consulate-General, New York: Legalization</a></li>
+    <li><a href={S.chi} target="_blank" rel="noopener">Royal Thai Consulate-General, Chicago: Legalization</a></li>
+    <li><a href={S.la} target="_blank" rel="noopener">Royal Thai Consulate-General, Los Angeles: Authentication of US Documents</a></li>
+    <li><a href={S.status} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+  </ul>
+  <p>Thai pages checked December 20, 2026. HCCH status table checked December 19, 2026.</p>
+</Base>

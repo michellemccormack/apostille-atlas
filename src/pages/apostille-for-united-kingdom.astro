@@ -1,0 +1,80 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Sending a U.S. document to the UK: is an apostille needed?';
+const description = 'The United Kingdom told the HCCH that foreign public documents are exempt from legalisation under its internal law and that legalisation is generally not necessary to use a foreign document in the UK, though a certified translation is usually required for documents not in English. GOV.UK says documents issued outside the UK must be legalised in the country that issued them. Checked December 20, 2026.';
+const S = {
+  q: 'https://assets.hcch.net/docs/64a34e62-be5a-4f2f-ad42-bc25f5cf62c8.pdf',
+  gov: 'https://www.gov.uk/get-document-legalised',
+  govabroad: 'https://www.gov.uk/guidance/documents-for-british-people-abroad',
+  status: 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-for-united-kingdom/', dateModified: '2026-12-20', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Do I need an apostille to use a U.S. document in the UK?', acceptedAnswer: { '@type': 'Answer', text: 'Generally not. In its 2021 Apostille Questionnaire published by the HCCH, the United Kingdom answered that foreign public documents are exempted from legalisation under its internal law, and that generally legalisation is not necessary in order to use a foreign document in the UK. A particular UK organisation can still ask for one, so check with the office receiving your document.' } },
+    { '@type': 'Question', name: 'Can the UK legalise my U.S. document?', acceptedAnswer: { '@type': 'Answer', text: 'No. GOV.UK says you cannot get documents issued outside the UK legalised using the UK Legalisation Office service and should get them legalised in the country they were issued. If an apostille is requested, a U.S. document gets it from the U.S. authority for that document.' } },
+    { '@type': 'Question', name: 'Do English-language U.S. documents need translation for the UK?', acceptedAnswer: { '@type': 'Answer', text: 'The UK’s questionnaire answer says that for documents that are not in English, a certified translation is usually required, so English-language U.S. documents fall outside that statement.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-20">
+  <h1>Apostille for a U.S. document going to the United Kingdom</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Generally, no apostille is needed. In its Apostille Questionnaire 2021, published on the HCCH site, the United Kingdom answered “Yes, under internal law” to whether foreign public documents are exempted from legalisation, and added: “Generally legalisation is not necessary in order to use a foreign document in the UK. For documents that are not in English, a certified translation is usually required.”<Src href={S.q} /> If the UK organisation asking for your document specifically requests an apostille, get it from the U.S. authority for that document, because the UK cannot legalise documents issued outside the UK.<Src href={S.gov} /></p></div>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li><strong>Ask the UK organisation receiving the document whether it wants an apostille.</strong> The UK’s general position is that legalisation is not necessary for foreign documents,<Src href={S.q} /> so the answer depends on the organisation.</li>
+    <li><strong>If no apostille is requested,</strong> send the document as the organisation asks, with a certified translation if it is not in English.<Src href={S.q} /></li>
+    <li><strong>If an apostille is requested, get it in the U.S.</strong> GOV.UK says you cannot get documents issued outside the UK legalised using the UK service, and to get them legalised in the country they were issued.<Src href={S.gov} /> GOV.UK’s guide for British people abroad likewise says that if your document was issued in another country, you should contact the authorities in that country.<Src href={S.govabroad} /> Use the <a href="/which-apostille-office/">office finder</a> or <a href="/apostille-offices-by-state/">apostille offices by state</a>.</li>
+  </ol>
+
+  <h2>What the UK says about foreign documents</h2>
+  <div class="tablewrap">
+    <table>
+      <tbody>
+        <tr><th scope="row">Foreign public documents exempt from legalisation?</th><td>Yes, under internal law<Src href={S.q} /></td></tr>
+        <tr><th scope="row">General rule</th><td>Legalisation is generally not necessary to use a foreign document in the UK<Src href={S.q} /></td></tr>
+        <tr><th scope="row">Documents not in English</th><td>A certified translation is usually required<Src href={S.q} /></td></tr>
+        <tr><th scope="row">UK competent authority</th><td>The FCDO is the only designated competent authority for UK public documents<Src href={S.q} /></td></tr>
+        <tr><th scope="row">Documents issued outside the UK</th><td>Cannot be legalised by the UK Legalisation Office<Src href={S.gov} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>The questionnaire answers describe the UK’s general position as of 2021. The organisation receiving your document decides what it accepts, so confirm with it before relying on the general rule.</p>
+
+  <h2>Quick facts</h2>
+  <div class="tablewrap">
+    <table>
+      <tbody>
+        <tr><th scope="row">UK in the Hague Apostille Convention</th><td>In force since January 24, 1965<Src href={S.status} /></td></tr>
+        <tr><th scope="row">U.S. in the Convention</th><td>Since October 15, 1981<Src href={S.status} /></td></tr>
+        <tr><th scope="row">Apostille generally needed for a U.S. document in the UK?</th><td>No, generally not<Src href={S.q} /></td></tr>
+        <tr><th scope="row">If one is requested</th><td>Issued by the U.S. authority for the document<Src href={S.gov} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>For the UK’s own apostille office (for UK documents going abroad), see the <a href="/apostille-countries/united-kingdom/">United Kingdom country page</a>.</p>
+
+  <HelpCTA />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/apostille-countries/united-kingdom/">Apostille for the United Kingdom: Hague status and issuing offices</a></li>
+    <li><a href="/apostille-for-canada/">Sending a U.S. document to Canada</a> (another country where authentication is not generally required)</li>
+    <li><a href="/apostille-for-singapore/">Sending a U.S. document to Singapore</a></li>
+    <li><a href="/translation-apostille/">Translations and apostilles</a></li>
+    <li><a href="/hague-apostille-convention/">What is the Hague Apostille Convention?</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.q} target="_blank" rel="noopener">HCCH: United Kingdom, Apostille Questionnaire 2021</a></li>
+    <li><a href={S.gov} target="_blank" rel="noopener">GOV.UK: Get your document legalised</a></li>
+    <li><a href={S.govabroad} target="_blank" rel="noopener">GOV.UK: Documents for British people abroad</a></li>
+    <li><a href={S.status} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+  </ul>
+  <p>UK and HCCH questionnaire pages checked December 20, 2026. HCCH status table checked December 19, 2026.</p>
+</Base>

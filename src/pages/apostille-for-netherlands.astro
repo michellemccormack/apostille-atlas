@@ -1,0 +1,86 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Sending a U.S. document to the Netherlands: apostille and translation rules';
+const description = 'The Dutch Ministry of Foreign Affairs says a U.S. document must first be legalised by the U.S. authorities with an apostille before it can be used in the Netherlands. English documents need no translation, documents must be original and complete, and a U.S. Certificate of Naturalization needs the State Department apostille. Checked December 20, 2026.';
+const S = {
+  nlus: 'https://www.netherlandsworldwide.nl/legalisation/foreign-documents/united-states',
+  nlf: 'https://www.netherlandsworldwide.nl/legalisation/foreign-documents',
+  status: 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-for-netherlands/', dateModified: '2026-12-20', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Does a U.S. document need an apostille for the Netherlands?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. NetherlandsWorldwide, the Dutch Ministry of Foreign Affairs site, says that to use a document from the United States in the Netherlands you must first have it legalised by the U.S. authorities with an apostille, which it describes as a simplified form of legalisation that allows the document to be used in the Netherlands.' } },
+    { '@type': 'Question', name: 'Does an English-language U.S. document need a Dutch translation?', acceptedAnswer: { '@type': 'Answer', text: 'No. NetherlandsWorldwide says documents in English do not have to be translated for use in the Netherlands.' } },
+    { '@type': 'Question', name: 'Where do I get an apostille on a U.S. Certificate of Naturalization for the Netherlands?', acceptedAnswer: { '@type': 'Answer', text: 'From the U.S. Department of State. NetherlandsWorldwide says the original Certificate of Naturalization or a certified true copy issued by USCIS must be legalised with an apostille, and because it is a federal document the apostille must be requested from the State Department in Washington, D.C.; apostilles from other states are not accepted.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-20">
+  <h1>Apostille for a U.S. document going to the Netherlands</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Get a U.S. apostille. NetherlandsWorldwide, the site of the Dutch Ministry of Foreign Affairs, says that if you want to use a document from the United States in the Netherlands, you must first have it legalised by the U.S. authorities, and that this is done with an apostille, a simplified form of legalisation that allows you to use your documents in the Netherlands.<Src href={S.nlus} /> Documents in English do not have to be translated.<Src href={S.nlus} /></p></div>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li><strong>Confirm what the Dutch office receiving the document wants.</strong> The Dutch guidance covers documents from the United States generally; the organisation asking for your document can add its own requirements about how recent it must be.<Src href={S.nlus} /></li>
+    <li><strong>Get the right version of the document.</strong> NetherlandsWorldwide says your document must be original and complete, and if it refers to other documents or annexes, these must be included.<Src href={S.nlus} /> For civil status records, see <a href="/birth-certificate-apostille/">birth certificate apostille</a> and <a href="/marriage-certificate-apostille/">marriage certificate apostille</a>.</li>
+    <li><strong>Get the apostille from the U.S. authority for that document.</strong> The Dutch page points to the HCCH website for contact details of the U.S. authorities.<Src href={S.nlus} /> Use the <a href="/which-apostille-office/">office finder</a> or <a href="/apostille-offices-by-state/">apostille offices by state</a>.</li>
+    <li><strong>Check the exceptions below</strong> for a Certificate of Naturalization or a document issued by a U.S. consulate in the Netherlands or Curaçao.</li>
+  </ol>
+
+  <h2>Federal documents: Certificate of Naturalization</h2>
+  <p>NetherlandsWorldwide singles out the U.S. Certificate of Naturalization: you must have your original certificate, or a certified true copy issued by U.S. Citizenship and Immigration Services (USCIS), legalised with an apostille. Because it is a federal document, you must request the apostille from the State Department in Washington, D.C., and apostilles from other states are not accepted.<Src href={S.nlus} /> For how the Dutch page describes conduct records, it points readers to the FBI’s website to request a Rap Sheet.<Src href={S.nlus} /> See also <a href="/criminal-background-check-apostille/">criminal background check apostille</a>.</p>
+
+  <h2>Documents issued by a U.S. consulate</h2>
+  <ul>
+    <li>Documents issued by a U.S. consulate do not get an apostille but are legalised in a different way.<Src href={S.nlus} /></li>
+    <li>A document issued by the U.S. consulate in Amsterdam is legalised by the Consular Service Centre in The Hague.<Src href={S.nlus} /></li>
+    <li>A document issued by the U.S. consulate in Willemstad (Curaçao) is legalised by the Foreign Relations Department (DBB) in Willemstad.<Src href={S.nlus} /></li>
+  </ul>
+
+  <h2>Translation, completeness and validity</h2>
+  <ul>
+    <li><strong>English:</strong> documents in English do not have to be translated for use in the Netherlands.<Src href={S.nlus} /></li>
+    <li><strong>Complete:</strong> the document must be original and complete, including any documents or annexes it refers to.<Src href={S.nlus} /></li>
+    <li><strong>Caribbean parts of the Kingdom:</strong> once legalised, the document is fit for use in the Netherlands and also in Aruba, Curaçao, St Maarten, Bonaire, Saba and St Eustatius.<Src href={S.nlus} /></li>
+    <li><strong>Verification:</strong> legalisation does not prove the authenticity of a document or the truthfulness of its content; a Dutch municipality, the Immigration and Naturalisation Service (IND) or another authority may decide to verify these. Legalisation simply means the document bears the correct signature.<Src href={S.nlus} /></li>
+    <li><strong>How recent:</strong> organisations have different requirements for how recently a document must have been issued and legalised, so ask the organisation requesting it. For marriage and birth certificates, the Dutch page says when they were obtained or legalised is not important, because they remain valid once legalised.<Src href={S.nlus} /></li>
+  </ul>
+  <p>For unmarried status, NetherlandsWorldwide says you can prove it with an affidavit, a written declaration made under oath in the presence of a notary who confirms your signature.<Src href={S.nlus} /> See <a href="/single-status-affidavit-apostille/">single status affidavit apostille</a> and <a href="/translation-apostille/">translations and apostilles</a>.</p>
+
+  <h2>Quick facts</h2>
+  <div class="tablewrap">
+    <table>
+      <tbody>
+        <tr><th scope="row">Netherlands in the Hague Apostille Convention</th><td>In force since October 8, 1965<Src href={S.status} /></td></tr>
+        <tr><th scope="row">U.S. in the Convention</th><td>Since October 15, 1981<Src href={S.status} /></td></tr>
+        <tr><th scope="row">U.S. documents for the Netherlands</th><td>Apostille from the U.S. authorities<Src href={S.nlus} /></td></tr>
+        <tr><th scope="row">English-language documents</th><td>No translation needed<Src href={S.nlus} /></td></tr>
+        <tr><th scope="row">U.S. Certificate of Naturalization</th><td>Apostille from the U.S. Department of State only<Src href={S.nlus} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>For the Netherlands’ own apostille authorities (for Dutch documents going abroad), see the <a href="/apostille-countries/netherlands/">Netherlands country page</a>.</p>
+
+  <HelpCTA />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/apostille-countries/netherlands/">Apostille for the Netherlands: Hague status and issuing offices</a></li>
+    <li><a href="/apostille-for-france/">Sending a U.S. document to France</a></li>
+    <li><a href="/apostille-for-germany/">Sending a U.S. document to Germany</a></li>
+    <li><a href="/which-apostille-office/">Which apostille office do I need?</a></li>
+    <li><a href="/translation-apostille/">Translations and apostilles</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.nlus} target="_blank" rel="noopener">NetherlandsWorldwide (Dutch Ministry of Foreign Affairs): Legalisation of documents from the United States of America for use in the Netherlands</a></li>
+    <li><a href={S.nlf} target="_blank" rel="noopener">NetherlandsWorldwide: Legalisation of foreign documents for use in the Netherlands</a></li>
+    <li><a href={S.status} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+  </ul>
+  <p>Dutch pages checked December 20, 2026. HCCH status table checked December 19, 2026.</p>
+</Base>

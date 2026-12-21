@@ -1,0 +1,83 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Sending a U.S. document to Singapore: legalisation and apostilles under the Apostille Act 2020';
+const description = 'Singapore’s Apostille Act 2020 says its Part 2 exempts foreign public documents from any requirement of legalisation, and provides for the effect of apostilles and facilitates, but does not require, their use. ICA’s citizenship application page asks for original documents and official translations. Checked December 20, 2026.';
+const S = {
+  act: 'https://sso.agc.gov.sg/Act/AA2020',
+  ica: 'https://www.ica.gov.sg/information-and-e-services/citizenship-and-permanent-residence/citizenship/singapore-citizenship-application',
+  sal: 'https://legalisation.sal.sg/Faq',
+  status: 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-for-singapore/', dateModified: '2026-12-20', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Does a U.S. document need legalisation to be used in Singapore?', acceptedAnswer: { '@type': 'Answer', text: 'Singapore’s Apostille Act 2020 states that its Part 2 exempts foreign public documents from any requirement of legalisation.' } },
+    { '@type': 'Question', name: 'Is an apostille required on a foreign document used in Singapore?', acceptedAnswer: { '@type': 'Answer', text: 'The Act says Part 2 provides for the effect of certificates issued under the Convention and facilitates, but does not require, their use. A Singapore organisation receiving your document can still set its own requirements, so ask it.' } },
+    { '@type': 'Question', name: 'What translations does ICA accept for a Singapore citizenship application?', acceptedAnswer: { '@type': 'Answer', text: 'ICA asks for original documents and official translations for documents in languages other than English. It accepts translations provided by the embassy of the country that issued the document, translations produced by a notary public in Singapore or in the issuing country, and privately created translations attested by that embassy or notarised by a notary public in Singapore or the issuing country.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-20">
+  <h1>Apostille for a U.S. document going to Singapore</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Singapore law removes legalisation for foreign public documents, and it does not make apostilles compulsory. The Apostille Act 2020, which gives effect to the Hague Apostille Convention, states that its Part 2 “exempts foreign public documents … from any requirement of legalisation” and “provides for the effect of certificates issued under the Convention and facilitates (but does not require) their use.”<Src href={S.act} /> Because the organisation receiving your document can still ask for an apostille, check with it; if it does, a U.S. document gets the apostille from the U.S. authority for that document.</p></div>
+
+  <h2>What the Apostille Act 2020 says</h2>
+  <ul>
+    <li>The Act’s purpose is to give effect to the Convention.<Src href={S.act} /></li>
+    <li>Part 2 exempts foreign public documents from any requirement of legalisation.<Src href={S.act} /></li>
+    <li>Part 2 provides for the effect of certificates issued under the Convention (apostilles) and facilitates, but does not require, their use.<Src href={S.act} /></li>
+    <li>Part 3 provides for apostilles to be issued for Singapore public documents, that is, Singapore documents going abroad.<Src href={S.act} /></li>
+  </ul>
+  <p>The Singapore Academy of Law, Singapore’s competent authority, explains the outbound side: since September 16, 2021 it affixes an apostille on documents legalised in Singapore for overseas use.<Src href={S.sal} /> That is about Singapore documents, not U.S. documents coming into Singapore.</p>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li><strong>Ask the Singapore organisation receiving the document what it needs.</strong> Under the Act, legalisation is not required and apostilles are facilitated but not required,<Src href={S.act} /> so the organisation’s own checklist decides.</li>
+    <li><strong>If it does not ask for an apostille,</strong> prepare the document and any translation it asks for.</li>
+    <li><strong>If it asks for an apostille,</strong> get it from the U.S. authority for that document: the state that issued or notarized it, or the U.S. Department of State for federal documents. Use the <a href="/which-apostille-office/">office finder</a>.</li>
+  </ol>
+
+  <h2>Citizenship applications: ICA’s translation rules</h2>
+  <p>For a Singapore citizenship application, the Immigration &amp; Checkpoints Authority (ICA) says you need to provide original documents and official translations for documents in languages other than English. ICA accepts:<Src href={S.ica} /></p>
+  <ul>
+    <li>translations provided by the embassy of the country or place that issued the document;</li>
+    <li>translations produced by a notary public in Singapore or the country or place that issued the document;</li>
+    <li>privately created translations attested by the embassy of the country or place that issued the document, or notarised by a notary public in Singapore or the country or place that issued the document.</li>
+  </ul>
+  <p>ICA adds that it does not endorse any private translation companies, and that insufficient documentation may result in non-acceptance of the application.<Src href={S.ica} /> English-language U.S. records fall outside the translation requirement. See <a href="/translation-apostille/">translations and apostilles</a>.</p>
+
+  <h2>Quick facts</h2>
+  <div class="tablewrap">
+    <table>
+      <tbody>
+        <tr><th scope="row">Singapore in the Hague Apostille Convention</th><td>In force since September 16, 2021<Src href={S.status} /></td></tr>
+        <tr><th scope="row">U.S. in the Convention</th><td>Since October 15, 1981<Src href={S.status} /></td></tr>
+        <tr><th scope="row">Legalisation of foreign public documents</th><td>Exempt from any requirement of legalisation<Src href={S.act} /></td></tr>
+        <tr><th scope="row">Apostilles on foreign public documents</th><td>Use facilitated but not required<Src href={S.act} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>For Singapore’s own apostille authority (for Singapore documents going abroad), see the <a href="/apostille-countries/singapore/">Singapore country page</a>.</p>
+
+  <HelpCTA />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/apostille-countries/singapore/">Apostille for Singapore: Hague status and issuing offices</a></li>
+    <li><a href="/apostille-for-united-kingdom/">Sending a U.S. document to the United Kingdom</a></li>
+    <li><a href="/apostille-for-canada/">Sending a U.S. document to Canada</a></li>
+    <li><a href="/e-apostille/">e-Apostilles</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.act} target="_blank" rel="noopener">Singapore Statutes Online: Apostille Act 2020</a></li>
+    <li><a href={S.ica} target="_blank" rel="noopener">ICA: Singapore citizenship application</a></li>
+    <li><a href={S.sal} target="_blank" rel="noopener">Singapore Academy of Law: FAQs on authentication services</a></li>
+    <li><a href={S.status} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+  </ul>
+  <p>Singapore pages checked December 20, 2026. HCCH status table checked December 19, 2026.</p>
+</Base>
