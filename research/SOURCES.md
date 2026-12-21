@@ -813,3 +813,51 @@ Out-of-state school transcript apostille (/out-of-state-school-transcript-aposti
 - https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page (copies of out-of-state school documents may be accepted if notarized by a Washington State notary public)
 
 Not used December 19, 2026: Mexico (consulmex.sre.gob.mx / embamex.sre.gob.mx redirected to a bot check; only unofficial consuladosmexico.us found), Portugal embassy and Colombia cancilleria/consulate pages (403 or bot check), Japan MOFA (403), New Hampshire/Montana/Ohio/Iowa/travel.state.gov/fbi.gov (403), Illinois/Alaska (no response), Nevada (Incapsula bot check).
+
+
+## December 20, 2026
+
+Search Console check: 20 of 20 recent pages from Dec 15-19 "Submitted and indexed" (100%); none "Crawled - currently not indexed". Full cap of 8 pages.
+
+Netherlands (/apostille-for-netherlands/), checked 2026-12-20:
+- https://www.netherlandsworldwide.nl/legalisation/foreign-documents/united-states (U.S. document must first be legalised by U.S. authorities with an apostille; English documents need no translation; original and complete; Certificate of Naturalization or USCIS certified true copy needs State Department apostille, state apostilles not accepted; U.S. consulate-issued documents legalised differently; marriage/birth certificates remain valid once legalised; unmarried status by affidavit)
+- https://www.netherlandsworldwide.nl/legalisation/foreign-documents
+
+Thailand (/apostille-for-thailand/), checked 2026-12-20:
+- https://mfa.go.th/en/content/apostille-convention-eng (accession deposited June 30, 2026; full effect February 28, 2027)
+- https://washingtondc.thaiembassy.org/en/page/certify-us-documents-2 (Department of State seal only, no apostille; jurisdiction list; $15 per seal; money order or cashier's check; 15 business days after receipt; no expedited service)
+- https://newyork.thaiembassy.org/en/page/legalization (no apostille; 10 Northeastern states; $15; cash only; USPS Express Mail return)
+- https://cgchicago.thaiembassy.org/en/page/consular-services-legalization (no apostille; Midwest states; $15 per set; money order or cashier's check; ~10 business days by mail)
+- https://thaiconsulatela.thaiembassy.org/en/publicservice/authentication-of-us-documents (Western states; $15 per seal; money order or cashier's check; 5-7 business days by mail; in person temporarily suspended)
+
+Chile (/apostille-for-chile/), checked 2026-12-20:
+- https://www.consulado.gob.cl/apostilla-de-documentos-extranjeros (foreign documents from Hague countries need the apostille of the country of origin; Chilean authorities cannot apostille foreign documents)
+- https://serviciomigraciones.cl/guia/apostilla-legalizacion/ (updated May 5, 2026; apostilled foreign documents need no additional certification and must not be legalized by the Chilean foreign ministry)
+
+Colombia (/apostille-for-colombia/), checked 2026-12-20:
+- https://cancilleria.gov.co/node/10115 (document issued in a Hague country must be presented apostilled from the issuing country; legalization chains for non-Hague countries)
+
+United Kingdom (/apostille-for-united-kingdom/), checked 2026-12-20:
+- https://assets.hcch.net/docs/64a34e62-be5a-4f2f-ad42-bc25f5cf62c8.pdf (UK Apostille Questionnaire 2021: foreign public documents exempt from legalisation under internal law; generally not necessary; certified translation usually required if not in English)
+- https://www.gov.uk/get-document-legalised (cannot legalise documents issued outside the UK)
+- https://www.gov.uk/guidance/documents-for-british-people-abroad (documents issued in another country: contact that country's authorities)
+
+Singapore (/apostille-for-singapore/), checked 2026-12-20:
+- https://sso.agc.gov.sg/Act/AA2020 (section 3: Part 2 exempts foreign public documents from any requirement of legalisation; facilitates but does not require use of Convention certificates)
+- https://www.ica.gov.sg/information-and-e-services/citizenship-and-permanent-residence/citizenship/singapore-citizenship-application (originals and official translations for non-English documents; accepted translation sources)
+- https://legalisation.sal.sg/Faq (SAL apostilles Singapore documents for overseas use since Sept 16, 2021)
+
+Dominican Republic (/apostille-for-dominican-republic/), checked 2026-12-20:
+- https://servicios.mirex.gob.do/assets/norma-legalizar-apostillar-documentos-publicos.pdf (document from a Convention state must be apostilled in its country of origin; translation of a foreign document must also come legalised or apostilled; chain for non-Convention states)
+- https://servicios360.mirex.gob.do/apostillas-legalizaciones/ (documents of public authorities of a Convention state are apostilled by that state's competent authority)
+
+Professional license apostille (/professional-license-apostille/), checked 2026-12-20:
+- https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information (holder's photocopy plus affidavit before a Georgia notary, true and exact copy)
+- https://ltgov.hawaii.gov/application-for-apostille-or-certification-of-documents/ (professional licenses among official Hawaii state documents; seal plus custodian signature)
+- https://www.sos.texas.gov/notary-and-apostille/request-an-apostille (copy of a license or certification listed as non-recordable, notarizable)
+- https://www.sos.texas.gov/sites/default/files/form-library/documents/apostilleguide.pdf (owner's true-copy statement sample)
+- https://sos.wv.gov/business/apostilles-and-authentications/authentication-documents-international-use (notary not authorized to certify a copy when a certified copy can be obtained from a WV officer, e.g., a license)
+
+HCCH status table (https://www.hcch.net/en/instruments/conventions/status-table/?cid=41) timed out on December 20, 2026; Convention dates were read from the copy saved on December 19, 2026. Netherlands in force 8-X-1965, Chile 30-VIII-2016, Colombia 30-I-2001, Dominican Republic 30-VIII-2009, UK 24-I-1965, Singapore 16-IX-2021, Thailand accession 30-VI-2026 and entry into force 28-II-2027, U.S. 15-X-1981.
+
+Not used December 20, 2026: Mexico consulate pages (bot check), Nevada (Incapsula), Switzerland and Japan mission sites (403), Romania (503), Portugal embassy (403), HCCH live site (timeout). Illinois and Alaska no response; Ohio, Iowa, New Hampshire, Montana, New York DOS, Arizona, FBI and travel.state.gov 403.

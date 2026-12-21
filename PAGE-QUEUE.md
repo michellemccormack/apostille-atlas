@@ -150,6 +150,17 @@ December 19, 2026 (Search Console check first: of fourteen recent pages from Dec
 - [x] Sending a U.S. document to France (/apostille-for-france/): French foreign ministry legalization treaty table (updated Oct 17, 2025), Service-Public.fr, French consulates in the U.S. civil status FAQ, HCCH status table
 - [x] Transcript or diploma from an out-of-state school: which state apostilles it (/out-of-state-school-transcript-apostille/): Connecticut, Virginia, Georgia, Wisconsin and Washington official pages
 
+December 20, 2026 (Search Console check first: of twenty recent pages from Dec 15-19 inspected, all twenty are "Submitted and indexed", including the six Dec 17-18 country guides that were "URL is unknown to Google" on Dec 19; none "Crawled - currently not indexed". At 20 of 20 (100%, above 90%), the full cap of 8 applied):
+
+- [x] Sending a U.S. document to the Netherlands (/apostille-for-netherlands/): NetherlandsWorldwide page on U.S. documents (apostille, no translation for English, Certificate of Naturalization via State Department)
+- [x] Sending a U.S. document to Thailand (/apostille-for-thailand/): Thai MFA accession notice (full effect February 28, 2027); Royal Thai Embassy Washington and consulates in New York, Chicago and Los Angeles (Department of State seal only, no apostilles)
+- [x] Sending a U.S. document to Chile (/apostille-for-chile/): Consulado.gob.cl foreign-document apostille page and SERMIG apostille vs legalization guide
+- [x] Sending a U.S. document to Colombia (/apostille-for-colombia/): Cancilleria page on foreign documents for use in Colombia
+- [x] Sending a U.S. document to the United Kingdom (/apostille-for-united-kingdom/): UK Apostille Questionnaire 2021 on the HCCH site, GOV.UK legalisation pages
+- [x] Sending a U.S. document to Singapore (/apostille-for-singapore/): Apostille Act 2020 on Singapore Statutes Online, ICA citizenship application page, SAL FAQ
+- [x] Sending a U.S. document to the Dominican Republic (/apostille-for-dominican-republic/): MIREX rules PDF and MIREX services portal
+- [x] Professional license apostille (/professional-license-apostille/): Georgia, Hawaii, Texas and West Virginia official pages
+
 ## Queued (next first)
 
 ### Buyer-intent first (added 2026-12-07)
@@ -240,7 +251,7 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 - [x] (Shipped Dec 15 as /court-documents-apostille/) Court judgments and court orders (other than divorce): clerk certification and age rules for apostilles (Oklahoma one-year rule, Texas five-year guarantee, Vermont court-staff name and date; official pages already cited) (added Dec 14)
 - [x] (Shipped Dec 15 as /mailing-an-apostille-request/) Mailing an apostille request: return envelope, tracking and payment rules by state (Vermont and South Dakota untracked USPS by default, Georgia computer-generated labels only, Virginia prepaid mailer; official pages already cited) (added Dec 14)
 - [ ] Certificate of incumbency for court clerks: why Florida adds a $10 certificate of incumbency to apostilles on clerk-certified documents, and whether other states do something similar (official pages only) (added Dec 15)
-- [ ] Professional license apostille (physicians, nurses, CPAs, teachers): Georgia's custodian copy affidavit and other states' rules for licensing-board documents (added Dec 15)
+- [x] (Shipped Dec 20 as /professional-license-apostille/) Professional license apostille (physicians, nurses, CPAs, teachers): Georgia's custodian copy affidavit and other states' rules for licensing-board documents (added Dec 15)
 - [ ] Apostille on a copy of a foreign passport held by a U.S. resident (Georgia's Foreign Passport Affidavit; check other states) (added Dec 15)
 
 - [x] (Shipped Dec 16 as /apostille-request-form-by-state/) Apostille request forms by state, with online ordering portals (Arkansas, Hawaii, Nebraska, New Jersey, New Mexico, Utah, Wisconsin) (added Dec 16)
@@ -261,3 +272,9 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 ## Page ideas from the Search Console CTR audit (2026-12-13; ideas only, not built)
 - /apostille-service-vs-doing-it-yourself/: when a paid apostille service is worth it versus filing with the state office ourselves. Targets the many "[state] apostille services" queries (for example New Jersey, Michigan, Pennsylvania and Virginia, each 13 to 25 impressions at positions 83 to 92). Use state fees from our own state guides and only figures published on Apostille-USA's own pages; no invented prices or rankings. Apostille-USA is an approved affiliate.
 - /new-york-city-apostille-office-123-william-street/: hours, walk-in limits and what to bring at the New York City Department of State office, from the official DOS page ("123 william street apostille", 8 impressions at position 66, currently landing on /new-york-apostille/). Check the address and hours on dos.ny.gov first.
+
+## Ideas added December 20, 2026
+- [ ] Apostille for a U.S. document going to Peru (gob.pe foreign ministry apostille pages)
+- [ ] Apostille for a U.S. document going to Ireland (DFA pages on foreign documents)
+- [ ] Apostille for a U.S. document going to Belgium or Luxembourg (official foreign ministry pages on foreign documents)
+- [ ] Apostille for a U.S. document going to Japan, Switzerland or Romania (official mission pages; Japan and Switzerland sites returned 403 on Dec 20, Romania 503)
