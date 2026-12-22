@@ -861,3 +861,23 @@ Professional license apostille (/professional-license-apostille/), checked 2026-
 HCCH status table (https://www.hcch.net/en/instruments/conventions/status-table/?cid=41) timed out on December 20, 2026; Convention dates were read from the copy saved on December 19, 2026. Netherlands in force 8-X-1965, Chile 30-VIII-2016, Colombia 30-I-2001, Dominican Republic 30-VIII-2009, UK 24-I-1965, Singapore 16-IX-2021, Thailand accession 30-VI-2026 and entry into force 28-II-2027, U.S. 15-X-1981.
 
 Not used December 20, 2026: Mexico consulate pages (bot check), Nevada (Incapsula), Switzerland and Japan mission sites (403), Romania (503), Portugal embassy (403), HCCH live site (timeout). Illinois and Alaska no response; Ohio, Iowa, New Hampshire, Montana, New York DOS, Arizona, FBI and travel.state.gov 403.
+
+## December 21, 2026
+
+Search Console check (inspect_url, about 8:25 PM ET): seventeen recent pages from Dec 16-19 inspected, all "Submitted and indexed" (Dec 16: china, philippines, india, germany, puerto-rico, apostille-request-form-by-state, documents-that-cannot-be-apostilled, can-you-remove-an-apostille; Dec 17-18: brazil, south-korea, spain, italy, vietnam, uae; Dec 19: canada, france, out-of-state-school-transcript-apostille). The eight Dec 20 pages (netherlands, thailand, chile, colombia, united-kingdom, singapore, dominican-republic, professional-license-apostille) are "URL is unknown to Google". None "Crawled - currently not indexed". 17 of 25 = 68%, below 90%, so the night was capped at 3 pages.
+
+Peru (/apostille-for-peru/), checked 2026-12-21:
+- https://www.consulado.pe/es/Washington/Paginas/Apostilla.aspx (read via web fetch; curl from the box got no response. Foreign documents duly apostilled by the apostille authority of the country of origin need no legalization by Peruvian consular offices or by the MRE for use in Peru; other internal procedures before local authorities still apply; in the Washington jurisdiction get the apostille from the Secretary of State of the state where the public document was issued; public document categories and exclusions; consulates do not apostille)
+- https://www.gob.pe/116133-centros-para-apostillar-documentos-en-washington-dc (updated July 31, 2026; same statements; lists Delaware, Kentucky, Maryland, Virginia, West Virginia, Washington D.C.)
+- https://www.gob.pe/668-legalizar-documentos-academicos-extranjeros-para-uso-en-peru (updated October 5, 2026; foreign academic documents certified in the country of study before arrival; Hague countries: Hague apostille from that country's foreign ministry or equivalent; non-Hague chain)
+
+Belgium (/apostille-for-belgium/), checked 2026-12-21:
+- https://diplomatie.belgium.be/en/legalisation-documents/legalisation-more-detailed-information/how-can-foreign-documents-be-legalised-use-belgium (read via web fetch; curl failed with an SSL error. Foreign documents legalised in country of origin; Apostille Convention country: apostille stamp by the competent foreign authority, then usable right away in Belgium; consular legalisation sticker with 12+ digit control number; no check on content; Belgian consular notarial deeds)
+- https://diplomatie.belgium.be/en/legalisation-documents (updated August 27, 2026; documents written in a foreign language and intended for use in Belgium must be translated into one of the national languages)
+
+Portugal (/apostille-for-portugal/), checked 2026-12-21:
+- https://aima.gov.pt/pt/temas-transversais/reconhecimento-de-documentos (read via web fetch; curl got no response. Documents issued abroad must be authenticated, in most cases translated, before presentation to the public administration; Hague signatory: apostille; electronic documents obtained online and not apostilled need at least consular recognition; non-signatory consular legalization under art. 440 CPC; EU documents exempt under Reg. 2016/1191; English, French, Spanish need no translation under art. 49(8) Civil Registry Code; list of translators/certifiers)
+
+HCCH status table (https://www.hcch.net/en/instruments/conventions/status-table/?cid=41), loaded December 21, 2026 (table last update 30-VI-2026): Peru entry into force 30-IX-2010, Belgium 9-II-1976, Portugal 4-II-1969, U.S. 15-X-1981.
+
+Not used December 21, 2026: Ireland (DFA authentication page only says it cannot legalise foreign documents; dfa.ie mission pages redirect to the ireland.ie home page), Luxembourg (MAE and Guichet.lu pages cover only Luxembourg documents going abroad), consulado.pe pages from curl (no response).

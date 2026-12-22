@@ -161,6 +161,12 @@ December 20, 2026 (Search Console check first: of twenty recent pages from Dec 1
 - [x] Sending a U.S. document to the Dominican Republic (/apostille-for-dominican-republic/): MIREX rules PDF and MIREX services portal
 - [x] Professional license apostille (/professional-license-apostille/): Georgia, Hawaii, Texas and West Virginia official pages
 
+December 21, 2026 (Search Console check first: of seventeen recent pages from Dec 16-19 inspected, all seventeen are "Submitted and indexed"; the eight Dec 20 pages (Netherlands, Thailand, Chile, Colombia, UK, Singapore, Dominican Republic, professional license) are "URL is unknown to Google" about one day after publishing; none "Crawled - currently not indexed". Counting the Dec 20 pages, 17 of 25 (68%, below 90%) are indexed, so following the Dec 18-19 practice the night was capped at 3 pages):
+
+- [x] Sending a U.S. document to Peru (/apostille-for-peru/): Consulate General of Peru in Washington apostille page, gob.pe Washington apostille centers page, gob.pe foreign academic documents page
+- [x] Sending a U.S. document to Belgium (/apostille-for-belgium/): FPS Foreign Affairs pages on foreign documents for use in Belgium and on legalisation
+- [x] Sending a U.S. document to Portugal (/apostille-for-portugal/): AIMA page on recognition of documents issued abroad
+
 ## Queued (next first)
 
 ### Buyer-intent first (added 2026-12-07)
@@ -274,7 +280,14 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 - /new-york-city-apostille-office-123-william-street/: hours, walk-in limits and what to bring at the New York City Department of State office, from the official DOS page ("123 william street apostille", 8 impressions at position 66, currently landing on /new-york-apostille/). Check the address and hours on dos.ny.gov first.
 
 ## Ideas added December 20, 2026
-- [ ] Apostille for a U.S. document going to Peru (gob.pe foreign ministry apostille pages)
+- [x] (Shipped Dec 21 as /apostille-for-peru/) Apostille for a U.S. document going to Peru (gob.pe foreign ministry apostille pages)
 - [ ] Apostille for a U.S. document going to Ireland (DFA pages on foreign documents)
-- [ ] Apostille for a U.S. document going to Belgium or Luxembourg (official foreign ministry pages on foreign documents)
+- [x] (Shipped Dec 21 as /apostille-for-belgium/) Apostille for a U.S. document going to Belgium or Luxembourg (official foreign ministry pages on foreign documents). Belgium shipped; Luxembourg's official pages found on Dec 21 cover only Luxembourg documents going abroad, so Luxembourg stays unsourced.
 - [ ] Apostille for a U.S. document going to Japan, Switzerland or Romania (official mission pages; Japan and Switzerland sites returned 403 on Dec 20, Romania 503)
+
+## Ideas added December 21, 2026
+- [x] (Shipped Dec 21 as /apostille-for-portugal/) Apostille for a U.S. document going to Portugal (AIMA recognition of documents page)
+- [ ] Apostille for a U.S. document going to Austria (official Austrian pages on foreign documents for use in Austria)
+- [ ] Apostille for a U.S. document going to Poland or Czechia (official foreign ministry or embassy pages)
+- [ ] Apostille for a U.S. document going to Australia or New Zealand (official DFAT / DIA pages on foreign documents)
+- [ ] Apostille for a U.S. document going to Argentina, Ecuador or Uruguay (official foreign ministry pages)

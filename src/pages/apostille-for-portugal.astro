@@ -1,0 +1,79 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Sending a U.S. document to Portugal: apostille and translation rules';
+const description = 'Portugal’s Agency for Integration, Migration and Asylum (AIMA) says documents issued abroad must be duly authenticated before they are presented to the public administration, and that for a country that is a signatory of the Hague Convention the authentication is done by affixing the apostille. Documents in English, French and Spanish do not need translation. Checked December 21, 2026.';
+const S = {
+  pt: 'https://aima.gov.pt/pt/temas-transversais/reconhecimento-de-documentos',
+  status: 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-for-portugal/', dateModified: '2026-12-21', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Does a U.S. document need an apostille for Portugal?', acceptedAnswer: { '@type': 'Answer', text: 'Yes, before it is presented to the Portuguese public administration. AIMA says documents issued abroad must be duly authenticated, and in most cases translated into Portuguese, before they are presented to the public administration, and that if the country is a signatory of the Hague Convention, the authentication is done by affixing the apostille. The United States is a party to the Convention.' } },
+    { '@type': 'Question', name: 'Does an English-language U.S. document need a Portuguese translation?', acceptedAnswer: { '@type': 'Answer', text: 'Generally no. AIMA says that as a rule all documents written in a foreign language must be accompanied by a certified translation into Portuguese, but that documents presented in English, French and Spanish do not need translation, citing article 49(8) of the Civil Registry Code.' } },
+    { '@type': 'Question', name: 'What does Portugal require for documents obtained online?', acceptedAnswer: { '@type': 'Answer', text: 'AIMA says documents issued with electronic certification, obtained online and not apostilled, always need at least recognition of their authenticity by the consular authorities of the person requesting in Portugal, and for criminal record certificates, confirmation at the counter that there is no record, using the electronic addresses on the certificates.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-21">
+  <h1>Apostille for a U.S. document going to Portugal</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Get a U.S. apostille. AIMA, Portugal’s Agency for Integration, Migration and Asylum, says documents issued abroad must be duly authenticated, and in most cases translated into Portuguese, before they are presented to the public administration so that they have value in Portugal. If the country is a signatory of the Hague Convention, the authentication is done by affixing the apostille.<Src href={S.pt} /> Documents presented in English do not need translation.<Src href={S.pt} /></p></div>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li><strong>Ask the Portuguese office receiving the document what it needs</strong>, including whether it wants a translation.</li>
+    <li><strong>Get the document in the form the U.S. office accepts.</strong> See <a href="/birth-certificate-apostille/">birth certificate apostille</a>, <a href="/marriage-certificate-apostille/">marriage certificate apostille</a>, <a href="/criminal-background-check-apostille/">criminal background check apostille</a> and <a href="/diploma-transcript-apostille/">diploma and transcript apostille</a>.</li>
+    <li><strong>Get the apostille from the U.S. authority for that document</strong>: the state that issued or notarized it, or the U.S. Department of State for federal documents. Use the <a href="/which-apostille-office/">office finder</a> or <a href="/apostille-offices-by-state/">apostille offices by state</a>.</li>
+    <li><strong>Present the apostilled document in Portugal.</strong></li>
+  </ol>
+
+  <h2>Documents obtained online</h2>
+  <p>AIMA has a separate note for documents issued with electronic certification, obtained online, when they are not apostilled: they always need at least recognition of their authenticity by the consular authorities of the person making the request in Portugal. For criminal record certificates, staff also confirm at the counter that there is no record, using the electronic addresses shown on the certificates.<Src href={S.pt} /> If you can get an apostille on the document, the Hague route above applies. See also <a href="/e-apostille/">e-apostilles</a>.</p>
+
+  <h2>When Portugal requires consular legalization instead</h2>
+  <p>For a country that is not a signatory of the Hague apostille, AIMA says authentic documents issued in a foreign country, in accordance with that country’s law, are only considered legalized if the public official’s signature is recognized by a Portuguese diplomatic or consular agent in that state and that agent’s signature is authenticated with the consular seal, citing article 440 of the Code of Civil Procedure.<Src href={S.pt} /> If authentication at Portuguese consular authorities in the country of origin is not possible, AIMA says recognition can be done before the Directorate-General for Consular Affairs and Portuguese Communities (DGACCP) of the Ministry of Foreign Affairs.<Src href={S.pt} /> These routes are for non-signatory countries; the United States is party to the Convention.<Src href={S.status} /></p>
+  <p>Documents issued in another European Union member state are exempt from additional formalities under Regulation (EU) 2016/1191.<Src href={S.pt} /></p>
+
+  <h2>Translation</h2>
+  <ul>
+    <li><strong>The rule:</strong> as a rule, all documents written in a foreign language must be accompanied by a certified translation into Portuguese.<Src href={S.pt} /></li>
+    <li><strong>English, French and Spanish:</strong> documents presented in these languages do not need translation, under article 49(8) of the Civil Registry Code.<Src href={S.pt} /></li>
+    <li><strong>EU documents with a multilingual form:</strong> public documents issued by authorities of an EU member state do not need translation if accompanied by a multilingual form under Regulation (EU) 2016/1191.<Src href={S.pt} /></li>
+  </ul>
+  <p>Where a translation is needed, AIMA lists who may make or certify it: a Portuguese notary; a civil registrar or registry official; a lawyer or solicitor practicing in Portugal; a chamber of commerce or industry recognized under Decree-Law no. 244/92; a suitable translator, whose translation must then be certified by one of those entities; or a Portuguese consulate in the country where the document was issued, or that country’s consulate in Portugal.<Src href={S.pt} /> See <a href="/translation-apostille/">translations and apostilles</a>.</p>
+
+  <h2>Quick facts</h2>
+  <div class="tablewrap">
+    <table>
+      <tbody>
+        <tr><th scope="row">Portugal in the Hague Apostille Convention</th><td>In force since February 4, 1969<Src href={S.status} /></td></tr>
+        <tr><th scope="row">U.S. in the Convention</th><td>Since October 15, 1981<Src href={S.status} /></td></tr>
+        <tr><th scope="row">U.S. documents for Portugal</th><td>Authenticated by apostille, for Hague signatory countries<Src href={S.pt} /></td></tr>
+        <tr><th scope="row">English-language documents</th><td>No translation needed<Src href={S.pt} /></td></tr>
+        <tr><th scope="row">Online documents without an apostille</th><td>At least consular recognition of authenticity<Src href={S.pt} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>For Portugal’s own apostille authorities (for Portuguese documents going abroad), see the <a href="/apostille-countries/portugal/">Portugal country page</a>.</p>
+
+  <HelpCTA />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/apostille-countries/portugal/">Apostille for Portugal: Hague status and issuing offices</a></li>
+    <li><a href="/apostille-for-spain/">Sending a U.S. document to Spain</a></li>
+    <li><a href="/apostille-for-brazil/">Sending a U.S. document to Brazil</a></li>
+    <li><a href="/translation-apostille/">Translations and apostilles</a></li>
+    <li><a href="/which-apostille-office/">Which apostille office do I need?</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.pt} target="_blank" rel="noopener">AIMA (Portugal): Recognition of documents</a></li>
+    <li><a href={S.status} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+  </ul>
+  <p>AIMA page and HCCH status table checked December 21, 2026.</p>
+</Base>

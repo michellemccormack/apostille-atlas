@@ -1,0 +1,83 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Sending a U.S. document to Peru: apostille it in the U.S., no Peruvian consulate step';
+const description = 'Peru’s Consulate General in Washington says foreign documents duly apostilled by the apostille authority of the country of origin do not need legalization by Peruvian consular offices or by Peru’s Ministry of Foreign Affairs for use in Peru, and that in its jurisdiction you get the apostille from the Secretary of State of the state where the public document was issued. Checked December 21, 2026.';
+const S = {
+  pew: 'https://www.consulado.pe/es/Washington/Paginas/Apostilla.aspx',
+  peg: 'https://www.gob.pe/116133-centros-para-apostillar-documentos-en-washington-dc',
+  pea: 'https://www.gob.pe/668-legalizar-documentos-academicos-extranjeros-para-uso-en-peru',
+  status: 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-for-peru/', dateModified: '2026-12-21', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Does a U.S. document need an apostille for Peru?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. Peru’s Consulate General in Washington says foreign documents duly apostilled by the apostille authority of the country of origin do not need legalization by Peruvian consular offices or by Peru’s Ministry of Foreign Affairs for use in Peru, and that in its jurisdiction you get the apostille from the Secretary of State of the state where the public document was issued.' } },
+    { '@type': 'Question', name: 'Do I need to take an apostilled U.S. document to a Peruvian consulate?', acceptedAnswer: { '@type': 'Answer', text: 'No. The consulate says documents duly apostilled by the apostille authority of the country of origin do not need legalization by Peruvian consular offices or by the Ministry of Foreign Affairs of Peru. It adds that this does not exempt the document from other internal procedures before local authorities in Peru.' } },
+    { '@type': 'Question', name: 'What does Peru require for U.S. academic documents?', acceptedAnswer: { '@type': 'Answer', text: 'Peru’s Ministry of Foreign Affairs says that if you studied abroad and come to Peru to study or work, you must have your academic documents certified in the country where you studied before arriving, and that if the country of origin is party to the Hague Convention, the documents must carry the Hague apostille issued by that country’s Ministry of Foreign Affairs or its equivalent.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-21">
+  <h1>Apostille for a U.S. document going to Peru</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Get a U.S. apostille, and stop there. Peru’s Consulate General in Washington, D.C. says that foreign documents duly apostilled by the “apostille authority” of the country of origin do not need legalization by Peruvian consular offices, or legalization by Peru’s Ministry of Foreign Affairs, for use in Peruvian territory.<Src href={S.pew} /> The same consulate tells people in its jurisdiction to get the apostille from the Secretary of State of the state where the public document was issued.<Src href={S.pew} /></p></div>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li><strong>Ask the Peruvian office receiving the document about its own requirements.</strong> The consulate notes that skipping consular legalization does not exempt the document from other internal procedures before local authorities in Peru.<Src href={S.pew} /></li>
+    <li><strong>Get the document in the form the U.S. office accepts.</strong> See <a href="/birth-certificate-apostille/">birth certificate apostille</a>, <a href="/marriage-certificate-apostille/">marriage certificate apostille</a>, <a href="/diploma-transcript-apostille/">diploma and transcript apostille</a> and <a href="/power-of-attorney-apostille/">power of attorney apostille</a>.</li>
+    <li><strong>Get the apostille from the U.S. authority for that document.</strong> For state public documents, the consulate points to the Secretary of State of the state where the document was issued.<Src href={S.peg} /> Use the <a href="/which-apostille-office/">office finder</a> or <a href="/apostille-offices-by-state/">apostille offices by state</a>. For federal documents, see <a href="/documents-that-cannot-be-apostilled/">documents a state can’t apostille</a>.</li>
+    <li><strong>Send or carry the apostilled document to Peru.</strong> No stop at a Peruvian consulate is needed for an apostilled document.<Src href={S.pew} /></li>
+  </ol>
+
+  <h2>Which documents can be apostilled</h2>
+  <p>The consulate explains that only public documents can be apostilled. It lists three groups:<Src href={S.pew} /></p>
+  <ul>
+    <li>documents from an authority or official linked to a court or state body, including those from prosecutors or from a court clerk, officer or agent;</li>
+    <li>administrative documents;</li>
+    <li>official certifications placed on private documents, such as a certification that a document was registered, a certification of a date, and official and notarial authentications of signatures on private documents.</li>
+  </ul>
+  <p>The apostille does not apply to documents issued by diplomatic or consular agents, or to administrative documents directly related to a commercial or customs operation.<Src href={S.pew} /> Peruvian and foreign consular offices do not apostille documents under the Convention.<Src href={S.peg} /></p>
+
+  <h2>Academic documents from the U.S.</h2>
+  <p>Peru’s Ministry of Foreign Affairs says that if you studied abroad and come to Peru, whether to keep studying or to work, you must have your academic documents certified in the country where you studied, and that this validation is done before you arrive in Peru.<Src href={S.pea} /> If the country of origin is party to the Hague Convention, the documents must carry the Hague apostille issued by that country’s Ministry of Foreign Affairs or its equivalent.<Src href={S.pea} /> In the United States, that equivalent for state documents is the state apostille authority. The ministry describes a longer chain for academic documents from countries that are not party to the Convention: legalization by that country’s foreign ministry and the nearest Peruvian consulate, then legalization at Peru’s Ministry of Foreign Affairs after arrival.<Src href={S.pea} /> That chain does not apply to U.S. documents, because the United States is party to the Convention.<Src href={S.status} /></p>
+
+  <h2>Where the Washington consulate sends you</h2>
+  <p>For its own jurisdiction, the Consulate General in Washington lists the apostille offices of Delaware, Kentucky, Maryland, Virginia, West Virginia and Washington, D.C.<Src href={S.peg} /> If your document comes from another state, use that state’s office: see <a href="/apostille-offices-by-state/">apostille offices by state</a>.</p>
+
+  <h2>Quick facts</h2>
+  <div class="tablewrap">
+    <table>
+      <tbody>
+        <tr><th scope="row">Peru in the Hague Apostille Convention</th><td>In force since September 30, 2010<Src href={S.status} /></td></tr>
+        <tr><th scope="row">U.S. in the Convention</th><td>Since October 15, 1981<Src href={S.status} /></td></tr>
+        <tr><th scope="row">U.S. documents for Peru</th><td>Apostilled by the apostille authority of the country of origin<Src href={S.pew} /></td></tr>
+        <tr><th scope="row">Peruvian consulate or ministry legalization</th><td>Not needed for a duly apostilled foreign document<Src href={S.pew} /></td></tr>
+        <tr><th scope="row">Where to get the apostille</th><td>Secretary of State of the state where the public document was issued<Src href={S.peg} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>For Peru’s own apostille authorities (for Peruvian documents going abroad), see the <a href="/apostille-countries/peru/">Peru country page</a>.</p>
+
+  <HelpCTA />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/apostille-countries/peru/">Apostille for Peru: Hague status and issuing offices</a></li>
+    <li><a href="/apostille-for-colombia/">Sending a U.S. document to Colombia</a></li>
+    <li><a href="/apostille-for-chile/">Sending a U.S. document to Chile</a></li>
+    <li><a href="/diploma-transcript-apostille/">Diploma and transcript apostille</a></li>
+    <li><a href="/which-apostille-office/">Which apostille office do I need?</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.pew} target="_blank" rel="noopener">Consulate General of Peru in Washington, D.C.: Apostille and legalizations</a></li>
+    <li><a href={S.peg} target="_blank" rel="noopener">Gob.pe: Centers for apostilling documents in Washington, D.C. (Consulate General of Peru)</a></li>
+    <li><a href={S.pea} target="_blank" rel="noopener">Gob.pe, Ministry of Foreign Affairs: Legalize foreign academic documents for use in Peru</a></li>
+    <li><a href={S.status} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+  </ul>
+  <p>Peruvian pages and HCCH status table checked December 21, 2026.</p>
+</Base>
