@@ -1,0 +1,84 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Sending a U.S. document to Argentina: Hague apostille, no Argentine consulate step';
+const description = 'The Argentine Consulate General in Miami says that for an official or notarized document issued in the United States to be valid in Argentina it must have the Hague apostille, and that documents with the apostille do not require any legalization or later procedure to be valid in Argentina. Checked December 22, 2026.';
+const S = {
+  mia: 'https://cmiam.cancilleria.gob.ar/es/apostilla-en-documentos-emitidos-en-estados-unidos-0',
+  atl: 'https://catla.cancilleria.gob.ar/en/apostille',
+  chi: 'https://cchic.cancilleria.gob.ar/en/node/25311',
+  res: 'https://www.argentina.gob.ar/servicio/obtener-una-residencia-temporaria-como-trabajador-migrante',
+  perm: 'https://www.argentina.gob.ar/servicio/radicaciones-residencia-permanente',
+  status: 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-for-argentina/', dateModified: '2026-12-22', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Does a U.S. document need an apostille for Argentina?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. The Argentine Consulate General in Miami says that for an official or notarized document issued in the United States to be valid in Argentina, it must have the Hague apostille. The Consulate General in Atlanta says public documents and notarized documents must have the Hague apostille in order to be valid in Argentina.' } },
+    { '@type': 'Question', name: 'Does an apostilled U.S. document need to go to an Argentine consulate?', acceptedAnswer: { '@type': 'Answer', text: 'No. The Consulate General in Miami says documents with the apostille do not require any legalization or later procedure to be valid in Argentina, and that the consulate does not issue the apostille. The Consulate General in Chicago says that once a document is apostilled, it does not need to be sent to the consulate for validation.' } },
+    { '@type': 'Question', name: 'Does a U.S. document in English need a Spanish translation for Argentina?', acceptedAnswer: { '@type': 'Answer', text: 'For residence applications, yes. Argentina’s residence pages say that documentation issued in a foreign language must be translated into Spanish by a national public translator (traductor público nacional) and legalized by the Colegio de Traductores.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-22">
+  <h1>Apostille for a U.S. document going to Argentina</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Get a U.S. apostille. The Argentine Consulate General in Miami says that for an official or notarized document issued in the United States to be valid in Argentina, it must have the Hague apostille, and that documents with the apostille do not require any legalization or later procedure to be valid in Argentina.<Src href={S.mia} /> The consulate does not issue the apostille.<Src href={S.mia} /></p></div>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li><strong>Ask the Argentine office that will receive the document what it needs</strong>, including whether it wants a Spanish translation.</li>
+    <li><strong>Get the document in the form the U.S. office accepts.</strong> See <a href="/birth-certificate-apostille/">birth certificate apostille</a>, <a href="/marriage-certificate-apostille/">marriage certificate apostille</a>, <a href="/diploma-transcript-apostille/">diploma and transcript apostille</a> and <a href="/criminal-background-check-apostille/">criminal background check apostille</a>.</li>
+    <li><strong>If the document is notarized, check the notary’s wording.</strong> The Consulate General in Atlanta gives an example of the acknowledgment wording a notary should include, with the notary’s seal, signature and printed, typed or stamped name.<Src href={S.atl} /></li>
+    <li><strong>Get the apostille from the U.S. authority.</strong> Miami says a document issued by U.S. federal authorities goes to the U.S. Department of State, Office of Authentications, and gives the Florida Department of State for documents issued by Florida authorities or notarized by a notary registered in Florida.<Src href={S.mia} /> Use the <a href="/which-apostille-office/">office finder</a> or <a href="/apostille-offices-by-state/">apostille offices by state</a>.</li>
+    <li><strong>Keep the apostille attached</strong>, then submit the document in Argentina.</li>
+  </ol>
+
+  <h2>Keep the pages together</h2>
+  <p>The Consulate General in Atlanta warns: once the apostille is issued, do not detach the pages, as this will void the document.<Src href={S.atl} /> See also <a href="/can-you-remove-an-apostille/">can you remove an apostille</a>.</p>
+
+  <h2>Customs and commercial documents</h2>
+  <p>The Consulate General in Chicago says Argentina recognizes the validity of apostilled documents, except those that must be presented to customs or used in commercial operations, which require a specific, different procedure.<Src href={S.chi} /> If your document is for customs or a commercial transaction, ask the receiving Argentine office which procedure applies.</p>
+
+  <h2>Translation into Spanish</h2>
+  <p>Argentina’s pages for temporary residence as a migrant worker and for permanent residence say that all documentation issued abroad must have legalization by the Argentine consulate in the issuing country, or an apostille if the country has ratified the Hague Convention.<Src href={S.res} /><Src href={S.perm} /> They also say that documentation in a foreign language must be translated into Spanish by a national public translator (traductor público nacional) and legalized by the Colegio de Traductores.<Src href={S.res} /><Src href={S.perm} /> See <a href="/translation-apostille/">translations and apostilles</a>.</p>
+
+  <h2>Quick facts</h2>
+  <div class="tablewrap">
+    <table>
+      <tbody>
+        <tr><th scope="row">Argentina in the Hague Apostille Convention</th><td>In force since February 18, 1988<Src href={S.status} /></td></tr>
+        <tr><th scope="row">U.S. in the Convention</th><td>Since October 15, 1981<Src href={S.status} /></td></tr>
+        <tr><th scope="row">U.S. official or notarized documents for Argentina</th><td>Must have the Hague apostille<Src href={S.mia} /></td></tr>
+        <tr><th scope="row">After the apostille</th><td>No legalization or later procedure needed<Src href={S.mia} /></td></tr>
+        <tr><th scope="row">Exception named by the Chicago consulate</th><td>Documents for customs or commercial operations<Src href={S.chi} /></td></tr>
+        <tr><th scope="row">Foreign-language documents for residence</th><td>Spanish translation by a national public translator, legalized by the Colegio de Traductores<Src href={S.perm} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>For Argentina’s own apostille authorities (for Argentine documents going abroad), see the <a href="/apostille-countries/argentina/">Argentina country page</a>.</p>
+
+  <HelpCTA />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/apostille-countries/argentina/">Apostille for Argentina: Hague status and issuing offices</a></li>
+    <li><a href="/apostille-for-chile/">Sending a U.S. document to Chile</a></li>
+    <li><a href="/apostille-for-colombia/">Sending a U.S. document to Colombia</a></li>
+    <li><a href="/apostille-for-brazil/">Sending a U.S. document to Brazil</a></li>
+    <li><a href="/translation-apostille/">Translations and apostilles</a></li>
+    <li><a href="/which-apostille-office/">Which apostille office do I need?</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.mia} target="_blank" rel="noopener">Argentine Consulate General in Miami: Apostille on documents issued in the United States</a></li>
+    <li><a href={S.atl} target="_blank" rel="noopener">Argentine Consulate General in Atlanta: Apostille</a></li>
+    <li><a href={S.chi} target="_blank" rel="noopener">Argentine Consulate General in Chicago: Legalización por Apostilla</a></li>
+    <li><a href={S.res} target="_blank" rel="noopener">Argentina.gob.ar: Temporary residence as a migrant worker</a></li>
+    <li><a href={S.perm} target="_blank" rel="noopener">Argentina.gob.ar: Permanent residence</a></li>
+    <li><a href={S.status} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+  </ul>
+  <p>Argentine pages and HCCH status table checked December 22, 2026.</p>
+</Base>

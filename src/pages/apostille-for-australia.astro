@@ -1,0 +1,83 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Sending a U.S. document to Australia: apostille from the issuing country, if the recipient asks';
+const description = 'Australia’s Attorney-General’s Department says that if you need an apostille on a foreign public document for use in Australia, you contact the relevant authorities of the country in which the document was issued, and that you should always ask the receiving authority in Australia what it needs, because in many cases Australian recipients may accept foreign documents without an apostille. Checked December 22, 2026.';
+const S = {
+  agd: 'https://www.ag.gov.au/international-relations/private-international-law/apostilles',
+  smar: 'https://www.smartraveller.gov.au/consular-services/notarial-services/documents',
+  home: 'https://immi.homeaffairs.gov.au/help-text/evidence/Pages/et-h0008.aspx',
+  pass: 'https://www.passports.gov.au/english-translations-foreign-documents',
+  status: 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-for-australia/', dateModified: '2026-12-22', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Where do I get an apostille for a U.S. document that will be used in Australia?', acceptedAnswer: { '@type': 'Answer', text: 'In the United States. Australia’s Attorney-General’s Department says that if you need an apostille on a foreign public document for use in Australia, you should contact the relevant authorities of the country in which the document was issued, and points to the authorities listed on the Apostille Section of the Hague Conference website or the embassy or consulate of that country. DFAT’s Smartraveller site says DFAT can only legalise Australian public documents, and that for documents from another country you need to contact the authority in that country.' } },
+    { '@type': 'Question', name: 'Does Australia always require an apostille on a foreign document?', acceptedAnswer: { '@type': 'Answer', text: 'No. The Attorney-General’s Department says you should always ask the receiving authority in Australia what it needs from you, and that in many cases Australian recipients may be able to accept foreign documents without an apostille or formal legalisation. In some cases there may also be specific requirements, for example that documents need to be recently issued within a certain timeframe, or in a specific hard copy or electronic format.' } },
+    { '@type': 'Question', name: 'Does a document that is not in English need a translation for Australia?', acceptedAnswer: { '@type': 'Answer', text: 'It depends on the receiving office. For example, the Department of Home Affairs asks for an English translation of documents that are not in English when they are used as evidence of a change of name: in Australia, from a NAATI-certified translator, while translators outside Australia do not have to be accredited but should include their full name, address and telephone number, and qualifications and experience. The Australian Passport Office says documents that are not in English need to be translated in full and stamped by an accredited translator before they are shown to it.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-22">
+  <h1>Apostille for a U.S. document going to Australia</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Ask the Australian organisation that wants the document whether it needs an apostille. Australia’s Attorney-General’s Department says you should always ask the receiving authority in Australia what it needs, and that in many cases Australian recipients may be able to accept foreign documents without an apostille or formal legalisation.<Src href={S.agd} /> If an apostille is needed on a foreign public document for use in Australia, the department says to contact the relevant authorities of the country in which the document was issued,<Src href={S.agd} /> which for a U.S. document means the U.S. apostille office for that document.</p></div>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li><strong>Ask the Australian recipient what it needs.</strong> The Attorney-General’s Department says that in some cases there may be specific requirements, for example that documents need to be recently issued within a certain timeframe, or a specific hard copy or electronic format.<Src href={S.agd} /></li>
+    <li><strong>If an apostille is required, get the document in the form the U.S. office accepts.</strong> See <a href="/birth-certificate-apostille/">birth certificate apostille</a>, <a href="/marriage-certificate-apostille/">marriage certificate apostille</a>, <a href="/criminal-background-check-apostille/">criminal background check apostille</a> and <a href="/diploma-transcript-apostille/">diploma and transcript apostille</a>.</li>
+    <li><strong>Get the apostille from the U.S. authority for that document</strong>: the state that issued or notarized it, or the U.S. Department of State for federal documents. Use the <a href="/which-apostille-office/">office finder</a> or <a href="/apostille-offices-by-state/">apostille offices by state</a>.</li>
+    <li><strong>Check whether a translation is needed</strong> (see below), then send the document to the Australian recipient.</li>
+  </ol>
+
+  <h2>Australia does not apostille foreign documents</h2>
+  <p>DFAT’s Smartraveller site says DFAT is the Australian legalisation authority and no one else in Australia can legalise documents, but that DFAT can only legalise Australian public documents; if you have documents from another country, you will need to contact the authority in that country.<Src href={S.smar} /> The Attorney-General’s Department likewise says DFAT is responsible for legalising Australian public documents and affixing Australian apostilles to be used overseas.<Src href={S.agd} /></p>
+  <p>The Attorney-General’s Department explains that an apostille is a standardised certificate used between countries party to the Hague Apostille Convention, and that when validly issued it authenticates the origin of a public document. It notes that the Convention is implemented in Australia through the Foreign Evidence Act 1994 (Cth).<Src href={S.agd} /></p>
+
+  <h2>Translations for Australian offices</h2>
+  <p>Translation rules depend on the Australian office. Two official examples:</p>
+  <ul>
+    <li><strong>Department of Home Affairs, evidence of a change of name:</strong> an English translation is needed for all documents that are not in English, provided together with the original document. In Australia, use a translator certified by NAATI, and each translation should include the NAATI-certified translator’s stamp. Translators outside Australia do not have to be accredited, but each translation should include the translator’s full name, address and telephone number, and qualifications and experience in the language, with all translator details in English.<Src href={S.home} /></li>
+    <li><strong>Australian Passport Office:</strong> documents that are not in English need to be translated in full and stamped by an accredited translator before they are shown to the office. If you are overseas, the office says to contact your nearest Australian embassy or consulate, which will give you a list of approved translation services in your country.<Src href={S.pass} /></li>
+  </ul>
+  <p>Because many U.S. documents are in English, a translation is often not needed, but check with the office receiving the document. See <a href="/translation-apostille/">translations and apostilles</a>.</p>
+
+  <h2>Quick facts</h2>
+  <div class="tablewrap">
+    <table>
+      <tbody>
+        <tr><th scope="row">Australia in the Hague Apostille Convention</th><td>In force since March 16, 1995<Src href={S.status} /></td></tr>
+        <tr><th scope="row">U.S. in the Convention</th><td>Since October 15, 1981<Src href={S.status} /></td></tr>
+        <tr><th scope="row">Apostille on a foreign document for use in Australia</th><td>From the authorities of the country that issued the document<Src href={S.agd} /></td></tr>
+        <tr><th scope="row">Is an apostille always needed?</th><td>No; in many cases Australian recipients may accept foreign documents without one<Src href={S.agd} /></td></tr>
+        <tr><th scope="row">DFAT and foreign documents</th><td>DFAT can only legalise Australian public documents<Src href={S.smar} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>For Australia’s own apostille authorities (for Australian documents going abroad), see the <a href="/apostille-countries/australia/">Australia country page</a>.</p>
+
+  <HelpCTA />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/apostille-countries/australia/">Apostille for Australia: Hague status and issuing offices</a></li>
+    <li><a href="/apostille-for-united-kingdom/">Sending a U.S. document to the United Kingdom</a></li>
+    <li><a href="/apostille-for-canada/">Sending a U.S. document to Canada</a></li>
+    <li><a href="/apostille-for-singapore/">Sending a U.S. document to Singapore</a></li>
+    <li><a href="/translation-apostille/">Translations and apostilles</a></li>
+    <li><a href="/which-apostille-office/">Which apostille office do I need?</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.agd} target="_blank" rel="noopener">Attorney-General’s Department (Australia): Apostilles</a></li>
+    <li><a href={S.smar} target="_blank" rel="noopener">Smartraveller (DFAT): Documents we can legalise</a></li>
+    <li><a href={S.home} target="_blank" rel="noopener">Department of Home Affairs: Change of name, evidence of</a></li>
+    <li><a href={S.pass} target="_blank" rel="noopener">Australian Passport Office: Interpreting and translation</a></li>
+    <li><a href={S.status} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+  </ul>
+  <p>Australian pages and HCCH status table checked December 22, 2026.</p>
+</Base>

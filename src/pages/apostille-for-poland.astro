@@ -1,0 +1,79 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Sending a U.S. document to Poland: apostille from the U.S. office, no consulate step';
+const description = 'Poland’s embassy site in the U.S. says an apostille certifies the authenticity of the signature and seal of a foreign official so a foreign official document can be used in Poland, and that because both Poland and the USA are parties to the Hague Convention, it is enough to obtain the apostille at a local office to use a document from the USA in Poland. Checked December 22, 2026.';
+const S = {
+  pl: 'https://www.gov.pl/web/usa-en/apostille',
+  mar: 'https://www.gov.pl/web/usa/transkrypcja-zagranicznego-aktu-malzenstwa',
+  status: 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-for-poland/', dateModified: '2026-12-22', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Does a U.S. document need an apostille for Poland?', acceptedAnswer: { '@type': 'Answer', text: 'Poland’s embassy site in the U.S. describes an apostille as a certification that the document was issued by a proper office, confirming the authenticity of the signature and stamp or seal of a foreign official, which allows a foreign official document to be used in Poland. It says that both Poland and the USA are parties to the Hague Convention of 5 October 1961, which means it is enough to obtain the apostille at a local office to use a document from the USA in Poland.' } },
+    { '@type': 'Question', name: 'Does a Polish consulate apostille or legalize a U.S. document?', acceptedAnswer: { '@type': 'Answer', text: 'No. Poland’s embassy site in the U.S. says the apostille is issued by the Office of the Secretary of State, the Department of State or the Department of Licensing, and that the consul is not engaged in any way in obtaining the apostille.' } },
+    { '@type': 'Question', name: 'Does a U.S. marriage certificate need a Polish translation to be registered in Poland?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. Poland’s embassy site in the U.S. says documents drawn up in a foreign language must be submitted with an official translation into Polish, made by any translator whose accuracy is confirmed by the consul, by a sworn translator entered on the list kept by the Minister of Justice, or by a sworn translator authorized to make such translations in EU or EEA member states. It adds that the translation obligation applies to marriage certificates, but there is no obligation to translate the apostille clause.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-22">
+  <h1>Apostille for a U.S. document going to Poland</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Get the apostille from the U.S. office for your document. Poland’s embassy site in the U.S. says an apostille certifies the authenticity of the signature and stamp or seal of a foreign official, which allows you to use a foreign official document in Poland, and that because both Poland and the USA are parties to the Hague Convention, it is enough to obtain the apostille at a local office to use a document from the USA in Poland.<Src href={S.pl} /> The consul is not engaged in any way in obtaining the apostille.<Src href={S.pl} /></p></div>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li><strong>Ask the Polish office that will receive the document what it needs</strong>, including whether it wants a Polish translation. For registering a foreign marriage certificate, a translation is required (see below).</li>
+    <li><strong>Get the document in the form the U.S. office accepts.</strong> See <a href="/birth-certificate-apostille/">birth certificate apostille</a>, <a href="/marriage-certificate-apostille/">marriage certificate apostille</a>, <a href="/diploma-transcript-apostille/">diploma and transcript apostille</a> and <a href="/power-of-attorney-apostille/">power of attorney apostille</a>.</li>
+    <li><strong>Get the apostille in the U.S.</strong> The embassy site says the apostille is issued by the Office of the Secretary of State, the Department of State or the Department of Licensing.<Src href={S.pl} /> Use the <a href="/which-apostille-office/">office finder</a> or <a href="/apostille-offices-by-state/">apostille offices by state</a>.</li>
+    <li><strong>Arrange a Polish translation if the receiving office needs one</strong>, then submit the apostilled document in Poland.</li>
+  </ol>
+
+  <h2>Registering a U.S. marriage certificate in Poland: translation rules</h2>
+  <p>Poland’s embassy site in the U.S. explains how to register (transcribe) a foreign marriage certificate in a Polish civil registry, including through a Polish consular office. Documents drawn up in a foreign language must be submitted with an official translation into Polish made by one of the following:<Src href={S.mar} /></p>
+  <ul>
+    <li>any translator, whose translation is then confirmed as accurate by the consul;<Src href={S.mar} /></li>
+    <li>a sworn translator entered on the list kept by the Minister of Justice;<Src href={S.mar} /></li>
+    <li>a sworn translator authorized to make such translations in the member states of the European Union or the European Economic Area.<Src href={S.mar} /></li>
+  </ul>
+  <p>The site adds that the translation obligation applies to marriage certificates, but there is <strong>no obligation to translate the apostille clause</strong>.<Src href={S.mar} /> See <a href="/translation-apostille/">translations and apostilles</a>.</p>
+
+  <h2>Documents from other EU countries</h2>
+  <p>The embassy site notes that since February 16, 2019, Regulation (EU) 2016/1191 makes attaching an apostille to certain kinds of documents unnecessary, and that authorities of EU member states cannot require an apostille when the document presented was issued in another EU member state and is covered by the regulation. The listed documents relate to birth, life, death, name, marriage, divorce, parentage, adoption, residence, citizenship and criminal record.<Src href={S.pl} /> This EU simplification does not apply to documents issued in the United States.</p>
+
+  <h2>Quick facts</h2>
+  <div class="tablewrap">
+    <table>
+      <tbody>
+        <tr><th scope="row">Poland in the Hague Apostille Convention</th><td>In force since August 14, 2005<Src href={S.status} /></td></tr>
+        <tr><th scope="row">U.S. in the Convention</th><td>Since October 15, 1981<Src href={S.status} /></td></tr>
+        <tr><th scope="row">U.S. documents for Poland</th><td>Apostille from a local U.S. office is enough<Src href={S.pl} /></td></tr>
+        <tr><th scope="row">Polish consul’s role</th><td>Not engaged in obtaining the apostille<Src href={S.pl} /></td></tr>
+        <tr><th scope="row">Foreign marriage certificate for registration</th><td>Official Polish translation required; apostille clause need not be translated<Src href={S.mar} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>For Poland’s own apostille authorities (for Polish documents going abroad), see the <a href="/apostille-countries/poland/">Poland country page</a>.</p>
+
+  <HelpCTA />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/apostille-countries/poland/">Apostille for Poland: Hague status and issuing offices</a></li>
+    <li><a href="/apostille-for-germany/">Sending a U.S. document to Germany</a></li>
+    <li><a href="/apostille-for-austria/">Sending a U.S. document to Austria</a></li>
+    <li><a href="/marriage-certificate-apostille/">Marriage certificate apostille</a></li>
+    <li><a href="/translation-apostille/">Translations and apostilles</a></li>
+    <li><a href="/which-apostille-office/">Which apostille office do I need?</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.pl} target="_blank" rel="noopener">Poland in the USA (gov.pl): Apostille</a></li>
+    <li><a href={S.mar} target="_blank" rel="noopener">Poland in the USA (gov.pl): Registering a foreign marriage certificate in a Polish civil registry</a></li>
+    <li><a href={S.status} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+  </ul>
+  <p>Polish pages and HCCH status table checked December 22, 2026.</p>
+</Base>

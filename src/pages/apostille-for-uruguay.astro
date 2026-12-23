@@ -1,0 +1,83 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Sending a U.S. document to Uruguay: apostille for civil status, criminal record and study documents';
+const description = 'Uruguay’s Ministry of Foreign Affairs says that, to complete residence procedures in Uruguay, civil status records (birth, marriage, death), criminal or judicial record certificates and study certificates must be apostilled, and that a criminal record certificate not in Spanish must be translated by a Uruguayan public translator. Checked December 22, 2026.';
+const S = {
+  before: 'https://www.gub.uy/ministerio-relaciones-exteriores/comunicacion/publicaciones/antes-de-viajar-uruguay',
+  tram: 'https://www.gub.uy/tramites/apostilla-yo-legalizacion-documentos-publicos-uruguayos-extranjeros-produzcan-efectos-exterior-republica',
+  status: 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-for-uruguay/', dateModified: '2026-12-22', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Does a U.S. document need an apostille for Uruguay?', acceptedAnswer: { '@type': 'Answer', text: 'For residence procedures, yes, for the documents Uruguay lists. Uruguay’s Ministry of Foreign Affairs says that to carry out the procedures needed for residence in Uruguay it is advisable to obtain documents from the country of origin in advance, and that civil status records (birth, marriage, death), criminal or judicial record certificates and study certificates must be apostilled. It describes the apostille as an internationally valid system that replaces consular legalization by applying a stamp to a public document of one country certifying its authenticity in another.' } },
+    { '@type': 'Question', name: 'What if a document comes from a country that is not in the Hague Apostille Convention?', acceptedAnswer: { '@type': 'Answer', text: 'Uruguay’s Ministry of Foreign Affairs says any document issued abroad by a country that is not a member of the Hague Apostille Convention must be legalized to be valid in Uruguay. The legalization has three steps: legalization before the foreign ministry of the issuing country, legalization before the Uruguayan consulate there, and legalization before Uruguay’s Ministry of Foreign Affairs. The United States is a party to the Convention, so U.S. documents follow the apostille route.' } },
+    { '@type': 'Question', name: 'Does a criminal record certificate need a Spanish translation for Uruguay?', acceptedAnswer: { '@type': 'Answer', text: 'If it is not in Spanish, yes. Uruguay’s Ministry of Foreign Affairs says that once the criminal or judicial record certificate is obtained from the country of origin and from countries where the person lived for the last five years, it must be legalized or apostilled, and that if it is not in Spanish it must be translated by a Uruguayan public translator.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-22">
+  <h1>Apostille for a U.S. document going to Uruguay</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Get a U.S. apostille on the documents Uruguay lists. Uruguay’s Ministry of Foreign Affairs says that, to carry out the procedures needed for residence in Uruguay, it is advisable to obtain documents from the country of origin in advance, and that civil status records (birth, marriage, death), criminal or judicial record certificates and study certificates must be apostilled.<Src href={S.before} /> It describes the apostille as an internationally valid system that replaces consular legalization.<Src href={S.before} /></p></div>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li><strong>Check which documents the Uruguayan procedure needs.</strong> For residence, the ministry lists civil status records, criminal or judicial record certificates and study certificates.<Src href={S.before} /></li>
+    <li><strong>Get each document in the form the U.S. office accepts.</strong> See <a href="/birth-certificate-apostille/">birth certificate apostille</a>, <a href="/marriage-certificate-apostille/">marriage certificate apostille</a>, <a href="/death-certificate-apostille/">death certificate apostille</a>, <a href="/criminal-background-check-apostille/">criminal background check apostille</a> and <a href="/diploma-transcript-apostille/">diploma and transcript apostille</a>.</li>
+    <li><strong>Get the apostille from the U.S. authority for that document</strong>: the state that issued or notarized it, or the U.S. Department of State for federal documents. Use the <a href="/which-apostille-office/">office finder</a> or <a href="/apostille-offices-by-state/">apostille offices by state</a>.</li>
+    <li><strong>Arrange a Spanish translation if needed.</strong> A criminal record certificate that is not in Spanish must be translated by a Uruguayan public translator.<Src href={S.before} /></li>
+    <li><strong>Present the apostilled documents in Uruguay.</strong></li>
+  </ol>
+
+  <h2>Documents for residence in Uruguay</h2>
+  <ul>
+    <li><strong>Civil status records:</strong> you may need birth, marriage or death records; once the record is obtained in the country of origin, the document must be legalized or apostilled.<Src href={S.before} /></li>
+    <li><strong>Criminal or judicial record certificates:</strong> the ministry asks for the certificate from the country of origin and from countries where the person has lived for the last five years; once obtained, they must be legalized or apostilled.<Src href={S.before} /></li>
+    <li><strong>Identity document or passport:</strong> these are required to enter the country and are essential for procedures in Uruguay, such as residence, and they are the only documents that do not require legalization or an apostille.<Src href={S.before} /></li>
+  </ul>
+
+  <h2>When consular legalization applies instead</h2>
+  <p>The ministry says any document issued abroad by a country that is not a member of the Hague Apostille Convention must be legalized to be valid in Uruguay, in three steps: legalization before the foreign ministry of the issuing country, legalization before the Uruguayan consulate there, and legalization before Uruguay’s Ministry of Foreign Affairs.<Src href={S.before} /></p>
+  <p>The ministry’s apostille and legalization procedure page describes legalization as authenticating the signature of the Uruguayan consular agent who legalized the document in the country of origin so that it is valid in Uruguay, and says that for legalizations of documents coming from abroad, the originals must be presented, without alterations or tears, with the intervention of the corresponding Uruguayan consulate.<Src href={S.tram} /> The United States is a party to the Convention,<Src href={S.status} /> so U.S. documents use the apostille instead.</p>
+
+  <h2>Translation</h2>
+  <p>If a criminal or judicial record certificate is not in Spanish, the ministry says it must be translated by a Uruguayan public translator.<Src href={S.before} /> See <a href="/translation-apostille/">translations and apostilles</a>.</p>
+
+  <h2>Quick facts</h2>
+  <div class="tablewrap">
+    <table>
+      <tbody>
+        <tr><th scope="row">Uruguay in the Hague Apostille Convention</th><td>In force since October 14, 2012<Src href={S.status} /></td></tr>
+        <tr><th scope="row">U.S. in the Convention</th><td>Since October 15, 1981<Src href={S.status} /></td></tr>
+        <tr><th scope="row">Civil status, criminal record and study documents for residence</th><td>Must be apostilled<Src href={S.before} /></td></tr>
+        <tr><th scope="row">Identity document or passport</th><td>No legalization or apostille required<Src href={S.before} /></td></tr>
+        <tr><th scope="row">Criminal record certificate not in Spanish</th><td>Translation by a Uruguayan public translator<Src href={S.before} /></td></tr>
+        <tr><th scope="row">Documents from non-Convention countries</th><td>Three-step legalization ending at Uruguay’s Ministry of Foreign Affairs<Src href={S.before} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>For Uruguay’s own apostille authorities (for Uruguayan documents going abroad), see the <a href="/apostille-countries/uruguay/">Uruguay country page</a>.</p>
+
+  <HelpCTA />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/apostille-countries/uruguay/">Apostille for Uruguay: Hague status and issuing offices</a></li>
+    <li><a href="/apostille-for-argentina/">Sending a U.S. document to Argentina</a></li>
+    <li><a href="/apostille-for-brazil/">Sending a U.S. document to Brazil</a></li>
+    <li><a href="/apostille-for-chile/">Sending a U.S. document to Chile</a></li>
+    <li><a href="/translation-apostille/">Translations and apostilles</a></li>
+    <li><a href="/which-apostille-office/">Which apostille office do I need?</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.before} target="_blank" rel="noopener">Uruguay Ministry of Foreign Affairs: Before traveling to Uruguay</a></li>
+    <li><a href={S.tram} target="_blank" rel="noopener">Gub.uy: Apostille and/or legalization of Uruguayan or foreign public documents</a></li>
+    <li><a href={S.status} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+  </ul>
+  <p>Uruguayan pages and HCCH status table checked December 22, 2026.</p>
+</Base>

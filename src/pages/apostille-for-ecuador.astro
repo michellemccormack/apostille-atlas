@@ -1,0 +1,82 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Sending a U.S. document to Ecuador: apostille required from Hague countries, and translation rules';
+const description = 'Ecuador’s civil registry says that for a foreigner’s identity card, a birth or marriage certificate must be duly apostilled or legalized and translated, and that if the issuing country is party to the Hague Convention the document must be apostilled. A translation made abroad must also be apostilled or legalized; a translation made in Ecuador needs a notary’s recognition of the translator’s signature. Checked December 22, 2026.';
+const S = {
+  rc: 'https://www.gob.ec/dgrcic/tramites/emision-cedula-identidad-primera-vez-renovacion-extranjeros',
+  status: 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-for-ecuador/', dateModified: '2026-12-22', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Does a U.S. document need an apostille for Ecuador?', acceptedAnswer: { '@type': 'Answer', text: 'For an Ecuadorian identity card for foreigners, yes. Ecuador’s civil registry (Dirección General de Registro Civil, Identificación y Cedulación) says the birth or marriage certificate, or equivalent document, must be duly apostilled or legalized and translated, as applicable, and that if the issuing country is party to the Hague Convention, the document must be apostilled. The United States is a party to the Convention.' } },
+    { '@type': 'Question', name: 'Does a translation of a foreign document for Ecuador need an apostille?', acceptedAnswer: { '@type': 'Answer', text: 'If the translation is made abroad, yes. The civil registry says that if the translation is done abroad, it must also be apostilled or legalized, and that if the translation is made in Ecuadorian territory, the document must be presented with a notary’s recognition of the translator’s signature.' } },
+    { '@type': 'Question', name: 'Do foreign school documents need an apostille for an Ecuadorian identity card?', acceptedAnswer: { '@type': 'Answer', text: 'The civil registry lists basic education or high school (bachillerato) documents as apostilled or legalized (at Ecuadorian consulates in the country of origin), and says that if they are in another language they must be legally translated, with the same translation rules: a translation made abroad must also be apostilled or legalized, and one made in Ecuador needs a notary’s recognition of the translator’s signature.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-22">
+  <h1>Apostille for a U.S. document going to Ecuador</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Get a U.S. apostille. For a foreigner’s Ecuadorian identity card, Ecuador’s civil registry says the birth or marriage certificate, or equivalent document, must be duly apostilled or legalized and translated, as applicable, and that if the issuing country is party to the Hague Convention, the document must be apostilled.<Src href={S.rc} /> The United States is a party to the Convention.<Src href={S.status} /></p></div>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li><strong>Ask the Ecuadorian office that will receive the document what it needs</strong>, and check its own requirements for translation.</li>
+    <li><strong>Get the document in the form the U.S. office accepts.</strong> See <a href="/birth-certificate-apostille/">birth certificate apostille</a>, <a href="/marriage-certificate-apostille/">marriage certificate apostille</a> and <a href="/diploma-transcript-apostille/">diploma and transcript apostille</a>.</li>
+    <li><strong>Get the apostille from the U.S. authority for that document</strong>: the state that issued or notarized it, or the U.S. Department of State for federal documents. Use the <a href="/which-apostille-office/">office finder</a> or <a href="/apostille-offices-by-state/">apostille offices by state</a>.</li>
+    <li><strong>Arrange the Spanish translation</strong> and make sure the translation meets Ecuador’s rule for where it was made (see below).</li>
+    <li><strong>Present the documents in Ecuador.</strong></li>
+  </ol>
+
+  <h2>What Ecuador’s civil registry asks foreigners for</h2>
+  <p>For issuing an identity card for the first time, or renewing one, to foreigners, the civil registry lists:<Src href={S.rc} /></p>
+  <ul>
+    <li><strong>Birth or marriage certificate:</strong> the certificate, or equivalent document, duly apostilled or legalized and translated, as applicable. If the issuing country is party to the Hague Convention, the document must be apostilled.<Src href={S.rc} /></li>
+    <li><strong>Education:</strong> basic education or high school (bachillerato) documents, apostilled or legalized (at Ecuadorian consulates in the country of origin); if in another language, they must be legally translated.<Src href={S.rc} /></li>
+    <li><strong>Profession:</strong> a university degree is registered according to university or technical institute studies recognized as third level by SENESCYT.<Src href={S.rc} /></li>
+  </ul>
+
+  <h2>Translation rules</h2>
+  <p>The civil registry gives the same translation rule for the civil status documents and for the school documents:<Src href={S.rc} /></p>
+  <ul>
+    <li><strong>Translation made abroad:</strong> it must also be apostilled or legalized.<Src href={S.rc} /></li>
+    <li><strong>Translation made in Ecuador:</strong> present the document with a notary’s recognition of the translator’s signature.<Src href={S.rc} /></li>
+  </ul>
+  <p>See <a href="/translation-apostille/">translations and apostilles</a>.</p>
+
+  <h2>Quick facts</h2>
+  <div class="tablewrap">
+    <table>
+      <tbody>
+        <tr><th scope="row">Ecuador in the Hague Apostille Convention</th><td>In force since April 2, 2005<Src href={S.status} /></td></tr>
+        <tr><th scope="row">U.S. in the Convention</th><td>Since October 15, 1981<Src href={S.status} /></td></tr>
+        <tr><th scope="row">Foreign birth or marriage certificate from a Hague country</th><td>Must be apostilled (identity card for foreigners)<Src href={S.rc} /></td></tr>
+        <tr><th scope="row">Translation made abroad</th><td>Must also be apostilled or legalized<Src href={S.rc} /></td></tr>
+        <tr><th scope="row">Translation made in Ecuador</th><td>Notary’s recognition of the translator’s signature<Src href={S.rc} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>For Ecuador’s own apostille authorities (for Ecuadorian documents going abroad), see the <a href="/apostille-countries/ecuador/">Ecuador country page</a>.</p>
+
+  <HelpCTA />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/apostille-countries/ecuador/">Apostille for Ecuador: Hague status and issuing offices</a></li>
+    <li><a href="/apostille-for-colombia/">Sending a U.S. document to Colombia</a></li>
+    <li><a href="/apostille-for-peru/">Sending a U.S. document to Peru</a></li>
+    <li><a href="/apostille-for-argentina/">Sending a U.S. document to Argentina</a></li>
+    <li><a href="/translation-apostille/">Translations and apostilles</a></li>
+    <li><a href="/which-apostille-office/">Which apostille office do I need?</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.rc} target="_blank" rel="noopener">Gob.ec: Issuing or renewing an identity card for foreigners (Registro Civil)</a></li>
+    <li><a href={S.status} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+  </ul>
+  <p>Ecuadorian page and HCCH status table checked December 22, 2026.</p>
+</Base>

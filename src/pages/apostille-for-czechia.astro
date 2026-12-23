@@ -1,0 +1,84 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Sending a U.S. document to Czechia: apostille first, then a Czech translation';
+const description = 'The Czech Embassy in Washington says that since March 16, 1999, U.S. documents certified with a Hague apostille are entitled to recognition in the Czech Republic and no legalization by the Czech consulate is required, and that a U.S. public document submitted in administrative proceedings before a Czech public authority must have an apostille and then an official translation into Czech. Checked December 22, 2026.';
+const S = {
+  mfa: 'https://www.mzv.cz/jnp/cz/cestujeme/overovani_listin/postup_pri_overovani_cizozemskych_listin.html',
+  washen: 'https://mzv.gov.cz/washington/en/consular_information/verification/apostille.html',
+  washcz: 'https://www.mzv.cz/washington/cz/konzularni_informace/overovani/apostila.html',
+  ny: 'https://mzv.gov.cz/consulate.newyork/en/visa_and_consular_information/consular_information/legalization_of_documents/index_1.html',
+  status: 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-for-czechia/', dateModified: '2026-12-22', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Does a U.S. document need an apostille for Czechia?', acceptedAnswer: { '@type': 'Answer', text: 'Yes, when a Czech authority requires verification. The Czech Ministry of Foreign Affairs says documents issued by courts and authorities abroad that are public documents where they were issued are considered public documents in Czechia if they carry the prescribed verifications. For use in Czechia such a document must normally carry higher verification (superlegalization) by the Czech mission, but an exception applies to documents issued by authorities of a state that is party to the 1961 Hague Apostille Convention; if the issuing state is a party, the final verification is an apostille issued by the competent authority of that state. The Czech Consulate General in New York says a document issued in the United States that is to be submitted to an authority in the Czech Republic, for example a registry office, must be accompanied by an apostille.' } },
+    { '@type': 'Question', name: 'Does a U.S. document need legalization at a Czech embassy or consulate?', acceptedAnswer: { '@type': 'Answer', text: 'Not for the apostille. The Czech Embassy in Washington says that with certification by the Hague Convention apostille, U.S. documents are entitled to recognition in the Czech Republic and no legalization by the Czech consulate is required.' } },
+    { '@type': 'Question', name: 'Does a U.S. document need a Czech translation?', acceptedAnswer: { '@type': 'Answer', text: 'For administrative proceedings before a Czech public authority, yes. The Czech Embassy in Washington says such a document must have an apostille and then an official translation into Czech, and advises getting the apostille first and only then asking for a translation of the whole document, including the apostille. It says the translation must be verified by one of the Czech offices in the USA, the embassy or the consulates general. If the document goes to another institution, such as a bank, it advises asking that institution whether it will require an apostille and an official translation.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-22">
+  <h1>Apostille for a U.S. document going to Czechia</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Get a U.S. apostille, then, if the document goes to a Czech public authority, an official Czech translation of the whole document including the apostille. The Czech Embassy in Washington says that since the Czech Republic joined the Hague Convention, effective March 16, 1999, U.S. documents certified with the apostille are entitled to recognition in the Czech Republic and no legalization by the Czech consulate is required.<Src href={S.washen} /> For a U.S. public document submitted in administrative proceedings before a Czech public authority, the embassy says it must have an apostille and then an official translation into Czech.<Src href={S.washcz} /></p></div>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li><strong>Ask who will receive the document.</strong> The embassy distinguishes administrative proceedings before a Czech public authority, where an apostille and official Czech translation are required, from other institutions such as a bank, which you should ask whether they will require an apostille and an official translation.<Src href={S.washcz} /></li>
+    <li><strong>Get the document in the form the U.S. office accepts.</strong> See <a href="/birth-certificate-apostille/">birth certificate apostille</a>, <a href="/marriage-certificate-apostille/">marriage certificate apostille</a>, <a href="/criminal-background-check-apostille/">criminal background check apostille</a> and <a href="/power-of-attorney-apostille/">power of attorney apostille</a>.</li>
+    <li><strong>Get the apostille from the U.S. authority for that document.</strong> The Consulate General in New York says apostilles in individual U.S. states are usually issued by the Department of State or the Secretary of State.<Src href={S.ny} /> Use the <a href="/which-apostille-office/">office finder</a> or <a href="/apostille-offices-by-state/">apostille offices by state</a>.</li>
+    <li><strong>Then have the document translated into Czech</strong>, including the apostille, and have the translation verified if required (see below).</li>
+    <li><strong>Submit the apostilled, translated document in Czechia.</strong></li>
+  </ol>
+
+  <h2>How Czechia treats foreign public documents</h2>
+  <p>The Czech Ministry of Foreign Affairs says documents issued by courts and authorities abroad that count as public documents where they were issued are considered public documents in Czechia if they carry the prescribed verifications, under section 12 of Act No. 91/2012 on private international law. For use in Czechia, such a document must normally carry higher verification (superlegalization) by the Czech mission accredited for the issuing state.<Src href={S.mfa} /></p>
+  <p>The ministry lists two exceptions: documents issued by authorities of a state with which Czechia has a relevant bilateral treaty, and documents issued by authorities of a state that is party to the Hague Apostille Convention of October 5, 1961. If the issuing state is a party, the competent authority of that state carries out the final verification in the form of an apostille.<Src href={S.mfa} /> The United States is a party.<Src href={S.status} /></p>
+
+  <h2>Translation into Czech</h2>
+  <ul>
+    <li><strong>Order:</strong> get the apostille first, and only then ask for the translation of the whole document, including the apostille.<Src href={S.washcz} /></li>
+    <li><strong>Verification:</strong> the embassy says the translation must be verified by one of the Czech offices in the USA, the embassy or the consulates general; after that, the document has all the requirements for use in the Czech Republic.<Src href={S.washcz} /></li>
+    <li><strong>Who translates:</strong> you can arrange the translation through translators or do it yourself. All text on the document is translated, including the apostille and the text on stamps or seals; the printed name of the person who signed is given as in the original, and for illegible signatures “podpis nečitelný” (signature illegible) is written.<Src href={S.washcz} /></li>
+  </ul>
+  <p>See <a href="/translation-apostille/">translations and apostilles</a>.</p>
+
+  <h2>Quick facts</h2>
+  <div class="tablewrap">
+    <table>
+      <tbody>
+        <tr><th scope="row">Czechia in the Hague Apostille Convention</th><td>In force since March 16, 1999<Src href={S.status} /></td></tr>
+        <tr><th scope="row">U.S. in the Convention</th><td>Since October 15, 1981<Src href={S.status} /></td></tr>
+        <tr><th scope="row">Czech consular legalization of apostilled U.S. documents</th><td>Not required<Src href={S.washen} /></td></tr>
+        <tr><th scope="row">U.S. document for a Czech public authority</th><td>Apostille, then official translation into Czech<Src href={S.washcz} /></td></tr>
+        <tr><th scope="row">Translation order</th><td>Apostille first, then translate the whole document including the apostille<Src href={S.washcz} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>For Czechia’s own apostille authorities (for Czech documents going abroad), see the <a href="/apostille-countries/czechia/">Czechia country page</a>.</p>
+
+  <HelpCTA />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/apostille-countries/czechia/">Apostille for Czechia: Hague status and issuing offices</a></li>
+    <li><a href="/apostille-for-poland/">Sending a U.S. document to Poland</a></li>
+    <li><a href="/apostille-for-austria/">Sending a U.S. document to Austria</a></li>
+    <li><a href="/apostille-for-germany/">Sending a U.S. document to Germany</a></li>
+    <li><a href="/translation-apostille/">Translations and apostilles</a></li>
+    <li><a href="/which-apostille-office/">Which apostille office do I need?</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.mfa} target="_blank" rel="noopener">Czech Ministry of Foreign Affairs: Procedure for verifying foreign documents for use in the Czech Republic</a></li>
+    <li><a href={S.washen} target="_blank" rel="noopener">Embassy of the Czech Republic in Washington: Apostille</a></li>
+    <li><a href={S.washcz} target="_blank" rel="noopener">Embassy of the Czech Republic in Washington: Apostille certificates in the USA (Czech)</a></li>
+    <li><a href={S.ny} target="_blank" rel="noopener">Consulate General of the Czech Republic in New York: Apostille</a></li>
+    <li><a href={S.status} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+  </ul>
+  <p>Czech pages and HCCH status table checked December 22, 2026.</p>
+</Base>

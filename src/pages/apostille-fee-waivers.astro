@@ -1,0 +1,108 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Apostille fee waivers and reduced fees: vital records, adoption papers and school records';
+const description = 'Indiana charges $2 per authentication, but its request form lists Indiana birth and death certificates, adoption documents, student transcripts and diplomas, and documents prepared by the Secretary of State as exempt from the filing fee. Other states reduce fees for adoption documents, including Louisiana, New Jersey, Oklahoma, Texas, Missouri, Delaware and Utah. Checked December 22, 2026.';
+const S = {
+  inweb: 'https://www.in.gov/sos/business/apostilleauthentication/',
+  inform: 'https://forms.in.gov/Download.aspx?id=16676',
+  la: 'https://www.sos.la.gov/certifications/apostilles-authentications',
+  nj: 'https://www.njportal.com/dor/apostille',
+  ok: 'https://oklahoma.gov/sos/businesses/business-services/apostilles.html',
+  tx: 'https://www.sos.texas.gov/notary-and-apostille/request-an-apostille',
+  mo: 'https://www.sos.mo.gov/Business/Notary/notary/certify',
+  de: 'https://corp.delaware.gov/faqs/',
+  ut: 'https://authentications.utah.gov/process-from-home-page/',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-fee-waivers/', dateModified: '2026-12-22', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Which state does not charge an apostille fee for birth certificates, adoption documents or school records?', acceptedAnswer: { '@type': 'Answer', text: 'Indiana. The Indiana Secretary of State charges $2 per authentication, but its apostille page lists birth and death certificates, adoption documents, and student transcripts and diplomas as document types that do not require a filing fee. Its request form, State Form 56720, lists Indiana birth and death certificates, adoption documents, student transcripts and diplomas, and documents prepared by the Secretary of State as exempt from the filing fee.' } },
+    { '@type': 'Question', name: 'Which states charge less for adoption documents?', acceptedAnswer: { '@type': 'Answer', text: 'Among the states checked: Louisiana charges $20 per document, reduced to $10 if the content is related to an adoption; New Jersey charges $5 per adoption document with standard service, compared with $25 for non-adoption documents; Oklahoma charges $10 per apostille for international adoption proceedings, compared with $25; Texas charges $10 per document, up to $100 per child, for adoption proceedings; Missouri limits the fee for certain documents to $100 per child per adoption; Delaware discounts fees to $30 for any documents presented simultaneously for personal use such as an adoption; and Utah charges $5 per document for adoption paper authentication.' } },
+    { '@type': 'Question', name: 'Does a reduced fee change how the document must be prepared?', acceptedAnswer: { '@type': 'Answer', text: 'No. A waiver or reduction is about the fee only. Each state still requires the document in the form its office accepts, such as a certified copy of a vital record or a properly completed notarial certificate on a notarized document.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-22">
+  <h1>Apostille fee waivers and reduced fees</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Indiana is the state we found that waives its apostille fee for several everyday documents. Its fee is $2 per authentication, but birth and death certificates, adoption documents, and student transcripts and diplomas do not require a filing fee.<Src href={S.inweb} /> Several other states reduce the fee for adoption documents only, for example Louisiana ($10 instead of $20),<Src href={S.la} /> New Jersey ($5 instead of $25 with standard service)<Src href={S.nj} /> and Oklahoma ($10 instead of $25).<Src href={S.ok} /></p></div>
+
+  <h2>Indiana: no fee for vital records, adoption documents and school records</h2>
+  <p>The Indiana Secretary of State says the filing fee is $2 per authentication, and lists these document types as not requiring a filing fee:<Src href={S.inweb} /></p>
+  <ul>
+    <li>Birth and death certificates<Src href={S.inweb} /></li>
+    <li>Adoption documents<Src href={S.inweb} /></li>
+    <li>Student transcripts and diplomas<Src href={S.inweb} /></li>
+  </ul>
+  <p>Indiana’s request form, State Form 56720 (R3 / 4-25), says the fee is $2 per apostille authentication unless listed below, and lists the documents exempt from the filing fee as Indiana birth and death certificates, adoption documents, student transcripts and diplomas, and documents prepared by the Secretary of State. It says the fee is nonrefundable.<Src href={S.inform} /></p>
+  <p>Indiana describes school transcripts and diplomas as often certified by the school’s record officer in the presence of a notary, who notarizes that statement, before the notarized record goes to the Secretary of State.<Src href={S.inweb} /> See <a href="/indiana-apostille/">Indiana apostille</a> and <a href="/diploma-transcript-apostille/">diploma and transcript apostille</a>.</p>
+
+  <h2>Reduced fees for adoption documents</h2>
+  <div class="tablewrap">
+    <table>
+      <thead>
+        <tr><th scope="col">State</th><th scope="col">Usual fee</th><th scope="col">Adoption fee</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/indiana-apostille/">Indiana</a></td><td>$2 per authentication<Src href={S.inweb} /></td><td>No filing fee for adoption documents<Src href={S.inweb} /></td></tr>
+        <tr><td><a href="/louisiana-apostille/">Louisiana</a></td><td>$20 per document<Src href={S.la} /></td><td>$10 per document if the content is related to an adoption; corroborating evidence may be required<Src href={S.la} /></td></tr>
+        <tr><td><a href="/new-jersey-apostille/">New Jersey</a></td><td>$25 standard service, non-adoption<Src href={S.nj} /></td><td>$5 per document, standard service; $20 per document, expedited (non-adoption expedited $40)<Src href={S.nj} /></td></tr>
+        <tr><td><a href="/oklahoma-apostille/">Oklahoma</a></td><td>$25 per notarial act or certified document (apostille)<Src href={S.ok} /></td><td>$10 per apostille for international adoption proceedings<Src href={S.ok} /></td></tr>
+        <tr><td><a href="/texas-apostille/">Texas</a></td><td>$15 per document (Form 2102)<Src href={S.tx} /></td><td>$10 per document, up to $100 per child (adoption Form 2103)<Src href={S.tx} /></td></tr>
+        <tr><td><a href="/missouri-apostille/">Missouri</a></td><td>$10 per certification or authentication<Src href={S.mo} /></td><td>State law limits the fee for certain documents to $100 per child per adoption, or per multiple children adopted at the same time<Src href={S.mo} /></td></tr>
+        <tr><td><a href="/delaware-apostille/">Delaware</a></td><td>See the <a href="/delaware-apostille/">Delaware guide</a></td><td>For personal use such as an adoption, fees discounted to $30 for any documents presented simultaneously<Src href={S.de} /></td></tr>
+        <tr><td><a href="/utah-apostille/">Utah</a></td><td>$5 per standard paper apostille by mail; $20 per standard paper apostille in person<Src href={S.ut} /></td><td>$5 per document for adoption paper authentication<Src href={S.ut} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>New Jersey’s fee table also shows a service fee of $2.50 by credit card or $1.00 by e-check for non-adoption documents; for adoption documents with standard service, the service fee is listed as free.<Src href={S.nj} /> For more on adoption paperwork, see <a href="/adoption-documents-apostille/">apostilles for international adoption paperwork</a>.</p>
+
+  <h2>How to use a waiver or reduced fee</h2>
+  <ol>
+    <li><strong>Check the state office’s own page or form</strong> for the documents it lists as exempt or reduced. Fees and exemptions are set by each state.</li>
+    <li><strong>Prepare the document the way the state requires.</strong> A fee waiver does not change document requirements. See <a href="/birth-certificate-apostille/">birth certificate apostille</a> and <a href="/death-certificate-apostille/">death certificate apostille</a>.</li>
+    <li><strong>If the reduced fee is for adoption, be ready to show the documents are adoption-related.</strong> Louisiana says it may require corroborating evidence that documents are related to an adoption.<Src href={S.la} /></li>
+    <li><strong>Send the request to the right office.</strong> Use the <a href="/which-apostille-office/">office finder</a> or <a href="/apostille-offices-by-state/">apostille offices by state</a>.</li>
+  </ol>
+
+  <h2>Quick facts</h2>
+  <div class="tablewrap">
+    <table>
+      <tbody>
+        <tr><th scope="row">Indiana fee</th><td>$2 per authentication<Src href={S.inweb} /></td></tr>
+        <tr><th scope="row">Indiana exemptions</th><td>Indiana birth and death certificates, adoption documents, student transcripts and diplomas, documents prepared by the Secretary of State<Src href={S.inform} /></td></tr>
+        <tr><th scope="row">Louisiana adoption fee</th><td>$10 per document instead of $20<Src href={S.la} /></td></tr>
+        <tr><th scope="row">New Jersey adoption fee</th><td>$5 per document, standard service<Src href={S.nj} /></td></tr>
+        <tr><th scope="row">Delaware personal-use fee</th><td>$30 for any documents presented simultaneously<Src href={S.de} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <HelpCTA />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/adoption-documents-apostille/">Apostilles for international adoption paperwork</a></li>
+    <li><a href="/apostille-fees-and-processing-times-by-state/">Apostille fees and processing times by state</a></li>
+    <li><a href="/apostille-fee-per-document-or-per-signature/">Is the apostille fee per document or per signature?</a></li>
+    <li><a href="/diploma-transcript-apostille/">Diploma and transcript apostille</a></li>
+    <li><a href="/translation-apostille/">Translations and apostilles</a></li>
+    <li><a href="/which-apostille-office/">Which apostille office do I need?</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.inweb} target="_blank" rel="noopener">Indiana Secretary of State: Apostille / authentication</a></li>
+    <li><a href={S.inform} target="_blank" rel="noopener">Indiana State Form 56720: Request for apostille authentication</a></li>
+    <li><a href={S.la} target="_blank" rel="noopener">Louisiana Secretary of State: Apostilles and authentications</a></li>
+    <li><a href={S.nj} target="_blank" rel="noopener">New Jersey Division of Revenue and Enterprise Services: Apostille</a></li>
+    <li><a href={S.ok} target="_blank" rel="noopener">Oklahoma Secretary of State: Apostilles</a></li>
+    <li><a href={S.tx} target="_blank" rel="noopener">Texas Secretary of State: Request an apostille</a></li>
+    <li><a href={S.mo} target="_blank" rel="noopener">Missouri Secretary of State: Certifications and authentications</a></li>
+    <li><a href={S.de} target="_blank" rel="noopener">Delaware Division of Corporations: FAQ</a></li>
+    <li><a href={S.ut} target="_blank" rel="noopener">Utah Office of the Lieutenant Governor: Authentications</a></li>
+  </ul>
+  <p>State pages checked December 22, 2026.</p>
+</Base>
