@@ -94,6 +94,12 @@ const schema = [
     </>
   )}
   <p>State guides with official fees and turnaround: {GUIDES.map(([n, h], i) => <>{i > 0 && ', '}<a href={h}>{n}</a></>)}.</p>
+  {c.slug === 'spain' && (
+    <>
+      <p>If you also need a Spanish NIE (Número de Identidad de Extranjero), <Aff id="e-residence" href="https://e-residence.com/nie-spain-online/?via=apostille-steps" text="E-Residence" /> has a page for applying for an NIE online. Check its own site for current services, prices, and turnaround.</p>
+      <p class="meta">The E-Residence link is an affiliate link. See our <a href="/affiliate-disclosure/">affiliate disclosure</a>.</p>
+    </>
+  )}
 
   <h2>Using a document from {c.name} in the U.S.</h2>
   <p>A public document issued in {c.name} gets its apostille from {c.name}’s own competent authority. This is what {c.name} has registered with the HCCH:</p>
