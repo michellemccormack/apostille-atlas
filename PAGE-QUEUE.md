@@ -167,6 +167,18 @@ December 21, 2026 (Search Console check first: of seventeen recent pages from De
 - [x] Sending a U.S. document to Belgium (/apostille-for-belgium/): FPS Foreign Affairs pages on foreign documents for use in Belgium and on legalisation
 - [x] Sending a U.S. document to Portugal (/apostille-for-portugal/): AIMA page on recognition of documents issued abroad
 
+December 22, 2026 (Search Console check first: all 17 pages published Dec 18-21 are "Submitted and indexed", including the three Dec 21 pages (Peru, Belgium, Portugal) and all eight Dec 20 pages; 0 "Crawled - currently not indexed". 17 of 17 (100.0%), so the full cap of up to 8 pages applied):
+
+- [x] Sending a U.S. document to Austria (/apostille-for-austria/): Austrian Embassy in Washington legalization page, BMEIA apostille, authentication abroad, types of documents and Regulation (EU) 2016/1191 pages
+- [x] Sending a U.S. document to Poland (/apostille-for-poland/): gov.pl Poland in the USA apostille page and foreign marriage registration page
+- [x] Sending a U.S. document to Czechia (/apostille-for-czechia/): Czech MFA page on foreign documents for use in Czechia, Czech Embassy in Washington and Consulate General in New York apostille pages
+- [x] Sending a U.S. document to Australia (/apostille-for-australia/): Attorney-General's Department apostilles page, Smartraveller, Home Affairs and Australian Passport Office translation pages
+- [x] Sending a U.S. document to Argentina (/apostille-for-argentina/): Argentine Consulates General in Miami, Atlanta and Chicago, Argentina.gob.ar residence pages
+- [x] Sending a U.S. document to Ecuador (/apostille-for-ecuador/): Gob.ec Registro Civil page on identity cards for foreigners
+- [x] Sending a U.S. document to Uruguay (/apostille-for-uruguay/): Uruguay MFA "Before traveling to Uruguay" and gub.uy apostille procedure page
+- [x] Apostille fee waivers and reduced fees (/apostille-fee-waivers/): Indiana, Louisiana, New Jersey, Oklahoma, Texas, Missouri, Delaware and Utah official pages
+- Skipped: New Zealand (see note above; left queued)
+
 ## Queued (next first)
 
 ### Buyer-intent first (added 2026-12-07)
@@ -240,7 +252,7 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 - [x] District of Columbia apostille (shipped Dec 11 as /district-of-columbia-apostille/)
 - [x] (Shipped Dec 14 as /adoption-documents-apostille/) Adoption documents apostille: which states charge a reduced fee (Louisiana $10 per adoption document; check other states on their official pages)
 - [x] (Shipped Dec 14 as /divorce-decree-apostille/) Divorce decree apostille: certified copy from the court clerk, then the state office (official state pages)
-- [ ] Apostille fee waivers and reduced fees for vital records, adoption papers and school records (Indiana waives its fee for Indiana birth and death certificates, adoption documents and transcripts; Louisiana $10 for adoptions; check other covered states on their official pages)
+- [x] (Shipped Dec 22 as /apostille-fee-waivers/) Apostille fee waivers and reduced fees for vital records, adoption papers and school records (Indiana waives its fee for Indiana birth and death certificates, adoption documents and transcripts; Louisiana $10 for adoptions; check other covered states on their official pages)
 - [ ] Notarized school records: the registrar short-form statement states publish (Indiana publishes a sample; compare Kansas, Kentucky and others already cited)
 - [x] Nebraska apostille (shipped Dec 11 as /nebraska-apostille/)
 - [x] Mississippi apostille (shipped Dec 11 as /mississippi-apostille/)
@@ -287,7 +299,19 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 
 ## Ideas added December 21, 2026
 - [x] (Shipped Dec 21 as /apostille-for-portugal/) Apostille for a U.S. document going to Portugal (AIMA recognition of documents page)
-- [ ] Apostille for a U.S. document going to Austria (official Austrian pages on foreign documents for use in Austria)
-- [ ] Apostille for a U.S. document going to Poland or Czechia (official foreign ministry or embassy pages)
-- [ ] Apostille for a U.S. document going to Australia or New Zealand (official DFAT / DIA pages on foreign documents)
-- [ ] Apostille for a U.S. document going to Argentina, Ecuador or Uruguay (official foreign ministry pages)
+- [x] (Shipped Dec 22 as /apostille-for-austria/) Apostille for a U.S. document going to Austria (official Austrian pages on foreign documents for use in Austria)
+- [x] (Shipped Dec 22 as /apostille-for-poland/ and /apostille-for-czechia/) Apostille for a U.S. document going to Poland or Czechia (official foreign ministry or embassy pages)
+- [ ] Apostille for a U.S. document going to Australia or New Zealand (official DFAT / DIA pages on foreign documents). Australia shipped Dec 22 as /apostille-for-australia/ (Attorney-General's Department apostilles page). New Zealand skipped Dec 22: the govt.nz, DIA and MFAT pages found cover only New Zealand documents going overseas; the Evidence Act 2006 sections on the legislation.govt.nz site returned a WAF challenge, so New Zealand stays queued.
+- [x] (Shipped Dec 22 as /apostille-for-argentina/, /apostille-for-ecuador/ and /apostille-for-uruguay/) Apostille for a U.S. document going to Argentina, Ecuador or Uruguay (official foreign ministry pages)
+
+## Ideas added December 22, 2026
+- [ ] Apostille for a U.S. document going to Greece (official Greek foreign ministry or embassy pages on foreign documents)
+- [ ] Apostille for a U.S. document going to Sweden, Norway, Denmark or Finland (official Nordic authority pages on foreign documents)
+- [ ] Apostille for a U.S. document going to South Africa (official DIRCO pages on foreign documents)
+- [ ] Apostille for a U.S. document going to Israel (official Israeli pages on foreign documents)
+- [ ] Apostille for a U.S. document going to Costa Rica or Panama (official foreign ministry pages on foreign documents)
+- [ ] Apostille for a U.S. document going to Hungary, Slovakia or Slovenia (official foreign ministry or embassy pages)
+- [ ] Apostille for a U.S. document going to Croatia or Serbia (official foreign ministry or embassy pages)
+- [ ] Apostille for a U.S. document going to Paraguay, Bolivia or Honduras (official foreign ministry or consulate pages)
+- [ ] Apostille for a U.S. document going to Morocco or Tunisia (Hague status per HCCH; official mission pages)
+- [ ] Apostille for a U.S. document going to Türkiye (official Turkish consulate pages)

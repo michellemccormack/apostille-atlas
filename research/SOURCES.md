@@ -881,3 +881,63 @@ Portugal (/apostille-for-portugal/), checked 2026-12-21:
 HCCH status table (https://www.hcch.net/en/instruments/conventions/status-table/?cid=41), loaded December 21, 2026 (table last update 30-VI-2026): Peru entry into force 30-IX-2010, Belgium 9-II-1976, Portugal 4-II-1969, U.S. 15-X-1981.
 
 Not used December 21, 2026: Ireland (DFA authentication page only says it cannot legalise foreign documents; dfa.ie mission pages redirect to the ireland.ie home page), Luxembourg (MAE and Guichet.lu pages cover only Luxembourg documents going abroad), consulado.pe pages from curl (no response).
+
+## December 22, 2026
+
+Search Console check (sc-domain:apostillesteps.com): all 17 pages published Dec 18-21, 2026 are "Submitted and indexed", including the three Dec 21 pages (Belgium, Peru, Portugal) and all eight Dec 20 pages; 0 "Crawled - currently not indexed". 17 of 17 = 100.0%, so tonight's cap was up to 8 new pages.
+
+Austria (/apostille-for-austria/), checked 2026-12-22:
+- https://www.bmeia.gv.at/en/consular-section-of-the-austrian-embassy-in-washington/service-for-citizens/legalization-of-documents (for foreign documents to be recognized by Austrian authorities an attestation is necessary; documents from the United States require an apostille; points to NASS for state apostille authorities; embassy apostilles only documents it issued; signature attestation on private documents for use in Austria, in person)
+- https://www.bmeia.gv.at/en/travel-stay/documents-and-authentications/authentication/apostille (if issuing and destination states are both Convention parties without objections, no diplomatic legalisation; apostille by designated authorities of the issuing state; apostille replaces legalisation and needs no further confirmation; e-apostilles equivalent to paper, check destination)
+- https://www.bmeia.gv.at/en/travel-stay/documents-and-authentications/authentication/authentication-abroad (diplomatic authentication of foreign documents requires that the Hague Convention does not apply between Austria and the issuing state; original or duplicate, not copy or translation, with exceptions)
+- https://www.bmeia.gv.at/en/travel-stay/documents-and-authentications/authentication/types-of-documents (foreign documents generally require authentication/legalisation, section 311(2) ZPO)
+- https://www.bmeia.gv.at/en/travel-stay/documents-and-authentications/authentication/regulation-eu-2016-1191 (EU regulation does not apply to public documents of a third country)
+- No official Austrian translation rule for U.S. documents was found, so the page does not state one.
+
+Poland (/apostille-for-poland/), checked 2026-12-22:
+- https://www.gov.pl/web/usa-en/apostille (apostille certifies signature and stamp of a foreign official, allowing use of a foreign official document in Poland; Poland and USA both parties; enough to obtain apostille at a local office to use a U.S. document in Poland; issued by Secretary of State, Department of State or Department of Licensing; consul not engaged; Regulation (EU) 2016/1191 since Feb 16, 2019 for EU documents)
+- https://www.gov.pl/web/usa/transkrypcja-zagranicznego-aktu-malzenstwa (foreign-language documents for marriage registration need official Polish translation by any translator confirmed by the consul, a sworn translator on the Minister of Justice list, or an EU/EEA sworn translator; no obligation to translate the apostille clause)
+- https://www.gov.pl/web/diplomacy/certification-of-documents covers Polish documents going abroad only; not used for inbound rules.
+
+Czechia (/apostille-for-czechia/), checked 2026-12-22:
+- https://www.mzv.cz/jnp/cz/cestujeme/overovani_listin/postup_pri_overovani_cizozemskych_listin.html (foreign public documents need prescribed verifications under section 12 of Act 91/2012; superlegalization by Czech mission unless bilateral treaty or Hague party; Hague party: apostille by that state's competent authority; Convention in force for Czechia March 16, 1999)
+- https://mzv.gov.cz/washington/en/consular_information/verification/apostille.html (effective March 16, 1999; with apostille U.S. documents entitled to recognition in Czech Republic, no Czech consulate legalization)
+- https://www.mzv.cz/washington/cz/konzularni_informace/overovani/apostila.html (U.S. public document for administrative proceedings before a Czech public authority: apostille, then official Czech translation; apostille first, then translate whole document including apostille; translation verified by Czech embassy or consulates general in USA; banks: ask; translator may be a translator or the applicant; all text including stamps)
+- https://mzv.gov.cz/consulate.newyork/en/visa_and_consular_information/consular_information/legalization_of_documents/index_1.html (U.S. document for a Czech authority such as a registry office must be accompanied by an apostille; state apostilles usually by Department of State or Secretary of State)
+
+Australia (/apostille-for-australia/), checked 2026-12-22:
+- https://www.ag.gov.au/international-relations/private-international-law/apostilles (read via web fetch; curl from the box failed. Apostille on a foreign public document for use in Australia: contact authorities of the issuing country; always ask the receiving authority in Australia; in many cases Australian recipients may accept foreign documents without an apostille or formal legalisation; possible requirements on recency or format; Convention implemented through Foreign Evidence Act 1994 (Cth))
+- https://www.smartraveller.gov.au/consular-services/notarial-services/documents (read via web fetch; DFAT is the Australian legalisation authority; can only legalise Australian public documents; foreign documents: contact the authority in that country)
+- https://immi.homeaffairs.gov.au/help-text/evidence/Pages/et-h0008.aspx (change of name evidence: English translation for non-English documents; NAATI-certified translator in Australia; translators outside Australia need not be accredited but give name, address, phone, qualifications)
+- https://www.passports.gov.au/english-translations-foreign-documents (non-English documents translated in full and stamped by an accredited translator; overseas: embassy list of approved translation services)
+
+Argentina (/apostille-for-argentina/), checked 2026-12-22:
+- https://cmiam.cancilleria.gob.ar/es/apostilla-en-documentos-emitidos-en-estados-unidos-0 (updated March 1, 2024; U.S. official or notarized document needs Hague apostille to be valid in Argentina; no further legalization; consulate does not apostille; federal documents to U.S. Department of State; Florida documents/notaries to Florida Department of State)
+- https://catla.cancilleria.gob.ar/en/apostille (U.S. public and notarized documents must have Hague apostille; apostilled documents do not require legalization; notary acknowledgment wording; do not detach pages after apostille)
+- https://cchic.cancilleria.gob.ar/en/node/25311 (Argentina recognizes apostilled documents except those for customs or commercial operations, which need a different procedure; no consulate validation after apostille)
+- https://www.argentina.gob.ar/servicio/obtener-una-residencia-temporaria-como-trabajador-migrante and https://www.argentina.gob.ar/servicio/radicaciones-residencia-permanente (foreign documents: Argentine consulate legalization or apostille if Hague; foreign-language documents translated into Spanish by a national public translator and legalized by the Colegio de Traductores)
+
+Ecuador (/apostille-for-ecuador/), checked 2026-12-22:
+- https://www.gob.ec/dgrcic/tramites/emision-cedula-identidad-primera-vez-renovacion-extranjeros (foreigner's identity card: birth or marriage certificate duly apostilled or legalized and translated; if issuing country is Hague party, must be apostilled; basic/high school documents apostilled or legalized; translation made abroad must also be apostilled or legalized; translation made in Ecuador needs notary recognition of translator's signature)
+- cancilleria.gob.ec pages (including the Washington embassy apostille page) gave no response to curl and timed out via web fetch; not used.
+
+Uruguay (/apostille-for-uruguay/), checked 2026-12-22:
+- https://www.gub.uy/ministerio-relaciones-exteriores/comunicacion/publicaciones/antes-de-viajar-uruguay (residence: civil status records, criminal/judicial record certificates, study certificates must be apostilled; criminal records from origin and last five years of residence; not in Spanish: translated by Uruguayan public translator; identity document/passport only documents not needing legalization or apostille; non-member countries: three-step legalization)
+- https://www.gub.uy/tramites/apostilla-yo-legalizacion-documentos-publicos-uruguayos-extranjeros-produzcan-efectos-exterior-republica (updated January 26, 2026; legalization authenticates the Uruguayan consular agent's signature on documents from abroad for validity in Uruguay; foreign documents for legalization presented as originals with Uruguayan consulate intervention)
+
+Apostille fee waivers (/apostille-fee-waivers/), checked 2026-12-22:
+- https://www.in.gov/sos/business/apostilleauthentication/ ($2 per authentication; no filing fee for birth and death certificates, adoption documents, student transcripts and diplomas; school official short form)
+- https://forms.in.gov/Download.aspx?id=16676 (State Form 56720 R3/4-25: exempt Indiana birth and death certificates, adoption documents, student transcripts and diplomas, documents prepared by the Secretary of State; nonrefundable)
+- https://www.sos.la.gov/certifications/apostilles-authentications ($20 per document; $10 if adoption-related; corroborating evidence may be required)
+- https://www.njportal.com/dor/apostille (standard non-adoption $25 plus $2.50 card/$1.00 e-check; adoption $5, service fee free; expedited non-adoption $40, adoption $20)
+- https://oklahoma.gov/sos/businesses/business-services/apostilles.html (apostille $25; $10 for international adoption proceedings; authentication $20)
+- https://www.sos.texas.gov/notary-and-apostille/request-an-apostille (Form 2102 $15; adoption Form 2103 $10 per document up to $100 per child)
+- https://www.sos.mo.gov/Business/Notary/notary/certify ($10; adoption limit $100 per child or per children adopted at the same time)
+- https://corp.delaware.gov/faqs/ (personal use such as adoption: $30 for any documents presented simultaneously)
+- https://authentications.utah.gov/process-from-home-page/ (mail-in paper $5; in-person paper $20; adoption paper authentication $5 per document)
+
+HCCH status table (https://www.hcch.net/en/instruments/conventions/status-table/?cid=41), loaded December 22, 2026 (table last update 30-VI-2026): Austria entry into force 13-I-1968, Poland 14-VIII-2005, Czechia 16-III-1999, Australia 16-III-1995, Argentina 18-II-1988, Ecuador 2-IV-2005, Uruguay 14-X-2012, New Zealand 22-XI-2001, U.S. 15-X-1981.
+
+Not used / skipped December 22, 2026:
+- New Zealand (skipped, left queued): govt.nz/authentications, the Authentication Unit document requirements, the BDM460 form, DIA translation pages and the MFAT authentication page cover only New Zealand documents going overseas, or translations into English, without an apostille rule for foreign documents. The NZ Apostille Questionnaires on the HCCH site (2012, 2021) are survey responses, not a current official rule page. Evidence Act 2006 on legislation.govt.nz returned a 202 WAF challenge to curl and only the table of contents via web fetch; NZLII returned 403.
+- cancilleria.gob.ec (no response / timeout); www.dfat.gov.au apostilles page (curl failed; outbound only anyway).
