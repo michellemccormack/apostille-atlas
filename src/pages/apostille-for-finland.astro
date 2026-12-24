@@ -1,0 +1,87 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Sending a U.S. document to Finland: U.S. documents need an apostille';
+const description = 'Finland’s Foreign Ministry, DVV, and Migri say foreign documents from outside the Nordic countries and the EU must be legalised with an apostille for Hague countries. Both DVV and Migri accept documents in English without translation. Checked December 23, 2026.';
+const S = {
+  um: 'https://um.fi/legalising-documents-abroad',
+  dvv: 'https://dvv.fi/en/legalisation-of-foreign-documents',
+  migri: 'https://migri.fi/en/interpretation-translation-and-legalisation',
+  status: 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-for-finland/', dateModified: '2026-12-23', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Does a U.S. document need an apostille for Finland?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. Finland’s Ministry for Foreign Affairs and the Digital and Population Data Services Agency (DVV) say a foreign document issued outside the Nordic countries and the EU must be legalised in the issuing country, and for countries that have joined the 1961 Hague Convention—including the United States—that legalisation is an apostille certificate.' } },
+    { '@type': 'Question', name: 'Do English U.S. documents need to be translated for Finland?', acceptedAnswer: { '@type': 'Answer', text: 'No. Both the Digital and Population Data Services Agency (DVV) and the Finnish Immigration Service (Migri) state that they accept documents in Finnish, Swedish, or English. Only documents in other languages must be translated.' } },
+    { '@type': 'Question', name: 'What happens if the apostille page is detached from the document?', acceptedAnswer: { '@type': 'Answer', text: 'DVV explicitly warns that if the legalisation or apostille is attached as a separate page, the pages must not be detached from one another. If the pages have been detached, DVV cannot register any information based on the document.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-23">
+  <h1>Apostille for a U.S. document going to Finland</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Get a U.S. apostille—and do not detach the apostille page. Finland’s Ministry for Foreign Affairs and the Digital and Population Data Services Agency (DVV) say foreign documents issued outside the Nordic countries and the EU must be legalised in the country of issue using an apostille when that country is a Hague Convention party.<Src href={S.um} /><Src href={S.dvv} /> Both DVV and the Finnish Immigration Service (Migri) accept documents in <strong>Finnish, Swedish, or English</strong> without translation.<Src href={S.dvv} /><Src href={S.migri} /></p></div>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li><strong>Check whether the Finnish agency requires legalisation for that specific filing.</strong> DVV requires legalisation for non-EU, non-Nordic foreign documents entered into the Population Information System, and Migri requires legalisation for non-Nordic, non-EU family-ties attachments (such as marriage and birth certificates) when the application form calls for it.<Src href={S.dvv} /><Src href={S.migri} /></li>
+    <li><strong>Obtain the original document or a reliably certified copy.</strong> DVV states that it accepts only original documents or reliably certified copies issued by the authority that issued the original document (a notary public may also certify a copy of an already-legalised document).<Src href={S.dvv} /></li>
+    <li><strong>Get the apostille in the United States</strong> from the state office that issued or notarized the document, or from the U.S. Department of State for federal documents. Use the <a href="/which-apostille-office/">office finder</a> or <a href="/apostille-offices-by-state/">apostille offices by state</a>.</li>
+    <li><strong>Keep the apostille attached and submit the English document as-is.</strong> Do not remove staples or separate an attached apostille page from the underlying document.<Src href={S.dvv} /></li>
+  </ol>
+
+  <h2>Why U.S. documents need an apostille in Finland</h2>
+  <p>Finland’s Ministry for Foreign Affairs states that for a document issued abroad by a foreign authority to have legal effect in Finland, it must be legalised in the country where it was issued.<Src href={S.um} /> Nordic documents and certain EU Member State public documents are exempt, but those exemptions do not cover U.S. documents.<Src href={S.um} /><Src href={S.dvv} /> Because the United States is a party to the 1961 Hague Apostille Convention, legalisation is done with a U.S. apostille rather than diplomatic legalisation at a Finnish embassy or consulate.<Src href={S.um} /><Src href={S.migri} /></p>
+
+  <h2>DVV rules for registering U.S. civil records</h2>
+  <p>The Digital and Population Data Services Agency (DVV), which maintains Finland’s Population Information System, publishes two practical rules that frequently trip up applicants:<Src href={S.dvv} /></p>
+  <ul>
+    <li><strong>Never separate the pages:</strong> Legalisation can be a stamp on the document or a separate page attached to it. DVV warns that if the legalisation is attached to the document, the pages must not be detached from one another—if they have been detached, DVV cannot register any information based on the document.<Src href={S.dvv} /></li>
+    <li><strong>Original or reliably certified copy:</strong> DVV accepts the original document or a reliably certified copy issued by the authority that issued the original. A notary public may certify a copy only of a document that has already been legalised.<Src href={S.dvv} /></li>
+  </ul>
+
+  <h2>Language and translation rules</h2>
+  <p>For U.S. documents written in English, you normally do not need a Finnish or Swedish translation:</p>
+  <ul>
+    <li><strong>DVV:</strong> Accepts documents in Finnish, Swedish, or English. Documents in other languages require a legalised translation, a translation by an authorised translator in Finland, or an official translation produced in another EU Member State.<Src href={S.dvv} /></li>
+    <li><strong>Migri (Finnish Immigration Service):</strong> Accepts application attachments in Finnish, Swedish, or English. Documents in other languages must be translated by an authorised translator (listed in the Finnish National Agency for Education’s register) or an official EU translator, or have the translation legalised.<Src href={S.migri} /></li>
+  </ul>
+
+  <h2>Migri exceptions for immigration filings</h2>
+  <p>Migri notes that legalisation is required for family-ties documents (such as birth and marriage certificates) issued outside the Nordic countries and the EU when the application form specifies it, with explicit exceptions for asylum seekers and certain family-ties residence permit applicants whose family member has been granted international protection in Finland.<Src href={S.migri} /></p>
+
+  <h2>Hague Apostille Convention dates</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Country</th><th>Convention in force</th></tr></thead>
+      <tbody>
+        <tr><td>United States</td><td>October 15, 1981<Src href={S.status} /></td></tr>
+        <tr><td>Finland</td><td>August 26, 1985<Src href={S.status} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>For Finland’s own apostille authorities (for Finnish documents going abroad), see the <a href="/apostille-countries/finland/">Finland country page</a>.</p>
+
+  <HelpCTA />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/apostille-countries/finland/">Apostille for Finland: Hague status and issuing offices</a></li>
+    <li><a href="/apostille-for-norway/">Sending a U.S. document to Norway</a></li>
+    <li><a href="/apostille-for-netherlands/">Sending a U.S. document to the Netherlands</a></li>
+    <li><a href="/birth-certificate-apostille/">Birth certificate apostille</a></li>
+    <li><a href="/marriage-certificate-apostille/">Marriage certificate apostille</a></li>
+    <li><a href="/which-apostille-office/">Which apostille office do I need?</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.um} target="_blank" rel="noopener">Ministry for Foreign Affairs of Finland: Legalising documents abroad</a></li>
+    <li><a href={S.dvv} target="_blank" rel="noopener">Digital and Population Data Services Agency (DVV): Legalisation of foreign documents</a></li>
+    <li><a href={S.migri} target="_blank" rel="noopener">Finnish Immigration Service (Migri): Interpretation, translation and legalisation</a></li>
+    <li><a href={S.status} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+  </ul>
+  <p>Finnish official pages and HCCH status table checked December 23, 2026.</p>
+</Base>

@@ -179,6 +179,12 @@ December 22, 2026 (Search Console check first: all 17 pages published Dec 18-21 
 - [x] Apostille fee waivers and reduced fees (/apostille-fee-waivers/): Indiana, Louisiana, New Jersey, Oklahoma, Texas, Missouri, Delaware and Utah official pages
 - Skipped: New Zealand (see note above; left queued)
 
+December 23, 2026 (Search Console check first: of nineteen recent pages from Dec 20-22 inspected, all eleven from Dec 20-21 are "Submitted and indexed", and all eight from Dec 22 (Austria, Poland, Czechia, Australia, Argentina, Ecuador, Uruguay, fee waivers) are "URL is unknown to Google" about one day after publishing; 0 "Crawled - currently not indexed". Counting the Dec 22 pages, 11 of 19 (57.9%, below 90%) are indexed, so following the Dec 18-19 and Dec 21 practice the night was capped at 3 pages):
+
+- [x] Sending a U.S. document to Greece (/apostille-for-greece/): Greece in the USA apostille, vital-record registration and translations pages; Hellenic Republic MFA foreign-document verification page
+- [x] Sending a U.S. document to Finland (/apostille-for-finland/): Ministry for Foreign Affairs legalising documents abroad page, DVV legalisation of foreign documents page, Migri interpretation, translation and legalisation page
+- [x] Sending a U.S. document to Norway (/apostille-for-norway/): Skatteetaten apostille and legalisation and foreign marriage registration pages, Norwegian MFA legalisation page, UDI family immigration and EU/EEA apostille pages
+
 ## Queued (next first)
 
 ### Buyer-intent first (added 2026-12-07)
@@ -305,8 +311,8 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 - [x] (Shipped Dec 22 as /apostille-for-argentina/, /apostille-for-ecuador/ and /apostille-for-uruguay/) Apostille for a U.S. document going to Argentina, Ecuador or Uruguay (official foreign ministry pages)
 
 ## Ideas added December 22, 2026
-- [ ] Apostille for a U.S. document going to Greece (official Greek foreign ministry or embassy pages on foreign documents)
-- [ ] Apostille for a U.S. document going to Sweden, Norway, Denmark or Finland (official Nordic authority pages on foreign documents)
+- [x] (Shipped Dec 23 as /apostille-for-greece/) Apostille for a U.S. document going to Greece (official Greek foreign ministry or embassy pages on foreign documents)
+- [ ] Apostille for a U.S. document going to Sweden, Norway, Denmark or Finland (official Nordic authority pages on foreign documents). Finland shipped Dec 23 as /apostille-for-finland/ and Norway shipped Dec 23 as /apostille-for-norway/; Sweden and Denmark remain queued.
 - [ ] Apostille for a U.S. document going to South Africa (official DIRCO pages on foreign documents)
 - [ ] Apostille for a U.S. document going to Israel (official Israeli pages on foreign documents)
 - [ ] Apostille for a U.S. document going to Costa Rica or Panama (official foreign ministry pages on foreign documents)

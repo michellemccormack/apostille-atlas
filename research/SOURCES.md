@@ -941,3 +941,30 @@ HCCH status table (https://www.hcch.net/en/instruments/conventions/status-table/
 Not used / skipped December 22, 2026:
 - New Zealand (skipped, left queued): govt.nz/authentications, the Authentication Unit document requirements, the BDM460 form, DIA translation pages and the MFAT authentication page cover only New Zealand documents going overseas, or translations into English, without an apostille rule for foreign documents. The NZ Apostille Questionnaires on the HCCH site (2012, 2021) are survey responses, not a current official rule page. Evidence Act 2006 on legislation.govt.nz returned a 202 WAF challenge to curl and only the table of contents via web fetch; NZLII returned 403.
 - cancilleria.gob.ec (no response / timeout); www.dfat.gov.au apostilles page (curl failed; outbound only anyway).
+
+
+---
+
+## December 23, 2026
+
+Search Console check before choosing page count (property `sc-domain:apostillesteps.com`): 19 recent pages from Dec 20-22 inspected. All 11 pages from Dec 20-21 (Netherlands, Thailand, Chile, Colombia, UK, Singapore, Dominican Republic, professional license, Peru, Belgium, Portugal) are "Submitted and indexed". All 8 pages from Dec 22 (Austria, Poland, Czechia, Australia, Argentina, Ecuador, Uruguay, fee waivers) are "URL is unknown to Google" ~24 hours after publishing; 0 "Crawled - currently not indexed". Counting the Dec 22 pages, 11 of 19 (57.9%, below 90%) are indexed, so tonight's cap was lowered from 8 to 3 pages.
+
+### Greece (/apostille-for-greece/) — checked December 23, 2026
+- https://www.mfa.gr/usa/en/services/citizen-services/apostille/ (Greece in the USA: Apostille — Greek authorities need proof that U.S. documents or officials' signatures are genuine; Hague Convention parties including Greece require an apostille on U.S. public documents; once apostilled, automatically deemed legalized; original signature required; non-government documents such as legal/medical documents or copies must be notarized; business documents notarized or certified by chamber of commerce/industry; tertiary education documents notarized or verified by central Student Administration)
+- https://www.mfa.gr/usa/en/services/citizen-services/registrations-declarations-birth-marriage-death/ (Greece in the USA: Registrations – Declarations — original certificates of birth, marriage and death need to be authenticated through the apostille; long-form original birth certificate listed for birth registration)
+- https://www.mfa.gr/usa/en/services/citizen-services/translations-interpretations/ (Greece in the USA: Translations / Interpretations — Greek Consular Authorities in the U.S. do not offer official translation/interpretation services; lists Register of Certified Translators at metafraseis.services.gov.gr, Greek Bar Association lawyers, and Ionian University graduates)
+- https://www.mfa.gr/en/services/dioikitikes-upotheseis/verification-of-the-authenticity-of-foreign-documents/ (Hellenic Republic MFA: E3 Directorate consular verification applies to documents issued by a state that has not ratified the Hague Convention)
+
+### Finland (/apostille-for-finland/) — checked December 23, 2026
+- https://um.fi/legalising-documents-abroad (Ministry for Foreign Affairs of Finland: foreign documents outside Nordic countries and exempt EU public documents must be legalised in the issuing country; apostille used for 1961 Hague Convention parties)
+- https://dvv.fi/en/legalisation-of-foreign-documents (Digital and Population Data Services Agency / DVV: apostille required for non-EU, non-Nordic Hague countries; accepts originals or reliably certified copies; accepts Finnish, Swedish, or English without translation; warns that if an attached legalisation/apostille page is detached from the document, DVV cannot register information based on it)
+- https://migri.fi/en/interpretation-translation-and-legalisation (Finnish Immigration Service / Migri: accepts attachments in Finnish, Swedish, or English; family-ties documents outside Nordic/EU countries require apostille for Hague countries when specified by the application form; notes exceptions for asylum seekers and certain international-protection family-ties permits)
+
+### Norway (/apostille-for-norway/) — checked December 23, 2026
+- https://www.skatteetaten.no/en/person/national-registry/certificates-and-information/national-population-register/apostille-and-legalisation/ (Norwegian Tax Administration / Skatteetaten: foreign documents for use in Norway often need an apostille or legalisation; apostille used between Hague Convention parties; Nordic documents exempt; Norwegian foreign missions acting as notarius publicus can only confirm true copies of Norwegian documents)
+- https://www.skatteetaten.no/en/person/national-registry/marriage-and-cohabitation/marriage/getting-married-in-norway2/registration-of-marriage-solemnized-under-foreign-law/ (Skatteetaten: foreign marriage registration requires original paper certificate with stamp and signature submitted by post; electronic certificates not accepted as proof; certificate must be in English or a Nordic language)
+- https://www.regjeringen.no/en/documents/legalisation-mfa/id752911/ (Ministry of Foreign Affairs of Norway: "NB! Foreign documents must be legalised in the country where they were issued.")
+- https://www.udi.no/en/word-definitions/apostille-and-legalisation/ (UDI: Family immigration apostille and legalisation — documents must be certified by apostille or legalisation in the issuing country)
+- https://www.udi.no/en/word-definitions/apostille-and-legalisation-for-eueea-cases/ (UDI: EU/EEA-cases apostille and legalisation — documents must be certified by apostille or legalisation in the issuing country)
+
+HCCH status table (https://www.hcch.net/en/instruments/conventions/status-table/?cid=41), checked December 23, 2026 (table last update 30-VI-2026): Greece entry into force 18-V-1985, Finland 26-VIII-1985, Norway 29-VII-1983, U.S. 15-X-1981.

@@ -1,0 +1,89 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Sending a U.S. document to Norway: U.S. documents need an apostille';
+const description = 'Norway’s Tax Administration (Skatteetaten), Foreign Ministry, and UDI say foreign documents from Hague countries need an apostille from the issuing country. Skatteetaten accepts English without translation and requires paper originals by post for marriage registration. Checked December 23, 2026.';
+const S = {
+  skatt: 'https://www.skatteetaten.no/en/person/national-registry/certificates-and-information/national-population-register/apostille-and-legalisation/',
+  skattMar: 'https://www.skatteetaten.no/en/person/national-registry/marriage-and-cohabitation/marriage/getting-married-in-norway2/registration-of-marriage-solemnized-under-foreign-law/',
+  regj: 'https://www.regjeringen.no/en/documents/legalisation-mfa/id752911/',
+  udiFam: 'https://www.udi.no/en/word-definitions/apostille-and-legalisation/',
+  udiEu: 'https://www.udi.no/en/word-definitions/apostille-and-legalisation-for-eueea-cases/',
+  status: 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-for-norway/', dateModified: '2026-12-23', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Does a U.S. document need an apostille for Norway?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. The Norwegian Tax Administration (Skatteetaten) says documents from abroad for use in Norway must often be apostilled or legalised, and that an apostille must be used for documents exchanged between countries that are parties to the 1961 Hague Convention. Only certificates from Nordic countries are exempt from the apostille requirement.' } },
+    { '@type': 'Question', name: 'Can a Norwegian embassy or Norway’s Ministry of Foreign Affairs legalise or certify a copy of my U.S. document?', acceptedAnswer: { '@type': 'Answer', text: 'No. Norway’s Ministry of Foreign Affairs states that foreign documents must be legalised in the country where they were issued. Skatteetaten also states that Norwegian foreign missions acting as notarius publicus can only confirm true copies of Norwegian documents—true copies of foreign documents must be confirmed in the country where the document was issued.' } },
+    { '@type': 'Question', name: 'Does a U.S. marriage certificate need to be translated into Norwegian or submitted on paper?', acceptedAnswer: { '@type': 'Answer', text: 'Skatteetaten states that for registering a foreign marriage in the National Population Register, the certificate must be in English or a Nordic language (so English U.S. certificates need no translation). It must be the original paper certificate with a stamp and signature, submitted by post—Skatteetaten does not accept electronic certificates as proof.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-23">
+  <h1>Apostille for a U.S. document going to Norway</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Get a U.S. apostille before sending the document to Norway. The Norwegian Tax Administration (Skatteetaten) says documents from abroad for use in Norway often need an apostille or legalisation, and that an apostille must be used between countries that are parties to the 1961 Hague Convention.<Src href={S.skatt} /> For National Population Register filings such as registering a foreign marriage, Skatteetaten accepts certificates in <strong>English or a Nordic language</strong> without translation, but requires the <strong>original paper certificate by post</strong> rather than an electronic certificate.<Src href={S.skattMar} /></p></div>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li><strong>Confirm what the Norwegian agency wants</strong> (for example, Skatteetaten for the National Population Register or UDI for family immigration or EU/EEA residence cards).<Src href={S.skatt} /><Src href={S.udiFam} /></li>
+    <li><strong>Order an original paper certificate with stamp and signature</strong> rather than an electronic printout when registering vital events with Skatteetaten.<Src href={S.skattMar} /> See <a href="/birth-certificate-apostille/">birth certificate apostille</a> and <a href="/marriage-certificate-apostille/">marriage certificate apostille</a>.</li>
+    <li><strong>Get the apostille in the United States</strong> from the state authority that issued or notarized the document, or the U.S. Department of State for federal documents. Use the <a href="/which-apostille-office/">office finder</a> or <a href="/apostille-offices-by-state/">apostille offices by state</a>.</li>
+    <li><strong>Submit the apostilled original to the Norwegian authority</strong> (by post for Skatteetaten marriage registration, or as directed on your UDI checklist).<Src href={S.skattMar} /><Src href={S.udiFam} /></li>
+  </ol>
+
+  <h2>Why Norway requires a U.S. apostille</h2>
+  <p>Skatteetaten explains that an apostille confirms the signature of a public official is genuine and that the person holds the authority and position stated on the document, though it does not confirm the accuracy of the document’s content.<Src href={S.skatt} /> Certificates issued by authorities in Nordic countries do not need an apostille in Norway, but documents from other Hague Convention countries—including the United States—use an apostille instead of diplomatic legalisation.<Src href={S.skatt} /></p>
+  <p>The Norwegian Directorate of Immigration (UDI) likewise instructs applicants for family immigration and EU/EEA family residence cards that original documents must be certified in the country where they were issued, either by an apostille stamp for Hague Convention countries or by legalisation for non-Hague countries.<Src href={S.udiFam} /><Src href={S.udiEu} /></p>
+
+  <h2>Norwegian missions and the MFA cannot handle U.S. documents</h2>
+  <p>Two official Norwegian notices make clear that every authentication step for a U.S. document happens in the United States:</p>
+  <ul>
+    <li><strong>No Norwegian MFA legalisation of foreign documents:</strong> Norway’s Ministry of Foreign Affairs explicitly notes: “Foreign documents must be legalised in the country where they were issued.”<Src href={S.regj} /></li>
+    <li><strong>No Norwegian embassy true copies of U.S. documents:</strong> Skatteetaten states that Norwegian foreign missions acting as <em>notarius publicus</em> can only confirm true copies of documents issued by Norwegian authorities; true copies of foreign documents must be confirmed by the authorities in the country where the document was issued.<Src href={S.skatt} /></li>
+  </ul>
+
+  <h2>Language and paper-original rules for Skatteetaten</h2>
+  <p>On its page for registering a marriage solemnized under foreign law in Norway’s National Population Register, Skatteetaten sets out two specific requirements:<Src href={S.skattMar} /></p>
+  <ul>
+    <li><strong>Paper original by post:</strong> The marriage certificate must be the original with a stamp and signature, submitted by post. Skatteetaten states plainly: “We do not accept electronic certificates as proof.”</li>
+    <li><strong>English accepted without translation:</strong> The certificate must be in English or a Nordic language. Only certificates in another language require translation (by a state-authorised translator if done in Norway, or with an apostille or legalisation on the translation if done abroad).</li>
+  </ul>
+
+  <h2>Hague Apostille Convention dates</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Country</th><th>Convention in force</th></tr></thead>
+      <tbody>
+        <tr><td>United States</td><td>October 15, 1981<Src href={S.status} /></td></tr>
+        <tr><td>Norway</td><td>July 29, 1983<Src href={S.status} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>For Norway’s own apostille authorities (the County Governor for Norwegian documents going abroad), see the <a href="/apostille-countries/norway/">Norway country page</a>.</p>
+
+  <HelpCTA />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/apostille-countries/norway/">Apostille for Norway: Hague status and issuing offices</a></li>
+    <li><a href="/apostille-for-finland/">Sending a U.S. document to Finland</a></li>
+    <li><a href="/apostille-for-netherlands/">Sending a U.S. document to the Netherlands</a></li>
+    <li><a href="/marriage-certificate-apostille/">Marriage certificate apostille</a></li>
+    <li><a href="/birth-certificate-apostille/">Birth certificate apostille</a></li>
+    <li><a href="/which-apostille-office/">Which apostille office do I need?</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.skatt} target="_blank" rel="noopener">The Norwegian Tax Administration (Skatteetaten): Apostille and legalisation</a></li>
+    <li><a href={S.skattMar} target="_blank" rel="noopener">The Norwegian Tax Administration (Skatteetaten): Registration of marriage solemnized under foreign law</a></li>
+    <li><a href={S.regj} target="_blank" rel="noopener">Ministry of Foreign Affairs of Norway (regjeringen.no): Legalisation</a></li>
+    <li><a href={S.udiFam} target="_blank" rel="noopener">Norwegian Directorate of Immigration (UDI): Family immigration – Apostille and legalisation</a></li>
+    <li><a href={S.udiEu} target="_blank" rel="noopener">Norwegian Directorate of Immigration (UDI): EU/EEA-cases – Apostille and legalisation</a></li>
+    <li><a href={S.status} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+  </ul>
+  <p>Norwegian official pages and HCCH status table checked December 23, 2026.</p>
+</Base>

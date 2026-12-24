@@ -1,0 +1,91 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+const title = 'Sending a U.S. document to Greece: U.S. documents need an apostille';
+const description = 'Greece’s embassy site in the U.S. says Greek authorities need proof that U.S. documents or officials’ signatures are genuine, and U.S. public documents require an apostille. Greek consulates in the U.S. do not translate documents. Checked December 23, 2026.';
+const S = {
+  grApo: 'https://www.mfa.gr/usa/en/services/citizen-services/apostille/',
+  grReg: 'https://www.mfa.gr/usa/en/services/citizen-services/registrations-declarations-birth-marriage-death/',
+  grTrans: 'https://www.mfa.gr/usa/en/services/citizen-services/translations-interpretations/',
+  grMfa: 'https://www.mfa.gr/en/services/dioikitikes-upotheseis/verification-of-the-authenticity-of-foreign-documents/',
+  status: 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-for-greece/', dateModified: '2026-12-23', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Does a U.S. document need an apostille for Greece?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. Greece’s embassy site in the United States says authorities in Greece need proof that U.S. documents or the signatures of U.S. officials on them are genuine before accepting them. Because Greece and the United States are both parties to the Hague Apostille Convention, U.S. public documents require an apostille, and once apostilled are automatically deemed legalized for use in Greece.' } },
+    { '@type': 'Question', name: 'Do non-government or university documents need notarization before a Greek apostille?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. Greece in the USA says you need a document with an original signature: official government documents with an original signature, stamp, or seal can be apostilled directly, while non-government documents such as legal documents or medical certificates (or copies of them) must be notarized by a Notary Public. Business documents must be notarized or certified by a chamber of commerce or industry, and tertiary education documents must be notarized or verified by the issuing institution’s central Student Administration.' } },
+    { '@type': 'Question', name: 'Will a Greek consulate in the U.S. translate my apostilled document into Greek?', acceptedAnswer: { '@type': 'Answer', text: 'No. Greece in the USA says Greek Consular Authorities in the U.S. do not offer official translation or interpretation services. Instead, it lists three accepted options: translators certified by Greece’s Ministry of Foreign Affairs in the Register of Certified Translators (metafraseis.services.gov.gr), lawyers who are members of Greek Bar Associations, or graduates of the Ionian University’s Department of Foreign Languages, Translation and Interpreting.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-23">
+  <h1>Apostille for a U.S. document going to Greece</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Get a U.S. apostille. Greece’s embassy site in the United States says authorities in Greece need proof that U.S. documents or the signatures of U.S. officials on documents are genuine before they will accept them, and that countries party to the Hague Apostille Convention—including Greece—require an apostille on U.S. public documents.<Src href={S.grApo} /> Once a document has been apostilled, it is automatically deemed legalized for use in Greece.<Src href={S.grApo} /></p></div>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li><strong>Confirm what the Greek authority or consulate needs</strong>, including whether it requires a long-form vital record and an official Greek translation.</li>
+    <li><strong>Prepare the document with an original signature.</strong> Official U.S. government documents (such as original birth, marriage, and death certificates) with an original signature, stamp, or seal can be apostilled directly.<Src href={S.grApo} /><Src href={S.grReg} /> Non-government documents—such as legal documents, medical certificates, or copies—must be notarized by a Notary Public first.<Src href={S.grApo} /></li>
+    <li><strong>Get the apostille from the U.S. authority for that document</strong>: the state office for state-issued or notarized documents, or the U.S. Department of State for federal documents. Use the <a href="/which-apostille-office/">office finder</a> or <a href="/apostille-offices-by-state/">apostille offices by state</a>.</li>
+    <li><strong>Arrange a Greek translation if required</strong> through one of the three official channels listed by Greece’s consular authorities, since Greek consulates in the U.S. do not provide translation services.<Src href={S.grTrans} /></li>
+  </ol>
+
+  <h2>Document rules from Greece’s embassy in the U.S.</h2>
+  <p>Greece in the USA breaks down what must be signed or notarized before a U.S. office can attach an apostille:<Src href={S.grApo} /></p>
+  <ul>
+    <li><strong>Government and vital records:</strong> Any official government document with an original signature, stamp, or seal can be apostilled. For registering a birth, marriage, or death through a Greek consular authority in the U.S., Greece in the USA notes that original certificates of birth, marriage, and death must be authenticated with an apostille (for birth registration, the long-form original birth certificate is listed).<Src href={S.grReg} /></li>
+    <li><strong>Legal, medical, and private documents:</strong> Non-government documents such as legal documents or medical certificates—or copies of them—must be notarized by a Notary Public.<Src href={S.grApo} /></li>
+    <li><strong>Business documents:</strong> All business documents must be notarized or certified by the relevant chamber of commerce or industry.<Src href={S.grApo} /></li>
+    <li><strong>University and college records:</strong> Tertiary education documents must be notarized or verified by the central Student Administration office of the issuing institution. If a university will not verify its documents with an original signature, the document must be notarized by a Notary Public.<Src href={S.grApo} /></li>
+  </ul>
+  <p>If your private, business, or school document needs notarization before the state apostille and your state accepts remote online notarization, you can notarize it online through <Aff id="notarize" href="https://app.proof.com/referral?campaign=813d4b9c-eab9-4604-8f1b-99eb28ff49b8" text="Notarize (Proof)" /> or <Aff id="bluenotary" href="https://app.bluenotary.us/business/register?referralCode=ve5sumc1gl" text="BlueNotary" />—see <a href="/online-notarization-for-apostille/">online notarization for apostilles</a> to check state rules first.</p>
+
+  <h2>Translations for Greece</h2>
+  <p>Greek Consular Authorities in the United States state that they do not offer official translation or interpretation services.<Src href={S.grTrans} /> When you need an official translation for consular or Greek administrative use, Greece in the USA lists three accepted options:<Src href={S.grTrans} /></p>
+  <ul>
+    <li><strong>Certified translators:</strong> Translators certified by Greece’s Ministry of Foreign Affairs in the Register of Certified Translators at <a href="https://metafraseis.services.gov.gr" target="_blank" rel="noopener">metafraseis.services.gov.gr</a>.</li>
+    <li><strong>Greek Bar lawyers:</strong> Lawyers who are members of Greek Bar Associations.</li>
+    <li><strong>Ionian University graduates:</strong> Graduates of the Department of Foreign Languages, Translation and Interpreting of the Ionian University.</li>
+  </ul>
+
+  <h2>Why you do not use Greek consular legalization</h2>
+  <p>Greece’s Ministry of Foreign Affairs describes a separate verification route through its E3 Directorate and Greek consular authorities abroad, but states that it applies to documents issued by a state that has <em>not</em> ratified the Hague Convention.<Src href={S.grMfa} /> Because the United States and Greece are both Hague Apostille Convention parties, U.S. documents use the apostille instead.<Src href={S.grApo} /><Src href={S.status} /></p>
+
+  <h2>Hague Apostille Convention dates</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Country</th><th>Convention in force</th></tr></thead>
+      <tbody>
+        <tr><td>United States</td><td>October 15, 1981<Src href={S.status} /></td></tr>
+        <tr><td>Greece</td><td>May 18, 1985<Src href={S.status} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>For Greece’s own apostille authorities (for Greek documents going abroad), see the <a href="/apostille-countries/greece/">Greece country page</a>.</p>
+
+  <HelpCTA />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/apostille-countries/greece/">Apostille for Greece: Hague status and issuing offices</a></li>
+    <li><a href="/apostille-for-italy/">Sending a U.S. document to Italy</a></li>
+    <li><a href="/apostille-for-spain/">Sending a U.S. document to Spain</a></li>
+    <li><a href="/birth-certificate-apostille/">Birth certificate apostille</a></li>
+    <li><a href="/translation-apostille/">Translations and apostilles</a></li>
+    <li><a href="/which-apostille-office/">Which apostille office do I need?</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.grApo} target="_blank" rel="noopener">Greece in the USA: Apostille</a></li>
+    <li><a href={S.grReg} target="_blank" rel="noopener">Greece in the USA: Registrations – Declarations (Birth, Marriage, Death)</a></li>
+    <li><a href={S.grTrans} target="_blank" rel="noopener">Greece in the USA: Translations / Interpretations</a></li>
+    <li><a href={S.grMfa} target="_blank" rel="noopener">Hellenic Republic Ministry of Foreign Affairs: Verification of the authenticity of foreign documents</a></li>
+    <li><a href={S.status} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+  </ul>
+  <p>Greek official pages and HCCH status table checked December 23, 2026.</p>
+</Base>
