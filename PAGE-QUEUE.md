@@ -185,6 +185,12 @@ December 23, 2026 (Search Console check first: of nineteen recent pages from Dec
 - [x] Sending a U.S. document to Finland (/apostille-for-finland/): Ministry for Foreign Affairs legalising documents abroad page, DVV legalisation of foreign documents page, Migri interpretation, translation and legalisation page
 - [x] Sending a U.S. document to Norway (/apostille-for-norway/): Skatteetaten apostille and legalisation and foreign marriage registration pages, Norwegian MFA legalisation page, UDI family immigration and EU/EEA apostille pages
 
+December 24, 2026 (Search Console check first: of fourteen recent pages from Dec 21-23 inspected, all three from Dec 21 are "Submitted and indexed", while all eight from Dec 22 and all three from Dec 23 are "URL is unknown to Google"; 0 "Crawled - currently not indexed". Indexed share is 3 of 14 (21.4%, below 90%), so the night stays capped at 3 pages):
+
+- [x] Sending a U.S. document to Denmark (/apostille-for-denmark/): Danish MFA legalisation of foreign documents page, Familieretshuset documentation requirements and Certificate of Marital Status pages, SIRI documentation requirements page
+- [x] Sending a U.S. document to Sweden (/apostille-for-sweden/): Government Offices of Sweden legalisations page, Skatteverket foreign-marriage and moving-to-Sweden pages, Migrationsverket partner-permit document rules
+- [x] Sending a U.S. document to Ireland (/apostille-for-ireland/): DFA authentication/apostille page, DFA Foreign Births Register page, HSE marriage notification checklist
+
 ## Queued (next first)
 
 ### Buyer-intent first (added 2026-12-07)
@@ -299,7 +305,7 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 
 ## Ideas added December 20, 2026
 - [x] (Shipped Dec 21 as /apostille-for-peru/) Apostille for a U.S. document going to Peru (gob.pe foreign ministry apostille pages)
-- [ ] Apostille for a U.S. document going to Ireland (DFA pages on foreign documents)
+- [x] (Shipped Dec 24 as /apostille-for-ireland/) Apostille for a U.S. document going to Ireland (DFA pages on foreign documents)
 - [x] (Shipped Dec 21 as /apostille-for-belgium/) Apostille for a U.S. document going to Belgium or Luxembourg (official foreign ministry pages on foreign documents). Belgium shipped; Luxembourg's official pages found on Dec 21 cover only Luxembourg documents going abroad, so Luxembourg stays unsourced.
 - [ ] Apostille for a U.S. document going to Japan, Switzerland or Romania (official mission pages; Japan and Switzerland sites returned 403 on Dec 20, Romania 503)
 
@@ -312,7 +318,7 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 
 ## Ideas added December 22, 2026
 - [x] (Shipped Dec 23 as /apostille-for-greece/) Apostille for a U.S. document going to Greece (official Greek foreign ministry or embassy pages on foreign documents)
-- [ ] Apostille for a U.S. document going to Sweden, Norway, Denmark or Finland (official Nordic authority pages on foreign documents). Finland shipped Dec 23 as /apostille-for-finland/ and Norway shipped Dec 23 as /apostille-for-norway/; Sweden and Denmark remain queued.
+- [x] (Shipped Dec 23-24 as /apostille-for-finland/, /apostille-for-norway/, /apostille-for-denmark/ and /apostille-for-sweden/) Apostille for a U.S. document going to Sweden, Norway, Denmark or Finland (official Nordic authority pages on foreign documents).
 - [ ] Apostille for a U.S. document going to South Africa (official DIRCO pages on foreign documents)
 - [ ] Apostille for a U.S. document going to Israel (official Israeli pages on foreign documents)
 - [ ] Apostille for a U.S. document going to Costa Rica or Panama (official foreign ministry pages on foreign documents)

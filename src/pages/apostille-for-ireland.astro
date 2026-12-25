@@ -1,0 +1,86 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Aff from '../components/Aff.astro';
+import Src from '../components/Src.astro';
+const title = 'Sending a U.S. document to Ireland: apostille, Foreign Births Register, and marriage rules';
+const description = 'Ireland’s Department of Foreign Affairs cannot legalise foreign documents—U.S. records needing an apostille must be apostilled in the United States. See official DFA Foreign Births Register and HSE marriage rules for U.S. civil certificates and notarized ID copies. Checked December 24, 2026.';
+const S = {
+  dfaApo: 'https://www.ireland.ie/en/dfa/overseas-travel/consular-services/authenticating-apostilles/',
+  fbr: 'https://www.ireland.ie/en/dfa/citizenship/born-abroad/registering-a-foreign-birth/',
+  hseMar: 'https://www2.hse.ie/services/births-deaths-and-marriages/getting-married/checklist/',
+  status: 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-for-ireland/', dateModified: '2026-12-24', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Can Ireland’s Department of Foreign Affairs apostille or legalise a U.S. document?', acceptedAnswer: { '@type': 'Answer', text: 'No. Ireland’s Department of Foreign Affairs and Trade states that documents must be Irish public documents to be eligible for authentication or apostille and that it cannot legalise foreign documents. Any U.S. document that an Irish recipient asks to have apostilled must be apostilled in the United States.' } },
+    { '@type': 'Question', name: 'What U.S. documents does Ireland’s Foreign Births Register require?', acceptedAnswer: { '@type': 'Answer', text: 'For citizenship through an Irish-born grandparent or parent, the Department of Foreign Affairs requires original civil birth, marriage, and death certificates (showing parental details)—not photocopies—plus a photocopy of current state-issued photo ID certified as a true copy by an eligible witness such as a Notary Public. Applicants must not send original photo ID.' } },
+    { '@type': 'Question', name: 'Do English U.S. documents need translation for Ireland?', acceptedAnswer: { '@type': 'Answer', text: 'No. The HSE Civil Registration Service states that translations are only required if documents are not in English or Irish, so English-language U.S. certificates need no translation.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-24">
+  <h1>Apostille for a U.S. document going to Ireland</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Ask the Irish recipient whether they require a U.S. apostille—and if they do, get it in the United States. Ireland’s Department of Foreign Affairs and Trade states plainly that it can only authenticate or apostille Irish public documents and <strong>cannot legalise foreign documents</strong>.<Src href={S.dfaApo} /> Because both the United States and Ireland are Hague Apostille Convention countries, a U.S. apostille is the standard authentication when an Irish authority, court, solicitor, or university requests one.<Src href={S.status} /> English-language U.S. documents need no translation.<Src href={S.hseMar} /></p></div>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li><strong>Confirm whether the Irish agency or institution asks for an apostille.</strong> Ireland’s Department of Foreign Affairs notes that the requesting authority determines whether legalisation or an apostille is needed.<Src href={S.dfaApo} /> Note that EU Regulation 2016/1191 exempts certain public documents only within EU Member States and does not cover U.S. records.<Src href={S.dfaApo} /></li>
+    <li><strong>Order original civil certificates if filing with DFA or the HSE.</strong> Both the Foreign Births Register and the HSE marriage notification process require original civil birth, marriage, and death certificates rather than uncertified photocopies.<Src href={S.fbr} /><Src href={S.hseMar} /></li>
+    <li><strong>Notarize private documents or true copies where required.</strong> If a U.S. private document (such as a power of attorney or affidavit) needs a state apostille, have it notarized first. Where your state accepts remote online notarization, you can notarize online through <Aff id="notarize" href="https://app.proof.com/referral?campaign=813d4b9c-eab9-4604-8f1b-99eb28ff49b8" text="Proof (Notarize)" /> or <Aff id="bluenotary" href="https://app.bluenotary.us/business/register?referralCode=ve5sumc1gl" text="BlueNotary" />.</li>
+    <li><strong>Get the U.S. apostille when requested.</strong> State-issued vital records and notarized documents go to that state’s apostille office; federal documents go to the U.S. Department of State. Use the <a href="/which-apostille-office/">office finder</a> or <a href="/apostille-offices-by-state/">apostille offices by state</a>.</li>
+  </ol>
+
+  <h2>Why Ireland’s DFA cannot legalise U.S. documents</h2>
+  <p>Ireland’s Department of Foreign Affairs and Trade Authentication and Apostilles Section is the competent authority only for Irish public documents.<Src href={S.dfaApo} /> Its official guidance states: “Documents must be Irish public documents to be eligible for authentication/Apostille. We cannot legalise foreign documents.”<Src href={S.dfaApo} /> If an Irish authority, bank, court, or registry requires formal authentication on a U.S. document, the apostille must be issued in the United States under the 1961 Hague Apostille Convention.<Src href={S.status} /></p>
+
+  <h2>Foreign Births Register (Irish citizenship by descent)</h2>
+  <p>Many U.S. residents send U.S. vital records to Ireland to apply for the Foreign Births Register through an Irish-born grandparent or parent. The Department of Foreign Affairs sets out strict original-document and certification rules:<Src href={S.fbr} /></p>
+  <ul>
+    <li><strong>Original civil certificates required:</strong> Unless stated otherwise, you must submit original civil birth certificates (showing parental details), original civil marriage certificates (or name-change documents), and original civil death certificates where applicable for the applicant, the Irish citizen parent, and the Irish-born grandparent.<Src href={S.fbr} /></li>
+    <li><strong>Certified true copy of photo ID (do not send the original):</strong> DFA explicitly warns not to send original photo identification. Instead, send a photocopy of current state-issued photo ID certified as a true copy by an eligible witness—including a <strong>Notary Public</strong>—signed, dated, and marked “Certified to be a true copy of the original seen by me.”<Src href={S.fbr} /></li>
+  </ul>
+
+  <h2>Getting married in Ireland (HSE Civil Registration Service)</h2>
+  <p>The Health Service Executive (HSE) marriage notification appointment checklist sets out what you must bring when giving notice of marriage in Ireland:<Src href={S.hseMar} /></p>
+  <ul>
+    <li><strong>Birth certificates:</strong> Original and photocopy of your birth certificates.<Src href={S.hseMar} /></li>
+    <li><strong>Foreign divorces:</strong> Original or certified copy, plus a photocopy, of your divorce decree (and any stay order). The HSE advises contacting the civil registration service for advice if you divorced in another country.<Src href={S.hseMar} /></li>
+    <li><strong>Language rule:</strong> Translations are required only if documents are not in English or Irish, so English-language U.S. certificates need no translation.<Src href={S.hseMar} /></li>
+  </ul>
+
+  <h2>Hague Apostille Convention dates</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Country</th><th>Convention in force</th></tr></thead>
+      <tbody>
+        <tr><td>United States</td><td>October 15, 1981<Src href={S.status} /></td></tr>
+        <tr><td>Ireland</td><td>March 9, 1999<Src href={S.status} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>For Ireland’s own apostille offices in Dublin and Cork (for Irish documents going abroad), see the <a href="/apostille-countries/ireland/">Ireland country page</a>.</p>
+
+  <HelpCTA />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/apostille-countries/ireland/">Apostille for Ireland: Hague status and issuing offices</a></li>
+    <li><a href="/apostille-for-united-kingdom/">Sending a U.S. document to the United Kingdom</a></li>
+    <li><a href="/birth-certificate-apostille/">Birth certificate apostille</a></li>
+    <li><a href="/marriage-certificate-apostille/">Marriage certificate apostille</a></li>
+    <li><a href="/online-notarization-for-apostille/">Online notarization (RON) for apostille documents</a></li>
+    <li><a href="/which-apostille-office/">Which apostille office do I need?</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.dfaApo} target="_blank" rel="noopener">Department of Foreign Affairs and Trade (Ireland): Authentication and Apostille of Irish public documents for use abroad</a></li>
+    <li><a href={S.fbr} target="_blank" rel="noopener">Department of Foreign Affairs and Trade (Ireland): Registering a foreign birth</a></li>
+    <li><a href={S.hseMar} target="_blank" rel="noopener">HSE Civil Registration Service: Marriage notification appointment checklist</a></li>
+    <li><a href={S.status} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+  </ul>
+  <p>Irish official pages and HCCH status table checked December 24, 2026.</p>
+</Base>

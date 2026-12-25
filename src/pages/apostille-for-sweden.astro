@@ -1,0 +1,83 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Sending a U.S. document to Sweden: apostille, Skatteverket, and Migrationsverket rules';
+const description = 'Sweden’s Foreign Ministry legalises only Swedish documents, and EU apostille exemptions do not cover U.S. records. Migrationsverket accepts documents in English without translation, and Skatteverket registers foreign marriages by post to Malmö. Checked December 24, 2026.';
+const S = {
+  mfa: 'https://www.government.se/government-of-sweden/ministry-for-foreign-affairs/legalisations',
+  skattMar: 'https://www.skatteverket.se/servicelankar/otherlanguages/inenglish/individualsandemployees/livinginsweden/marriageandpartnership/gettingmarriedinswedenorabroad.4.5c1163881590be297b515c66.html',
+  skattMove: 'https://www.skatteverket.se/servicelankar/otherlanguages/inenglishengelska/individualsandemployees/movingtosweden/swedishcitizen.4.5a85666214dbad743ffff0b.html',
+  mig: 'https://www.migrationsverket.se/en/you-want-to-apply/live-with-someone/live-with-a-partner-child-or-other-relative/live-with-a-partner.html',
+  status: 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-for-sweden/', dateModified: '2026-12-24', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Does a U.S. document need an apostille for Sweden?', acceptedAnswer: { '@type': 'Answer', text: 'When a Swedish authority requires legalisation of a U.S. public document, the Hague Apostille Convention applies between the United States and Sweden, so you obtain an apostille in the United States—not at a Swedish embassy or Sweden’s Ministry for Foreign Affairs. The EU Regulation exempting certain public documents from apostilles applies only within the EU and does not cover U.S. documents.' } },
+    { '@type': 'Question', name: 'Do English U.S. documents need to be translated into Swedish for Migrationsverket?', acceptedAnswer: { '@type': 'Answer', text: 'No. The Swedish Migration Agency (Migrationsverket) states that all submitted documents should be in Swedish or English. Only documents in other languages need a certified translation accompanied by a copy of the original.' } },
+    { '@type': 'Question', name: 'Where do you send a U.S. marriage certificate to register it in Sweden?', acceptedAnswer: { '@type': 'Answer', text: 'The Swedish Tax Agency (Skatteverket) says you can notify it by letter to Skatteverket Folkbokföringen, 205 30 Malmö, or in person at a Swedish state service centre, attaching a copy of the marriage document and ID copies. Skatteverket lists about 11 weeks for a foreign-marriage registration case to be assigned to an administrator.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-24">
+  <h1>Apostille for a U.S. document going to Sweden</h1>
+  <div class="answer"><p><strong>Short answer:</strong> If a Swedish authority asks for legalisation on a U.S. document, get a U.S. apostille before sending it—Sweden’s Ministry for Foreign Affairs legalises only Swedish documents, and EU apostille exemptions do not cover U.S. records.<Src href={S.mfa} /> The Swedish Migration Agency (Migrationsverket) accepts documents in <strong>Swedish or English</strong> without translation.<Src href={S.mig} /></p></div>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li><strong>Confirm whether the Swedish recipient requires an apostille.</strong> Sweden’s Ministry for Foreign Affairs notes that only the receiving authority can confirm whether a document must be legalised or apostilled.<Src href={S.mfa} /></li>
+    <li><strong>Get the apostille in the United States when required.</strong> State-issued vital records and notarized documents go to that state’s apostille office; federal documents go to the U.S. Department of State. Use the <a href="/which-apostille-office/">office finder</a> or <a href="/apostille-offices-by-state/">apostille offices by state</a>.</li>
+    <li><strong>Submit English U.S. documents as-is where English is accepted.</strong> Migrationsverket accepts documents in Swedish or English without translation.<Src href={S.mig} /></li>
+    <li><strong>Register civil-status events with Skatteverket.</strong> Foreign marriages are submitted to Skatteverket Folkbokföringen in Malmö or at a Swedish state service centre, and moving-to-Sweden notifications require an in-person identity check at a service centre.<Src href={S.skattMar} /><Src href={S.skattMove} /></li>
+  </ol>
+
+  <h2>Why U.S. documents use a U.S. apostille for Sweden</h2>
+  <p>The Government Offices of Sweden (Ministry for Foreign Affairs) states that its legalisation office legalises Swedish documents for use abroad and does not issue apostilles (within Sweden, only Notaries Public issue apostilles for Swedish documents).<Src href={S.mfa} /> While an EU Regulation exempts certain public documents and certified copies from legalisation and apostilles within the EU, that exemption does not apply to U.S. documents.<Src href={S.mfa} /> Because both the United States and Sweden are parties to the 1961 Hague Apostille Convention, a U.S. apostille replaces embassy legalisation whenever a Swedish agency requires formal authentication.<Src href={S.mfa} /><Src href={S.status} /></p>
+
+  <h2>Skatteverket: registering U.S. marriages and family records</h2>
+  <p>The Swedish Tax Agency (Skatteverket) maintains the Swedish Population Register and publishes specific filing rules for foreign civil records:</p>
+  <ul>
+    <li><strong>Registering a U.S. marriage:</strong> Notify Skatteverket by letter to <strong>Skatteverket Folkbokföringen, 205 30 Malmö</strong>, or visit a Swedish state service centre in person, including your names, personal identity numbers or dates of birth, contact details, confirmation and details of the ceremony (civil or church, country, and date), plus a copy of your marriage document and passport/ID copies.<Src href={S.skattMar} /> Skatteverket lists about <strong>11 weeks</strong> for a foreign-marriage case to be assigned to an administrator.<Src href={S.skattMar} /></li>
+    <li><strong>Moving to Sweden:</strong> When registering a move to Sweden in the Population Register, you must visit a Swedish state service centre in person for an identity check and provide civil-status documentation if you are or have been married (such as a marriage certificate, civil-registry extract, or divorce decree) and, for children under 18, proof of parentage such as a birth certificate or civil-register extract.<Src href={S.skattMove} /></li>
+  </ul>
+
+  <h2>Migrationsverket: language and translation rules</h2>
+  <p>For residence permit applications (such as moving to live with a spouse or partner in Sweden), the Swedish Migration Agency (Migrationsverket) states that <strong>all submitted documents should be in Swedish or English</strong>.<Src href={S.mig} /> Documents written in other languages must include a certified translation along with a copy of the document in its original language—meaning English U.S. records generally do not need a Swedish translation.<Src href={S.mig} /></p>
+
+  <h2>Hague Apostille Convention dates</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Country</th><th>Convention in force</th></tr></thead>
+      <tbody>
+        <tr><td>United States</td><td>October 15, 1981<Src href={S.status} /></td></tr>
+        <tr><td>Sweden</td><td>May 1, 1999<Src href={S.status} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>For Sweden’s own apostille authorities (Notaries Public for Swedish documents going abroad), see the <a href="/apostille-countries/sweden/">Sweden country page</a>.</p>
+
+  <HelpCTA />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/apostille-countries/sweden/">Apostille for Sweden: Hague status and issuing offices</a></li>
+    <li><a href="/apostille-for-denmark/">Sending a U.S. document to Denmark</a></li>
+    <li><a href="/apostille-for-norway/">Sending a U.S. document to Norway</a></li>
+    <li><a href="/apostille-for-finland/">Sending a U.S. document to Finland</a></li>
+    <li><a href="/marriage-certificate-apostille/">Marriage certificate apostille</a></li>
+    <li><a href="/birth-certificate-apostille/">Birth certificate apostille</a></li>
+    <li><a href="/which-apostille-office/">Which apostille office do I need?</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.mfa} target="_blank" rel="noopener">Government Offices of Sweden (Ministry for Foreign Affairs): Legalisations</a></li>
+    <li><a href={S.skattMar} target="_blank" rel="noopener">Skatteverket (Swedish Tax Agency): Getting married in Sweden or abroad</a></li>
+    <li><a href={S.skattMove} target="_blank" rel="noopener">Skatteverket (Swedish Tax Agency): Moving to Sweden (population registration and family documents)</a></li>
+    <li><a href={S.mig} target="_blank" rel="noopener">Migrationsverket (Swedish Migration Agency): Apply for a residence permit to live with your partner in Sweden</a></li>
+    <li><a href={S.status} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+  </ul>
+  <p>Swedish official pages and HCCH status table checked December 24, 2026.</p>
+</Base>
