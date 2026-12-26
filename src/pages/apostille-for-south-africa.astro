@@ -1,0 +1,78 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Sending a U.S. document to South Africa: apostille rules and embassy options';
+const description = 'South Africa’s DIRCO legalises only South African documents and states that all foreign documentation must be legalised in the country of origin. Both countries are Hague Apostille Convention parties. Checked December 25, 2026.';
+const S = {
+  dirco: 'https://dirco.gov.za/legalisation-services/',
+  embassy: 'https://www.saembassy.org/visas/civic_immigration/doc_authentication/',
+  dhaFbr: 'https://www.dha.gov.za/index.php/minister-of-home-affairs/10-immigration-services/886-foreign-birth-registration',
+  status: 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-for-south-africa/', dateModified: '2026-12-25', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Does a U.S. document need an apostille for South Africa?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. Both the United States and South Africa are parties to the 1961 Hague Apostille Convention. South Africa’s Department of International Relations and Cooperation (DIRCO) states that all foreign documentation must be legalised in the country of origin, and that when the Apostille Convention applies, an apostille is the only formality required to authenticate a public document.' } },
+    { '@type': 'Question', name: 'Can DIRCO legalise or apostille a U.S. document?', acceptedAnswer: { '@type': 'Answer', text: 'No. DIRCO’s Legalisation Section states that it legalises only South African official (public) documents executed within the Republic of South Africa for use outside South Africa. U.S. documents must be apostilled in the United States.' } },
+    { '@type': 'Question', name: 'Can I sign a private document at the South African Embassy in the U.S. instead of notarizing it?', acceptedAnswer: { '@type': 'Answer', text: 'Yes, for documents whose signature needs to be witnessed for legal use in South Africa. The Embassy of South Africa in Washington states you can appear in person with two original forms of photo-and-signature ID (plus photocopies), or sign before a U.S. Notary Public and follow the state authentication/apostille route.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-25">
+  <h1>Apostille for a U.S. document going to South Africa</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Get your apostille in the United States. South Africa’s Department of International Relations and Cooperation (DIRCO) legalises only South African public documents and states that <strong>all foreign documentation must be legalised in the country of origin</strong>.<Src href={S.dirco} /> Because both the United States and South Africa are parties to the 1961 Hague Apostille Convention, an apostille from the competent U.S. authority is the only legalisation formality required for a U.S. public document.<Src href={S.dirco} /><Src href={S.status} /></p></div>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li><strong>Confirm the document list with the receiving South African authority.</strong> DIRCO advises confirming exact documentation requirements directly with the receiving authority before submitting records.<Src href={S.dirco} /></li>
+    <li><strong>Prepare the U.S. original or notarized document.</strong> State vital records (such as full birth or marriage certificates) must be official certified copies. For private documents that require your signature, either have your signature notarized by a U.S. notary public (see <a href="/online-notarization-for-apostille/">online notarization rules</a> if considering RON) or sign in person before a South African mission official in the United States.<Src href={S.embassy} /></li>
+    <li><strong>Obtain the U.S. apostille from the competent authority.</strong> State-issued and notarized documents go to the Secretary of State (or designated state office) for the state of issuance; federal records (such as FBI background checks) go to the U.S. Department of State. Use the <a href="/which-apostille-office/">office finder</a> or <a href="/apostille-offices-by-state/">apostille offices by state</a>.</li>
+  </ol>
+
+  <h2>DIRCO’s rule on foreign documents</h2>
+  <p>DIRCO’s Legalisation Section states that its services apply only to official (public) documents executed within the Republic of South Africa for use abroad.<Src href={S.dirco} /> For documents issued outside South Africa, DIRCO states plainly: <em>“All foreign documentation must be legalised from the country of origin.”</em><Src href={S.dirco} /> DIRCO also notes that where the 1961 Hague Apostille Convention applies, an apostille is the only formality required to authenticate the public document.<Src href={S.dirco} /></p>
+
+  <h2>Signing private documents at a South African mission in the U.S.</h2>
+  <p>The Embassy of South Africa in Washington publishes two pathways for documents required for legal use in South Africa:<Src href={S.embassy} /></p>
+  <ul>
+    <li><strong>In person at a South African mission:</strong> If you want your signature witnessed directly by a mission official, bring <strong>two original forms of identification</strong> showing both a photograph and signature (such as a passport, driver’s license, or resident card) along with photocopies for mission records.<Src href={S.embassy} /></li>
+    <li><strong>By mail or messenger via U.S. notarization:</strong> Documents sent by mail or messenger must be signed before a U.S. Notary Public and authenticated through the state chain (County Clerk where required by that state, then the Secretary of State of the state concerned).<Src href={S.embassy} /></li>
+  </ul>
+
+  <h2>Foreign birth registration with Home Affairs</h2>
+  <p>South Africa’s Department of Home Affairs states that foreign birth registrations follow the Births and Deaths Registration Act with no separate exemptions, and applications must be complete to be processed.<Src href={S.dhaFbr} /> Required supporting documents include forms DHA 24 and DHA 529, the applicant’s full birth certificate, parents’ and grandparents’ birth certificates, the parents’ marriage certificate (or paternity acknowledgement), proof of the South African parent’s citizenship, and—for applicants aged 15 and older—a police report from the country of origin as well as South Africa.<Src href={S.dhaFbr} /></p>
+
+  <h2>Hague Apostille Convention dates</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Country</th><th>Convention in force</th></tr></thead>
+      <tbody>
+        <tr><td>United States</td><td>October 15, 1981<Src href={S.status} /></td></tr>
+        <tr><td>South Africa</td><td>April 30, 1995<Src href={S.status} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>For South Africa’s own apostille authorities (DIRCO and High Courts for South African documents going abroad), see the <a href="/apostille-countries/south-africa/">South Africa country page</a>.</p>
+
+  <HelpCTA />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/apostille-countries/south-africa/">Apostille for South Africa: Hague status and issuing office</a></li>
+    <li><a href="/birth-certificate-apostille/">Birth certificate apostille</a></li>
+    <li><a href="/power-of-attorney-apostille/">Power of attorney apostille</a></li>
+    <li><a href="/online-notarization-for-apostille/">Online notarization (RON) for apostille documents</a></li>
+    <li><a href="/which-apostille-office/">Which apostille office do I need?</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.dirco} target="_blank" rel="noopener">Department of International Relations and Cooperation (DIRCO): Legalisation Services</a></li>
+    <li><a href={S.embassy} target="_blank" rel="noopener">Embassy of South Africa in Washington: Legalization / Authentication of Documents</a></li>
+    <li><a href={S.dhaFbr} target="_blank" rel="noopener">Department of Home Affairs: Foreign Birth Registration</a></li>
+    <li><a href={S.status} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+  </ul>
+  <p>South African official pages and HCCH status table checked December 25, 2026.</p>
+</Base>

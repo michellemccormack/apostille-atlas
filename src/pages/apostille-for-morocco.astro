@@ -1,0 +1,76 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Sending a U.S. document to Morocco: Hague apostille rules';
+const description = 'Morocco’s Ministry of Foreign Affairs confirms that since August 2016 the Hague apostille procedure applies to foreign public documents intended for Moroccan authorities, replacing embassy and ministry legalization. Checked December 25, 2026.';
+const S = {
+  cons: 'https://consulat.ma/en/apostille',
+  faq: 'https://www.apostille.ma/faq.aspx',
+  status: 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-for-morocco/', dateModified: '2026-12-25', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Does Morocco accept U.S. Hague apostilles without embassy legalization?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. Morocco’s Ministry of Foreign Affairs (consulat.ma) states that since August 2016 the simplified single-formality Apostille procedure applies both to Moroccan documents going abroad and to foreign public acts intended for the Moroccan administration, replacing multi-step embassy and ministry legalization.' } },
+    { '@type': 'Question', name: 'Which U.S. documents qualify for an apostille for Morocco?', acceptedAnswer: { '@type': 'Answer', text: 'Morocco’s official apostille portal (apostille.ma) lists four categories of public documents: judicial documents, administrative documents (including civil-status records, academic certificates, and tax notices), notarial acts, and private documents bearing official registration or signature authentication.' } },
+    { '@type': 'Question', name: 'Does an apostille certify that the contents of my U.S. document are accurate?', acceptedAnswer: { '@type': 'Answer', text: 'No. Morocco’s Ministry of Foreign Affairs notes that an apostille confirms only the authenticity of the signature, the seal on the document, and the capacity of the signatory—not the accuracy of the document’s contents.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-25">
+  <h1>Apostille for a U.S. document going to Morocco</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Get a U.S. apostille—no Moroccan embassy or ministry legalization is needed. Morocco’s Ministry of Foreign Affairs confirms that since August 2016 the single-step Hague Apostille procedure is <strong>valid for foreign public acts intended for the Moroccan administration</strong>, eliminating multi-step embassy and ministry legalization in Rabat.<Src href={S.cons} /></p></div>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li><strong>Confirm your document is a public document (or have it notarized).</strong> Official civil-status records, court orders, and academic certificates from public institutions qualify as public documents; private documents must first receive official notarization/signature authentication (see <a href="/online-notarization-for-apostille/">online notarization rules</a> if considering RON).<Src href={S.faq} /></li>
+    <li><strong>Obtain the apostille in the United States.</strong> State-issued vital records and notarized documents go to the issuing state’s apostille office; federal records (such as FBI background checks) go to the U.S. Department of State. Use the <a href="/which-apostille-office/">office finder</a> or <a href="/apostille-offices-by-state/">apostille offices by state</a>.<Src href={S.faq} /></li>
+    <li><strong>Confirm language and translation rules with the receiving Moroccan office.</strong> Check whether the specific Moroccan administration or court requires a sworn translation into Arabic or French before submitting your apostilled U.S. original.</li>
+  </ol>
+
+  <h2>Morocco’s rule on foreign public documents</h2>
+  <p>Morocco’s consular services portal explains that since joining the 1961 Hague Apostille Convention in August 2016, a single Apostille certificate replaces the older chain of legalizations at embassies, consulates, and ministries.<Src href={S.cons} /> It explicitly confirms that <em>“This procedure is also valid for the foreign public acts intended for the Moroccan administration.”</em><Src href={S.cons} /> The portal also notes that an apostille verifies the authenticity of the signature, seal, and capacity of the official who signed the document, rather than certifying that the contents are accurate.<Src href={S.cons} /></p>
+
+  <h2>Categories of public documents covered</h2>
+  <p>Morocco’s official apostille portal (<em>apostille.ma</em>) states that an apostille applies when both the issuing and destination countries are Hague Convention parties and the document is a public document under the issuing country’s law, covering four categories:<Src href={S.faq} /></p>
+  <ul>
+    <li><strong>Judicial documents:</strong> Documents issued by a court authority or official, including prosecutors, court clerks, and bailiffs.<Src href={S.faq} /></li>
+    <li><strong>Administrative documents:</strong> Documents issued by public authorities, including civil-status certificates (birth, marriage, death), academic diplomas/certificates, and tax notices.<Src href={S.faq} /></li>
+    <li><strong>Notarial acts:</strong> Deeds and instruments drawn up by notaries.<Src href={S.faq} /></li>
+    <li><strong>Certified private documents:</strong> Private agreements or statements carrying official registration stamps or official authentication of signatures.<Src href={S.faq} /></li>
+  </ul>
+
+  <h2>Hague Apostille Convention dates</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Country</th><th>Convention in force</th></tr></thead>
+      <tbody>
+        <tr><td>United States</td><td>October 15, 1981<Src href={S.status} /></td></tr>
+        <tr><td>Morocco</td><td>August 14, 2016<Src href={S.status} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>For Morocco’s own apostille authorities (for Moroccan documents going abroad), see the <a href="/apostille-countries/morocco/">Morocco country page</a>.</p>
+
+  <HelpCTA />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/apostille-countries/morocco/">Apostille for Morocco: Hague status and issuing office</a></li>
+    <li><a href="/apostille-for-france/">Sending a U.S. document to France</a></li>
+    <li><a href="/apostille-for-spain/">Sending a U.S. document to Spain</a></li>
+    <li><a href="/birth-certificate-apostille/">Birth certificate apostille</a></li>
+    <li><a href="/marriage-certificate-apostille/">Marriage certificate apostille</a></li>
+    <li><a href="/which-apostille-office/">Which apostille office do I need?</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.cons} target="_blank" rel="noopener">Ministry of Foreign Affairs of Morocco (consulat.ma): Apostille</a></li>
+    <li><a href={S.faq} target="_blank" rel="noopener">Morocco Official Apostille Portal (apostille.ma): FAQ</a></li>
+    <li><a href={S.status} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+  </ul>
+  <p>Moroccan official pages and HCCH status table checked December 25, 2026.</p>
+</Base>

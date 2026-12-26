@@ -191,6 +191,18 @@ December 24, 2026 (Search Console check first: of fourteen recent pages from Dec
 - [x] Sending a U.S. document to Sweden (/apostille-for-sweden/): Government Offices of Sweden legalisations page, Skatteverket foreign-marriage and moving-to-Sweden pages, Migrationsverket partner-permit document rules
 - [x] Sending a U.S. document to Ireland (/apostille-for-ireland/): DFA authentication/apostille page, DFA Foreign Births Register page, HSE marriage notification checklist
 
+December 25, 2026 (Search Console check first: all 17 recent pages published Dec 21-24 are "Submitted and indexed" — Dec 21 3/3, Dec 22 8/8, Dec 23 3/3, Dec 24 3/3; 0 "Crawled - currently not indexed". At 17 of 17 (100.0%, above 90%), the full cap of 8 pages applied):
+
+- [x] Sending a U.S. document to South Africa (/apostille-for-south-africa/): DIRCO Legalisation Services page, Embassy of South Africa in Washington document-authentication page, Department of Home Affairs foreign birth registration page
+- [x] Sending a U.S. document to Israel (/apostille-for-israel/): Israel MFA Los Angeles authentication page, Embassy of Israel in the USA marital-status and child-born-abroad pages
+- [x] Sending a U.S. document to Panama (/apostille-for-panama/): Embassy of Panama in Washington Legalization of Documents and Retire in Panama pages
+- [x] Sending a U.S. document to Hungary (/apostille-for-hungary/): Embassy of Hungary in Washington authentication, divorce, and citizenship-verification pages; Konzuli Tájékoztatás legalization page
+- [x] Sending a U.S. document to Slovenia (/apostille-for-slovenia/): Consulate General of Slovenia in Cleveland consular information page; eUprava marriage abroad page
+- [x] Sending a U.S. document to Croatia (/apostille-for-croatia/): Croatia MVEP Legalization of Public Documents and U.S. Registrations (Marriage, Birth, Death) pages
+- [x] Sending a U.S. document to Serbia (/apostille-for-serbia/): Consulate General of Serbia in New York document-certification page; Embassy of Serbia in Washington civil-registry page; Serbia MFA legalization page
+- [x] Sending a U.S. document to Morocco (/apostille-for-morocco/): Morocco MFA consulat.ma apostille page; official apostille.ma FAQ page
+- Skipped: Costa Rica (migracion.go.cr timed out on Dec 25) and Slovakia (mzv.sk legalization URLs returned 404 on Dec 25); both left queued.
+
 ## Queued (next first)
 
 ### Buyer-intent first (added 2026-12-07)
@@ -319,11 +331,11 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 ## Ideas added December 22, 2026
 - [x] (Shipped Dec 23 as /apostille-for-greece/) Apostille for a U.S. document going to Greece (official Greek foreign ministry or embassy pages on foreign documents)
 - [x] (Shipped Dec 23-24 as /apostille-for-finland/, /apostille-for-norway/, /apostille-for-denmark/ and /apostille-for-sweden/) Apostille for a U.S. document going to Sweden, Norway, Denmark or Finland (official Nordic authority pages on foreign documents).
-- [ ] Apostille for a U.S. document going to South Africa (official DIRCO pages on foreign documents)
-- [ ] Apostille for a U.S. document going to Israel (official Israeli pages on foreign documents)
-- [ ] Apostille for a U.S. document going to Costa Rica or Panama (official foreign ministry pages on foreign documents)
-- [ ] Apostille for a U.S. document going to Hungary, Slovakia or Slovenia (official foreign ministry or embassy pages)
-- [ ] Apostille for a U.S. document going to Croatia or Serbia (official foreign ministry or embassy pages)
+- [x] (Shipped Dec 25 as /apostille-for-south-africa/) Apostille for a U.S. document going to South Africa (official DIRCO pages on foreign documents)
+- [x] (Shipped Dec 25 as /apostille-for-israel/) Apostille for a U.S. document going to Israel (official Israeli pages on foreign documents)
+- [ ] Apostille for a U.S. document going to Costa Rica or Panama (official foreign ministry pages on foreign documents). Panama shipped Dec 25 as /apostille-for-panama/; Costa Rica left queued (migracion.go.cr timed out Dec 25).
+- [ ] Apostille for a U.S. document going to Hungary, Slovakia or Slovenia (official foreign ministry or embassy pages). Hungary and Slovenia shipped Dec 25 as /apostille-for-hungary/ and /apostille-for-slovenia/; Slovakia left queued (mzv.sk pages returned 404 Dec 25).
+- [x] (Shipped Dec 25 as /apostille-for-croatia/ and /apostille-for-serbia/) Apostille for a U.S. document going to Croatia or Serbia (official foreign ministry or embassy pages)
 - [ ] Apostille for a U.S. document going to Paraguay, Bolivia or Honduras (official foreign ministry or consulate pages)
-- [ ] Apostille for a U.S. document going to Morocco or Tunisia (Hague status per HCCH; official mission pages)
+- [ ] Apostille for a U.S. document going to Morocco or Tunisia (Hague status per HCCH; official mission pages). Morocco shipped Dec 25 as /apostille-for-morocco/; Tunisia stays queued.
 - [ ] Apostille for a U.S. document going to Türkiye (official Turkish consulate pages)

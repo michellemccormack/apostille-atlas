@@ -1,0 +1,79 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Sending a U.S. document to Panama: apostille vs. consular legalization';
+const description = 'Panama’s Embassy in Washington states that a U.S. document bearing a Hague apostille does not need additional consular authentication. Compare apostille vs. $30 consular legalization, plus retiree-visa document rules. Checked December 25, 2026.';
+const S = {
+  leg: 'https://www.embassyofpanama.org/legalization-of-documents-1',
+  retire: 'https://www.embassyofpanama.org/retire-in-panama',
+  status: 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-for-panama/', dateModified: '2026-12-25', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'If my U.S. document has an apostille, does the Panamanian Consulate also need to authenticate it?', acceptedAnswer: { '@type': 'Answer', text: 'No. The Embassy of Panama in Washington explicitly states: “If the document contains the Apostille seal, it will not require an additional authentication from the Consulate.”' } },
+    { '@type': 'Question', name: 'What if I use the Panamanian Consulate legalization route instead of an apostille?', acceptedAnswer: { '@type': 'Answer', text: 'The Consulate of Panama in Washington charges $30.00 per document by money order (no personal checks), takes 10 to 15 business days due to high volume (8 to 10 business days standard), and requires a final authentication of the consul’s signature by Panama’s Ministry of Foreign Affairs in Panama.' } },
+    { '@type': 'Question', name: 'What U.S. documents are needed for Panama’s retiree (pensionado) residency?', acceptedAnswer: { '@type': 'Answer', text: 'The Embassy of Panama lists notarized proof of pension income (at least US$1,000 per month plus US$250 per dependent), a certified marriage certificate if applicable, and an original FBI police record check, submitted in Panama through a Panamanian attorney.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-25">
+  <h1>Apostille for a U.S. document going to Panama</h1>
+  <div class="answer"><p><strong>Short answer:</strong> A U.S. Hague apostille is enough on its own. The Embassy of Panama in Washington states: <em>“If the document contains the Apostille seal, it will not require an additional authentication from the Consulate.”</em><Src href={S.leg} /> Panama’s Consulate in Washington also offers an alternative consular-authentication route ($30.00 per document), but that route requires a second authentication step at Panama’s Ministry of Foreign Affairs after the document reaches Panama.<Src href={S.leg} /></p></div>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li><strong>Check document freshness and notarization requirements.</strong> The Embassy of Panama notes that vital records (birth, marriage, death certificates) must be certified copies with a seal and legible original signature issued within one year; Social Security Administration letters, U.S. pension verifications, diplomas/credits, and private documents (such as powers of attorney and sworn declarations) must be notarized first (see <a href="/online-notarization-for-apostille/">online notarization rules</a> if considering RON).<Src href={S.leg} /></li>
+    <li><strong>Choose the U.S. apostille route (fastest, no embassy step).</strong> Send state vital records and notarized documents to the issuing state’s apostille office, and federal documents (such as an FBI background check) to the U.S. Department of State. Use the <a href="/which-apostille-office/">office finder</a> or <a href="/apostille-offices-by-state/">apostille offices by state</a>.<Src href={S.leg} /></li>
+    <li><strong>Skip consular legalization once the apostille is attached.</strong> Because both the United States and Panama are Hague Apostille Convention parties, no additional stamp from the Consulate of Panama is needed.<Src href={S.leg} /><Src href={S.status} /></li>
+  </ol>
+
+  <h2>Apostille vs. Panamanian consular legalization</h2>
+  <p>The Embassy of Panama in Washington still publishes a consular-legalization option for applicants who do not obtain a U.S. apostille:<Src href={S.leg} /></p>
+  <ul>
+    <li><strong>Consular fee:</strong> US$30.00 per document, paid by separate money order made out to the Consulate of Panama (no personal checks). Diplomas less than 6 months old are fee-exempt for Panamanian citizens.<Src href={S.leg} /></li>
+    <li><strong>Processing time:</strong> Currently 10 to 15 business days due to high volume (8 to 10 business days standard), mailed to Consulado de Panama, 2862 McGill Terrace, N.W., Washington, D.C. 20008, with a prepaid return envelope, cover letter, and copy of ID.<Src href={S.leg} /></li>
+    <li><strong>Extra step in Panama:</strong> Consular legalization is not complete until the Authentication Department of Panama’s Ministry of Foreign Affairs authenticates the Panamanian consular official’s signature.<Src href={S.leg} /> A U.S. apostille avoids both the consular fee and that extra ministry step.<Src href={S.leg} /></li>
+  </ul>
+
+  <h2>Retiring in Panama: key U.S. documents</h2>
+  <p>On its retiree-residency page, the Embassy of Panama states that the application must be filed in Panama through a Panamanian attorney (not through the embassy) and lists the core U.S. documents to authenticate beforehand:<Src href={S.retire} /></p>
+  <ul>
+    <li><strong>Proof of pension income:</strong> Notarized proof showing at least US$1,000.00 per month (plus US$250.00 per dependent).<Src href={S.retire} /></li>
+    <li><strong>Certified marriage certificate</strong> (if applicable).<Src href={S.retire} /></li>
+    <li><strong>Original FBI police record check</strong> (stamped and signed).<Src href={S.retire} /></li>
+  </ul>
+
+  <h2>Hague Apostille Convention dates</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Country</th><th>Convention in force</th></tr></thead>
+      <tbody>
+        <tr><td>United States</td><td>October 15, 1981<Src href={S.status} /></td></tr>
+        <tr><td>Panama</td><td>August 4, 1991<Src href={S.status} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>For Panama’s own apostille authority (for Panamanian documents going abroad), see the <a href="/apostille-countries/panama/">Panama country page</a>.</p>
+
+  <HelpCTA />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/apostille-countries/panama/">Apostille for Panama: Hague status and issuing office</a></li>
+    <li><a href="/marriage-certificate-apostille/">Marriage certificate apostille</a></li>
+    <li><a href="/power-of-attorney-apostille/">Power of attorney apostille</a></li>
+    <li><a href="/apostille-for-colombia/">Sending a U.S. document to Colombia</a></li>
+    <li><a href="/which-apostille-office/">Which apostille office do I need?</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.leg} target="_blank" rel="noopener">Embassy of Panama in the United States: Legalization of Documents</a></li>
+    <li><a href={S.retire} target="_blank" rel="noopener">Embassy of Panama in the United States: Retire in Panama</a></li>
+    <li><a href={S.status} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+  </ul>
+  <p>Panamanian official pages and HCCH status table checked December 25, 2026.</p>
+</Base>

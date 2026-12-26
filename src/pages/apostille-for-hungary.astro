@@ -1,0 +1,84 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Sending a U.S. document to Hungary: apostille, translations, and vital records';
+const description = 'Hungary’s Embassy in Washington confirms that a U.S. document with a Hague apostille is directly accepted in Hungary without consular legalization. See rules for notarized signatures, long-form certificates, and Hungarian translations. Checked December 25, 2026.';
+const S = {
+  auth: 'https://washington.mfa.gov.hu/en/authentication',
+  divorce: 'https://washington.mfa.gov.hu/en/divorce',
+  cit: 'https://washington.mfa.gov.hu/en/verification-of-hungarian-citizenship',
+  konz: 'https://konzinfo.mfa.gov.hu/en/legalization-procedure-documents',
+  status: 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-for-hungary/', dateModified: '2026-12-25', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Is a U.S. apostille accepted directly in Hungary without embassy legalization?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. The Embassy of Hungary in Washington states that because both Hungary and the United States are parties to the 1961 Hague Apostille Convention, a document with an Apostille certificate is directly accepted in Hungary without further legalization by a Hungarian representation.' } },
+    { '@type': 'Question', name: 'Does EU Regulation 2016/1191 exempt U.S. documents from an apostille for Hungary?', acceptedAnswer: { '@type': 'Answer', text: 'No. Hungary’s Consular Services notes that Regulation (EU) 2016/1191 abolishes apostilles only for public documents circulating within the European Union, not for documents issued in the United States.' } },
+    { '@type': 'Question', name: 'Can a Hungarian consulate in the U.S. authenticate a Hungarian translation of my U.S. document?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. The Embassy of Hungary in Washington authenticates English-to-Hungarian and Hungarian-to-English translations (prepared by a translator or the applicant) in person by appointment or by post; the original document is attached to the translation unless you also submit a copy.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-25">
+  <h1>Apostille for a U.S. document going to Hungary</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Get a U.S. apostille—no Hungarian consular legalization is needed. The Embassy of Hungary in Washington states that a document carrying a U.S. <strong>Apostille</strong> certificate is <strong>directly accepted in Hungary without needing any further legalization by a Hungarian representation</strong>.<Src href={S.auth} /> For private documents, you can either have your signature notarized by a U.S. notary public and apostilled by your Secretary of State, or sign in person before a Hungarian consul.<Src href={S.auth} /></p></div>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li><strong>Ask the receiving office in Hungary which format it prefers.</strong> The Embassy of Hungary notes that because there are multiple ways to authenticate signatures and documents, you should confirm the accepted method with the Hungarian office first.<Src href={S.auth} /></li>
+    <li><strong>Prepare the U.S. document.</strong> For Hungarian citizenship and vital-record filings, the Embassy requires <strong>full (“long-form”)</strong> U.S. birth and marriage certificates (if a marriage certificate lists only names, attach a copy of the marriage application).<Src href={S.cit} /> For private documents, either sign before a U.S. notary public (see <a href="/online-notarization-for-apostille/">online notarization rules</a> if considering RON) or schedule an in-person consular signature authentication.<Src href={S.auth} /></li>
+    <li><strong>Get the U.S. apostille from the competent authority.</strong> State-issued and notarized documents go to the Secretary of State of the issuing state; federal records go to the U.S. Department of State. Use the <a href="/which-apostille-office/">office finder</a> or <a href="/apostille-offices-by-state/">apostille offices by state</a>.<Src href={S.auth} /></li>
+    <li><strong>Arrange a Hungarian translation if required.</strong> The Embassy of Hungary can authenticate English–Hungarian translations in person or by post.<Src href={S.auth} /></li>
+  </ol>
+
+  <h2>Apostille vs. consular authentication in the U.S.</h2>
+  <p>The Embassy of Hungary in Washington explains both options:<Src href={S.auth} /></p>
+  <ul>
+    <li><strong>U.S. Notary + State Apostille:</strong> Have your signature authenticated by any U.S. notary public, then have your local Secretary of State attach the Apostille certificate. The document is then directly accepted in Hungary.<Src href={S.auth} /></li>
+    <li><strong>Consular authentication (in person):</strong> Bring the unsigned document and valid photo ID to an appointment at the Consular Section (not available during extramural consular days). Fees are payable only by debit or credit card (VISA, MasterCard, Discover). Life certificates requested by the Hungarian pension authority are signed free of charge.<Src href={S.auth} /></li>
+    <li><strong>EU exemption does not cover U.S. documents:</strong> Hungary’s Consular Services notes that Regulation (EU) 2016/1191 abolishes apostilles only within the European Union.<Src href={S.konz} /></li>
+  </ul>
+
+  <h2>Translations, citizenship, and divorce registration</h2>
+  <ul>
+    <li><strong>Consular translation authentication:</strong> Authentic translations prepared abroad are generally accepted in Hungary when authenticated by a Hungarian consul. Submit the original document and a complete, accurate translation in person or by post (if you do not want the original attached to the translation, also include a copy of the document).<Src href={S.auth} /></li>
+    <li><strong>Citizenship verification and vital records:</strong> Verification of Hungarian citizenship is free of charge and must be submitted in person (mailed applications are returned). Only full (“long-form”) U.S. birth and marriage certificates are accepted.<Src href={S.cit} /></li>
+    <li><strong>Divorce registration:</strong> Must be submitted in person with the final U.S. court divorce decree (specifying the exact effective date) and a Hungarian translation, which may be prepared by a U.S.-based translator or the applicant and authenticated by the consulate for an extra fee.<Src href={S.divorce} /><Src href={S.cit} /></li>
+  </ul>
+
+  <h2>Hague Apostille Convention dates</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Country</th><th>Convention in force</th></tr></thead>
+      <tbody>
+        <tr><td>United States</td><td>October 15, 1981<Src href={S.status} /></td></tr>
+        <tr><td>Hungary</td><td>January 18, 1973<Src href={S.status} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>For Hungary’s own apostille authorities (for Hungarian documents going abroad), see the <a href="/apostille-countries/hungary/">Hungary country page</a>.</p>
+
+  <HelpCTA />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/apostille-countries/hungary/">Apostille for Hungary: Hague status and issuing office</a></li>
+    <li><a href="/apostille-for-austria/">Sending a U.S. document to Austria</a></li>
+    <li><a href="/apostille-for-czechia/">Sending a U.S. document to Czechia</a></li>
+    <li><a href="/apostille-for-poland/">Sending a U.S. document to Poland</a></li>
+    <li><a href="/divorce-decree-apostille/">Divorce decree apostille</a></li>
+    <li><a href="/which-apostille-office/">Which apostille office do I need?</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.auth} target="_blank" rel="noopener">Embassy of Hungary in Washington: Authentication / Notary Public</a></li>
+    <li><a href={S.divorce} target="_blank" rel="noopener">Embassy of Hungary in Washington: Registration of Divorce</a></li>
+    <li><a href={S.cit} target="_blank" rel="noopener">Embassy of Hungary in Washington: Verification of Citizenship</a></li>
+    <li><a href={S.konz} target="_blank" rel="noopener">Konzuli Tájékoztatás (Hungary MFA): Legalization Procedure of Documents</a></li>
+    <li><a href={S.status} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+  </ul>
+  <p>Hungarian official pages and HCCH status table checked December 25, 2026.</p>
+</Base>

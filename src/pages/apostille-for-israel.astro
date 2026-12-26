@@ -1,0 +1,74 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Sending a U.S. document to Israel: apostille rules for civil registration';
+const description = 'Israeli missions in the U.S. state that because the United States issues Hague apostilles on official documents, Israeli consular authentication is not required. See state apostille rules for marriage, divorce, and birth registration. Checked December 25, 2026.';
+const S = {
+  auth: 'https://embassies.gov.il/los-angeles/en/services/israeli-citizens-foreign-citizens/authentication-public-document-issued-authorities',
+  marital: 'https://embassies.gov.il/usa/en/services/israeli-citizens/notice-change-marital-status-marriage-divorce',
+  birth: 'https://embassies.gov.il/usa/en/services/israeli-citizens/notice-child-born-abroad',
+  status: 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-for-israel/', dateModified: '2026-12-25', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Does a U.S. document need Israeli consular authentication?', acceptedAnswer: { '@type': 'Answer', text: 'No. Israel’s Ministry of Foreign Affairs states that because the United States provides Hague apostilles on official documents, consular authentication on those official U.S. documents is not required.' } },
+    { '@type': 'Question', name: 'Where do I get an apostille on a U.S. birth or marriage certificate for Israel?', acceptedAnswer: { '@type': 'Answer', text: 'From the Secretary of State (or designated authentication office) of the U.S. state that issued the original certificate. The Embassy of Israel in Washington explicitly directs applicants to the issuing state’s Secretary of State office.' } },
+    { '@type': 'Question', name: 'Is there a consular fee to register a child born in the U.S. with Israel?', acceptedAnswer: { '@type': 'Answer', text: 'No. The Embassy of Israel in the United States states that no consular fee is charged for Notice of a Child Born Abroad, though you must bring the apostilled original birth certificate, required hospital birth confirmation, and both parents’ passports in person by appointment.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-25">
+  <h1>Apostille for a U.S. document going to Israel</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Get a U.S. apostille—do not ask an Israeli consulate to authenticate an official U.S. document. Israel’s Ministry of Foreign Affairs states that <strong>because the United States provides apostilles on official documents, consular authentication is not required</strong>.<Src href={S.auth} /> For U.S. vital records such as birth, marriage, and divorce certificates, the Embassy of Israel directs applicants to the Secretary of State of the issuing U.S. state.<Src href={S.marital} /><Src href={S.birth} /></p></div>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li><strong>Order an official original certificate.</strong> Israeli civil-registration checklists require the original government-issued birth, marriage, or divorce certificate.<Src href={S.marital} /><Src href={S.birth} /></li>
+    <li><strong>Attach a U.S. apostille from the issuing authority.</strong> State-issued vital records and notarized documents go to the Secretary of State (or designated office) of the state that issued the record; federal records go to the U.S. Department of State. Use the <a href="/which-apostille-office/">office finder</a> or <a href="/apostille-offices-by-state/">apostille offices by state</a>.<Src href={S.marital} /></li>
+    <li><strong>Check translation and supporting-document rules before your appointment.</strong> For birth registration abroad, the Embassy of Israel notes that the apostilled original birth certificate must be accompanied by hospital confirmation of birth and any required translation, and advises emailing forms and documents to the mission for a preliminary check before arriving in person.<Src href={S.birth} /></li>
+  </ol>
+
+  <h2>No Israeli consular authentication on U.S. public documents</h2>
+  <p>On its document-authentication service page, Israel’s Ministry of Foreign Affairs distinguishes between countries outside the Apostille Convention (which require a chain of stamps and consular authentication) and the United States: <em>“Please be advised that since United States is providing Apostille on official documents, the authentication of the Consulate on those official U.S. documents is not required.”</em><Src href={S.auth} /></p>
+
+  <h2>Registering a U.S. marriage, divorce, or birth</h2>
+  <ul>
+    <li><strong>Change of marital status (marriage or divorce):</strong> The Embassy of Israel in the United States requires both spouses’ passports and the foreign marriage or divorce certificate authenticated with an apostille stamp from the Secretary of State of the issuing U.S. state.<Src href={S.marital} /> Both spouses must appear in person if both are Israeli citizens; if one spouse is foreign, only the Israeli citizen spouse must appear.<Src href={S.marital} /></li>
+    <li><strong>Notice of a child born abroad:</strong> Submit in person by appointment at the Israeli mission covering your consular district (one Israeli-citizen parent must appear; a child under 18 does not need to attend if no passport is requested at the same time).<Src href={S.birth} /> Bring both parents’ passports, the original U.S. birth certificate authenticated with a state apostille (and translated where required), and confirmation of birth from the hospital’s obstetrics department.<Src href={S.birth} /> No consular fee is charged for this registration.<Src href={S.birth} /></li>
+  </ul>
+
+  <h2>Hague Apostille Convention dates</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Country</th><th>Convention in force</th></tr></thead>
+      <tbody>
+        <tr><td>United States</td><td>October 15, 1981<Src href={S.status} /></td></tr>
+        <tr><td>Israel</td><td>August 14, 1978<Src href={S.status} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>For Israel’s own apostille authorities (for Israeli documents going abroad), see the <a href="/apostille-countries/israel/">Israel country page</a>.</p>
+
+  <HelpCTA />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/apostille-countries/israel/">Apostille for Israel: Hague status and issuing office</a></li>
+    <li><a href="/birth-certificate-apostille/">Birth certificate apostille</a></li>
+    <li><a href="/marriage-certificate-apostille/">Marriage certificate apostille</a></li>
+    <li><a href="/divorce-decree-apostille/">Divorce decree apostille</a></li>
+    <li><a href="/which-apostille-office/">Which apostille office do I need?</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.auth} target="_blank" rel="noopener">Ministry of Foreign Affairs of Israel (Los Angeles): Authentication of a public document</a></li>
+    <li><a href={S.marital} target="_blank" rel="noopener">Embassy of Israel in the USA: Notice of change of marital status (marriage/divorce)</a></li>
+    <li><a href={S.birth} target="_blank" rel="noopener">Embassy of Israel in the USA: Notice of a child born abroad</a></li>
+    <li><a href={S.status} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+  </ul>
+  <p>Israeli official pages and HCCH status table checked December 25, 2026.</p>
+</Base>

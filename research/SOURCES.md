@@ -991,3 +991,46 @@ Search Console check (December 24, 2026, `sc-domain:apostillesteps.com`): inspec
 - https://www2.hse.ie/services/births-deaths-and-marriages/getting-married/checklist/ (HSE Civil Registration Service: marriage notification requires original and photocopy of birth certificates, original or certified copy plus photocopy of divorce decree with civil registration service advice for foreign divorces; translations required only if documents are not in English or Irish)
 
 HCCH status table (https://www.hcch.net/en/instruments/conventions/status-table/?cid=41), checked December 24, 2026: Denmark entry into force 29-XII-2006, Sweden 1-V-1999, Ireland 9-III-1999, U.S. 15-X-1981.
+
+## December 25, 2026 — Search Console check & country guides (South Africa, Israel, Panama, Hungary, Slovenia, Croatia, Serbia, Morocco)
+
+Search Console check (December 25, 2026, `sc-domain:apostillesteps.com`): 17 of 17 recent pages published Dec 21–24 are "Submitted and indexed" (100.0%: Dec 21 3/3, Dec 22 8/8, Dec 23 3/3, Dec 24 3/3); 0 "Crawled - currently not indexed". Full cap of 8 pages applied.
+
+### South Africa (/apostille-for-south-africa/) — checked December 25, 2026
+- https://dirco.gov.za/legalisation-services/ (DIRCO Legalisation Services: legalises only South African official documents executed in South Africa for use abroad; "All foreign documentation must be legalised from the country of origin"; where the Hague Apostille Convention applies, an apostille is the only formality required)
+- https://www.saembassy.org/visas/civic_immigration/doc_authentication/ (Embassy of South Africa in Washington: in-person signature witnessing with two original forms of photo/signature ID plus photocopies, or mail/messenger documents signed before a U.S. Notary Public and authenticated through County Clerk and Secretary of State)
+- https://www.dha.gov.za/index.php/minister-of-home-affairs/10-immigration-services/886-foreign-birth-registration (Department of Home Affairs: Foreign Birth Registration checklist—DHA 24, DHA 529, full birth certificate, parents'/grandparents' birth certificates, marriage certificate, proof of South African parent citizenship, police reports for age 15+)
+
+### Israel (/apostille-for-israel/) — checked December 25, 2026
+- https://embassies.gov.il/los-angeles/en/services/israeli-citizens-foreign-citizens/authentication-public-document-issued-authorities (Ministry of Foreign Affairs of Israel: since the United States provides apostilles on official documents, consular authentication on those official U.S. documents is not required)
+- https://embassies.gov.il/usa/en/services/israeli-citizens/notice-change-marital-status-marriage-divorce (Embassy of Israel in the USA: foreign marriage/divorce certificate must bear an apostille stamp from the Secretary of State of the issuing U.S. state; in-person submission by appointment)
+- https://embassies.gov.il/usa/en/services/israeli-citizens/notice-child-born-abroad (Embassy of Israel in the USA: original U.S. birth certificate authenticated with state apostille and translated, hospital obstetrics confirmation of birth, both parents' passports; no consular fee)
+
+### Panama (/apostille-for-panama/) — checked December 25, 2026
+- https://www.embassyofpanama.org/legalization-of-documents-1 (Embassy of Panama in Washington: "If the document contains the Apostille seal, it will not require an additional authentication from the Consulate"; alternative consular legalization is $30.00 per document by money order, 10–15 business days current / 8–10 standard, vital records issued within 1 year, SSA/pension/private/diplomas notarized, plus final MFA authentication in Panama)
+- https://www.embassyofpanama.org/retire-in-panama (Embassy of Panama in Washington: retiree residence filed in Panama via a Panamanian attorney; lists notarized proof of pension income >= US$1,000/month + $250/dependent, certified marriage certificate, and original FBI police record check)
+
+### Hungary (/apostille-for-hungary/) — checked December 25, 2026
+- https://washington.mfa.gov.hu/en/authentication (Embassy of Hungary in Washington: U.S. document with Apostille is directly accepted in Hungary without Hungarian consular legalization; private documents can be notarized by a U.S. notary public and apostilled by Secretary of State, or signed before a consul in person; consular authentication of English–Hungarian translations available in person or by post; pension life certificates free)
+- https://washington.mfa.gov.hu/en/divorce (Embassy of Hungary in Washington: in-person divorce registration requires final U.S. court decree with Hungarian translation, which may be authenticated by the consulate for an extra fee)
+- https://washington.mfa.gov.hu/en/verification-of-hungarian-citizenship (Embassy of Hungary in Washington: free in-person citizenship verification; requires full "long-form" U.S. birth and marriage certificates)
+- https://konzinfo.mfa.gov.hu/en/legalization-procedure-documents (Konzuli Tájékoztatás: Regulation (EU) 2016/1191 abolishes apostilles within the European Union only)
+
+### Slovenia (/apostille-for-slovenia/) — checked December 25, 2026
+- https://www.gov.si/en/representations/consulate-general-cleveland/consular-information-of-the-consulate-general-cleveland/ (Consulate General of Slovenia in Cleveland: Apostille is a separate sheet attached by responsible U.S. authorities; private documents notarized by U.S. Notary Public then apostilled; death registration requires official death certificate with Apostille; name change requires FBI criminal history search with Apostille translated into Slovenian; Consulate does not translate, only authenticates applicant-provided translations/photocopies by mail for 16 USD per document)
+- https://e-uprava.gov.si/en/podrocja/family-children-marriage/marriage/marriage-of-slovenian-citizens-abroad.html (eUprava: foreign marriage extract must be translated and certified; among Hague Apostille Convention signatory states, the Apostille seal is sufficient)
+
+### Croatia (/apostille-for-croatia/) — checked December 25, 2026
+- https://mvep.gov.hr/print.aspx?id=264502&url=print (Croatia MVEP: foreign public documents and certified private documents require legalization unless a treaty applies; under the 1961 Hague Apostille Convention, a single Apostille from the issuing country's competent authority suffices and confirms official stamp/signature, not content)
+- https://mvep.gov.hr/print.aspx?id=180298&url=print (Croatia MVEP — U.S. Registrations: marriage and birth registrations require original or certified/notarized U.S. certificate with attached Apostille seal and Croatian translation by a certified translator; consular registration is free of charge)
+
+### Serbia (/apostille-for-serbia/) — checked December 25, 2026
+- https://newyork.mfa.gov.rs/en/citizens/services/document-certification (Consulate General of Serbia in New York: cannot issue apostilles for Serbian or foreign documents; does not provide or certify translations; in-person POA/statement signature certification in Serbian via eConsulate appointment, $43 first signature / $20 second copy / $12 third+, credit card except AmEx; cannot certify real estate sale contracts)
+- https://washington.mfa.gov.rs/en/citizens/services/status-issues-and-civil-registry (Embassy of Serbia in Washington: all foreign documents must be legalised by Apostille; birth and marriage registrations require original U.S. certificates apostilled and translated into Serbian Cyrillic by a court-certified translator; consular fee $10 birth / $10 marriage)
+- https://mfa.gov.rs/en/citizens/services/document-certification (Ministry of Foreign Affairs of Serbia: real estate sale contracts must be certified exclusively before a notary public in Serbia, while POAs authorizing them can be certified at consular missions)
+
+### Morocco (/apostille-for-morocco/) — checked December 25, 2026
+- https://consulat.ma/en/apostille (Ministry of Foreign Affairs of Morocco: since August 2016 the Hague Apostille single-formality procedure applies both to Moroccan documents abroad and to foreign public acts intended for the Moroccan administration; confirms signature, seal, and capacity, not content accuracy)
+- https://www.apostille.ma/faq.aspx (Morocco Official Apostille Portal FAQ: three conditions for apostille applicability and four covered categories of public documents—judicial, administrative/civil-status/academic/tax, notarial acts, and officially registered/authenticated private documents)
+
+HCCH status table (https://www.hcch.net/en/instruments/conventions/status-table/?cid=41), checked December 25, 2026: South Africa 30-IV-1995, Israel 14-VIII-1978, Panama 4-VIII-1991, Hungary 18-I-1973, Slovenia 25-VI-1991, Croatia 8-X-1991, Serbia 27-IV-1992, Morocco 14-VIII-2016, U.S. 15-X-1981.

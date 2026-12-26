@@ -1,0 +1,74 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Sending a U.S. document to Slovenia: apostille and translation rules';
+const description = 'Slovenia’s eUprava portal and Consulate General in Cleveland confirm that U.S. documents for Slovenia use a Hague apostille from the issuing U.S. authority plus a Slovenian translation. Consular translation authentication is $16 per document by mail. Checked December 25, 2026.';
+const S = {
+  clev: 'https://www.gov.si/en/representations/consulate-general-cleveland/consular-information-of-the-consulate-general-cleveland/',
+  marriage: 'https://e-uprava.gov.si/en/podrocja/family-children-marriage/marriage/marriage-of-slovenian-citizens-abroad.html',
+  status: 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-for-slovenia/', dateModified: '2026-12-25', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Does a U.S. document need an apostille for Slovenia?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. Both the United States and Slovenia are parties to the 1961 Hague Apostille Convention. Slovenia’s eUprava portal states that among Hague Convention signatory states, certification with the Apostille seal is sufficient, alongside a translation into Slovenian.' } },
+    { '@type': 'Question', name: 'How do I prepare a private U.S. document for Slovenia?', acceptedAnswer: { '@type': 'Answer', text: 'The Consulate General of Slovenia in Cleveland states that your signature must first be authenticated by a U.S. Notary Public, after which you obtain the Apostille (a separate sheet attached to the original document) from the responsible U.S. authority.' } },
+    { '@type': 'Question', name: 'Does the Slovenian Consulate General translate U.S. documents?', acceptedAnswer: { '@type': 'Answer', text: 'No. The Consulate General in Cleveland states that it does not offer translation services—it only authenticates translations (or photocopies) provided by the applicant, by mail, for a consular fee of 16 USD per document.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-25">
+  <h1>Apostille for a U.S. document going to Slovenia</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Get a U.S. apostille and a Slovenian translation. Slovenia’s eUprava portal states that among Hague Apostille Convention countries, certification with the <strong>“APOSTILLE” seal is sufficient</strong> for recognition in Slovenia.<Src href={S.marriage} /> The Consulate General of Slovenia in Cleveland confirms that the apostille is attached as a separate sheet by the responsible U.S. authority, and that the Consulate does not translate documents—it only authenticates applicant-provided translations for <strong>16 USD per document</strong>.<Src href={S.clev} /></p></div>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li><strong>Obtain the original U.S. public record or notarize your private document.</strong> For private documents, the Consulate General of Slovenia in Cleveland states your signature must be authenticated by a U.S. Notary Public first (see <a href="/online-notarization-for-apostille/">online notarization rules</a> if considering RON).<Src href={S.clev} /></li>
+    <li><strong>Attach the U.S. apostille.</strong> State vital records and notarized documents go to the issuing state’s apostille office; federal records (such as an FBI criminal history search) go to the U.S. Department of State. Use the <a href="/which-apostille-office/">office finder</a> or <a href="/apostille-offices-by-state/">apostille offices by state</a>.<Src href={S.clev} /></li>
+    <li><strong>Translate into Slovenian and authenticate the translation if needed.</strong> Arrange your own Slovenian translation; if you need consular authentication of the translation or a photocopy, you can submit it by mail to the Consulate General in Cleveland with the original document, request form, prepaid express courier envelope, and the 16 USD consular fee.<Src href={S.clev} /></li>
+  </ol>
+
+  <h2>Vital records, name changes, and FBI checks</h2>
+  <ul>
+    <li><strong>Marriage abroad:</strong> Slovenia’s eUprava portal states that an extract from the foreign marriage register must be translated and certified to be recognized in Slovenia, and that for Hague Apostille Convention countries, the Apostille seal is sufficient.<Src href={S.marriage} /></li>
+    <li><strong>Death registration:</strong> Reporting the death of a Slovenian citizen living abroad requires an official copy of the death certificate with an Apostille.<Src href={S.clev} /></li>
+    <li><strong>Name change:</strong> Submitting a name change through the Consulate General requires an <strong>FBI criminal history search with an Apostille seal</strong>, translated into Slovenian, plus a consular fee.<Src href={S.clev} /></li>
+  </ul>
+
+  <h2>Consular authentication of translations and photocopies</h2>
+  <p>The Consulate General of Slovenia in Cleveland states that it does not provide translation services—it only checks and authenticates translations provided by the applicant.<Src href={S.clev} /> Authentication of photocopies or translations can be completed by mail by sending the request form, the original document, the photocopy or translation, a prepaid express courier envelope (such as USPS or UPS), and the consular fee of <strong>16 USD per document</strong>.<Src href={S.clev} /></p>
+
+  <h2>Hague Apostille Convention dates</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Country</th><th>Convention in force</th></tr></thead>
+      <tbody>
+        <tr><td>United States</td><td>October 15, 1981<Src href={S.status} /></td></tr>
+        <tr><td>Slovenia</td><td>June 25, 1991<Src href={S.status} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>For Slovenia’s own apostille authorities (for Slovenian documents going abroad), see the <a href="/apostille-countries/slovenia/">Slovenia country page</a>.</p>
+
+  <HelpCTA />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/apostille-countries/slovenia/">Apostille for Slovenia: Hague status and issuing office</a></li>
+    <li><a href="/apostille-for-austria/">Sending a U.S. document to Austria</a></li>
+    <li><a href="/apostille-for-croatia/">Sending a U.S. document to Croatia</a></li>
+    <li><a href="/apostille-for-hungary/">Sending a U.S. document to Hungary</a></li>
+    <li><a href="/marriage-certificate-apostille/">Marriage certificate apostille</a></li>
+    <li><a href="/which-apostille-office/">Which apostille office do I need?</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.clev} target="_blank" rel="noopener">Consulate General of the Republic of Slovenia in Cleveland: Consular Information</a></li>
+    <li><a href={S.marriage} target="_blank" rel="noopener">eUprava (Republic of Slovenia): Marriage of Slovenian citizens abroad</a></li>
+    <li><a href={S.status} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+  </ul>
+  <p>Slovenian official pages and HCCH status table checked December 25, 2026.</p>
+</Base>
