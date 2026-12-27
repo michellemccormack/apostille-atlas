@@ -1034,3 +1034,56 @@ Search Console check (December 25, 2026, `sc-domain:apostillesteps.com`): 17 of 
 - https://www.apostille.ma/faq.aspx (Morocco Official Apostille Portal FAQ: three conditions for apostille applicability and four covered categories of public documents—judicial, administrative/civil-status/academic/tax, notarial acts, and officially registered/authenticated private documents)
 
 HCCH status table (https://www.hcch.net/en/instruments/conventions/status-table/?cid=41), checked December 25, 2026: South Africa 30-IV-1995, Israel 14-VIII-1978, Panama 4-VIII-1991, Hungary 18-I-1973, Slovenia 25-VI-1991, Croatia 8-X-1991, Serbia 27-IV-1992, Morocco 14-VIII-2016, U.S. 15-X-1981.
+
+## December 26, 2026
+
+Search Console URL inspection check (Dec 26, 2026): 10/10 recent pages from Dec 22–24 indexed (100%: austria, poland, australia, fee-waivers, greece, finland, norway, denmark, sweden, ireland), 0 crawled-not-indexed; Dec 25 pages (8) not yet crawled (URL is unknown to Google); cap 8.
+
+### Romania (/apostille-for-romania/) — checked December 26, 2026
+- https://washington.mae.ro/en/node/431 (Embassy of Romania in Washington: Apostille mandatory for U.S. documents used in Romania or at Romanian missions; lists documents requiring apostille vs. excluded IDs/passports/driver’s licenses/work permits; U.S. documents apostilled in the U.S.)
+- https://washington.mae.ro/node/468 (Embassy of Romania in Washington: translations must be done only after the original U.S. document is apostilled; Embassy does not translate; U.S. translation firms must be notarized and apostilled vs. Romanian Ministry of Justice authorized translators)
+- https://newyork.mae.ro/node/279 (Consulate General of Romania in New York: 6-month civil status transcription deadline, local civil registry or Sector 1 Bucharest, U.S.-notarized special POA requires apostille)
+
+### Switzerland (/apostille-for-switzerland/) — checked December 26, 2026
+- https://www.bk.admin.ch/en/legalisations-2 (Swiss Federal Chancellery: under Article 2 of the 1961 Hague Convention, apostille is sufficient without consular certification for Contracting Parties)
+- https://www.eda.admin.ch/countries/usa/en/home/services/zivstand/geburt.html (Embassy of Switzerland in the United States: original U.S. vital records from state Bureau of Vital Statistics must not be older than 6 months, are not returned, notary-certified copies and photocopies are rejected; online desk pre-check; registration free of charge)
+- https://www.eda.admin.ch/countries/usa/en/home/services/zivstand.html (Embassy of Switzerland in the United States: obligation to report civil status events abroad)
+
+### Bolivia (/apostille-for-bolivia/) — checked December 26, 2026
+- https://cancilleria.gob.bo/apostilla/preguntas-frecuentes/ (Ministry of Foreign Affairs of Bolivia: obligation to accept foreign apostilles under Art. 1 Law No. 967, limited origin scope under Art. 5(2), no expiration, e-Register verification, grounds for rejection, competent authority cannot apostille foreign public documents)
+- https://cancilleria.gob.bo/apostilla/caracteristicas/ (Ministry of Foreign Affairs of Bolivia: apostille abolishes legalization requirement for foreign public documents in Bolivia)
+- https://cancilleria.gob.bo/apostilla/como-funciona/ (Ministry of Foreign Affairs of Bolivia: overview of Apostille procedure)
+
+### Tunisia (/apostille-for-tunisia/) — checked December 26, 2026
+- https://www.justice.gov.tn/index.php?id=572 (Ministry of Justice of Tunisia: accession under Organic Law No. 29/2017 and Presidential Decrees No. 63/2017 and 134/2017; apostille as sole formality; Government Decree No. 583/2018 designates Tunisian notaries public for outgoing Tunisian documents)
+- https://www.tunisianembassy.org/document-legalization (Embassy of the Republic of Tunisia in Washington: consular signature legalization option for Tunisian citizens with valid passport/CIN, notarized Specimen Signature Form, $8 money order per document or $30 per signature for Initial Sale & Relinquish Contract, certified-mail return envelope)
+
+### Japan (/apostille-for-japan/) — checked December 26, 2026
+- https://www.mofa.go.jp/ca/cs/page22e_000417.html (Ministry of Foreign Affairs of Japan: apostille applies to Hague Convention countries when formal authentication is requested by the receiving agency)
+- https://www.us.emb-japan.go.jp/itpr_ja/certificates.html (Embassy of Japan in Washington: explicitly does not handle official-seal authentication or apostilles; consular fee schedule April 2026–March 2027, $11 cash only for Signature Certificate)
+- https://www.us.emb-japan.go.jp/itpr_ja/shomei-shoumei.html (Embassy of Japan in Washington: Signature Certificate in person for Japanese nationals in U.S. 3+ months without Japanese resident registration; unsigned document; former Japanese nationals directed to U.S. Notary Public)
+
+### Certificate of incumbency for court clerks (/certificate-of-incumbency-apostille/) — checked December 26, 2026
+- https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification ($10 per document, or $20 per document for documents certified by any Florida county Clerk of the Court: $10 Apostille + $10 Certificate of Incumbency)
+- https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification/faq (Florida DOS apostille FAQ)
+- https://sos.maryland.gov/Certifications/Pages/default.aspx (Maryland Clerk of Circuit Court certification for notarized documents; call 410-974-5521 if signed by non-current clerk)
+- https://www.sos.ky.gov/bus/apostilles/Pages/default.aspx (Kentucky County Clerk certification for paper-notarized documents; skipped for Kentucky Online Notary Public PDFs)
+- https://www.commonwealth.virginia.gov/official-documents/authentications/ (Virginia Secretary of the Commonwealth verifies Virginia Clerk of Court directly)
+- https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information (Georgia GSCCCA Certification of Notary Public is domestic/U.S.-embassy only and not used with an apostille)
+
+### Notarized school records: registrar short-form statement (/notarized-school-records-statement/) — checked December 26, 2026
+- https://www.in.gov/sos/business/apostilleauthentication/ (Indiana Secretary of State published short-form registrar attestation wording and 7 required elements)
+- https://sos.oregon.gov/business/pages/how-to-get-authentication-apostille.aspx (Oregon registrar signs authenticity statement on the record + notarized; $10 per apostille)
+- https://sos.vermont.gov/secretary-of-state-services/apostille-or-authentication (Vermont notarized attestation by school registrar)
+- https://www.sos.ky.gov/bus/apostilles/Pages/default.aspx (Kentucky school official signature notarized + County Clerk, or online notary skips County Clerk)
+- https://sos.maryland.gov/Certifications/Pages/default.aspx (Maryland sealed envelope opened and notarized + Circuit Court clerk certification)
+- https://www.sos.ks.gov/general-services/apostilles-authentications.html (Kansas diplomas may require Kansas notarization)
+
+### Foreign passport copy apostille (/foreign-passport-copy-apostille/) — checked December 26, 2026
+- https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information (GSCCCA cannot apostille foreign-issued documents directly; Foreign Passport Affidavit procedure for photocopies of foreign passports)
+- https://www.gsccca.org/file/notary-forms (GSCCCA Notary Files & Forms — Passport Affidavit Section listing U.S. Passport Affidavit and Foreign Passport Affidavit)
+- https://www.sos.ky.gov/bus/apostilles/Pages/default.aspx (Kentucky Affidavit of True Copy + County Clerk; confirm acceptance with receiving consulate)
+- https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page (Washington copy certification rules)
+- https://www.commonwealth.virginia.gov/official-documents/authentications/ (Virginia refuses customer-signed out-of-state/foreign-origin originals or photocopies)
+
+HCCH status table (https://www.hcch.net/en/instruments/conventions/status-table/?cid=41), checked December 26, 2026: Romania 16-III-2001, Switzerland 11-III-1973, Bolivia 7-V-2018, Tunisia 30-III-2018, Japan 27-VII-1970, U.S. 15-X-1981.

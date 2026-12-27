@@ -1,0 +1,72 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Sending a U.S. document to Japan: apostille rules and consular signature certificates';
+const description = 'The Embassy of Japan in Washington does not issue apostilles; U.S. documents must be apostilled in the U.S. For real estate or banking in Japan, Japanese nationals can get an $11 consular Signature Certificate, while non-Japanese and former Japanese nationals use a U.S. notary. Checked December 26, 2026.';
+const S = {
+  mofa: 'https://www.mofa.go.jp/ca/cs/page22e_000417.html',
+  embCert: 'https://www.us.emb-japan.go.jp/itpr_ja/certificates.html',
+  embSig: 'https://www.us.emb-japan.go.jp/itpr_ja/shomei-shoumei.html',
+  status: 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-for-japan/', dateModified: '2026-12-26', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Can the Embassy of Japan in the U.S. issue an apostille?', acceptedAnswer: { '@type': 'Answer', text: 'No. The Embassy of Japan in Washington states explicitly that it does not handle official-seal authentication or apostilles. Japanese public documents are apostilled by Japan’s Ministry of Foreign Affairs (MOFA), and U.S. public documents must be apostilled by the competent U.S. authority.' } },
+    { '@type': 'Question', name: 'Do I always need an apostille on a U.S. document for Japan?', acceptedAnswer: { '@type': 'Answer', text: 'Check with the receiving Japanese agency first. Both the United States and Japan are Hague Apostille Convention parties, so when a Japanese agency requires formal authentication of a U.S. public document, a U.S. apostille is the required certificate—no Japanese consular legalization is added.' } },
+    { '@type': 'Question', name: 'How do people in the U.S. replace a Japanese seal certificate (inkan shomeisho) for real estate or inheritance in Japan?', acceptedAnswer: { '@type': 'Answer', text: 'Japanese nationals living in the U.S. for at least 3 months without Japanese resident registration can apply in person at their Japanese Embassy or Consulate for a Signature Certificate ($11 cash only, April 2026–March 2027). Former Japanese nationals and non-Japanese nationals cannot use the consular service and are directed by the Embassy to obtain certification from a U.S. Notary Public.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-26">
+  <h1>Apostille for a U.S. document going to Japan</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Get your apostille in the United States. The Embassy of Japan in Washington states explicitly that it <strong>does not handle apostilles or official-seal authentications</strong>.<Src href={S.embCert} /> Because both the United States and Japan are parties to the 1961 Hague Apostille Convention, a U.S. apostille from the competent U.S. authority authenticates a U.S. public document for use in Japan without Japanese consular legalization.<Src href={S.mofa} /><Src href={S.status} /></p></div>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li><strong>Confirm with the receiving Japanese office whether an apostille is required.</strong> Japan’s Ministry of Foreign Affairs notes that apostilles are only needed when the receiving agency requests formal authentication.<Src href={S.mofa} /></li>
+    <li><strong>Prepare the U.S. original or notarized document.</strong> State vital records and court orders must be official certified copies. For private documents (powers of attorney, affidavits, corporate resolutions), sign before a U.S. notary public—or, if you are a Japanese national needing a signature certificate in place of a Japanese seal certificate, check the consular option below.<Src href={S.embSig} /></li>
+    <li><strong>Obtain the U.S. apostille from the competent authority.</strong> State-issued and notarized documents go to the Secretary of State (or designated office) for that state; federal records (such as FBI background checks) go to the U.S. Department of State. Use the <a href="/which-apostille-office/">office finder</a> or <a href="/apostille-offices-by-state/">apostille offices by state</a>.</li>
+  </ol>
+
+  <h2>Signature Certificate (<em>shomei shomei</em>) vs. U.S. Notary Public</h2>
+  <p>For Japanese real estate registration, inheritance, bank loans, or vehicle title transfers, Japanese offices often ask for proof of signature in place of a Japanese seal-registration certificate (<em>inkan shomeisho</em>).<Src href={S.embSig} /> The Embassy of Japan in Washington distinguishes two groups:<Src href={S.embSig} /></p>
+  <ul>
+    <li><strong>Japanese nationals living in the U.S. without Japanese resident registration</strong> (residing in the jurisdiction for 3 months or more): You may apply <strong>in person</strong> at the Embassy or Consulate for a consular Signature Certificate (no online application). Bring the document <strong>unsigned</strong>—you must sign (and add a thumbprint if required) in front of the consular officer—along with a valid Japanese passport and proof of U.S. status (visa or green card). The fee for April 2026 through March 2027 is <strong>$11 (cash only)</strong>, with same-day pickup typically taking 1 to 2 hours.<Src href={S.embCert} /><Src href={S.embSig} /></li>
+    <li><strong>Former Japanese nationals and non-Japanese nationals:</strong> The Embassy states explicitly that former Japanese nationals must obtain signature certification from a <strong>U.S. Notary Public</strong>, and notes that for Japanese real estate registration, a signature certificate prepared by a U.S. notary is accepted when it meets Japanese legal conditions (followed by a U.S. apostille if the receiving office requires one).<Src href={S.embSig} /></li>
+  </ul>
+
+  <h2>Hague Apostille Convention dates</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Country</th><th>Convention in force</th></tr></thead>
+      <tbody>
+        <tr><td>United States</td><td>October 15, 1981<Src href={S.status} /></td></tr>
+        <tr><td>Japan</td><td>July 27, 1970<Src href={S.status} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>For Japan’s own apostille authority (the Ministry of Foreign Affairs in Tokyo and Osaka for Japanese documents going abroad), see the <a href="/apostille-countries/japan/">Japan country page</a>.</p>
+
+  <HelpCTA />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/apostille-countries/japan/">Apostille for Japan: Hague status and issuing office</a></li>
+    <li><a href="/power-of-attorney-apostille/">Power of attorney apostille</a></li>
+    <li><a href="/birth-certificate-apostille/">Birth certificate apostille</a></li>
+    <li><a href="/online-notarization-for-apostille/">Online notarization (RON) for apostille documents</a></li>
+    <li><a href="/which-apostille-office/">Which apostille office do I need?</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.mofa} target="_blank" rel="noopener">Ministry of Foreign Affairs of Japan (MOFA): What is an Authentication / Apostille?</a></li>
+    <li><a href={S.embCert} target="_blank" rel="noopener">Embassy of Japan in Washington: Certificates and Consular Fees (各種証明書)</a></li>
+    <li><a href={S.embSig} target="_blank" rel="noopener">Embassy of Japan in Washington: Signature Certificate (署名証明)</a></li>
+    <li><a href={S.status} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+  </ul>
+  <p>Japanese official pages and HCCH status table checked December 26, 2026.</p>
+</Base>

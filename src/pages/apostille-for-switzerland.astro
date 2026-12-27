@@ -1,0 +1,77 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Sending a U.S. document to Switzerland: apostille and civil status rules';
+const description = 'Switzerland’s Federal Chancellery confirms an apostille replaces consular legalization for Hague states. For Swiss civil status registration, U.S. vital records must be originals under 6 months old—notary-certified copies are rejected. Checked December 26, 2026.';
+const S = {
+  bk: 'https://www.bk.admin.ch/en/legalisations-2',
+  edaBirth: 'https://www.eda.admin.ch/countries/usa/en/home/services/zivstand/geburt.html',
+  edaCivil: 'https://www.eda.admin.ch/countries/usa/en/home/services/zivstand.html',
+  status: 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-for-switzerland/', dateModified: '2026-12-26', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Does a U.S. document need Swiss embassy legalization or an apostille?', acceptedAnswer: { '@type': 'Answer', text: 'An apostille. The Swiss Federal Chancellery states that for states party to the 1961 Hague Apostille Convention, certification in the form of an apostille is sufficient and documents do not need certification by a consular agent.' } },
+    { '@type': 'Question', name: 'Can I submit a notarized copy of a U.S. birth certificate to a Swiss civil status office?', acceptedAnswer: { '@type': 'Answer', text: 'No. The Embassy of Switzerland in the United States states explicitly that documents certified by a notary public will not be accepted for Swiss civil status registration, and photocopies are not accepted. You must submit an original transcript from the state Bureau of Vital Statistics.' } },
+    { '@type': 'Question', name: 'How recent must a U.S. civil status certificate be for Switzerland?', acceptedAnswer: { '@type': 'Answer', text: 'The Embassy of Switzerland in the United States states that original civil status documents submitted to the civil status authority in Switzerland must not be older than six months and will not be returned.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-26">
+  <h1>Apostille for a U.S. document going to Switzerland</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Because both the United States and Switzerland are parties to the 1961 Hague Apostille Convention, a U.S. apostille is sufficient—no Swiss consular legalization is required.<Src href={S.bk} /><Src href={S.status} /> If you are registering a U.S. birth or other civil status event with a Swiss mission, watch two strict rules: <strong>documents certified by a notary public are rejected</strong>, and original state vital records must be <strong>no older than 6 months</strong> (and are not returned).<Src href={S.edaBirth} /></p></div>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li><strong>Order fresh official originals where civil status is involved.</strong> For Swiss civil status registrations, the Embassy of Switzerland in the United States directs applicants to obtain original records from the state Bureau of Vital Statistics (showing the exact city of birth and parents’ names for births), issued within the last 6 months.<Src href={S.edaBirth} /></li>
+    <li><strong>Do not substitute notarized copies for vital records.</strong> The Swiss Embassy explicitly warns that documents certified by a notary public and photocopies are not accepted for civil status registration.<Src href={S.edaBirth} /> (For private documents such as powers of attorney or affidavits, have your signature notarized in the U.S. first.)</li>
+    <li><strong>Get the U.S. apostille from the competent authority.</strong> State vital records and notarized documents go to the Secretary of State (or designated office) for the state that issued or notarized them; federal records go to the U.S. Department of State. Use the <a href="/which-apostille-office/">office finder</a> or <a href="/apostille-offices-by-state/">apostille offices by state</a>.</li>
+    <li><strong>Pre-check via the Swiss online desk when registering civil status.</strong> The Swiss representation advises uploading copies through its online desk first so staff can verify your packet before you mail the originals.<Src href={S.edaBirth} /></li>
+  </ol>
+
+  <h2>Swiss Federal Chancellery rule on Hague apostilles</h2>
+  <p>The Swiss Federal Chancellery states that under Article 2 of the Hague Convention of 5 October 1961, certification by apostille is sufficient for Contracting Parties: documents do not require consular certification and are recognized in the destination country.<Src href={S.bk} /> The Federal Chancellery and Switzerland’s cantonal chancelleries issue apostilles only on Swiss federal and cantonal documents going abroad; U.S. documents must be apostilled in the United States.<Src href={S.bk} /></p>
+
+  <h2>Civil status registration rules at Swiss representations in the U.S.</h2>
+  <p>Swiss citizens abroad must report civil status events (birth, marriage, registered partnership, divorce, adoption, and death) to the Swiss representation responsible for their place of residence.<Src href={S.edaCivil} /> For U.S. birth registrations, the Embassy of Switzerland in Washington publishes these specific document rules:<Src href={S.edaBirth} /></p>
+  <ul>
+    <li><strong>Freshness and retention:</strong> Original civil status documents submitted to the Swiss civil status authority must be <strong>no older than 6 months</strong> and <strong>will not be returned</strong>.<Src href={S.edaBirth} /></li>
+    <li><strong>No notary-certified copies:</strong> Vital records must come from the state Bureau of Vital Statistics; documents certified by a notary public and photocopies are not accepted.<Src href={S.edaBirth} /></li>
+    <li><strong>Registration fee:</strong> Updating the Swiss civil status register for a birth abroad is free of charge (ordering an updated Swiss family certificate carries separate fees, and if an outside lawyer verification is required, the applicant pays that cost).<Src href={S.edaBirth} /></li>
+  </ul>
+
+  <h2>Hague Apostille Convention dates</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Country</th><th>Convention in force</th></tr></thead>
+      <tbody>
+        <tr><td>United States</td><td>October 15, 1981<Src href={S.status} /></td></tr>
+        <tr><td>Switzerland</td><td>March 11, 1973<Src href={S.status} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>For Switzerland’s own apostille authorities (the Federal Chancellery in Bern and the 26 cantonal chancelleries), see the <a href="/apostille-countries/switzerland/">Switzerland country page</a>.</p>
+
+  <HelpCTA />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/apostille-countries/switzerland/">Apostille for Switzerland: Hague status and issuing office</a></li>
+    <li><a href="/birth-certificate-apostille/">Birth certificate apostille</a></li>
+    <li><a href="/marriage-certificate-apostille/">Marriage certificate apostille</a></li>
+    <li><a href="/does-an-apostille-expire/">Does an apostille expire?</a></li>
+    <li><a href="/which-apostille-office/">Which apostille office do I need?</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.bk} target="_blank" rel="noopener">Swiss Federal Chancellery: Legalisations</a></li>
+    <li><a href={S.edaBirth} target="_blank" rel="noopener">Embassy of Switzerland in the United States: Birth Registration</a></li>
+    <li><a href={S.edaCivil} target="_blank" rel="noopener">Embassy of Switzerland in the United States: Civil Status</a></li>
+    <li><a href={S.status} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+  </ul>
+  <p>Swiss official pages and HCCH status table checked December 26, 2026.</p>
+</Base>

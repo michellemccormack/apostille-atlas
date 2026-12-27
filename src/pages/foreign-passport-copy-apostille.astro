@@ -1,0 +1,78 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Aff from '../components/Aff.astro';
+import Src from '../components/Src.astro';
+const title = 'Apostille on a copy of a foreign passport held by a U.S. resident';
+const description = 'A U.S. state cannot apostille a foreign passport directly, only a U.S. notary’s certificate on a sworn copy. Georgia publishes a dedicated Foreign Passport Affidavit; how Kentucky, Washington, and Virginia compare. Checked December 26, 2026.';
+const S = {
+  gaInfo: 'https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information',
+  gaForms: 'https://www.gsccca.org/file/notary-forms',
+  ky: 'https://www.sos.ky.gov/bus/apostilles/Pages/default.aspx',
+  wa: 'https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page',
+  va: 'https://www.commonwealth.virginia.gov/official-documents/authentications/',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/foreign-passport-copy-apostille/', dateModified: '2026-12-26', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Can a U.S. state apostille a foreign passport directly?', acceptedAnswer: { '@type': 'Answer', text: 'No. U.S. states cannot apostille documents issued by a foreign government. However, several states—such as Georgia via its Foreign Passport Affidavit and Kentucky via an Affidavit of True Copy—allow a U.S. notary to notarize the passport holder’s sworn copy statement, and then the state apostilles the notary’s signature.' } },
+    { '@type': 'Question', name: 'What form does Georgia require for a foreign passport copy apostille?', acceptedAnswer: { '@type': 'Answer', text: 'The Georgia Superior Court Clerks’ Cooperative Authority (GSCCCA) instructs the passport holder to photocopy the passport and complete its dedicated Foreign Passport Affidavit (separate from the U.S. Passport Affidavit), available in the GSCCCA Notary Files & Forms — Passport Affidavit Section.' } },
+    { '@type': 'Question', name: 'Will every U.S. state apostille a customer-signed copy of a foreign document?', acceptedAnswer: { '@type': 'Answer', text: 'No. Virginia’s Secretary of the Commonwealth states explicitly that out-of-state documents (originals or photocopies) signed by a customer cannot be certified in Virginia and must be certified by the state or country of origin.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-26">
+  <h1>Apostille on a copy of a foreign passport held by a U.S. resident</h1>
+  <div class="answer"><p><strong>Short answer:</strong> No U.S. state can apostille a foreign passport itself, because states cannot authenticate documents issued by a foreign government.<Src href={S.gaInfo} /> Instead, in states that allow copy affidavits—most explicitly <strong>Georgia</strong>, which publishes a dedicated <strong>Foreign Passport Affidavit</strong><Src href={S.gaInfo} /><Src href={S.gaForms} />—you photocopy your passport, sign a sworn true-copy statement before a U.S. notary public, and the state apostilles the <em>notary’s</em> signature. Always confirm first that the receiving foreign office accepts a U.S.-notarized passport copy.<Src href={S.ky} /></p></div>
+
+  <h2>Georgia’s dedicated Foreign Passport Affidavit</h2>
+  <p>The Georgia Superior Court Clerks’ Cooperative Authority (GSCCCA) explicitly lists documents issued by a foreign country among items it cannot directly apostille—yet creates a clear, separate procedure for foreign passport copies:<Src href={S.gaInfo} /></p>
+  <ul>
+    <li>For a <strong>U.S. passport</strong>, a Georgia notary uses the GSCCCA’s <em>U.S. Passport Affidavit</em> and certified-copy guidelines.<Src href={S.gaInfo} /><Src href={S.gaForms} /></li>
+    <li>For a <strong>foreign passport</strong>, the GSCCCA instructs: <em>“The passport holder makes a photocopy of the passport and completes the Foreign Passport Affidavit located in the Notary Files &amp; Forms – Passport Affidavit Section.”</em><Src href={S.gaInfo} /><Src href={S.gaForms} /></li>
+  </ul>
+  <p>Because the passport holder signs the affidavit before a Georgia notary public, the GSCCCA is apostilling the Georgia notary’s signature and seal rather than the foreign government’s passport.<Src href={S.gaInfo} /></p>
+
+  <h2>How other states handle foreign passport copies</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>State</th><th>Published rule</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/georgia-apostille/">Georgia</a></td><td>Photocopy the passport and complete the GSCCCA’s <strong>Foreign Passport Affidavit</strong> before a Georgia notary, then submit to the GSCCCA for an apostille.<Src href={S.gaInfo} /><Src href={S.gaForms} /></td></tr>
+        <tr><td><a href="/kentucky-apostille/">Kentucky</a></td><td>Allows an <strong>Affidavit of True Copy</strong> attached to a document that cannot otherwise be notarized: the affiant signs a sworn statement that the document is true and unaltered before a Kentucky notary, followed by County Clerk certification (for paper notarizations). Kentucky advises checking with the receiving embassy or consulate first to confirm an Affidavit of True Copy will be accepted.<Src href={S.ky} /></td></tr>
+        <tr><td><a href="/washington-apostille/">Washington</a></td><td>Accepts copies notarized as a true and correct copy by a Washington notary (see our <a href="/passport-copy-apostille/">U.S. passport copy guide</a> for Washington’s exact copy-certification rules).<Src href={S.wa} /></td></tr>
+        <tr><td><a href="/virginia-apostille/">Virginia</a></td><td>Refuses them: Virginia’s Secretary of the Commonwealth states that <em>“Out-of-state documents (originals or photocopies) that are signed by a customer cannot be certified in Virginia. They must be certified by the state or country of origin.”</em><Src href={S.va} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li><strong>Confirm with the receiving authority.</strong> Ask whether a U.S.-notarized photocopy of your foreign passport with a state apostille is accepted, or whether your own country’s consulate must certify the copy instead.<Src href={S.ky} /></li>
+    <li><strong>Check your state’s copy-affidavit rule.</strong> Do not assume every state allows a customer-signed affidavit on a foreign document—Virginia explicitly rejects them, while Georgia requires its specific Foreign Passport Affidavit form.<Src href={S.gaInfo} /><Src href={S.va} /></li>
+    <li><strong>Notarize properly (in person or via RON where permitted).</strong> If your commissioning state allows remote online notarization for apostille-bound affidavits, you can sign your sworn true-copy affidavit online via an approved platform such as <Aff id="notarize" href="https://app.proof.com/referral?campaign=813d4b9c-eab9-4604-8f1b-99eb28ff49b8" text="Notarize (Proof)" /> or <Aff id="bluenotary" href="https://app.bluenotary.us/business/register?referralCode=ve5sumc1gl" text="BlueNotary" />—always confirm the notary’s commissioning state matches the state office where you will request the apostille. See <a href="/online-notarization-for-apostille/">online notarization rules</a> and our <a href="/affiliate-disclosure/">affiliate disclosure</a>.</li>
+    <li><strong>Submit to that state’s apostille authority.</strong> Include any county-clerk step your state requires (such as Kentucky’s County Clerk certification for paper notarizations).<Src href={S.ky} /></li>
+  </ol>
+
+  <HelpCTA />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/passport-copy-apostille/">Apostille on a passport copy (U.S. passports by state)</a></li>
+    <li><a href="/georgia-apostille/">Georgia apostille (GSCCCA rules and forms)</a></li>
+    <li><a href="/documents-that-cannot-be-apostilled/">Documents that cannot be apostilled</a></li>
+    <li><a href="/online-notarization-for-apostille/">Online notarization (RON) for apostille documents</a></li>
+    <li><a href="/which-apostille-office/">Which apostille office do I need?</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.gaInfo} target="_blank" rel="noopener">GSCCCA (Georgia): General Apostille Information</a></li>
+    <li><a href={S.gaForms} target="_blank" rel="noopener">GSCCCA (Georgia): Notary Files &amp; Forms (Passport Affidavit Section)</a></li>
+    <li><a href={S.ky} target="_blank" rel="noopener">Kentucky Secretary of State: Apostilles (Affidavit of True Copy)</a></li>
+    <li><a href={S.wa} target="_blank" rel="noopener">Washington Secretary of State: Apostilles Services and Information</a></li>
+    <li><a href={S.va} target="_blank" rel="noopener">Secretary of the Commonwealth of Virginia: Authentications</a></li>
+  </ul>
+  <p>Official state Secretary of State and GSCCCA pages checked December 26, 2026.</p>
+</Base>

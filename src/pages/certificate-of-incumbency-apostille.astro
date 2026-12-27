@@ -1,0 +1,80 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Certificate of incumbency for court clerks: why Florida charges $20 (and how other states compare)';
+const description = 'Florida adds a $10 certificate of incumbency to the $10 apostille fee ($20 total) for any document certified by a Florida county clerk of court. How Maryland, Kentucky, Virginia, and Georgia handle clerk certifications. Checked December 26, 2026.';
+const S = {
+  fl: 'https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification',
+  flFaq: 'https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification/faq',
+  md: 'https://sos.maryland.gov/Certifications/Pages/default.aspx',
+  ky: 'https://www.sos.ky.gov/bus/apostilles/Pages/default.aspx',
+  va: 'https://www.commonwealth.virginia.gov/official-documents/authentications/',
+  ga: 'https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/certificate-of-incumbency-apostille/', dateModified: '2026-12-26', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Why does Florida charge $20 instead of $10 for a clerk-of-court apostille?', acceptedAnswer: { '@type': 'Answer', text: 'The Florida Department of State’s Division of Corporations charges $10 per document for an apostille, plus an additional $10 for a Certificate of Incumbency ($20 total) whenever you request an apostille on a document certified by any Florida county Clerk of the Court.' } },
+    { '@type': 'Question', name: 'What does a certificate of incumbency verify?', acceptedAnswer: { '@type': 'Answer', text: 'A certificate of incumbency verifies that the county clerk of court who certified your document held office and was authorized to sign and seal it. Florida attaches it alongside the apostille for county-clerk-certified records.' } },
+    { '@type': 'Question', name: 'Do other states also add a clerk-of-court step or fee?', acceptedAnswer: { '@type': 'Answer', text: 'Other states handle clerk verification differently. Maryland requires paper-notarized documents to be certified by the Clerk of the Circuit Court first (and asks applicants to call if a former clerk signed), Kentucky requires County Clerk certification for paper-notarized documents (skipped for Kentucky online notarizations), and Virginia verifies Virginia Clerks of Court directly at the Secretary of the Commonwealth without a separate incumbency fee.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-26">
+  <h1>Certificate of incumbency for court clerks: Florida’s $20 rule and how other states compare</h1>
+  <div class="answer"><p><strong>Short answer:</strong> In Florida, a standard apostille costs <strong>$10 per document</strong>, but any document certified by a Florida county Clerk of the Court costs <strong>$20 per document</strong> when you request an apostille: <strong>$10 for the apostille plus $10 for a Certificate of Incumbency</strong>.<Src href={S.fl} /> Other states do not charge Florida’s bundled incumbency fee, though several require a separate county or circuit court clerk certification step before the state office will apostille a notarized document.<Src href={S.md} /><Src href={S.ky} /></p></div>
+
+  <h2>Why Florida adds a $10 Certificate of Incumbency</h2>
+  <p>An apostille certifies the authenticity of the issuing public official’s or notary public’s signature.<Src href={S.flFaq} /> On its official apostille fee schedule, the Florida Department of State’s Division of Corporations splits its fee into two tiers:<Src href={S.fl} /></p>
+  <ul>
+    <li><strong>$10.00 per document</strong> for standard state agency documents, state vital records, notarized documents, and other eligible Florida documents.<Src href={S.fl} /></li>
+    <li><strong>$20.00 per document</strong> for documents certified by any Clerk of the Court for any county in Florida when requesting an apostille—explicitly broken down as <strong>$10 for the Apostille and $10 for a Certificate of Incumbency</strong>.<Src href={S.fl} /></li>
+  </ul>
+  <p>This applies to Florida circuit court records, county clerk documents, and county-clerk-certified marriage or divorce decrees submitted for an apostille.<Src href={S.fl} /> Sending a $10 check instead of $20 for a clerk-certified Florida court record is one of the most common payment errors on <a href="/florida-apostille/">Florida apostille requests</a>.</p>
+
+  <h2>How other states handle clerk-of-court verification</h2>
+  <p>No other covered state mirrors Florida’s exact $10 + $10 bundled Certificate of Incumbency fee on clerk-certified court records, but several states impose distinct clerk-verification rules:<Src href={S.md} /><Src href={S.ky} /><Src href={S.va} /><Src href={S.ga} /></p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>State</th><th>Clerk-of-court / incumbency rule</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/florida-apostille/">Florida</a></td><td>$20 per document ($10 apostille + $10 Certificate of Incumbency) for documents certified by any Florida county Clerk of the Court.<Src href={S.fl} /></td></tr>
+        <tr><td><a href="/maryland-apostille/">Maryland</a></td><td>Notarized documents must first be certified by the Clerk of the Circuit Court in the county where the notary was commissioned before going to Annapolis. If a document was certified by a clerk other than the <em>current</em> Clerk of the Circuit Court, Maryland’s Secretary of State asks applicants to call 410-974-5521 to confirm it can be authenticated.<Src href={S.md} /></td></tr>
+        <tr><td><a href="/kentucky-apostille/">Kentucky</a></td><td>Paper-notarized documents require certification of the notary’s signature by the County Clerk where the notary is registered before the Secretary of State issues an apostille. Electronically notarized documents from an authorized Kentucky Online Notary Public skip the County Clerk step.<Src href={S.ky} /></td></tr>
+        <tr><td><a href="/virginia-apostille/">Virginia</a></td><td>The Office of the Secretary of the Commonwealth verifies that the Virginia Clerk of Court, Virginia Notary, or Virginia Deputy State Registrar is in good standing in its system—no separate incumbency fee is added.<Src href={S.va} /></td></tr>
+        <tr><td><a href="/georgia-apostille/">Georgia</a></td><td>The GSCCCA notes that a “Certification of Notary Public” (also called a certificate of authority) is issued only for domestic, U.S. territory, or U.S. embassy use and is <strong>not used in conjunction with an apostille</strong>.<Src href={S.ga} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>What to check before mailing a court-clerk document</h2>
+  <ol>
+    <li><strong>Check who signed the certified copy.</strong> Confirm whether the clerk’s name and office match the current clerk on file (especially in states like Maryland that flag former clerks).<Src href={S.md} /></li>
+    <li><strong>Match the fee to the signer in Florida.</strong> If a Florida county Clerk of the Court certified your marriage record, divorce decree, or court order, pay <strong>$20 per document</strong> by check or money order payable to the Florida Department of State.<Src href={S.fl} /></li>
+    <li><strong>Don’t confuse a domestic notary certificate of authority with an apostille.</strong> For foreign Hague destinations, request an apostille directly rather than a domestic notary good-standing certificate.<Src href={S.ga} /></li>
+  </ol>
+
+  <HelpCTA />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/florida-apostille/">Florida apostille: fees, walk-in, and mail rules</a></li>
+    <li><a href="/court-documents-apostille/">Court documents apostille</a></li>
+    <li><a href="/divorce-decree-apostille/">Divorce decree apostille</a></li>
+    <li><a href="/notary-good-standing-certificate/">Notary good standing certificate</a></li>
+    <li><a href="/apostille-fees-and-processing-times-by-state/">Apostille fees and processing times by state</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.fl} target="_blank" rel="noopener">Florida Department of State: Apostille / Notarial Certification</a></li>
+    <li><a href={S.flFaq} target="_blank" rel="noopener">Florida Department of State: Apostille FAQ</a></li>
+    <li><a href={S.md} target="_blank" rel="noopener">Maryland Secretary of State: Certifications and Apostilles</a></li>
+    <li><a href={S.ky} target="_blank" rel="noopener">Kentucky Secretary of State: Apostilles</a></li>
+    <li><a href={S.va} target="_blank" rel="noopener">Secretary of the Commonwealth of Virginia: Authentications</a></li>
+    <li><a href={S.ga} target="_blank" rel="noopener">Georgia Superior Court Clerks’ Cooperative Authority (GSCCCA): General Apostille Information</a></li>
+  </ul>
+  <p>Official state Secretary of State and GSCCCA pages checked December 26, 2026.</p>
+</Base>

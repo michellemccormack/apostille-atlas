@@ -201,6 +201,17 @@ December 25, 2026 (Search Console check first: all 17 recent pages published Dec
 - [x] Sending a U.S. document to Croatia (/apostille-for-croatia/): Croatia MVEP Legalization of Public Documents and U.S. Registrations (Marriage, Birth, Death) pages
 - [x] Sending a U.S. document to Serbia (/apostille-for-serbia/): Consulate General of Serbia in New York document-certification page; Embassy of Serbia in Washington civil-registry page; Serbia MFA legalization page
 - [x] Sending a U.S. document to Morocco (/apostille-for-morocco/): Morocco MFA consulat.ma apostille page; official apostille.ma FAQ page
+
+December 26, 2026 (GSC check: 10/10 recent pages from Dec 22–24 indexed, 0 crawled-not-indexed; Dec 25 pages not yet crawled; cap 8):
+
+- [x] Apostille for Romania (/apostille-for-romania/)
+- [x] Apostille for Switzerland (/apostille-for-switzerland/)
+- [x] Apostille for Bolivia (/apostille-for-bolivia/)
+- [x] Apostille for Tunisia (/apostille-for-tunisia/)
+- [x] Apostille for Japan (/apostille-for-japan/)
+- [x] Certificate of incumbency for court clerks (/certificate-of-incumbency-apostille/)
+- [x] Notarized school records: registrar short-form statement (/notarized-school-records-statement/)
+- [x] Apostille on a copy of a foreign passport (/foreign-passport-copy-apostille/)
 - Skipped: Costa Rica (migracion.go.cr timed out on Dec 25) and Slovakia (mzv.sk legalization URLs returned 404 on Dec 25); both left queued.
 
 ## Queued (next first)
@@ -277,7 +288,7 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 - [x] (Shipped Dec 14 as /adoption-documents-apostille/) Adoption documents apostille: which states charge a reduced fee (Louisiana $10 per adoption document; check other states on their official pages)
 - [x] (Shipped Dec 14 as /divorce-decree-apostille/) Divorce decree apostille: certified copy from the court clerk, then the state office (official state pages)
 - [x] (Shipped Dec 22 as /apostille-fee-waivers/) Apostille fee waivers and reduced fees for vital records, adoption papers and school records (Indiana waives its fee for Indiana birth and death certificates, adoption documents and transcripts; Louisiana $10 for adoptions; check other covered states on their official pages)
-- [ ] Notarized school records: the registrar short-form statement states publish (Indiana publishes a sample; compare Kansas, Kentucky and others already cited)
+- [x] (Shipped Dec 26 as /notarized-school-records-statement/) Notarized school records: the registrar short-form statement states publish (Indiana publishes a sample; compare Kansas, Kentucky and others already cited)
 - [x] Nebraska apostille (shipped Dec 11 as /nebraska-apostille/)
 - [x] Mississippi apostille (shipped Dec 11 as /mississippi-apostille/)
 - [ ] New Hampshire apostille (Secretary of State; sos.nh.gov returned 403 Dec 12 and Dec 13)
@@ -292,9 +303,9 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 
 - [x] (Shipped Dec 15 as /court-documents-apostille/) Court judgments and court orders (other than divorce): clerk certification and age rules for apostilles (Oklahoma one-year rule, Texas five-year guarantee, Vermont court-staff name and date; official pages already cited) (added Dec 14)
 - [x] (Shipped Dec 15 as /mailing-an-apostille-request/) Mailing an apostille request: return envelope, tracking and payment rules by state (Vermont and South Dakota untracked USPS by default, Georgia computer-generated labels only, Virginia prepaid mailer; official pages already cited) (added Dec 14)
-- [ ] Certificate of incumbency for court clerks: why Florida adds a $10 certificate of incumbency to apostilles on clerk-certified documents, and whether other states do something similar (official pages only) (added Dec 15)
+- [x] (Shipped Dec 26 as /certificate-of-incumbency-apostille/) Certificate of incumbency for court clerks: why Florida adds a $10 certificate of incumbency to apostilles on clerk-certified documents, and whether other states do something similar (official pages only) (added Dec 15)
 - [x] (Shipped Dec 20 as /professional-license-apostille/) Professional license apostille (physicians, nurses, CPAs, teachers): Georgia's custodian copy affidavit and other states' rules for licensing-board documents (added Dec 15)
-- [ ] Apostille on a copy of a foreign passport held by a U.S. resident (Georgia's Foreign Passport Affidavit; check other states) (added Dec 15)
+- [x] (Shipped Dec 26 as /foreign-passport-copy-apostille/) Apostille on a copy of a foreign passport held by a U.S. resident (Georgia's Foreign Passport Affidavit; check other states) (added Dec 15)
 
 - [x] (Shipped Dec 16 as /apostille-request-form-by-state/) Apostille request forms by state, with online ordering portals (Arkansas, Hawaii, Nebraska, New Jersey, New Mexico, Utah, Wisconsin) (added Dec 16)
 - [x] (Shipped Dec 16 as /documents-that-cannot-be-apostilled/) Documents a state can't apostille and where to send them instead (added Dec 16)
@@ -319,7 +330,7 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 - [x] (Shipped Dec 21 as /apostille-for-peru/) Apostille for a U.S. document going to Peru (gob.pe foreign ministry apostille pages)
 - [x] (Shipped Dec 24 as /apostille-for-ireland/) Apostille for a U.S. document going to Ireland (DFA pages on foreign documents)
 - [x] (Shipped Dec 21 as /apostille-for-belgium/) Apostille for a U.S. document going to Belgium or Luxembourg (official foreign ministry pages on foreign documents). Belgium shipped; Luxembourg's official pages found on Dec 21 cover only Luxembourg documents going abroad, so Luxembourg stays unsourced.
-- [ ] Apostille for a U.S. document going to Japan, Switzerland or Romania (official mission pages; Japan and Switzerland sites returned 403 on Dec 20, Romania 503)
+- [x] (Shipped Dec 26 as /apostille-for-japan/, /apostille-for-switzerland/, and /apostille-for-romania/) Apostille for a U.S. document going to Japan, Switzerland or Romania (official mission pages)
 
 ## Ideas added December 21, 2026
 - [x] (Shipped Dec 21 as /apostille-for-portugal/) Apostille for a U.S. document going to Portugal (AIMA recognition of documents page)
@@ -336,6 +347,6 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 - [ ] Apostille for a U.S. document going to Costa Rica or Panama (official foreign ministry pages on foreign documents). Panama shipped Dec 25 as /apostille-for-panama/; Costa Rica left queued (migracion.go.cr timed out Dec 25).
 - [ ] Apostille for a U.S. document going to Hungary, Slovakia or Slovenia (official foreign ministry or embassy pages). Hungary and Slovenia shipped Dec 25 as /apostille-for-hungary/ and /apostille-for-slovenia/; Slovakia left queued (mzv.sk pages returned 404 Dec 25).
 - [x] (Shipped Dec 25 as /apostille-for-croatia/ and /apostille-for-serbia/) Apostille for a U.S. document going to Croatia or Serbia (official foreign ministry or embassy pages)
-- [ ] Apostille for a U.S. document going to Paraguay, Bolivia or Honduras (official foreign ministry or consulate pages)
-- [ ] Apostille for a U.S. document going to Morocco or Tunisia (Hague status per HCCH; official mission pages). Morocco shipped Dec 25 as /apostille-for-morocco/; Tunisia stays queued.
-- [ ] Apostille for a U.S. document going to Türkiye (official Turkish consulate pages)
+- [ ] Apostille for a U.S. document going to Paraguay, Bolivia or Honduras (official foreign ministry or consulate pages). Bolivia shipped Dec 26 as /apostille-for-bolivia/; Paraguay (mre.gov.py timed out Dec 26) and Honduras (sreci.gob.hn timed out Dec 26) stay queued.
+- [x] (Shipped Dec 25 as /apostille-for-morocco/ and Dec 26 as /apostille-for-tunisia/) Apostille for a U.S. document going to Morocco or Tunisia (Hague status per HCCH; official mission pages).
+- [ ] Apostille for a U.S. document going to Türkiye (official Turkish consulate pages) (Dec 26: newyork-cg.mfa.gov.tr and disisleritasdik.mfa.gov.tr TLS certificate errors, konsolosluk.gov.tr 404; left queued)

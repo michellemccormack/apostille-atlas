@@ -1,0 +1,82 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Sending a U.S. document to Bolivia: apostille rules under Law 967';
+const description = 'Bolivia’s Ministry of Foreign Affairs confirms that under Law 967, Hague apostilles replace consular legalization for foreign public documents, explains what an apostille covers, and lists official rejection grounds. Checked December 26, 2026.';
+const S = {
+  faq: 'https://cancilleria.gob.bo/apostilla/preguntas-frecuentes/',
+  caract: 'https://cancilleria.gob.bo/apostilla/caracteristicas/',
+  como: 'https://cancilleria.gob.bo/apostilla/como-funciona/',
+  status: 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-for-bolivia/', dateModified: '2026-12-26', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Does a U.S. document need Bolivian consulate legalization or a Hague apostille?', acceptedAnswer: { '@type': 'Answer', text: 'A Hague apostille. Bolivia’s Ministry of Foreign Affairs states that the apostille eliminates the requirement to legalize foreign public documents in Bolivia, and under Article 1 of Law No. 967 each Contracting State is obligated to give effect to apostilles issued under the Convention.' } },
+    { '@type': 'Question', name: 'Can Bolivia’s Ministry of Foreign Affairs apostille a U.S. document?', acceptedAnswer: { '@type': 'Answer', text: 'No. Bolivia’s Ministry of Foreign Affairs explicitly states that a Competent Authority cannot issue an apostille for a foreign public document. U.S. documents must be apostilled in the United States.' } },
+    { '@type': 'Question', name: 'Does a Hague apostille expire in Bolivia?', acceptedAnswer: { '@type': 'Answer', text: 'No. Bolivia’s Ministry of Foreign Affairs states that an apostille does not expire, though receiving institutions may still impose their own freshness rules on the underlying document.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-26">
+  <h1>Apostille for a U.S. document going to Bolivia</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Get a U.S. apostille—not Bolivian consular legalization. Bolivia’s Ministry of Foreign Affairs states that the Hague apostille abolishes the legalization requirement for foreign public documents used in Bolivia, and that under Article 1 of <strong>Law No. 967</strong> (<em>Ley N° 967</em>), Contracting States are obligated to accept valid apostilles issued by other Contracting States.<Src href={S.caract} /><Src href={S.faq} /></p></div>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li><strong>Ensure the U.S. document is a public document under U.S. law.</strong> Obtain an official certified copy for state vital records or court orders, or have private documents (such as powers of attorney or affidavits) properly notarized by a U.S. notary public.</li>
+    <li><strong>Obtain the apostille in the United States.</strong> Bolivia’s Ministry of Foreign Affairs notes explicitly that a competent authority cannot issue an apostille for a foreign public document.<Src href={S.faq} /> State-issued and notarized documents go to the issuing state’s Secretary of State (or designated office); federal documents go to the U.S. Department of State. Use the <a href="/which-apostille-office/">office finder</a> or <a href="/apostille-offices-by-state/">apostille offices by state</a>.</li>
+    <li><strong>Confirm any translation requirement with the receiving Bolivian office.</strong> An apostille certifies only the document’s origin, not its content or language; check whether the Bolivian recipient requires a Spanish translation.</li>
+  </ol>
+
+  <h2>What Bolivia’s Ministry of Foreign Affairs says an apostille covers</h2>
+  <p>Bolivia’s official Apostille FAQ sets out the exact legal scope under Article 5(2) of Law No. 967:<Src href={S.faq} /></p>
+  <ul>
+    <li><strong>Limited to origin:</strong> An apostille authenticates only the signature on the underlying public document, the capacity in which the signer acted, and—where applicable—the identity of the seal or stamp.<Src href={S.faq} /></li>
+    <li><strong>Does not certify content or fix defects:</strong> The apostille does not vouch for the truth of the document’s contents and does not cure domestic-law defects in how the underlying document was issued or notarized.<Src href={S.faq} /></li>
+    <li><strong>No expiration on the apostille itself:</strong> The Ministry states that an apostille does not expire (<em>“La Apostilla no caduca”</em>), and recipients may verify an apostille’s origin directly with the issuing Competent Authority or via its online e-Register.<Src href={S.faq} /></li>
+  </ul>
+
+  <h2>Grounds on which Bolivia may reject an apostille</h2>
+  <p>Bolivia’s Ministry of Foreign Affairs states that apostilles must be accepted systematically unless there are serious defects, and lists specific rejection grounds:<Src href={S.faq} /></p>
+  <ul>
+    <li>The underlying document is excluded from the Convention under Article 1(3) of Law No. 967 (such as diplomatic/consular documents or administrative documents dealing directly with commercial or customs operations).<Src href={S.faq} /></li>
+    <li>The issuing country is not a Contracting Party to the Convention.<Src href={S.faq} /></li>
+    <li>The underlying document is not a public document in the State of origin.<Src href={S.faq} /></li>
+    <li>A competent authority attempted to apostille a foreign public document rather than one from its own jurisdiction.<Src href={S.faq} /></li>
+  </ul>
+
+  <h2>Hague Apostille Convention dates</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Country</th><th>Convention in force</th></tr></thead>
+      <tbody>
+        <tr><td>United States</td><td>October 15, 1981<Src href={S.status} /></td></tr>
+        <tr><td>Bolivia</td><td>May 7, 2018<Src href={S.status} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>For Bolivia’s own electronic apostille system (<em>Apostilla Electrónica</em> at <code>apostilla.rree.gob.bo</code>, issued by the Ministry of Foreign Affairs for Bolivian documents going abroad), see the <a href="/apostille-countries/bolivia/">Bolivia country page</a>.</p>
+
+  <HelpCTA />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/apostille-countries/bolivia/">Apostille for Bolivia: Hague status and issuing office</a></li>
+    <li><a href="/how-to-verify-an-apostille/">How to verify an apostille online</a></li>
+    <li><a href="/does-an-apostille-expire/">Does an apostille expire?</a></li>
+    <li><a href="/power-of-attorney-apostille/">Power of attorney apostille</a></li>
+    <li><a href="/which-apostille-office/">Which apostille office do I need?</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.faq} target="_blank" rel="noopener">Ministry of Foreign Affairs of Bolivia: Apostille FAQ (Preguntas frecuentes)</a></li>
+    <li><a href={S.caract} target="_blank" rel="noopener">Ministry of Foreign Affairs of Bolivia: Characteristics of the Apostille (Características)</a></li>
+    <li><a href={S.como} target="_blank" rel="noopener">Ministry of Foreign Affairs of Bolivia: How the Apostille Works (¿Cómo funciona?)</a></li>
+    <li><a href={S.status} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+  </ul>
+  <p>Bolivian official pages and HCCH status table checked December 26, 2026.</p>
+</Base>

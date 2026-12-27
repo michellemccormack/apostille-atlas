@@ -1,0 +1,79 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Sending a U.S. document to Romania: apostille, translation order, and civil registration';
+const description = 'Romania’s Embassy in Washington requires a U.S. apostille before translating documents into Romanian, exempts U.S. passports and driver’s licenses, and sets a 6-month civil registration deadline. Checked December 26, 2026.';
+const S = {
+  embassy: 'https://washington.mae.ro/en/node/431',
+  translations: 'https://washington.mae.ro/node/468',
+  nyCivil: 'https://newyork.mae.ro/node/279',
+  status: 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-for-romania/', dateModified: '2026-12-26', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Does a U.S. document need an apostille for Romania?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. The Embassy of Romania in Washington states that when you use an American document in Romania or at a Romanian Embassy or Consulate, legalization through an Apostille is mandatory. Both countries are parties to the 1961 Hague Apostille Convention.' } },
+    { '@type': 'Question', name: 'Should I translate my U.S. document into Romanian before or after the apostille?', acceptedAnswer: { '@type': 'Answer', text: 'After. The Embassy of Romania in Washington states that translation into Romanian must be performed ONLY after the original U.S. document has been apostilled by the competent Secretary of State or the U.S. Department of State.' } },
+    { '@type': 'Question', name: 'Which U.S. documents do not need an apostille or Romanian translation?', acceptedAnswer: { '@type': 'Answer', text: 'The Embassy of Romania in Washington lists U.S. passports, driver’s licenses, ID cards, and work permit cards / green cards as American documents that should not be apostilled and do not need to be translated.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-26">
+  <h1>Apostille for a U.S. document going to Romania</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Get your apostille in the United States <strong>before</strong> translating the document into Romanian. The Embassy of Romania in Washington states that an apostille is mandatory for American documents used in Romania or at a Romanian mission, and that Romanian translations may be prepared <strong>only after</strong> the original U.S. document carries a Hague apostille.<Src href={S.embassy} /><Src href={S.translations} /></p></div>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li><strong>Confirm your document actually requires an apostille.</strong> The Embassy of Romania in Washington lists birth, marriage, and death certificates, divorce decrees, name-change approvals, naturalization certificates, proofs of legal stay, notarized powers of attorney, notarized statements, and police records as requiring an apostille.<Src href={S.embassy} /> Do <em>not</em> apostille U.S. passports, driver’s licenses, ID cards, or work permit cards / green cards.<Src href={S.embassy} /><Src href={S.translations} /></li>
+    <li><strong>Obtain the U.S. apostille in the United States.</strong> American documents are apostilled in the U.S. (never at the Romanian Embassy) by the Secretary of State of the issuing state, or by the U.S. Department of State for federal records.<Src href={S.embassy} /><Src href={S.translations} /> Use the <a href="/which-apostille-office/">office finder</a> or <a href="/apostille-offices-by-state/">apostille offices by state</a>.</li>
+    <li><strong>Translate into Romanian after the apostille is attached.</strong> Choose either a translator authorized by the Romanian Ministry of Justice or a U.S. translation firm (whose translation carries an extra apostille step; see below).<Src href={S.translations} /></li>
+  </ol>
+
+  <h2>Translation rules: two pathways</h2>
+  <p>The Consular Section of the Embassy of Romania in Washington does <strong>not</strong> perform translations of U.S. or Romanian documents.<Src href={S.translations} /> Once the original U.S. document has its apostille, the Embassy outlines two accepted translation routes:<Src href={S.translations} /></p>
+  <ul>
+    <li><strong>Translator authorized by the Romanian Ministry of Justice:</strong> The translation is legalized either by a notary in Romania where the translator has registered a signature specimen, or by the Romanian diplomatic mission in the U.S. where that translator has a signature specimen on file. No U.S. notarization or second U.S. apostille is needed for translations done by a mission-registered Romanian Ministry of Justice translator.<Src href={S.translations} /></li>
+    <li><strong>U.S. specialized translation company:</strong> A translation produced by a U.S. translation firm must itself be notarized and legalized with a Hague apostille.<Src href={S.translations} /></li>
+  </ul>
+
+  <h2>Civil status transcription (birth, marriage, and death certificates)</h2>
+  <p>The Consulate General of Romania in New York states that foreign civil status records of Romanian citizens must be transcribed into Romanian civil status registers within <strong>6 months</strong> of returning to Romania or receiving the foreign certificate or extract.<Src href={S.nyCivil} /></p>
+  <ul>
+    <li><strong>Where to file:</strong> File at the local civil registry office (<em>serviciul public comunitar local de evidență a persoanelor</em>) where the applicant is domiciled or was last domiciled in Romania, or at Sector 1 Bucharest City Hall (<em>Primăria Sectorului 1 București</em>) if the applicant has never been domiciled in Romania.<Src href={S.nyCivil} /></li>
+    <li><strong>Using a representative:</strong> You may file in person or through a representative holding a special power of attorney. If that power of attorney is notarized by a U.S. notary public rather than a Romanian notary or mission, it must carry a Secretary of State apostille.<Src href={S.nyCivil} /></li>
+  </ul>
+
+  <h2>Hague Apostille Convention dates</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Country</th><th>Convention in force</th></tr></thead>
+      <tbody>
+        <tr><td>United States</td><td>October 15, 1981<Src href={S.status} /></td></tr>
+        <tr><td>Romania</td><td>March 16, 2001<Src href={S.status} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>For Romania’s own apostille authorities (Prefectures, Tribunals, and Chambers of Notaries Public for Romanian documents going abroad), see the <a href="/apostille-countries/romania/">Romania country page</a>.</p>
+
+  <HelpCTA />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/apostille-countries/romania/">Apostille for Romania: Hague status and issuing office</a></li>
+    <li><a href="/translation-apostille/">Translation apostille rules</a></li>
+    <li><a href="/birth-certificate-apostille/">Birth certificate apostille</a></li>
+    <li><a href="/power-of-attorney-apostille/">Power of attorney apostille</a></li>
+    <li><a href="/which-apostille-office/">Which apostille office do I need?</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.embassy} target="_blank" rel="noopener">Embassy of Romania in Washington: Apostille – Hague Convention</a></li>
+    <li><a href={S.translations} target="_blank" rel="noopener">Embassy of Romania in Washington: Legalization of Translations (Legalizarea traducerilor)</a></li>
+    <li><a href={S.nyCivil} target="_blank" rel="noopener">Consulate General of Romania in New York: Registration of Foreign Civil Status Documents</a></li>
+    <li><a href={S.status} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+  </ul>
+  <p>Romanian official pages and HCCH status table checked December 26, 2026.</p>
+</Base>

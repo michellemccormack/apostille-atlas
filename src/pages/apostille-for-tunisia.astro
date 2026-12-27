@@ -1,0 +1,76 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Sending a U.S. document to Tunisia: Hague apostille and Embassy legalization options';
+const description = 'Tunisia’s Ministry of Justice confirms the 1961 Hague Apostille is the single formality for public documents between Contracting States, while the Embassy of Tunisia in Washington also offers consular signature legalization for Tunisian citizens ($8 or $30). Checked December 26, 2026.';
+const S = {
+  moj: 'https://www.justice.gov.tn/index.php?id=572',
+  embassy: 'https://www.tunisianembassy.org/document-legalization',
+  status: 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-for-tunisia/', dateModified: '2026-12-26', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Does a U.S. public document need a Hague apostille for Tunisia?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. Tunisia acceded to the 1961 Hague Apostille Convention (in force March 30, 2018). Tunisia’s Ministry of Justice confirms that the apostille is the single, sufficient formality certifying the signature and seal of a public document for use in another Contracting State.' } },
+    { '@type': 'Question', name: 'Who issues apostilles for U.S. documents versus Tunisian documents?', acceptedAnswer: { '@type': 'Answer', text: 'U.S. public documents are apostilled in the United States by the competent Secretary of State or the U.S. Department of State. In Tunisia, Government Decree No. 583 of July 3, 2018 designates Tunisian notaries public (udul al-ishhad) supervised by the Ministry of Justice to issue apostilles on Tunisian documents going abroad.' } },
+    { '@type': 'Question', name: 'Can Tunisian citizens legalize a signed private document through the Embassy of Tunisia in Washington?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. The Embassy of Tunisia in Washington publishes a mail-in consular legalization service for holders of a valid Tunisian passport or CIN: attach a notarized Specimen Signature Form, an $8 money order per document ($30 per signature for an Initial Sale & Relinquish Contract), and a certified-mail return envelope.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-26">
+  <h1>Apostille for a U.S. document going to Tunisia</h1>
+  <div class="answer"><p><strong>Short answer:</strong> For U.S. public documents (vital records, court orders, diplomas, notarized powers of attorney), get a <strong>U.S. Hague apostille</strong>—Tunisia’s Ministry of Justice confirms the apostille is the single, sufficient formality between Contracting States.<Src href={S.moj} /><Src href={S.status} /> If you are a Tunisian citizen signing a private document in the U.S., the Embassy of Tunisia in Washington also publishes a direct consular legalization route using a notarized Specimen Signature Form.<Src href={S.embassy} /></p></div>
+
+  <h2>Step by step for U.S. public documents</h2>
+  <ol>
+    <li><strong>Prepare the U.S. original or notarized document.</strong> Use a certified copy for state vital records or court orders; for private documents such as powers of attorney or affidavits, have your signature notarized by a U.S. notary public (see <a href="/online-notarization-for-apostille/">online notarization rules</a> if considering RON).</li>
+    <li><strong>Obtain the apostille in the United States.</strong> State-issued and notarized documents go to the Secretary of State (or designated state office) for that state; federal records go to the U.S. Department of State. Use the <a href="/which-apostille-office/">office finder</a> or <a href="/apostille-offices-by-state/">apostille offices by state</a>.</li>
+    <li><strong>Confirm translation expectations with the receiving Tunisian authority.</strong> Confirm whether the office in Tunisia requires an Arabic or French translation of the English-language document.</li>
+  </ol>
+
+  <h2>Tunisia’s Hague Apostille legal framework</h2>
+  <p>Tunisia’s Ministry of Justice explains that Tunisia joined the 1961 Hague Apostille Convention under Organic Law No. 29 of May 2, 2017, Presidential Decree No. 63 of May 2, 2017, and Presidential Decree No. 134 of September 22, 2017.<Src href={S.moj} /> Under the Convention, the apostille is the sole formality required to certify the authenticity of the signature and seal on a public document circulating between Contracting States.<Src href={S.moj} /></p>
+  <p>For documents originating <em>in Tunisia</em> for use abroad, Government Decree No. 583 of July 3, 2018 assigns apostille issuance to Tunisian notaries public (<em>udul al-ishhad</em>), supervised by the Ministry of Justice.<Src href={S.moj} /> Documents originating in the United States must be apostilled by the competent U.S. authority.</p>
+
+  <h2>Embassy of Tunisia in Washington: consular legalization for Tunisian citizens</h2>
+  <p>For Tunisian nationals who choose to legalize a signed private document directly through the Embassy of Tunisia in Washington (1515 Massachusetts Avenue N.W., Washington, DC 20005), the Embassy publishes these requirements:<Src href={S.embassy} /></p>
+  <ul>
+    <li>Copy of a valid Tunisian passport or valid Tunisian national ID card (C.I.N.).<Src href={S.embassy} /></li>
+    <li>The signed document(s), plus the Embassy’s <strong>Specimen Signature Form</strong> notarized and attached.<Src href={S.embassy} /></li>
+    <li>Money order payable to the <strong>Embassy of Tunisia</strong> (must include both sender’s name and recipient’s name or the application is rejected): <strong>$8 per document</strong> for standard document legalization, or <strong>$30 per signature</strong> for an Initial Sale &amp; Relinquish Contract.<Src href={S.embassy} /></li>
+    <li>A certified-mail self-addressed stamped return envelope.<Src href={S.embassy} /></li>
+  </ul>
+
+  <h2>Hague Apostille Convention dates</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Country</th><th>Convention in force</th></tr></thead>
+      <tbody>
+        <tr><td>United States</td><td>October 15, 1981<Src href={S.status} /></td></tr>
+        <tr><td>Tunisia</td><td>March 30, 2018<Src href={S.status} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>For Tunisia’s own apostille authority details, see the <a href="/apostille-countries/tunisia/">Tunisia country page</a>.</p>
+
+  <HelpCTA />
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/apostille-countries/tunisia/">Apostille for Tunisia: Hague status and issuing office</a></li>
+    <li><a href="/power-of-attorney-apostille/">Power of attorney apostille</a></li>
+    <li><a href="/birth-certificate-apostille/">Birth certificate apostille</a></li>
+    <li><a href="/online-notarization-for-apostille/">Online notarization (RON) for apostille documents</a></li>
+    <li><a href="/which-apostille-office/">Which apostille office do I need?</a></li>
+    <li><a href="/">All Apostille Atlas guides</a></li>
+  </ul>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.moj} target="_blank" rel="noopener">Ministry of Justice of Tunisia: Apostille (الآبوستي)</a></li>
+    <li><a href={S.embassy} target="_blank" rel="noopener">Embassy of the Republic of Tunisia in Washington: Document Legalization</a></li>
+    <li><a href={S.status} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+  </ul>
+  <p>Tunisian official pages and HCCH status table checked December 26, 2026.</p>
+</Base>
