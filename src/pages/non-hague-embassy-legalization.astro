@@ -1,0 +1,66 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Non-Hague countries: authentication plus embassy legalization step by step';
+const description = 'How to legalize a U.S. document for a country outside the Hague Apostille Convention: state Certificate of Authentication, U.S. Department of State Form DS-4194 ($20), and destination embassy attestation. Checked December 27, 2026.';
+const S = {
+  hcch: 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41',
+  ds4194: 'https://eforms.state.gov/Forms/ds4194.pdf',
+  ny: 'https://dos.ny.gov/apostille-or-certificate-authentication',
+  wa: 'https://www.sos.wa.gov/corporations-charities/apostilles-program/how-obtain-apostille-or-certificate-authentication',
+  co: 'https://www.coloradosos.gov/pubs/apostilles/general.html',
+  ga: 'https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information',
+  uae: 'https://www.uae-embassy.org/personal-and-educational-documents',
+  thaiDc: 'https://washingtondc.thaiembassy.org/en/page/certify-us-documents-2',
+  thaiMfa: 'https://mfa.go.th/en/content/apostille-convention-eng',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/non-hague-embassy-legalization/', dateModified: '2026-12-27', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'What happens if I get an apostille for a non-Hague country?', acceptedAnswer: { '@type': 'Answer', text: 'The destination country’s embassy or consulate will typically reject it. Non-Hague embassies such as the Royal Thai Embassy in Washington explicitly state they do not accept apostilles and only legalize documents bearing the seal of the U.S. Department of State.' } },
+    { '@type': 'Question', name: 'How many steps does non-Hague legalization take?', acceptedAnswer: { '@type': 'Answer', text: 'For state-issued or notarized documents, it is usually a three-office chain: (1) State Certificate of Authentication (plus a county clerk step in states like New York), (2) U.S. Department of State Office of Authentications using Form DS-4194 ($20 per document), and (3) legalization at the destination country’s embassy or consulate in the United States. Federal documents skip the state step and start at the U.S. Department of State.' } },
+    { '@type': 'Question', name: 'Do I always need the U.S. Department of State step for a non-Hague country?', acceptedAnswer: { '@type': 'Answer', text: 'Most non-Hague embassies—including the UAE Embassy (via VFS Global) and the Royal Thai Embassy in Washington—require the U.S. Department of State seal before they will attest the document. Always confirm your specific consulate’s instructions before skipping the federal step.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-27">
+  <h1>Non-Hague countries: authentication plus embassy legalization</h1>
+  <div class="answer"><p><strong>Short answer:</strong> If your destination country is not a party to the 1961 Hague Apostille Convention, a single state apostille is not enough.<Src href={S.hcch} /> Instead, U.S. documents follow a multi-step <strong>authentication and embassy legalization chain</strong>: (1) prepare or notarize the document, (2) obtain a state <strong>Certificate of Authentication</strong>, (3) obtain federal authentication from the <strong>U.S. Department of State</strong> (Form DS-4194, $20 per document), and (4) submit the document to the destination country’s <strong>embassy or consulate</strong> in the United States.<Src href={S.ds4194} /><Src href={S.wa} /></p></div>
+
+  <p class="note">Not sure whether you need an apostille or an authentication certificate? Check our <a href="/apostille-countries/">Hague countries directory</a> or read <a href="/apostille-vs-authentication/">apostille versus authentication</a> first. Countries periodically join the Convention—for example, <a href="/apostille-for-vietnam/">Vietnam</a> transitioned to apostilles in September 2026, and <a href="/apostille-for-thailand/">Thailand</a>’s accession takes full effect February 28, 2027.<Src href={S.thaiMfa} /></p>
+
+  <h2>The four-step chain for state and notarized documents</h2>
+  <ol>
+    <li><strong>Prepare the U.S. document (plus county clerk step if required).</strong> Vital records (birth, marriage, death certificates) and court orders must be official certified copies. Private documents (powers of attorney, employment letters, diplomas, corporate resolutions) must be notarized by a commissioned U.S. notary. In states like New York, a county clerk must authenticate the notary’s signature before the state office will act.<Src href={S.ny} /></li>
+    <li><strong>Get a state Certificate of Authentication (not an apostille).</strong> Tell the Secretary of State the exact destination country so they issue the non-Hague authentication certificate.
+      <ul>
+        <li><strong>States with separate certificates:</strong> New York, California, Texas, Florida, and Washington issue a Certificate of Authentication (rather than an apostille) for non-Hague destinations.<Src href={S.ny} /><Src href={S.wa} /></li>
+        <li><strong>Combined-certificate states:</strong> Colorado issues a single combined certificate of authentication that serves as an apostille for Hague countries and as a state authentication for non-Hague countries.<Src href={S.co} /></li>
+        <li><strong>Split-authority states (Georgia):</strong> Georgia’s Clerks’ Authority (GSCCCA) does not issue non-Hague authentications—Great Seal Certifications go to the Georgia Secretary of State, while non-Hague notary certifications go to the notary’s commissioning county Clerk of Superior Court.<Src href={S.ga} /></li>
+      </ul>
+    </li>
+    <li><strong>Submit to the U.S. Department of State Office of Authentications.</strong> After the state attaches its Certificate of Authentication, send the document to the U.S. Department of State using <strong>Form DS-4194</strong> (Request for Authentications Service). Per Form DS-4194, the federal fee is <strong>$20 per document</strong> and mail requests go to the Office of Authentications in Sterling, VA.<Src href={S.ds4194} /> <em>Federal documents</em> (such as FBI Identity History Summaries or federal agency certificates) skip Steps 1 and 2 and go straight to the U.S. Department of State.</li>
+    <li><strong>Submit to the destination country’s embassy or consulate.</strong> Once the U.S. Department of State seal is attached, send the document to the destination country’s embassy in Washington, D.C., or the consulate serving your jurisdiction (or its authorized outsourcing center), along with the embassy’s fee, application form, and return shipping label.</li>
+  </ol>
+
+  <h2>Real-world non-Hague examples</h2>
+  <table>
+    <thead><tr><th>Destination</th><th>Hague status</th><th>Embassy legalization rule</th></tr></thead>
+    <tbody>
+      <tr><td><a href="/apostille-for-uae/">United Arab Emirates (UAE)</a></td><td>Non-Hague<Src href={S.hcch} /></td><td>Requires state Certificate of Authentication → U.S. Department of State → UAE Embassy attestation, processed via <strong>VFS Global</strong> in Washington, D.C. since August 21, 2025.<Src href={S.uae} /></td></tr>
+      <tr><td><a href="/apostille-for-thailand/">Thailand</a></td><td>Non-Hague until Feb 28, 2027<Src href={S.thaiMfa} /></td><td>Royal Thai Embassy in Washington explicitly states it does <strong>not</strong> accept apostilles and only legalizes documents bearing the U.S. Department of State seal (until Hague accession takes effect February 28, 2027).<Src href={S.thaiDc} /><Src href={S.thaiMfa} /></td></tr>
+    </tbody>
+  </table>
+
+  <h2>Common mistakes that add weeks to non-Hague legalization</h2>
+  <ul>
+    <li><strong>Ordering an apostille by mistake:</strong> Listing the wrong country—or asking for an “apostille” out of habit—causes the state to attach a Hague Apostille that the U.S. Department of State or foreign embassy may reject.</li>
+    <li><strong>Removing staples between steps:</strong> Never unstaple a state authentication certificate to photocopy or translate the document; breaking the seal invalidates the certificate. See <a href="/can-you-remove-an-apostille/">can you remove an apostille?</a></li>
+    <li><strong>Sending to the wrong consular jurisdiction:</strong> Some non-Hague countries require you to use the consulate assigned to the state where the document originated rather than the Washington, D.C. embassy. Check the mission’s jurisdiction table before mailing.</li>
+  </ul>
+
+  <HelpCTA />
+
+  <p>Related: <a href="/apostille-vs-authentication/">apostille versus authentication</a>, <a href="/apostille-countries/">Hague Apostille Convention countries</a>, <a href="/which-apostille-office/">which apostille office do I need?</a>, and <a href="/apostille-for-uae/">U.S. documents for the UAE</a>.</p>
+</Base>

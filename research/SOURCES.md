@@ -1087,3 +1087,38 @@ Search Console URL inspection check (Dec 26, 2026): 10/10 recent pages from Dec 
 - https://www.commonwealth.virginia.gov/official-documents/authentications/ (Virginia refuses customer-signed out-of-state/foreign-origin originals or photocopies)
 
 HCCH status table (https://www.hcch.net/en/instruments/conventions/status-table/?cid=41), checked December 26, 2026: Romania 16-III-2001, Switzerland 11-III-1973, Bolivia 7-V-2018, Tunisia 30-III-2018, Japan 27-VII-1970, U.S. 15-X-1981.
+
+## December 27, 2026 (GSC check + 8 new pages; checked 2026-12-27)
+
+- Search Console check (2026-12-27): All 8 Dec 25 pages (South Africa, Israel, Panama, Hungary, Slovenia, Croatia, Serbia, Morocco) and all 8 Dec 26 pages (Romania, Switzerland, Bolivia, Tunisia, Japan, certificate-of-incumbency-apostille, notarized-school-records-statement, foreign-passport-copy-apostille) are "Submitted and indexed" (16/16 = 100%, 0 "Crawled - currently not indexed"); older pages spot-checked (new-york-apostille, apostille-for-italy) also indexed. Cap stays at 8.
+- Notarized private documents (employment verification letter, bank letter/statement, medical records) & non-Hague authentication (checked 2026-12-27):
+  - Texas Secretary of State request guide: https://www.sos.texas.gov/notary-and-apostille/request-an-apostille (accepts original notarized letters, affidavits, powers of attorney; rejects photocopies; $15/doc)
+  - California Secretary of State request-apostille: https://www.sos.ca.gov/notary/request-apostille (original California-notarized document required; no photocopies; $20/doc)
+  - Florida Department of State Division of Corporations FAQ: https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification/faq/ (notarized private documents qualify as public documents; $10/doc; no county clerk step)
+  - New York Department of State: https://dos.ny.gov/apostille-or-certificate-authentication (county clerk authentication required before NY DOS; $10/doc; issues Apostille or Certificate of Authentication)
+  - Virginia Secretary of the Commonwealth types of documents & rejection rules: https://www.commonwealth.virginia.gov/official-documents/authentications/types-of-documents/ and https://www.commonwealth.virginia.gov/official-documents/authentications/document-rejection/ (12-month notarization window, full English acknowledgment on same page, written declaration copy-certification rule, no out-of-state notarizations)
+  - Washington Secretary of State: https://www.sos.wa.gov/corporations-charities/apostilles-program/how-obtain-apostille-or-certificate-authentication (RCW 42.45.130 full notarial certificate, $15/doc, 7-10 business days, explains U.S. DoS federal authentication step for non-Hague countries)
+  - Colorado Secretary of State general info & rejection reasons: https://www.coloradosos.gov/pubs/apostilles/general.html and https://www.coloradosos.gov/pubs/apostilles/rejectReasons.html (combined single certificate of authentication, rejects blank spaces, sworn written-statement guidance)
+  - Georgia GSCCCA general apostille info: https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information (no county certification before apostille; non-Hague Great Seal Certification at SOS vs county Clerk of Superior Court for notary authentication; 2-3 business days; $3/doc)
+  - Delaware Division of Corporations non-commercial documents: https://corp.delaware.gov/submitting-non-commercial-documents-for-apostille-or-authentication/ (foreign-language documents require English translation with both versions notarized)
+  - U.S. Department of State Form DS-4194 (referenced from eforms.state.gov, $20/doc, Sterling, VA) & UAE/Thailand official embassy pages previously verified (https://www.uae-embassy.org/personal-and-educational-documents, https://washingtondc.thaiembassy.org/en/page/certify-us-documents-2, https://mfa.go.th/en/content/apostille-convention-eng)
+- Estonia (checked 2026-12-27):
+  - HCCH status table: https://www.hcch.net/en/instruments/conventions/status-table/?cid=41 (Accession 2000-12-11, in force 2001-09-30)
+  - Estonia MFA legalisation: https://vm.ee/en/consular-visa-and-travel-information/consular-information-and-services/legalisation-public-document (Hague apostille replaces legalisation; bilateral exemptions with Latvia, Lithuania, Poland, Ukraine; Estonian notaries issue apostilles for Estonian docs since 2010-01-01)
+  - Estonia Ministry of the Interior foreign documents: https://www.siseministeerium.ee/en/foreign-documents (30-day reporting requirement under VSRA, original document required, apostilled in issuing country, Estonian/Russian/English accepted without translation)
+  - Eesti.ee concluding a marriage: https://www.eesti.ee/en/syndmusteenused/concluding-a-marriage (Estonian, English, or Russian accepted)
+- Iceland (checked 2026-12-27):
+  - HCCH status table: https://www.hcch.net/en/instruments/conventions/status-table/?cid=41 (Ratified 2004-09-28, in force 2004-11-27)
+  - Ísland.is apostille & chain authentication: https://island.is/en/apostille-eng (MFA does not apostille documents issued outside Iceland; chain authentication is only for non-Hague countries)
+  - Ísland.is Directorate of Immigration original documents: https://island.is/en/help/directorate-of-immigration/residence-permit-general-conditions/what-documents-must-be-submitted-in-the-original-with-a-residence-permit
+  - Ísland.is spouse residence permit supporting documents: https://island.is/en/residence-permit-for-spouse/supporting-documents (original apostilled vital records or certified copy made from apostilled original; 6-month freshness limit on marital status certificates; English and Nordic languages exempt from translation)
+  - Ísland.is marriage: https://island.is/en/about-marriage (marital status certificate required for non-residents marrying in Iceland)
+- Lithuania (checked 2026-12-27):
+  - HCCH status table: https://www.hcch.net/en/instruments/conventions/status-table/?cid=41 (Accession 1996-11-05, in force 1997-07-19)
+  - Lithuania MFA (URM) foreign documents submitted to a Lithuanian authority: https://keliauk.urm.lt/en/consular-services/legalisation/foreign-documents-submitted-to-a-lithuanian-authority (Hague country documents need Apostille from issuing country and are exempt from Lithuanian consular legalisation)
+  - Lithuania MFA (URM) legalisation & apostille overview: https://keliauk.urm.lt/en/consular-services/legalisation (explains Apostille vs two-stage legalisation)
+- Latvia (checked 2026-12-27):
+  - HCCH status table: https://www.hcch.net/en/instruments/conventions/status-table/?cid=41 (Accession 1995-05-11, in force 1996-01-30)
+  - Latvia MFA foreign public documents intended for use in Latvia: https://www.mfa.gov.lv/en/foreign-public-documents-intended-use-latvia (Hague country documents need Apostille from issuing country; EU/EEA/Switzerland/UK exemption does not cover the U.S.)
+  - Latvia MFA legalisation of documents: https://www.mfa.gov.lv/en/legalisation-documents (Consular Department at Elizabetes 57, Riga; EUR 30 in 5 working days / EUR 50 in 2 hours for non-Hague legalisation)
+  - Latvia PMLP certification of copies: https://www.pmlp.gov.lv/en/certification-copies-documents (mail-in copy certification wording and COPY corner notation)

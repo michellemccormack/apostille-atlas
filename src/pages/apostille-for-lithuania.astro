@@ -1,0 +1,44 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Apostille for a U.S. document going to Lithuania';
+const description = 'Lithuania acceded to the Hague Apostille Convention (in force July 19, 1997). Lithuania’s Ministry of Foreign Affairs confirms U.S. documents need a U.S. apostille and are exempt from Lithuanian consular legalisation. Checked December 27, 2026.';
+const S = {
+  hcch: 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41',
+  urmForeign: 'https://keliauk.urm.lt/en/consular-services/legalisation/foreign-documents-submitted-to-a-lithuanian-authority',
+  urmLegal: 'https://keliauk.urm.lt/en/consular-services/legalisation',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-for-lithuania/', dateModified: '2026-12-27', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Do U.S. documents need legalisation at the Lithuanian Embassy?', acceptedAnswer: { '@type': 'Answer', text: 'No. Lithuania’s Ministry of Foreign Affairs states explicitly that documents issued in Hague Convention countries (including the United States) must be certified with an Apostille by the issuing country’s competent authority and are exempt from legalisation in consular offices of the Republic of Lithuania.' } },
+    { '@type': 'Question', name: 'Can a notary in Lithuania apostille a U.S. document?', acceptedAnswer: { '@type': 'Answer', text: 'No. While notaries in Lithuania have issued apostilles for Lithuanian documents since January 18, 2016, a U.S. public document must be apostilled by the competent U.S. authority (the issuing state’s Secretary of State or the U.S. Department of State for federal records).' } },
+    { '@type': 'Question', name: 'When does Lithuania require two-stage consular legalisation instead of an apostille?', acceptedAnswer: { '@type': 'Answer', text: 'Per Lithuania’s Ministry of Foreign Affairs, two-stage legalisation applies only to documents issued in countries that are not parties to the 1961 Hague Convention and do not have a bilateral legal-assistance agreement with Lithuania.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-27">
+  <h1>Apostille for a U.S. document going to Lithuania</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Get your apostille in the United States. Lithuania acceded to the 1961 Hague Apostille Convention on November 5, 1996, and the Convention entered into force on <strong>July 19, 1997</strong>.<Src href={S.hcch} /> Lithuania’s Ministry of Foreign Affairs (URM) confirms that documents from Hague Convention countries must be certified with an <strong>Apostille by the competent institution of the issuing country</strong> and are <strong>exempt from legalisation in Lithuanian consular offices</strong>.<Src href={S.urmForeign} /></p></div>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li><strong>Prepare the U.S. public document or notarized private paper.</strong> State vital records (birth, marriage, death certificates) and court orders must be official certified copies. Private documents (powers of attorney, affidavits, letters) must be notarized by a U.S. notary public first—and authenticated by a county clerk in states like New York before going to the state office.</li>
+    <li><strong>Obtain the U.S. apostille from the competent U.S. authority.</strong> State-issued and notarized documents go to the Secretary of State (or designated office) for that state; federal documents (such as FBI Identity History Summaries or federal naturalization copies) go to the U.S. Department of State. Use our <a href="/which-apostille-office/">office finder</a> or <a href="/apostille-offices-by-state/">apostille offices by state</a>.</li>
+    <li><strong>Skip Lithuanian consular legalisation.</strong> Once the U.S. apostille is attached, Lithuania’s Ministry of Foreign Affairs confirms no further legalisation at a Lithuanian embassy or consulate is required.<Src href={S.urmForeign} /></li>
+    <li><strong>Arrange a Lithuanian translation if required by the receiving authority.</strong> Confirm with the Lithuanian municipality, Migration Department, or civil registry whether your document must be translated into Lithuanian after the U.S. apostille is attached. See our <a href="/translation-apostille/">translation apostille guide</a>.</li>
+  </ol>
+
+  <h2>Apostille vs. legalisation under Lithuanian rules</h2>
+  <p>Lithuania’s Ministry of Foreign Affairs explains that both legalisation and an Apostille confirm the authenticity of the signatory’s signature, name, capacity, and official seal.<Src href={S.urmLegal} /> Under URM’s rules for foreign documents submitted to a Lithuanian authority:</p>
+  <ul>
+    <li><strong>Hague Convention countries (including the U.S.):</strong> Require a single Apostille issued in the country of origin; exempt from Lithuanian consular legalisation.<Src href={S.urmForeign} /></li>
+    <li><strong>Bilateral legal-assistance treaty countries:</strong> Accepted without legalisation or apostille (this does not include the United States).<Src href={S.urmForeign} /></li>
+    <li><strong>Non-Hague countries without a treaty:</strong> Require the longer two-stage consular legalisation procedure.<Src href={S.urmLegal} /></li>
+  </ul>
+
+  <HelpCTA />
+
+  <p>Related: <a href="/apostille-countries/lithuania/">Lithuania Hague Convention status</a>, <a href="/apostille-for-latvia/">U.S. documents for Latvia</a>, <a href="/apostille-for-estonia/">U.S. documents for Estonia</a>, and <a href="/apostille-for-poland/">U.S. documents for Poland</a>.</p>
+</Base>

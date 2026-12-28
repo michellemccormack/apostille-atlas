@@ -1,0 +1,46 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Apostille for a U.S. document going to Estonia';
+const description = 'Estonia joined the Hague Apostille Convention on September 30, 2001. U.S. documents need a U.S. apostille (not Estonian consular legalization), vital events must be reported within 30 days, and English originals are accepted without translation. Checked December 27, 2026.';
+const S = {
+  hcch: 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41',
+  mfa: 'https://vm.ee/en/consular-visa-and-travel-information/consular-information-and-services/legalisation-public-document',
+  interior: 'https://www.siseministeerium.ee/en/foreign-documents',
+  marriage: 'https://www.eesti.ee/en/syndmusteenused/concluding-a-marriage',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-for-estonia/', dateModified: '2026-12-27', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Do U.S. documents need Estonian embassy legalization?', acceptedAnswer: { '@type': 'Answer', text: 'No. Both the United States and Estonia are parties to the 1961 Hague Apostille Convention (in force for Estonia since September 30, 2001). U.S. public documents need a U.S. apostille from the competent U.S. authority rather than Estonian consular legalization.' } },
+    { '@type': 'Question', name: 'Do U.S. documents in English need to be translated into Estonian?', acceptedAnswer: { '@type': 'Answer', text: 'Often no for vital statistics and marriage registration. Estonia’s Ministry of the Interior states that foreign vital-statistics documents must be translated into Estonian, Russian, or English unless already in one of those languages, and Eesti.ee states the same for marriage certificates.' } },
+    { '@type': 'Question', name: 'How soon must a foreign birth, marriage, or divorce be reported to Estonia?', acceptedAnswer: { '@type': 'Answer', text: 'Under Estonia’s Vital Statistics Registration Act, an Estonian citizen or resident who marries, divorces, changes name or gender, or registers a birth or death abroad must submit the apostilled original foreign document to enter the change in the Estonian population register within 30 days.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-27">
+  <h1>Apostille for a U.S. document going to Estonia</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Get your apostille in the United States. Estonia acceded to the 1961 Hague Apostille Convention on December 11, 2000, and the Convention entered into force for Estonia on <strong>September 30, 2001</strong>.<Src href={S.hcch} /> Estonia’s Ministry of Foreign Affairs and Ministry of the Interior confirm that foreign public documents from Hague Convention countries must be <strong>apostilled in the issuing country</strong> rather than legalized at an Estonian embassy.<Src href={S.mfa} /><Src href={S.interior} /></p></div>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li><strong>Start with an original U.S. public document or certified copy.</strong> Estonia’s Ministry of the Interior states that a foreign vital-statistics document submitted for entry into the Estonian population register must be an <strong>original document</strong>.<Src href={S.interior} /> For private documents (powers of attorney, affidavits, letters), have the signer sign before a U.S. notary public first.</li>
+    <li><strong>Obtain the U.S. apostille from the competent U.S. authority.</strong> State-issued vital records, court orders, and notarized documents go to the Secretary of State (or designated authority) in the issuing state; federal records (such as FBI background checks) go to the U.S. Department of State. Use our <a href="/which-apostille-office/">office finder</a> or <a href="/apostille-offices-by-state/">apostille offices by state</a>.</li>
+    <li><strong>Check whether a translation is needed (English is accepted for vital records).</strong> Estonia’s Ministry of the Interior states that foreign vital-statistics documents must be translated into <strong>Estonian, Russian, or English</strong> unless already in one of those languages (any required translation must be executed by a sworn translator).<Src href={S.interior} /> Eesti.ee states the same language rule for foreign marriage certificates.<Src href={S.marriage} /></li>
+    <li><strong>Submit to the local county-centre government or Estonian diplomatic mission.</strong> Estonian citizens and residents reporting a vital event abroad (birth, marriage, divorce, death, or name/gender change) must submit the apostilled original within <strong>30 days</strong> under the Vital Statistics Registration Act.<Src href={S.interior} /></li>
+  </ol>
+
+  <h2>Why the U.S. is not exempt under Estonia’s bilateral agreements</h2>
+  <p>Estonia’s Ministry of Foreign Affairs notes that Estonia has bilateral legal-aid agreements waiving apostilles and legalization with <strong>Latvia, Lithuania, Poland, and Ukraine</strong> (and the Ministry of the Interior also lists Russia for vital-statistics records).<Src href={S.mfa} /><Src href={S.interior} /> The United States has no such bilateral waiver with Estonia, so U.S. public documents require a Hague Apostille.</p>
+
+  <h2>What an Estonian apostille does not cover</h2>
+  <ul>
+    <li><strong>Estonian notaries only apostille Estonian documents:</strong> Since January 1, 2010, Estonian notaries issue apostilles for Estonian public documents—not for U.S. documents.<Src href={S.mfa} /></li>
+    <li><strong>No certification of content:</strong> Estonia’s Ministry of the Interior emphasizes that an apostille certifies only the authenticity of the signature, seal, and capacity of the official—not the underlying content or legal effect of the document in Estonia.<Src href={S.interior} /></li>
+  </ul>
+
+  <HelpCTA />
+
+  <p>Related: <a href="/apostille-countries/estonia/">Estonia Hague Convention status</a>, <a href="/apostille-for-latvia/">U.S. documents for Latvia</a>, <a href="/apostille-for-lithuania/">U.S. documents for Lithuania</a>, and <a href="/apostille-for-finland/">U.S. documents for Finland</a>.</p>
+</Base>

@@ -1,0 +1,75 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Aff from '../components/Aff.astro';
+import Src from '../components/Src.astro';
+const title = 'Medical records and doctor’s letter apostille';
+const description = 'How to get a U.S. doctor’s medical certificate, vaccination record, or medical chart apostilled for a foreign visa or residency: notarized physician or custodian statement, state rules, and online notarization. Checked December 27, 2026.';
+const S = {
+  tx: 'https://www.sos.texas.gov/notary-and-apostille/request-an-apostille',
+  vaTypes: 'https://www.commonwealth.virginia.gov/official-documents/authentications/types-of-documents/',
+  vaRej: 'https://www.commonwealth.virginia.gov/official-documents/authentications/document-rejection/',
+  wa: 'https://www.sos.wa.gov/corporations-charities/apostilles-program/how-obtain-apostille-or-certificate-authentication',
+  coRej: 'https://www.coloradosos.gov/pubs/apostilles/rejectReasons.html',
+  fl: 'https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification/faq/',
+  ny: 'https://dos.ny.gov/apostille-or-certificate-authentication',
+  ga: 'https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information',
+  ca: 'https://www.sos.ca.gov/notary/request-apostille',
+  de: 'https://corp.delaware.gov/submitting-non-commercial-documents-for-apostille-or-authentication/',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/medical-records-apostille/', dateModified: '2026-12-27', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Can a Secretary of State apostille a doctor’s letter directly?', acceptedAnswer: { '@type': 'Answer', text: 'No. A physician’s signature is not on file with the Secretary of State. Because medical certificates and patient charts are private records, the physician or the clinic’s medical-records custodian must sign before a notary public first, and the state apostilles the notary’s signature.' } },
+    { '@type': 'Question', name: 'How do I apostille multi-page medical records or vaccination charts?', acceptedAnswer: { '@type': 'Answer', text: 'Have the clinic’s medical-records custodian (or the signing physician) sign a written custodian statement certifying that the attached pages are true copies of the clinic’s records, and have that statement notarized. Then submit the original notarized package to the state where the notary is commissioned.' } },
+    { '@type': 'Question', name: 'Does the apostille certify that the medical findings are accurate?', acceptedAnswer: { '@type': 'Answer', text: 'No. As state offices like Texas and Florida explain, an apostille certifies only the authenticity of the notary public’s signature and seal—not the underlying medical content.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-27">
+  <h1>Medical records and doctor’s letter apostille</h1>
+  <div class="answer"><p><strong>Short answer:</strong> State apostille offices do not keep physicians’ signatures on file. To apostille a doctor’s fitness-for-visa letter, vaccination record, or medical chart, the <strong>physician or the clinic’s records custodian must sign before a notary public</strong> first; the state then apostilles the notary’s signature and seal.<Src href={S.fl} /><Src href={S.tx} /></p></div>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li><strong>Check the foreign visa office’s exact wording and time limit.</strong> Many long-stay visas (such as Spain’s non-lucrative or student visas) require specific phrasing on the doctor’s letterhead and require the certificate to be issued within 90 days. Make sure the letter has no blank fields—Colorado explicitly rejects notarized documents with blank spaces.<Src href={S.coRej} /></li>
+    <li><strong>Have the physician or medical-records custodian sign before a notary public.</strong>
+      <ul>
+        <li><em>Doctor’s letter / medical certificate:</em> The physician signs the original letter on clinic letterhead in front of a notary public.</li>
+        <li><em>Medical charts or lab/vaccination records:</em> The hospital’s or clinic’s medical-records custodian signs a short custodian attestation certifying the attached pages are true copies of the clinic’s official records, and signs that statement before a notary public.</li>
+      </ul>
+    </li>
+    <li><strong>Verify the notarial certificate before leaving the notary.</strong> Ensure the notary completes a full English notarial certificate on the same page with the venue (state and county/city), date, notary signature, matching commissioned name, commission number, expiration date, and seal.<Src href={S.vaRej} /><Src href={S.wa} /></li>
+    <li><strong>Check for a county clerk requirement.</strong> If the document is notarized in New York, a county clerk must authenticate the notary’s signature before you submit it to the New York Department of State.<Src href={S.ny} /> Florida and Georgia (GSCCCA) accept notarized documents directly with no county step.<Src href={S.fl} /><Src href={S.ga} /></li>
+    <li><strong>Submit the original notarized package to the notary’s state.</strong> California and Texas require the original notarized document (no photocopies).<Src href={S.ca} /><Src href={S.tx} /> Remember that an apostille certifies only the notary’s signature and seal, not the medical content.<Src href={S.tx} /></li>
+  </ol>
+
+  <h2>State rules to keep in mind</h2>
+  <table>
+    <thead><tr><th>State</th><th>Fee</th><th>Relevant rule for notarized medical documents</th></tr></thead>
+    <tbody>
+      <tr><td><a href="/texas-apostille/">Texas</a></td><td>$15</td><td>Accepts original notarized letters and affidavits; apostille certifies only the notary’s signature and seal.<Src href={S.tx} /></td></tr>
+      <tr><td><a href="/california-apostille/">California</a></td><td>$20</td><td>Original California-notarized document required; photocopies rejected.<Src href={S.ca} /></td></tr>
+      <tr><td><a href="/florida-apostille/">Florida</a></td><td>$10</td><td>Notarized private documents go directly to the Division of Corporations without county certification.<Src href={S.fl} /></td></tr>
+      <tr><td><a href="/new-york-apostille/">New York</a></td><td>$10</td><td>County clerk authentication of the notary’s signature required before NY Department of State.<Src href={S.ny} /></td></tr>
+      <tr><td><a href="/virginia-apostille/">Virginia</a></td><td>$10</td><td>Must be notarized by a Virginia notary within the past <strong>12 months</strong>; full English certificate on the same page.<Src href={S.vaTypes} /><Src href={S.vaRej} /></td></tr>
+      <tr><td><a href="/washington-apostille/">Washington</a></td><td>$15</td><td>Full notarial certificate per RCW 42.45.130 required; 7–10 business days standard.<Src href={S.wa} /></td></tr>
+      <tr><td><a href="/georgia-apostille/">Georgia</a></td><td>$3</td><td>Notarized documents go directly to GSCCCA; 2–3 business days normally.<Src href={S.ga} /></td></tr>
+      <tr><td><a href="/delaware-apostille/">Delaware</a></td><td>$30</td><td>Foreign-language documents must include an English translation with both versions notarized.<Src href={S.de} /></td></tr>
+    </tbody>
+  </table>
+
+  <h2>Online notarization (RON) for busy physicians</h2>
+  <p>Doctors rarely leave the clinic to visit a notary. If your physician or medical-records custodian is in a state whose apostille office accepts remote online notarization (see our <a href="/online-notarization-for-apostille/">online notarization for apostille guide</a>), they can sign the letter or custodian statement over a quick video session. Approved RON platforms:</p>
+  <ul>
+    <li><Aff id="notarize" href="https://app.proof.com/referral?campaign=813d4b9c-eab9-4604-8f1b-99eb28ff49b8" text="Notarize (Proof)" /></li>
+    <li><Aff id="bluenotary" href="https://app.bluenotary.us/business/register?referralCode=ve5sumc1gl" text="BlueNotary" /></li>
+  </ul>
+
+  <h2>What about bilingual doctor’s letters?</h2>
+  <p>Some foreign consulates provide a bilingual medical-certificate template (English and the destination language side by side). Even on a bilingual template, the <strong>notarial certificate itself must be in English</strong> in states like Virginia,<Src href={S.vaRej} /> and Delaware requires both the foreign-language text and the English translation to be notarized.<Src href={S.de} /> See our <a href="/translation-apostille/">translation apostille guide</a> for ordering apostille vs. translation.</p>
+
+  <HelpCTA />
+
+  <p>Related: <a href="/employment-verification-letter-apostille/">employment verification letter apostille</a>, <a href="/bank-letter-apostille/">bank letter apostille</a>, <a href="/translation-apostille/">translation apostille</a>, and <a href="/apostille-offices-by-state/">apostille offices by state</a>.</p>
+</Base>

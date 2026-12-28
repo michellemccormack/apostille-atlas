@@ -1,0 +1,73 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Aff from '../components/Aff.astro';
+import Src from '../components/Src.astro';
+const title = 'Employment verification letter apostille for a foreign work visa';
+const description = 'An employment verification letter is a private document, so a U.S. state will only apostille it after an HR officer or manager signs before a notary public. State notarization rules, county-clerk steps, and online notarization options. Checked December 27, 2026.';
+const S = {
+  tx: 'https://www.sos.texas.gov/notary-and-apostille/request-an-apostille',
+  vaTypes: 'https://www.commonwealth.virginia.gov/official-documents/authentications/types-of-documents/',
+  vaRej: 'https://www.commonwealth.virginia.gov/official-documents/authentications/document-rejection/',
+  wa: 'https://www.sos.wa.gov/corporations-charities/apostilles-program/how-obtain-apostille-or-certificate-authentication',
+  coRej: 'https://www.coloradosos.gov/pubs/apostilles/rejectReasons.html',
+  fl: 'https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification/faq/',
+  ny: 'https://dos.ny.gov/apostille-or-certificate-authentication',
+  ga: 'https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information',
+  de: 'https://corp.delaware.gov/submitting-non-commercial-documents-for-apostille-or-authentication/',
+  ca: 'https://www.sos.ca.gov/notary/request-apostille',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/employment-verification-letter-apostille/', dateModified: '2026-12-27', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Can a Secretary of State apostille an unnotarized HR letter?', acceptedAnswer: { '@type': 'Answer', text: 'No. An employment verification letter is a private document, not a government-issued public record. State apostille offices only authenticate the signature of a commissioned notary public or public official, so an authorized company representative must sign the letter before a notary first.' } },
+    { '@type': 'Question', name: 'Which state issues the apostille for an employment verification letter?', acceptedAnswer: { '@type': 'Answer', text: 'The state where the notary public is commissioned—not necessarily the state where your employer is incorporated or where you live. If a Texas notary notarizes the HR manager’s signature, the Texas Secretary of State issues the apostille.' } },
+    { '@type': 'Question', name: 'Can HR get an employment verification letter notarized online?', acceptedAnswer: { '@type': 'Answer', text: 'In states that accept remote online notarization (RON) for apostilles—such as Texas (with the required notary audit log)—an HR officer can sign remotely over video and submit the notarized document for a state apostille. States that do not accept RON for apostilles, or that require a county clerk step on paper notarizations like New York, require an in-person notarization.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-27">
+  <h1>Employment verification letter apostille for a foreign work visa</h1>
+  <div class="answer"><p><strong>Short answer:</strong> A U.S. state cannot apostille a plain HR letter on company letterhead. Because an employment verification letter is a private document, an authorized company representative (such as an HR manager or officer) must <strong>sign it before a notary public</strong> first; the state apostille office then authenticates the notary’s signature and seal.<Src href={S.fl} /><Src href={S.tx} /></p></div>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li><strong>Draft the letter on company letterhead with no blank spaces.</strong> Include the employee’s full legal name, job title, employment dates, work status or salary (whatever the foreign visa office requests), and the signer’s name and title. Leave no blank fields—Colorado’s Secretary of State explicitly rejects notarized documents containing blank spaces.<Src href={S.coRej} /></li>
+    <li><strong>Have the employer’s representative sign before a notary public.</strong> Do not sign the letter ahead of time if the notary is taking a jurat or witnessing the signature. The notary must complete a full notarial certificate (acknowledgment or jurat) in English with the state and county of execution, date, notary signature, matching commissioned name, commission number, expiration date, and official seal.<Src href={S.vaRej} /><Src href={S.wa} /></li>
+    <li><strong>Complete a county clerk step if the notary’s state requires it.</strong> New York requires a county clerk to authenticate the notary’s signature before the Department of State will issue an apostille.<Src href={S.ny} /> By contrast, Georgia’s Clerks’ Authority (GSCCCA) and Florida do not require county certification on notarized documents before apostille.<Src href={S.ga} /><Src href={S.fl} /></li>
+    <li><strong>Submit the original notarized letter to the notary’s state office.</strong> Send the original notarized paper (California and Texas both reject plain photocopies) with the state’s request form, fee, and return envelope.<Src href={S.ca} /><Src href={S.tx} /> Use the <a href="/which-apostille-office/">office finder</a> or <a href="/apostille-offices-by-state/">apostille offices by state</a> to confirm the exact address and fee.</li>
+    <li><strong>Add a certified translation if the destination country requires one.</strong> If you need the letter in a foreign language, check whether the receiving visa office wants the translation done after the apostille. In Delaware, any foreign-language document submitted to the Division of Corporations must include an English translation with both versions notarized.<Src href={S.de} /> See our <a href="/translation-apostille/">translation apostille guide</a>.</li>
+  </ol>
+
+  <h2>State notarization rules that commonly trip up HR letters</h2>
+  <table>
+    <thead><tr><th>State</th><th>Fee</th><th>Key rule for notarized letters</th></tr></thead>
+    <tbody>
+      <tr><td><a href="/texas-apostille/">Texas</a></td><td>$15</td><td>Explicitly accepts original notarized letters and affidavits; rejects photocopies.<Src href={S.tx} /></td></tr>
+      <tr><td><a href="/california-apostille/">California</a></td><td>$20</td><td>Requires an original California-notarized document; photocopies are rejected.<Src href={S.ca} /></td></tr>
+      <tr><td><a href="/florida-apostille/">Florida</a></td><td>$10</td><td>Treats a Florida-notarized private document as a public document eligible for apostille; no county step.<Src href={S.fl} /></td></tr>
+      <tr><td><a href="/new-york-apostille/">New York</a></td><td>$10</td><td>Notarized documents must be authenticated by the county clerk first before submitting to the NY Department of State.<Src href={S.ny} /></td></tr>
+      <tr><td><a href="/virginia-apostille/">Virginia</a></td><td>$10</td><td>Must be notarized by a Virginia notary within the past <strong>12 months</strong>; full English acknowledgment must appear on the same page.<Src href={S.vaTypes} /><Src href={S.vaRej} /></td></tr>
+      <tr><td><a href="/washington-apostille/">Washington</a></td><td>$15</td><td>Personal documents notarized by a Washington notary with a full notarial certificate per RCW 42.45.130; 7–10 business days standard.<Src href={S.wa} /></td></tr>
+      <tr><td><a href="/georgia-apostille/">Georgia</a></td><td>$3</td><td>Notarized documents go directly to GSCCCA without county certification; 2–3 business days normally.<Src href={S.ga} /></td></tr>
+      <tr><td><a href="/colorado-apostille/">Colorado</a></td><td>$5</td><td>Rejects any notarized document with blank spaces or an incomplete notary certificate.<Src href={S.coRej} /></td></tr>
+    </tbody>
+  </table>
+
+  <h2>Which state apostilles an out-of-state employer’s letter?</h2>
+  <p>The apostille always comes from the <strong>state where the notary is commissioned</strong>, not the state where you live or where your company is headquartered. Virginia’s Secretary of the Commonwealth states explicitly that documents notarized in another state cannot be authenticated in Virginia and must go to the Secretary of State where the notary was commissioned.<Src href={S.vaTypes} /> See <a href="/apostille-out-of-state-notary/">apostilling a document notarized in another state</a>.</p>
+
+  <h2>Using an online notary (RON) for remote HR signers</h2>
+  <p>If your HR representative works remotely and cannot easily visit a bank or local notary, a remote online notary (RON) can notarize the letter over video—provided you use a state whose apostille office accepts RON certificates (for example, Texas accepts online notarizations when submitted with the required notary audit log; check our <a href="/online-notarization-for-apostille/">online notarization for apostille guide</a> before booking). Approved online notary platforms:</p>
+  <ul>
+    <li><Aff id="notarize" href="https://app.proof.com/referral?campaign=813d4b9c-eab9-4604-8f1b-99eb28ff49b8" text="Notarize (Proof)" /></li>
+    <li><Aff id="bluenotary" href="https://app.bluenotary.us/business/register?referralCode=ve5sumc1gl" text="BlueNotary" /></li>
+  </ul>
+
+  <h2>Non-Hague destination countries</h2>
+  <p>If your work visa is for a country that is not a party to the 1961 Hague Apostille Convention, request a <strong>Certificate of Authentication</strong> instead of an apostille, then complete U.S. Department of State authentication and embassy legalization. Follow our <a href="/non-hague-embassy-legalization/">non-Hague authentication and embassy legalization guide</a>.</p>
+
+  <HelpCTA />
+
+  <p>Related: <a href="/bank-letter-apostille/">bank letter and statement apostille</a>, <a href="/corporate-documents-apostille/">corporate documents apostille</a>, <a href="/apostille-out-of-state-notary/">out-of-state notary apostille</a>, and <a href="/apostille-fees-and-processing-times-by-state/">apostille fees and processing times by state</a>.</p>
+</Base>

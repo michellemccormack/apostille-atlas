@@ -1,0 +1,40 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Apostille for a U.S. document going to Latvia';
+const description = 'Latvia acceded to the Hague Apostille Convention (in force January 30, 1996). Latvia’s MFA confirms U.S. documents need a U.S. apostille, are not covered by the EU/EEA/UK exemption, and do not go to Latvia’s Consular Department. Checked December 27, 2026.';
+const S = {
+  hcch: 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41',
+  mfaForeign: 'https://www.mfa.gov.lv/en/foreign-public-documents-intended-use-latvia',
+  mfaLegal: 'https://www.mfa.gov.lv/en/legalisation-documents',
+  pmlpCopy: 'https://www.pmlp.gov.lv/en/certification-copies-documents',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-for-latvia/', dateModified: '2026-12-27', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Are U.S. documents exempt from apostille in Latvia?', acceptedAnswer: { '@type': 'Answer', text: 'No. Latvia’s Ministry of Foreign Affairs waives apostilles only for documents issued in the EU, the EEA, Switzerland, and the United Kingdom (excluding overseas territories). Documents issued in the United States must be authenticated with a U.S. Apostille.' } },
+    { '@type': 'Question', name: 'Do I need to submit my U.S. document to Latvia’s Ministry of Foreign Affairs in Riga?', acceptedAnswer: { '@type': 'Answer', text: 'No. Latvia’s MFA Consular Department in Riga (Elizabetes 57) legalises documents from non-Hague countries. Because the United States is a party to the 1961 Hague Apostille Convention, a U.S. apostille is the only authentication formality required.' } },
+    { '@type': 'Question', name: 'How does Latvia’s PMLP require mailed copies of documents to be certified?', acceptedAnswer: { '@type': 'Answer', text: 'When sending document copies by mail to Latvia’s Office of Citizenship and Migration Affairs (PMLP), the person holding the original must write “COPY” in the upper right-hand corner and add “Copy is correct”, their personal signature and printed name, personal identification number, and the date of certification at the end of the document.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-27">
+  <h1>Apostille for a U.S. document going to Latvia</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Get your apostille in the United States. Latvia acceded to the 1961 Hague Apostille Convention on May 11, 1995, and the Convention entered into force on <strong>January 30, 1996</strong>.<Src href={S.hcch} /> Latvia’s Ministry of Foreign Affairs confirms that public documents from Hague Convention countries must be <strong>authenticated with an Apostille by the competent institution of the issuing country</strong>—no Latvian MFA Consular Department legalisation is required.<Src href={S.mfaForeign} /></p></div>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li><strong>Start with an official U.S. certified copy or notarized original.</strong> State vital records (birth, marriage, death certificates) and court orders must be official certified copies. Private documents (powers of attorney, affidavits, letters) must be notarized by a commissioned U.S. notary public first.</li>
+    <li><strong>Obtain the U.S. apostille from the competent U.S. office.</strong> State-issued and notarized documents go to the Secretary of State (or designated office) in that state; federal documents (such as FBI background checks) go to the U.S. Department of State. Check <a href="/which-apostille-office/">which apostille office do I need?</a> or <a href="/apostille-offices-by-state/">apostille offices by state</a>.</li>
+    <li><strong>Skip Latvia’s MFA Consular Department legalisation.</strong> Latvia’s Consular Department at Elizabetes 57 in Riga (EUR 30 for 5 working days or EUR 50 for 2 hours, by appointment) handles legalisation for non-Hague documents—not U.S. apostilled documents.<Src href={S.mfaForeign} /><Src href={S.mfaLegal} /></li>
+    <li><strong>Follow PMLP copy rules if mailing copies.</strong> If you mail document copies to Latvia’s Office of Citizenship and Migration Affairs (PMLP), PMLP instructs the holder of the original to write <code>COPY</code> in the upper right-hand corner and add at the end: <em>Copy is correct</em>, personal signature and printed name, personal identification number, and date of certification.<Src href={S.pmlpCopy} /></li>
+  </ol>
+
+  <h2>Why the EU/EEA/UK exemption does not apply to U.S. documents</h2>
+  <p>Latvia’s Ministry of Foreign Affairs waives apostilles and legalisation for public documents issued in the <strong>European Union, the European Economic Area (EEA), Switzerland, and the United Kingdom</strong> (except overseas territories).<Src href={S.mfaForeign} /> Because the United States is outside that group, U.S. public documents must carry a U.S. Hague Apostille before submission to Latvian institutions.</p>
+
+  <HelpCTA />
+
+  <p>Related: <a href="/apostille-countries/latvia/">Latvia Hague Convention status</a>, <a href="/apostille-for-estonia/">U.S. documents for Estonia</a>, <a href="/apostille-for-lithuania/">U.S. documents for Lithuania</a>, and <a href="/translation-apostille/">translation apostille guide</a>.</p>
+</Base>

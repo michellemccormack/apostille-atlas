@@ -1,0 +1,48 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Apostille for a U.S. document going to Iceland';
+const description = 'Iceland ratified the Hague Apostille Convention (in force November 27, 2004). Iceland’s MFA does not apostille foreign documents, U.S. originals must be apostilled in the U.S., marital status certificates must be under 6 months old, and English documents generally need no translation. Checked December 27, 2026.';
+const S = {
+  hcch: 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41',
+  mfa: 'https://island.is/en/apostille-eng',
+  immOrig: 'https://island.is/en/help/directorate-of-immigration/residence-permit-general-conditions/what-documents-must-be-submitted-in-the-original-with-a-residence-permit',
+  spouse: 'https://island.is/en/residence-permit-for-spouse/supporting-documents',
+  marriage: 'https://island.is/en/about-marriage',
+};
+const schema = [
+  { '@type': 'Article', headline: title, description, url: 'https://apostillesteps.com/apostille-for-iceland/', dateModified: '2026-12-27', citation: Object.values(S), publisher: { '@type': 'Organization', name: 'Atlas Guides' } },
+  { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Can Iceland’s Ministry for Foreign Affairs apostille a U.S. document?', acceptedAnswer: { '@type': 'Answer', text: 'No. Ísland.is states explicitly that Iceland’s Ministry for Foreign Affairs does not apostille documents issued outside of Iceland. U.S. documents must be apostilled by the competent U.S. authority before submission in Iceland.' } },
+    { '@type': 'Question', name: 'Do U.S. documents in English need to be translated into Icelandic for a residence permit?', acceptedAnswer: { '@type': 'Answer', text: 'No. Iceland’s Directorate of Immigration states that authorized translations of foreign marriage and marital-status certificates are required only for languages other than English or a Nordic language.' } },
+    { '@type': 'Question', name: 'How old can a marital status certificate be for an Icelandic residence permit?', acceptedAnswer: { '@type': 'Answer', text: 'For cohabiting spouse residence permit applications, Iceland’s Directorate of Immigration requires that the marital status certificate not be older than six months when the application is submitted.' } },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema} updated="2026-12-27">
+  <h1>Apostille for a U.S. document going to Iceland</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Get your apostille in the United States. Iceland ratified the 1961 Hague Apostille Convention on September 28, 2004, and it entered into force on <strong>November 27, 2004</strong>.<Src href={S.hcch} /> Iceland’s official portal (Ísland.is) states explicitly that the Ministry for Foreign Affairs <strong>does not apostille documents issued outside of Iceland</strong>; U.S. documents must be apostilled in the U.S. before you submit them to Icelandic authorities.<Src href={S.mfa} /></p></div>
+
+  <h2>Step by step</h2>
+  <ol>
+    <li><strong>Obtain an official U.S. original or certified copy.</strong> For residence permits, Iceland’s Directorate of Immigration requires foreign vital records—including marriage certificates, marital status certificates, birth certificates, custody/divorce/death records, and parental consent letters—to be submitted as a <strong>legally authenticated original</strong> or as a certified copy made <em>from</em> the legally authenticated original.<Src href={S.immOrig} /><Src href={S.spouse} /></li>
+    <li><strong>Get the U.S. apostille from the competent U.S. office.</strong> State vital records, court orders, and notarized documents go to the Secretary of State (or designated office) in that state; federal documents (such as FBI background checks) go to the U.S. Department of State. See <a href="/which-apostille-office/">which apostille office do I need?</a></li>
+    <li><strong>Check the 6-month freshness rule for marital status certificates.</strong> If you are applying for a residence permit as a cohabiting spouse, the Directorate of Immigration requires that the applicant’s marital status certificate <strong>not be older than six months</strong> when submitted.<Src href={S.spouse} /> Couples without legal residence in Iceland who plan to marry in Iceland must also submit a certificate of marital status from the country where their legal address is registered.<Src href={S.marriage} /></li>
+    <li><strong>Skip translation if the document is in English.</strong> For spouse residence permits, the Directorate of Immigration states that an authorized translation is required <strong>only for certificates in languages other than English or a Nordic language</strong>.<Src href={S.spouse} /> (If you do have a non-English document translated by a legally certified translator in Iceland, that translation does not need separate legal authentication.<Src href={S.spouse} />)</li>
+  </ol>
+
+  <h2>Documents the Directorate of Immigration requires as apostilled originals</h2>
+  <ul>
+    <li><strong>Spouse residence permit:</strong> Marriage certificate (for married spouses) or marital status certificate (for cohabiting spouses, under 6 months old).<Src href={S.immOrig} /><Src href={S.spouse} /></li>
+    <li><strong>Child residence permit:</strong> Birth certificate, marital status certificate (if the child is 16 or older), custody/divorce/death documents, and consent of the other custodial parent where applicable.<Src href={S.immOrig} /></li>
+    <li><strong>Parent residence permit:</strong> Birth certificate of the child the applicant is joining in Iceland.<Src href={S.immOrig} /></li>
+  </ul>
+
+  <h2>Apostille vs. chain authentication in Iceland</h2>
+  <p>Ísland.is notes that <strong>chain authentication</strong> applies only to foreign documents issued by countries that are <em>not</em> parties to the Hague Convention.<Src href={S.mfa} /> Because the United States is a Hague party, U.S. documents use a U.S. apostille—never chain authentication through Iceland’s Ministry for Foreign Affairs.</p>
+
+  <HelpCTA />
+
+  <p>Related: <a href="/apostille-countries/iceland/">Iceland Hague Convention status</a>, <a href="/apostille-for-norway/">U.S. documents for Norway</a>, <a href="/apostille-for-denmark/">U.S. documents for Denmark</a>, and <a href="/single-status-affidavit-apostille/">single status affidavit apostille</a>.</p>
+</Base>

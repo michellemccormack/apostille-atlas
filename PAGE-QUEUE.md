@@ -214,6 +214,17 @@ December 26, 2026 (GSC check: 10/10 recent pages from Dec 22–24 indexed, 0 cra
 - [x] Apostille on a copy of a foreign passport (/foreign-passport-copy-apostille/)
 - Skipped: Costa Rica (migracion.go.cr timed out on Dec 25) and Slovakia (mzv.sk legalization URLs returned 404 on Dec 25); both left queued.
 
+December 27, 2026 (Search Console check first: all 8 Dec 25 pages and all 8 Dec 26 pages are "Submitted and indexed" — 16/16 = 100%, 0 "Crawled - currently not indexed"; older spot-checked pages also indexed. Cap stays at 8):
+
+- [x] Employment verification letter apostille (/employment-verification-letter-apostille/): notarization rules across TX, CA, FL, NY, VA, WA, GA, CO, DE; county-clerk steps and RON options
+- [x] Bank letter and bank statement apostille (/bank-letter-apostille/): bank-officer notarization vs. notarized account-holder written declaration (VA/CO/TX rules), state fees, and RON options
+- [x] Medical records and doctor's letter apostille (/medical-records-apostille/): physician and medical-records custodian notarization, state rejection rules, bilingual/translation notes, and RON options
+- [x] Non-Hague countries: authentication plus embassy legalization (/non-hague-embassy-legalization/): 4-step chain (state Certificate of Authentication, U.S. DoS Form DS-4194 $20, destination embassy attestation) with UAE and Thailand examples
+- [x] Sending a U.S. document to Estonia (/apostille-for-estonia/): HCCH (in force 2001-09-30), Estonia MFA, Ministry of the Interior 30-day rule and English-accepted rule, Eesti.ee marriage rules
+- [x] Sending a U.S. document to Iceland (/apostille-for-iceland/): HCCH (in force 2004-11-27), Ísland.is MFA non-foreign rule, Directorate of Immigration original-document, 6-month marital-status, and English-exemption rules
+- [x] Sending a U.S. document to Lithuania (/apostille-for-lithuania/): HCCH (in force 1997-07-19), Lithuania MFA (URM) foreign-documents and legalisation pages
+- [x] Sending a U.S. document to Latvia (/apostille-for-latvia/): HCCH (in force 1996-01-30), Latvia MFA foreign-documents and legalisation pages (EU/EEA/UK exemption does not cover U.S.), PMLP mail-in copy certification rules
+
 ## Queued (next first)
 
 ### Buyer-intent first (added 2026-12-07)
@@ -252,11 +263,11 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 - [x] Marriage certificate apostille for use abroad (shipped Dec 9 as /marriage-certificate-apostille/)
 - ~~Power of attorney apostille (notarize, then apostille)~~ moved up to B2 (2026-12-07)
 - [x] Corporate documents apostille (shipped Dec 8 as /corporate-documents-apostille/)
-- [ ] Non-Hague countries: authentication plus embassy legalization
+- [x] (Shipped Dec 27 as /non-hague-embassy-legalization/) Non-Hague countries: authentication plus embassy legalization
 - [x] (Shipped Dec 16 as /apostille-for-china/) Apostille for documents going to China (HCCH status table plus official Chinese embassy page)
 - [ ] Apostille for documents going to Mexico, Spain, and Italy (official consulate pages) (Spain shipped Dec 17, Italy Dec 18; Mexico still queued)
 - [x] Translations and apostilles: which comes first, by state (shipped Dec 9 as /translation-apostille/)
-- [ ] Apostille fees and processing times compared across covered states
+- [x] (Shipped earlier as /apostille-fees-and-processing-times-by-state/) Apostille fees and processing times compared across covered states
 - ~~Apostille on a copy of a U.S. passport (notary-certified copy rules by state)~~ moved up to B7 (2026-12-07)
 - [x] (Shipped Dec 15 as /single-status-affidavit-apostille/) Single status affidavit / certificate of no impediment for marriage abroad
 - [ ] Nevada apostille (Secretary of State; e-Register listed by the HCCH; nvsos.gov served a bot check Dec 4, Dec 12 and Dec 13; the official request form PDF on bizhub.nv.gov loads but the fee and processing page does not)
@@ -318,9 +329,9 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 - [x] (Shipped Dec 18 as /apostille-for-uae/) Apostille for a U.S. document going to the United Arab Emirates (non-Hague: state authentication, U.S. Department of State, UAE embassy; official UAE embassy pages) (added Dec 16)
 - [x] (Shipped Dec 18 as /apostille-for-vietnam/) Apostille for a U.S. document going to Vietnam (Viet Nam acceded; HCCH status table shows the Convention in force there from September 11, 2026; official Vietnamese embassy pages on the switch from legalization) (added Dec 16)
 - [x] (Shipped Dec 19 as /apostille-for-canada/) Apostille for a U.S. document going to Canada (Canada joined the Convention; in force January 11, 2024 per HCCH; official Global Affairs Canada page) (added Dec 16)
-- [ ] Employment verification letter apostille for a foreign work visa: notarize the employer's letter, then the state (official state pages on notarized letters) (added Dec 16)
-- [ ] Bank letter and bank statement apostille (notarized by a bank officer; official state pages only) (added Dec 16)
-- [ ] Medical records and doctor's letter apostille (notarized custodian statement; official state pages only) (added Dec 16)
+- [x] (Shipped Dec 27 as /employment-verification-letter-apostille/) Employment verification letter apostille for a foreign work visa: notarize the employer's letter, then the state (official state pages on notarized letters) (added Dec 16)
+- [x] (Shipped Dec 27 as /bank-letter-apostille/) Bank letter and bank statement apostille (notarized by a bank officer; official state pages only) (added Dec 16)
+- [x] (Shipped Dec 27 as /medical-records-apostille/) Medical records and doctor's letter apostille (notarized custodian statement; official state pages only) (added Dec 16)
 
 ## Page ideas from the Search Console CTR audit (2026-12-13; ideas only, not built)
 - /apostille-service-vs-doing-it-yourself/: when a paid apostille service is worth it versus filing with the state office ourselves. Targets the many "[state] apostille services" queries (for example New Jersey, Michigan, Pennsylvania and Virginia, each 13 to 25 impressions at positions 83 to 92). Use state fees from our own state guides and only figures published on Apostille-USA's own pages; no invented prices or rankings. Apostille-USA is an approved affiliate.
@@ -350,3 +361,14 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 - [ ] Apostille for a U.S. document going to Paraguay, Bolivia or Honduras (official foreign ministry or consulate pages). Bolivia shipped Dec 26 as /apostille-for-bolivia/; Paraguay (mre.gov.py timed out Dec 26) and Honduras (sreci.gob.hn timed out Dec 26) stay queued.
 - [x] (Shipped Dec 25 as /apostille-for-morocco/ and Dec 26 as /apostille-for-tunisia/) Apostille for a U.S. document going to Morocco or Tunisia (Hague status per HCCH; official mission pages).
 - [ ] Apostille for a U.S. document going to Türkiye (official Turkish consulate pages) (Dec 26: newyork-cg.mfa.gov.tr and disisleritasdik.mfa.gov.tr TLS certificate errors, konsolosluk.gov.tr 404; left queued)
+
+- [ ] Apostille for a U.S. document going to Bulgaria (HCCH status + Bulgarian MFA civil-status and Hague Convention PDF pages) (added Dec 27)
+- [ ] Apostille for a U.S. document going to Cyprus (HCCH status + Cyprus MFA / Ministry of Interior official pages) (added Dec 27)
+- [ ] Apostille for a U.S. document going to Malta (HCCH status + Malta MFA / Identità official pages) (added Dec 27)
+- [ ] Apostille for a U.S. document going to Hong Kong (HCCH SAR status + Hong Kong Judiciary / Immigration Department official pages) (added Dec 27)
+- [ ] Authentication and TECO legalization for a U.S. document going to Taiwan (non-Hague; official Taiwan BOCA / TECO pages) (added Dec 27)
+- [ ] Authentication and embassy legalization for a U.S. document going to Qatar (non-Hague; official Qatar MOFA / Embassy pages) (added Dec 27)
+- [ ] Apostille for a U.S. document going to El Salvador or Guatemala (HCCH status + official foreign ministry / embassy pages) (added Dec 27)
+- [ ] Apostille for a U.S. document going to Ukraine (HCCH status + official Ukrainian MFA / embassy pages) (added Dec 27)
+- [ ] Consent to travel with a minor apostille: notarizing a parental travel consent letter and apostilling by state (official state notarization pages) (added Dec 27)
+- [ ] Last will, testament, or living trust apostille: notarized private estate documents vs. probate-court certified copies (official state pages) (added Dec 27)
