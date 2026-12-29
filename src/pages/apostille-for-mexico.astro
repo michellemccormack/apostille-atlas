@@ -1,0 +1,81 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Apostille for a U.S. document going to Mexico';
+const description = 'How to use a U.S. document in Mexico: get the apostille from the U.S. issuing state, arrange a Spanish translation, and register birth, marriage, and death records with the Mexican Civil Registry. Checked December 28, 2026.';
+const S = {
+  sre: 'https://www.gob.mx/sre/acciones-y-programas/apostilla-de-documentos-8029',
+  leg: 'https://www.gob.mx/sre/legalizacion-de-firmas-y-o-sellos-de-documentos-publicos-extranjeros-8028',
+  inm: 'https://www.inm.gob.mx/micrositio/1/docs/ficha/03-es.pdf',
+  atl: 'https://consulmex.sre.gob.mx/atlanta/images/stories/content/regcivil/2026/sitio/Registro_de_Nacimiento-Requisitos_V300726.pdf',
+  hcch: 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41',
+  conv: 'https://www.hcch.net/en/instruments/conventions/full-text/?cid=41',
+};
+const checked = 'Dec 28, 2026';
+---
+<Base title={title} description={description} updated="2026-12-28">
+  <h1>Apostille for a U.S. document going to Mexico</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Get the apostille (<em>apostilla</em>) from the U.S. authority that issued or notarized your document. Mexico’s Ministry of Foreign Affairs (Secretaría de Relaciones Exteriores, or SRE) says Mexican consulates no longer legalize U.S. public documents. A foreign-language document then generally needs a Spanish translation for use in Mexico.<Src href={S.sre} label={checked} /></p></div>
+
+  <h2>Which way does your document go?</h2>
+  <p>The Hague Apostille Convention has been in force for Mexico since August 14, 1995, and for the United States since October 15, 1981.<Src href={S.hcch} label={checked} /> The route depends on where the document was issued and which office will receive it.</p>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Your situation</th><th>What to do</th></tr></thead>
+      <tbody>
+        <tr><td>Using a U.S. state document with an authority in Mexico</td><td>Get an apostille from the U.S. state, have the document translated into Spanish, and, for birth, marriage, and death records, register the details with the Mexican Civil Registry.<Src href={S.sre} label={checked} /></td></tr>
+        <tr><td>Changing immigration status with Mexico’s National Migration Institute (INM)</td><td>Public foreign documents must be apostilled or legalized, except passports and identity and travel documents.<Src href={S.inm} label={checked} /></td></tr>
+        <tr><td>Registering a child born in the U.S. to a Mexican parent at the Mexican Consulate General in Atlanta</td><td>Bring the long-form U.S. birth certificate. Atlanta’s checklist for this consular registration lists the U.S. certificate without mentioning an apostille.<Src href={S.atl} label={checked} /></td></tr>
+        <tr><td>Using a document from a country outside the Hague Convention in Mexico</td><td>Have it authenticated in the issuing country, then legalized by a Mexican diplomatic or consular office.<Src href={S.leg} label={checked} /></td></tr>
+        <tr><td>Using a Mexican document in the United States</td><td>Get the apostille from the appropriate Mexican authority before using it in the U.S.<Src href={S.sre} label={checked} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Step by step for a U.S. state document</h2>
+  <ol>
+    <li><strong>Ask the receiving office what it needs.</strong> Mexican law or practice can waive the apostille for some documents, and the receiving office’s own checklist controls.<Src href={S.conv} label={checked} /></li>
+    <li><strong>Send the original document to the correct U.S. state.</strong> SRE points to the Secretary of State of each U.S. state. Find that state’s fee and mailing rules in our <a href="/apostille-offices-by-state/">apostille offices by state</a>. If you live in Mexico, SRE describes two options: mail the request yourself, or have someone you trust submit it, because the state application does not have to be made by you personally.<Src href={S.sre} label={checked} /></li>
+    <li><strong>Translate after the apostille.</strong> In SRE’s mail procedure, translation comes after the apostilled document is back in your hands. In Mexico, the translation into Spanish is made by an expert translator (<em>perito traductor</em>) authorized by the Superior Court of Justice of the relevant state.<Src href={S.sre} label={checked} /></li>
+    <li><strong>Register civil-status records.</strong> For birth, marriage, and death certificates, SRE says you must arrange for the details to be entered (<em>inserción de datos</em>) in the Mexican Civil Registry (<em>Registro Civil</em>).<Src href={S.sre} label={checked} /></li>
+  </ol>
+  <p>For document-specific preparation, see <a href="/birth-certificate-apostille/">birth certificates</a>, <a href="/marriage-certificate-apostille/">marriage certificates</a>, <a href="/death-certificate-apostille/">death certificates</a>, <a href="/power-of-attorney-apostille/">powers of attorney</a>, and <a href="/nevada-apostille/">Nevada apostilles</a>. If you are paying a translator in advance, ask whether the Mexican recipient will accept a translation made outside Mexico; SRE’s description names translators authorized in Mexico.</p>
+
+  <h2>Changing immigration status in Mexico</h2>
+  <p>INM’s checklist for changing your immigration status, such as moving from temporary to permanent residence, requires foreign public documents to be apostilled or legalized. Where applicable, they must be accompanied by a Spanish translation made by officially recognized experts. Your passport or identity and travel document is exempt from this apostille requirement.<Src href={S.inm} label={checked} /></p>
+
+  <h2>Registering a U.S.-born child at a Mexican consulate</h2>
+  <p>A person born in the United States who has a Mexican mother or father can acquire Mexican nationality. The Consulate General of Mexico in Atlanta’s July 30, 2026 checklist for registering that birth asks for:<Src href={S.atl} label={checked} /></p>
+  <ul>
+    <li>The <strong>long-form U.S. birth certificate</strong>, showing the place and time of birth and the parents’ names and nationalities.</li>
+    <li>The birth certificate of the Mexican parent or parents.</li>
+    <li>Official identification for the person or people making the registration.</li>
+  </ul>
+  <p>Atlanta asks for originals in good condition and requires an appointment. Both parents and the person being registered must normally attend. Registration is free and includes one certified copy; each additional certified copy costs $20. The Atlanta office is at 1700 Chantilly Drive NE, Atlanta, Georgia 30324.<Src href={S.atl} label={checked} /></p>
+  <p>The same Atlanta checklist treats births <strong>outside the United States</strong> separately: those foreign birth certificates must be apostilled or legalized and translated into Spanish by a certified expert.<Src href={S.atl} label={checked} /> These details apply to Atlanta. If you are registering the birth directly with a Civil Registry office in Mexico, follow SRE’s instructions for apostilled vital records described above.</p>
+
+  <h2>Sending a Mexican document to the United States</h2>
+  <p>SRE divides Mexican documents among these authorities:<Src href={S.sre} label={checked} /></p>
+  <ul>
+    <li>Documents issued by a Mexican state: the General Secretariat of Government (<em>Secretaría General de Gobierno</em>) of that state.</li>
+    <li>Federal documents: the Ministry of the Interior (<em>Secretaría de Gobernación</em>).</li>
+    <li>Mexico City documents: SRE’s 2015 guidance names the legal and legislative affairs department of the Mexico City government (then called the Federal District).</li>
+  </ul>
+  <p>An apostille confirms only that the signature and seal come from an official acting in that capacity. It does not certify that the contents of the document are valid.<Src href={S.sre} label={checked} /></p>
+
+  <HelpCTA />
+
+  <p>Related: <a href="/apostille-countries/mexico/">Mexico Hague Convention status</a>, <a href="/translation-apostille/">translations and apostilles</a>, <a href="/hague-apostille-convention/">Hague Apostille Convention</a>, <a href="/apostille-for-panama/">U.S. documents for Panama</a>, and <a href="/">all apostille guides</a>.</p>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.sre} target="_blank" rel="noopener">SRE: Apostilla de Documentos</a> (page dated July 22, 2015)</li>
+    <li><a href={S.leg} target="_blank" rel="noopener">SRE: Legalización de firmas y/o sellos de documentos públicos extranjeros</a></li>
+    <li><a href={S.inm} target="_blank" rel="noopener">INM: Cambios de Condición de Estancia (PDF)</a></li>
+    <li><a href={S.atl} target="_blank" rel="noopener">Consulate General of Mexico in Atlanta: Registro / Inscripción de Nacimiento (PDF)</a></li>
+    <li><a href={S.hcch} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+    <li><a href={S.conv} target="_blank" rel="noopener">HCCH: Apostille Convention text</a></li>
+  </ul>
+  <p class="meta">All sources checked December 28, 2026.</p>
+</Base>

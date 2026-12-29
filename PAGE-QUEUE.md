@@ -225,6 +225,13 @@ December 27, 2026 (Search Console check first: all 8 Dec 25 pages and all 8 Dec 
 - [x] Sending a U.S. document to Lithuania (/apostille-for-lithuania/): HCCH (in force 1997-07-19), Lithuania MFA (URM) foreign-documents and legalisation pages
 - [x] Sending a U.S. document to Latvia (/apostille-for-latvia/): HCCH (in force 1996-01-30), Latvia MFA foreign-documents and legalisation pages (EU/EEA/UK exemption does not cover U.S.), PMLP mail-in copy certification rules
 
+December 28, 2026 (Search Console check first: of 24 recent pages from Dec 25-27 inspected, 16 are "Submitted and indexed" (all 8 Dec 25 pages and all 8 Dec 26 pages); all 8 Dec 27 pages are "URL is unknown to Google"; 0 "Crawled - currently not indexed". Indexed share is 16 of 24 (66.7%, below 90%), so the night was capped at 3 pages):
+
+- [x] Sending a U.S. document to Mexico (/apostille-for-mexico/): HCCH, SRE apostille and legalization pages, INM immigration checklist, Atlanta consulate birth registration
+- [x] Nevada apostille (/nevada-apostille/): Secretary of State apostille, fees, submission pages and order form
+- [x] Iowa apostille (/iowa-apostille/): Secretary of State apostille page and November 2026 request form
+- Skipped Dec 28 (left queued): Illinois (official site timed out), Ohio (official page gives only general information, no fee, address or submission steps), federal documents and FBI background check (travel.state.gov and fbi.gov 403; state.gov timed out).
+
 ## Queued (next first)
 
 ### Buyer-intent first (added 2026-12-07)
@@ -240,7 +247,7 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 - [x] B6. (Shipped Dec 8 as /diploma-transcript-apostille/) Diploma and transcript apostilles (moved up): the notarization rule in each covered state; notary links where a notarized copy is required.
 - [x] B7. (Shipped Dec 8 as /passport-copy-apostille/) Apostille on a copy of a U.S. passport (moved up): notary-certified copy rules by state; notary links where allowed.
 - [x] B8. (Shipped Dec 7 as /apostille-out-of-state-notary/) Apostilling a document notarized in a different state from where you live (moved up): which state's office handles it, from official pages.
-- [ ] B9. More country guides like the ones that get clicks, using official embassy pages: Germany, Brazil, Philippines, India, South Korea, Mexico/Spain/Italy (already queued below; do them in this order once B1 to B8 are done). (Dec 16: China, India, Philippines and Germany shipped; Dec 17: Brazil, South Korea and Spain shipped as /apostille-for-<country>/ step-by-step guides, linked from each country page; Dec 18: Italy shipped as /apostille-for-italy/; Mexico remains.)
+- [x] (Shipped; Mexico as /apostille-for-mexico/ on Dec 28) B9. More country guides like the ones that get clicks, using official embassy pages: Germany, Brazil, Philippines, India, South Korea, Mexico/Spain/Italy (already queued below; do them in this order once B1 to B8 are done). (Dec 16: China, India, Philippines and Germany shipped; Dec 17: Brazil, South Korea and Spain shipped as /apostille-for-<country>/ step-by-step guides, linked from each country page; Dec 18: Italy shipped as /apostille-for-italy/; Mexico remains.)
 
 ### Then the rest, in this order
 
@@ -254,10 +261,10 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 
 - [x] Fix /texas-apostille/ source links: the Texas SOS redesigned its site, and statdoc/request.shtml, authfaqs.shtml and authinfo.shtml now 404 or redirect to a generic page (fixed Dec 6). Re-verified every Texas fact against https://www.sos.texas.gov/notary-and-apostille/request-an-apostille; the new page no longer states the "up to two weeks" mail time, so that claim was removed.
 
-- [ ] Illinois apostille (ilsos.gov unreachable from our network on Nov 22, 23, 24, 25, 27, and 28 and Dec 4, 5, 6, 7, 8, 10, 11, 12 and 13, 2026; official page is https://www.ilsos.gov/departments/index/apostilles.html)
-- [ ] Ohio apostille (ohiosos.gov returned 403 Nov 23, 24, 25, and 27; on Nov 28 the redesigned site showed only a general page with no fee, address or form; 403 and fetch timeout Dec 4; 403 Dec 5, Dec 6, Dec 7, Dec 8, Dec 10, Dec 11, Dec 12 and Dec 13)
-- [ ] Federal documents: apostilles from the U.S. Department of State Office of Authentications (needs travel.state.gov, 403 again Nov 28, Dec 4, Dec 5, Dec 6, Dec 7, Dec 8, Dec 10, Dec 11, Dec 12 and Dec 13; Form DS-4194 at eforms.state.gov loads and gives $20 per document)
-- [ ] FBI background check apostille (FBI Identity History Summary plus State Department; needs fbi.gov and travel.state.gov, both refused us Dec 4)
+- [ ] Illinois apostille (ilsos.gov unreachable from our network on Nov 22, 23, 24, 25, 27, and 28 and Dec 4, 5, 6, 7, 8, 10, 11, 12 and 13, 2026; official page is https://www.ilsos.gov/departments/index/apostilles.html) (Dec 28: still insufficient official sources available; left queued.)
+- [ ] Ohio apostille (ohiosos.gov returned 403 Nov 23, 24, 25, and 27; on Nov 28 the redesigned site showed only a general page with no fee, address or form; 403 and fetch timeout Dec 4; 403 Dec 5, Dec 6, Dec 7, Dec 8, Dec 10, Dec 11, Dec 12 and Dec 13) (Dec 28: still insufficient official sources available; left queued.)
+- [ ] Federal documents: apostilles from the U.S. Department of State Office of Authentications (needs travel.state.gov, 403 again Nov 28, Dec 4, Dec 5, Dec 6, Dec 7, Dec 8, Dec 10, Dec 11, Dec 12 and Dec 13; Form DS-4194 at eforms.state.gov loads and gives $20 per document) (Dec 28: still insufficient official sources available; left queued.)
+- [ ] FBI background check apostille (FBI Identity History Summary plus State Department; needs fbi.gov and travel.state.gov, both refused us Dec 4) (Dec 28: still insufficient official sources available; left queued.)
 - ~~Birth certificate apostille: which office issues it, state by state, from the official pages already cited~~ moved up to B5 (2026-12-07)
 - ~~Diploma and transcript apostilles: the notarization rule in each covered state~~ moved up to B6 (2026-12-07)
 - [x] Marriage certificate apostille for use abroad (shipped Dec 9 as /marriage-certificate-apostille/)
@@ -265,17 +272,17 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 - [x] Corporate documents apostille (shipped Dec 8 as /corporate-documents-apostille/)
 - [x] (Shipped Dec 27 as /non-hague-embassy-legalization/) Non-Hague countries: authentication plus embassy legalization
 - [x] (Shipped Dec 16 as /apostille-for-china/) Apostille for documents going to China (HCCH status table plus official Chinese embassy page)
-- [ ] Apostille for documents going to Mexico, Spain, and Italy (official consulate pages) (Spain shipped Dec 17, Italy Dec 18; Mexico still queued)
+- [x] (Shipped Dec 28 as /apostille-for-mexico/) Apostille for documents going to Mexico, Spain, and Italy (official consulate pages) (Spain shipped Dec 17, Italy Dec 18; Mexico still queued)
 - [x] Translations and apostilles: which comes first, by state (shipped Dec 9 as /translation-apostille/)
 - [x] (Shipped earlier as /apostille-fees-and-processing-times-by-state/) Apostille fees and processing times compared across covered states
 - ~~Apostille on a copy of a U.S. passport (notary-certified copy rules by state)~~ moved up to B7 (2026-12-07)
 - [x] (Shipped Dec 15 as /single-status-affidavit-apostille/) Single status affidavit / certificate of no impediment for marriage abroad
-- [ ] Nevada apostille (Secretary of State; e-Register listed by the HCCH; nvsos.gov served a bot check Dec 4, Dec 12 and Dec 13; the official request form PDF on bizhub.nv.gov loads but the fee and processing page does not)
+- [x] (Shipped Dec 28 as /nevada-apostille/) Nevada apostille (Secretary of State; e-Register listed by the HCCH; nvsos.gov served a bot check Dec 4, Dec 12 and Dec 13; the official request form PDF on bizhub.nv.gov loads but the fee and processing page does not)
 - [x] (Shipped Dec 9 as /e-apostille/) e-Apostilles: which U.S. states issue them and whether the destination must accept them (HCCH e-APP chart and Notice on the Acceptance of e-Apostilles)
 - [x] (Shipped Dec 16 as /apostille-for-india/) Apostille for documents going to India (official Indian embassy or consulate pages)
 - [x] (Shipped Dec 16 as /apostille-for-philippines/) Apostille for a U.S. document going to the Philippines (HCCH status plus Philippine embassy page)
 - ~~Apostilling a document notarized in a different state from where you live (which state's office handles it)~~ moved up to B8 (2026-12-07)
-- [ ] Iowa apostille (Secretary of State; sos.iowa.gov returned 403 Dec 6, Dec 12 and Dec 13)
+- [x] (Shipped Dec 28 as /iowa-apostille/) Iowa apostille (Secretary of State; sos.iowa.gov returned 403 Dec 6, Dec 12 and Dec 13)
 - [x] Louisiana apostille (shipped Dec 9 as /louisiana-apostille/)
 - [x] (Shipped Dec 16 as /apostille-for-germany/) Apostille for a document going to Germany (HCCH status plus official German mission pages on U.S. documents)
 - [x] (Shipped Dec 17 as /apostille-for-brazil/) Apostille for a U.S. document going to Brazil (HCCH status plus Brazilian consulate pages)
@@ -323,7 +330,7 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 - [x] (Shipped Dec 16 as /can-you-remove-an-apostille/) Can you remove or unstaple an apostille (Indiana, Oregon, New Jersey, New Mexico eyelet, Virginia staples) (added Dec 16)
 - [x] (Shipped Dec 16 as /apostille-for-puerto-rico/) Apostille for Puerto Rico and other U.S. territories, both directions (Puerto Rico Department of State page) (added Dec 16)
 - [x] (Shipped Dec 17 as /apostille-for-south-korea/) Apostille for a U.S. document going to South Korea (HCCH status plus official Korean embassy or consulate pages on U.S. documents) (added Dec 16)
-- [ ] Apostille for a U.S. document going to Mexico (official Mexican consulate pages; Mexico is a Hague country) (added Dec 16) (Dec 19: consulmex.sre.gob.mx and embamex.sre.gob.mx pages redirect to a bot-check page, so still not sourced; left queued)
+- [x] (Shipped Dec 28 as /apostille-for-mexico/) Apostille for a U.S. document going to Mexico (official Mexican consulate pages; Mexico is a Hague country) (added Dec 16) (Dec 19: consulmex.sre.gob.mx and embamex.sre.gob.mx pages redirect to a bot-check page, so still not sourced; left queued)
 - [x] (Shipped Dec 17 as /apostille-for-spain/) Apostille for a U.S. document going to Spain (official Spanish consulate pages; translation by a sworn translator) (added Dec 16)
 - [x] (Shipped Dec 18 as /apostille-for-italy/) Apostille for a U.S. document going to Italy (official Italian consulate pages; citizenship-by-descent document sets) (added Dec 16)
 - [x] (Shipped Dec 18 as /apostille-for-uae/) Apostille for a U.S. document going to the United Arab Emirates (non-Hague: state authentication, U.S. Department of State, UAE embassy; official UAE embassy pages) (added Dec 16)

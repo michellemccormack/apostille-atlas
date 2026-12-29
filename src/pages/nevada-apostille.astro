@@ -1,0 +1,90 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTATop from '../components/HelpCTATop.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Nevada Apostille: $20 Fee, Expedited Service and 2027 Changes';
+const description = 'Nevada Secretary of State apostilles cost $20. See Carson City and Las Vegas submission options, mail and return rules, and the expedited-fee changes on January 1, 2027. Checked December 28, 2026.';
+const S = {
+  page: 'https://www.nvsos.gov/businesses/apostille',
+  fees: 'https://www.nvsos.gov/businesses/apostille/fees',
+  sub: 'https://www.nvsos.gov/businesses/apostille/completing-request-form',
+  form: 'https://www.nvsos.gov/home/showdocument?id=485',
+};
+const d = 'Dec 28, 2026';
+---
+<Base title={title} description={description} updated="2026-12-28">
+  <h1>Nevada apostille: how to get one</h1>
+  <div class="answer"><p><strong>Short answer:</strong> The Nevada Secretary of State issues apostilles for <strong>$20 each</strong>, and regular processing takes approximately two weeks. Send the complete certified or notarized document with a signed Apostille/Certification Order Form and payment.<Src href={S.fees} label={d} /><Src href={S.sub} label={d} /> On <strong>January 1, 2027</strong>, Nevada ends 4-hour expedited service and raises the 24-hour expedite fee from $75 to $125.<Src href={S.fees} label={d} /></p></div>
+  <HelpCTATop state="Nevada" />
+
+  <h2>Nevada apostille fees</h2>
+  <p>Expedite fees are added to the $20 apostille or certification fee. Nevada lists each expedite fee per notary authenticated.<Src href={S.fees} label={d} /></p>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Service</th><th>Expedite fee now</th><th>From January 1, 2027</th></tr></thead>
+      <tbody>
+        <tr><td>Regular, approximately 2 weeks</td><td>$20 apostille fee only</td><td>—</td></tr>
+        <tr><td>24-hour expedite</td><td>$75</td><td>$125</td></tr>
+        <tr><td>4-hour expedite</td><td>$125</td><td>No longer available</td></tr>
+        <tr><td>2-hour expedite</td><td>$500</td><td>—</td></tr>
+        <tr><td>1-hour expedite</td><td>$1,000</td><td>—</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="meta">Source: <a href={S.fees} target="_blank" rel="noopener">Nevada Secretary of State fee schedule</a>, checked December 28, 2026. The announcement names changes only to the 24-hour and 4-hour services.</p>
+  <p>The state’s example: one authentication on a marriage certificate with 24-hour expedite currently costs $20 + $75 = $95.<Src href={S.fees} label={d} /> From January 1, 2027, the same order would cost $20 + $125 = $145 if the $20 base fee stays the same. The expedite period starts when the office receives a request it can file. Nevada can extend that period during high volume, staff shortages, equipment problems, or delays authenticating a signature.<Src href={S.fees} label={d} /></p>
+  <p>The downloadable order form was revised December 6, 2024 and shows four weeks for regular processing; the Secretary of State’s current apostille and fee pages show approximately two weeks.<Src href={S.form} label={d} /><Src href={S.fees} label={d} /></p>
+
+  <h2>Prepare the document</h2>
+  <ul>
+    <li><strong>Birth certificate:</strong> order a certified copy from Nevada’s Office of Vital Records and Statistics.<Src href={S.page} label={d} /></li>
+    <li><strong>Marriage certificate:</strong> order a certified copy from the County Clerk’s Office where the marriage license was issued.<Src href={S.page} label={d} /></li>
+    <li><strong>Divorce decree:</strong> order a certified copy from the court that granted the divorce.<Src href={S.page} label={d} /></li>
+    <li><strong>Private documents</strong>, such as powers of attorney and parental permission slips: get the document notarized by a <strong>Nevada notary</strong>.<Src href={S.page} label={d} /></li>
+    <li><strong>Commercial recordings</strong> from the Nevada Secretary of State: contact the Copies Division at 775-684-5708 for instructions.<Src href={S.page} label={d} /></li>
+  </ul>
+  <p>Submit only complete documents. Nevada rejects photocopies of records and wants the original certified copy.<Src href={S.sub} label={d} /> If your document comes from another state, see <a href="/which-apostille-office/">which apostille office do I need?</a></p>
+
+  <h2>Fill out the form and pay</h2>
+  <p>One <a href={S.form} target="_blank" rel="noopener">Apostille/Certification Order Form</a> can cover several documents in the same request. Complete the whole form and sign it; Nevada rejects unsigned requests. Include your email address, a valid return address, and the country where the document will be used. If you are sending the document to a consulate, enter the consulate’s country.<Src href={S.page} label={d} /><Src href={S.form} label={d} /></p>
+  <p>You can pay by check made out to The Office of the Secretary of State, by money order, or by Visa, MasterCard, American Express, or Discover, using the payment checklist for a card.<Src href={S.page} label={d} /><Src href={S.sub} label={d} /> The order form says card payments carry a non-refundable 2.5% processing fee, and that you can pay in person by cash, check, or money order. It also says not to email the card authorization form.<Src href={S.form} label={d} /></p>
+
+  <h2>Where to submit</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Method</th><th>Details</th></tr></thead>
+      <tbody>
+        <tr><td>Mail</td><td>Nevada Secretary of State, 401 North Carson St., Carson City, NV 89701.<Src href={S.sub} label={d} /></td></tr>
+        <tr><td>Carson City in person</td><td>The counter accepts drop-offs during hours of operation. You can pick up documents held for pickup at the Carson City (Laxalt) office.<Src href={S.sub} label={d} /></td></tr>
+        <tr><td>Las Vegas in person</td><td>The apostille page lists Nevada Secretary of State, 70 E. Bonneville Ave, Las Vegas, NV 89101.<Src href={S.page} label={d} /> The Las Vegas drop box is available during regular business hours, and you can submit completed notarized documents during an appointment. Choose return by mail or hold for pickup.<Src href={S.sub} label={d} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>For questions, call (775) 684-5708.<Src href={S.page} label={d} /></p>
+
+  <h2>How your documents come back</h2>
+  <p>Nevada returns documents by First-Class Mail even when you pay for expedited processing, unless you include a prepaid self-addressed return envelope. If you provide no shipping, the office describes the default return as First-Class Mail International, without tracking.<Src href={S.page} label={d} /></p>
+  <ul>
+    <li>Nevada will not use shipping labels marked “Bill to Sender” that list the Secretary of State as the sender. Use “Bill to Recipient” if applicable.<Src href={S.page} label={d} /></li>
+    <li>On your prepaid return label, the recipient’s address can appear as both the sender and the recipient.<Src href={S.page} label={d} /></li>
+    <li>If you use FedEx, do not handwrite the address information; FedEx does not allow it.<Src href={S.page} label={d} /></li>
+  </ul>
+
+  <h2>What a Nevada apostille looks like</h2>
+  <p>Nevada staples a letter-size black-and-white apostille to the front of the page bearing the official’s or notary’s signature. The apostille sits to the left, and a red state stamp is placed on the right, across the certificate and the underlying page.<Src href={S.page} label={d} /> Keep the two attached; see <a href="/can-you-remove-an-apostille/">can you remove an apostille?</a></p>
+  <p>For a country outside the Hague Convention, Nevada issues a separate signature certification, attached the same way.<Src href={S.page} label={d} /> See <a href="/non-hague-embassy-legalization/">non-Hague embassy legalization</a> for the remaining steps.</p>
+
+  <HelpCTA />
+
+  <p>Related: <a href="/california-apostille/">California apostille</a>, <a href="/arizona-apostille/">Arizona apostille</a>, <a href="/utah-apostille/">Utah apostille</a>, <a href="/expedited-apostille/">expedited apostilles</a>, <a href="/apostille-for-mexico/">U.S. documents for Mexico</a>, and <a href="/">all state guides</a>.</p>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.page} target="_blank" rel="noopener">Nevada Secretary of State: Apostille</a></li>
+    <li><a href={S.fees} target="_blank" rel="noopener">Nevada Secretary of State: Apostille fees</a></li>
+    <li><a href={S.sub} target="_blank" rel="noopener">Nevada Secretary of State: Apostille submission instructions</a></li>
+    <li><a href={S.form} target="_blank" rel="noopener">Nevada Secretary of State: Apostille/Certification Order Form (PDF)</a></li>
+  </ul>
+  <p class="meta">All sources checked December 28, 2026.</p>
+</Base>

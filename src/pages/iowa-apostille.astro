@@ -1,0 +1,66 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTATop from '../components/HelpCTATop.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Iowa Apostille: $5 Fee, Mail, Upload or Same-Day Walk-In';
+const description = 'Iowa Secretary of State apostilles cost $5 each. Submit copies by mail, through Fast Track, or in person in Des Moines; Iowa issues one certificate format for all countries. Checked December 28, 2026.';
+const S = {
+  page: 'https://sos.iowa.gov/notaries/apostilles-and-certifications',
+  form: 'https://sos.iowa.gov/sites/default/files/2026-11/APCERT.pdf',
+};
+const d = 'Dec 28, 2026';
+---
+<Base title={title} description={description} updated="2026-12-28">
+  <h1>Iowa apostille: how to get one</h1>
+  <div class="answer"><p><strong>Short answer:</strong> The Iowa Secretary of State charges <strong>$5 per apostille or certification</strong>.<Src href={S.form} label={d} /> Send the request form with a copy of your document by mail, upload both through the Fast Track portal, or walk in at the Lucas Building in Des Moines for same-day service. Iowa certifies only documents signed by Iowa notaries or Iowa elected officials.<Src href={S.page} label={d} /></p></div>
+  <HelpCTATop state="Iowa" />
+
+  <h2>Three ways to request an Iowa apostille</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Method</th><th>How it works</th><th>Processing time</th></tr></thead>
+      <tbody>
+        <tr><td>Walk-in</td><td>Iowa Secretary of State, 321 E. 12th Street, Lucas Building, First Floor, Des Moines, IA 50319. Monday through Friday, 8:00 a.m. to 3:30 p.m., excluding observed holidays.<Src href={S.page} label={d} /></td><td>Same day<Src href={S.page} label={d} /></td></tr>
+        <tr><td>Mail</td><td>Mail the request form and a copy of the document to the same Lucas Building address.<Src href={S.page} label={d} /></td><td>—</td></tr>
+        <tr><td>Online upload</td><td>Sign in to Fast Track Filing System and choose Paper Filing Upload under Business Filings. Combine the request form and all documents into one multi-page PDF. You receive a tracking number confirming receipt, and Iowa mails back the certificate.<Src href={S.page} label={d} /></td><td>Reviewed and issued in date order<Src href={S.page} label={d} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>The Business Services Division can be reached at (515) 281-5204.<Src href={S.form} label={d} /></p>
+
+  <h2>Send copies and keep your original</h2>
+  <p>Unlike states that want the certified original itself, Iowa asks for a copy of your document. The office strongly recommends keeping the original when you mail a request: if an apostille is lost in transit, it is easier to replace the apostille than to obtain a new original document.<Src href={S.page} label={d} /></p>
+  <p>Iowa does not stamp or otherwise alter the underlying document. It issues the certification on a separate sheet and keeps the photocopy as a reference. Attach that sheet to the <strong>original document itself</strong>, not to a scanned copy.<Src href={S.page} label={d} /></p>
+  <p><strong>Need several apostilles?</strong> Include one copy of the document for every certificate you request. Iowa issues only as many certificates as you provide copies, and it cannot issue five certificates from a single submitted copy.<Src href={S.page} label={d} /><Src href={S.form} label={d} /></p>
+
+  <h2>Form, fees and payment</h2>
+  <p>Use the <a href={S.form} target="_blank" rel="noopener">Apostille or Certification Request Form</a> (revised November 2026). All of the requested information is required, and handwritten requests must be in block-printed letters. Write the country in English.<Src href={S.form} label={d} /></p>
+  <ul>
+    <li><strong>Fee:</strong> $5.00 per apostille or certification. Three certificates cost $15.<Src href={S.form} label={d} /></li>
+    <li><strong>Payment:</strong> check, Visa, MasterCard, American Express, or Discover. Make checks payable to Iowa Secretary of State. <strong>Do not mail cash.</strong><Src href={S.form} label={d} /></li>
+    <li><strong>Card surcharge:</strong> 3% on credit card transactions. Debit cards have no surcharge.<Src href={S.form} label={d} /></li>
+  </ul>
+
+  <h2>Getting the certificate back</h2>
+  <p>Iowa mails the order by USPS to the requesting person unless you give an alternate mailing address or include a prepaid shipping label for faster service. The form says a prepaid label must be provided before the order ships if you want an expedited service such as FedEx.<Src href={S.form} label={d} /><Src href={S.page} label={d} /></p>
+
+  <h2>One Iowa certificate for Hague and non-Hague countries</h2>
+  <p>Since 2025, Iowa has used a <strong>single certificate format</strong> for every destination country, whether or not it belongs to the Hague Apostille Convention. An indicator at the bottom tells the receiving country that the certificate is not necessarily an apostille and can be used in countries outside the Convention.<Src href={S.page} label={d} /> Check <a href="/hague-apostille-convention/">whether your destination is in the Hague Convention</a>; for other countries, see <a href="/non-hague-embassy-legalization/">non-Hague embassy legalization</a>.</p>
+  <p>The new format is longer and is no longer printed on Iowa’s gold seal paper. The office says certificates on the current paper are legitimate. If a recipient questions one, it can call the Secretary of State, which can look up the certification number.<Src href={S.page} label={d} /></p>
+  <p>The date printed on the certificate is the day Iowa issued it, not the date of your underlying document. The certificate confirms that the Iowa notary or elected official was commissioned or serving when they signed.<Src href={S.page} label={d} /></p>
+
+  <h2>Documents Iowa cannot certify</h2>
+  <p>Iowa cannot certify a federal background check. Federal documents go to the U.S. Department of State in Washington, D.C., and documents from another state go to that state’s office.<Src href={S.page} label={d} /> See <a href="/criminal-background-check-apostille/">criminal background check apostilles</a> and <a href="/apostille-out-of-state-notary/">documents notarized in a different state</a>.</p>
+
+  <HelpCTA />
+
+  <p>Related: <a href="/nebraska-apostille/">Nebraska apostille</a>, <a href="/minnesota-apostille/">Minnesota apostille</a>, <a href="/missouri-apostille/">Missouri apostille</a>, <a href="/wisconsin-apostille/">Wisconsin apostille</a>, <a href="/mailing-an-apostille-request/">mailing an apostille request</a>, and <a href="/">all state guides</a>.</p>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.page} target="_blank" rel="noopener">Iowa Secretary of State: Apostilles and Certifications</a></li>
+    <li><a href={S.form} target="_blank" rel="noopener">Iowa Secretary of State: Apostille or Certification Request Form (PDF, Rev. 11/26)</a></li>
+  </ul>
+  <p class="meta">All sources checked December 28, 2026.</p>
+</Base>
