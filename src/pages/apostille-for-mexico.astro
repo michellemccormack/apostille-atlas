@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import HelpCTA from '../components/HelpCTA.astro';
+import Aff from '../components/Aff.astro';
 import Src from '../components/Src.astro';
 const title = 'Apostille for a U.S. document going to Mexico';
 const description = 'How to use a U.S. document in Mexico: get the apostille from the U.S. issuing state, arrange a Spanish translation, and register birth, marriage, and death records with the Mexican Civil Registry. Checked December 28, 2026.';
@@ -63,6 +64,8 @@ const checked = 'Dec 28, 2026';
     <li>Mexico City documents: SRE’s 2015 guidance names the legal and legislative affairs department of the Mexico City government (then called the Federal District).</li>
   </ul>
   <p>An apostille confirms only that the signature and seal come from an official acting in that capacity. It does not certify that the contents of the document are valid.<Src href={S.sre} label={checked} /></p>
+
+  <p>If you are also setting up residency, banking, or tax structure in Latin America, <Aff id="mylatinlife" href="https://mylatinlife.com/services/" text="MyLatinLife" /> offers relocation and residency services across Mexico, Panama, and the region; entering promo code <code>MLL-MMC</code> in the Stripe checkout promo code field takes 5% off. See our <a href="/affiliate-disclosure/">affiliate disclosure</a>.</p>
 
   <HelpCTA />
 

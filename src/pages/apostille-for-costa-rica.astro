@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import HelpCTA from '../components/HelpCTA.astro';
+import Aff from '../components/Aff.astro';
 import Src from '../components/Src.astro';
 const title = 'Apostille for a U.S. document going to Costa Rica';
 const description = 'How to use a U.S. document in Costa Rica: where to get the apostille, documents for getting married, diplomas, powers of attorney, and Spanish translations. Checked December 29, 2026.';
@@ -54,6 +55,8 @@ const d = 'Dec 29, 2026';
   <h2>Spanish translations</h2>
   <p>Costa Rica’s Ministry of Foreign Affairs publishes a <a href={S.tr} target="_blank" rel="noopener">list of official translators registered for apostilles and authentications</a>.<Src href={S.tr} label={d} /> The Supreme Electoral Tribunal (Tribunal Supremo de Elecciones) requires one of these registered translators when a foreign death certificate in another language is submitted for registration.<Src href={S.tse} label={d} /> For other procedures, ask the receiving office what translation it requires. See <a href="/translation-apostille/">translations and apostilles</a>.</p>
   <p>To register a foreign death with that tribunal, the declarant also shows a valid ID and provides an email address and phone number. The tribunal lists this registration service as free and gives a processing period of 22 business days from the date its Registrations Section receives the request.<Src href={S.tse} label={d} /></p>
+
+  <p>If you are also setting up residency, banking, or tax structure in Latin America, <Aff id="mylatinlife" href="https://mylatinlife.com/services/" text="MyLatinLife" /> offers relocation and residency services across Mexico, Panama, and the region; entering promo code <code>MLL-MMC</code> in the Stripe checkout promo code field takes 5% off. See our <a href="/affiliate-disclosure/">affiliate disclosure</a>.</p>
 
   <HelpCTA />
 
