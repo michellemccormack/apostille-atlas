@@ -1,0 +1,84 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTATop from '../components/HelpCTATop.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+const title = 'Montana Apostille: $10 Fee, Free Pre-Check and Helena Appointments';
+const description = 'Montana Secretary of State apostilles cost $10 per document or notarization. See the free pre-check service, Helena mailing addresses, and appointment rules. Checked December 29, 2026.';
+const S = {
+  page: 'https://sosmt.gov/apostilles-authentications/apostilles/',
+  form: 'https://sosmt.gov/wp-content/uploads/notary-certification-request-form.pdf',
+};
+const d = 'Dec 29, 2026';
+---
+<Base title={title} description={description} updated="2026-12-29">
+  <h1>Montana apostille: how to get one</h1>
+  <div class="answer"><p><strong>Short answer:</strong> The Montana Secretary of State issues a universal certificate that works as an apostille or an authentication. It costs <strong>$10 per document or notarization</strong>, and normal processing takes <strong>3 to 5 business days</strong> after the office receives your documents. Montana does not offer expedited processing. For same-day service in Helena, you need a free pre-check and then an appointment.<Src href={S.page} label={d} /><Src href={S.form} label={d} /></p></div>
+  <HelpCTATop state="Montana" />
+
+  <h2>Have notarized documents checked before sending them</h2>
+  <p>The Notary and Certifications Division reviews notarized documents before you submit them, at no additional charge. Email scans to sosnotary@mt.gov.<Src href={S.page} label={d} /> A notarization needs four elements:<Src href={S.page} label={d} /></p>
+  <ul>
+    <li>The venue: the state and county where the notarization took place</li>
+    <li>A statement with the date, the type of notarial act, and a reference to the signer or the type of document</li>
+    <li>The notary’s official signature</li>
+    <li>The notary’s official stamp</li>
+  </ul>
+  <p>A document with only the notary’s signature and stamp is rejected and returned for correction.<Src href={S.page} label={d} /></p>
+  <p>Recently issued certified copies of birth, death, marriage, and court records usually don’t need a pre-check. Don’t email these public records. If you want one checked, use Montana’s File Transfer System and then call the office to say you sent it.<Src href={S.page} label={d} /></p>
+  <p>Montana accepts remotely online notarized (RON) documents, as well as documents signed electronically in front of a notary (IPEN). It treats a printout of such a document as an original, and these documents can be submitted electronically.<Src href={S.page} label={d} /> If you need a private document notarized, confirm that the notary is authorized in Montana before using <Aff id="notarize" href="https://app.proof.com/referral?campaign=813d4b9c-eab9-4604-8f1b-99eb28ff49b8" text="Notarize (Proof)" /> or <Aff id="bluenotary" href="https://app.bluenotary.us/business/register?referralCode=ve5sumc1gl" text="BlueNotary" />. Read more about <a href="/online-notarization-for-apostille/">online notarization for apostilles</a>.</p>
+
+  <h2>Where to get each type of Montana record</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Document</th><th>Where it comes from</th></tr></thead>
+      <tbody>
+        <tr><td>Birth or death certificate</td><td>Montana Office of Vital Records; county Clerks &amp; Recorders can also issue birth certificates for people born in Montana. Tell Vital Records whether you need a long-form or short-form record, and whether to forward it to the Secretary of State.<Src href={S.page} label={d} /></td></tr>
+        <tr><td>Marriage, divorce, adoption, or name change</td><td>Clerk of District Court in the county where the marriage, divorce, or court action occurred.<Src href={S.page} label={d} /></td></tr>
+        <tr><td>Letter of non-marriage</td><td>Montana Office of Vital Records, using its application to search marriage and divorce indexes.<Src href={S.page} label={d} /></td></tr>
+        <tr><td>State or local criminal background check</td><td>Montana Department of Justice for state checks; local sheriff or police for city or county checks. The check must be notarized before the Secretary of State certifies it.<Src href={S.page} label={d} /></td></tr>
+        <tr><td>Business record filed with the state</td><td>Download it from the Secretary of State’s online filing portal and email it to sosnotary@mt.gov. The office prints it and has the Deputy of Business Services sign it for certification.<Src href={S.page} label={d} /></td></tr>
+        <tr><td>Teaching license</td><td>Montana Office of Public Instruction, which sends a notarized copy of an active license to the Secretary of State.<Src href={S.page} label={d} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Montana recommends using certified copies of official records issued within the last five years. Older records are often rejected by the country receiving them because they are harder to authenticate. Only staff of the office that keeps the original or official copy can certify a public document.<Src href={S.page} label={d} /></p>
+  <p>Montana does not certify records from other states or the federal government. Federal agency documents go to the U.S. Department of State, and federal court documents are authenticated by the federal court that issued them. FBI background checks are federal documents, so Montana can’t certify those either.<Src href={S.page} label={d} /> See <a href="/which-apostille-office/">which apostille office do I need?</a></p>
+
+  <h2>Fees and payment</h2>
+  <p>The fee is <strong>$10 per document or notarization</strong>, regardless of page count. If different notaries notarized the same document, Montana may charge for each notarization. Call the office first if you’re unsure what to pay.<Src href={S.page} label={d} /></p>
+  <p>Complete the <a href={S.form} target="_blank" rel="noopener">Certification Request Form</a> and name the country where the documents will be used. For mailed payment, send a check or money order payable to <strong>Montana Secretary of State</strong>. No cash is accepted. The fee is non-refundable, including overpayments and fees for documents the office can’t certify. You can also order and pay by credit or debit card through the <a href="https://biz.sosmt.gov/" target="_blank" rel="noopener">online portal</a>, then mail or bring in the documents.<Src href={S.form} label={d} /><Src href={S.page} label={d} /></p>
+  <p>If an agency sends records directly to the Secretary of State for you, pay the apostille fee separately to the Secretary of State; fees paid to the other agency don’t include it. An order is processed only after all its documents arrive. Records or payments are held for no more than 90 days.<Src href={S.page} label={d} /><Src href={S.form} label={d} /></p>
+
+  <h2>Mail, drop-off, or same-day appointment</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Method</th><th>Details</th></tr></thead>
+      <tbody>
+        <tr><td>U.S. Postal Service</td><td>Notary &amp; Certifications Division, Montana Secretary of State’s Office, PO Box 202801, Helena, MT 59620-2801.<Src href={S.page} label={d} /></td></tr>
+        <tr><td>FedEx or UPS</td><td>Notary &amp; Certifications Division, Montana Secretary of State’s Office, 1301 E. 6th Ave, Helena, MT 59601.<Src href={S.page} label={d} /></td></tr>
+        <tr><td>Drop-off</td><td>Pre-checked documents only: Secretary of State’s Office, Room 260, Montana State Capitol Building, Helena, MT. The office usually calls or emails within 2 business days when the documents are ready.<Src href={S.page} label={d} /></td></tr>
+        <tr><td>Same-day appointment</td><td>Get the documents pre-checked, then call 406-444-1877 to schedule. The office also notarizes documents at no charge.<Src href={S.page} label={d} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Getting the documents back</h2>
+  <p>Include a pre-addressed, stamped return envelope or a prepaid shipping label, preferably with tracking. You can address it to someone else instead of yourself. For overseas delivery, Montana suggests using the U.S. address of a friend or family member as the return address on the label. Without return postage, the office mails the documents by standard postage to the address on the form.<Src href={S.page} label={d} /></p>
+  <p>Don’t separate the apostille from the document; removing it invalidates the apostille. To copy the document, fold the apostille carefully along the stapled edge.<Src href={S.page} label={d} /></p>
+
+  <h2>Translations and non-Hague countries</h2>
+  <p>Montana can certify a document written in another language if the notarization is in English. The office doesn’t translate documents; ask the recipient whether the translation itself needs an apostille.<Src href={S.page} label={d} /> See <a href="/translation-apostille/">translations and apostilles</a>. For a country outside the Hague Convention, Montana’s certificate may also need certification by the U.S. Department of State, that country’s embassy, or both.<Src href={S.page} label={d} /> See <a href="/non-hague-embassy-legalization/">non-Hague embassy legalization</a>.</p>
+
+  <HelpCTA />
+
+  <p>Related: <a href="/idaho-apostille/">Idaho apostille</a>, <a href="/wyoming-apostille/">Wyoming apostille</a>, <a href="/north-dakota-apostille/">North Dakota apostille</a>, <a href="/alaska-apostille/">Alaska apostille</a>, <a href="/e-apostille/">electronic apostilles</a>, and <a href="/">all state guides</a>.</p>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.page} target="_blank" rel="noopener">Montana Secretary of State: About Apostilles &amp; Authentications</a></li>
+    <li><a href={S.form} target="_blank" rel="noopener">Montana Secretary of State: Certification Request Form (PDF)</a></li>
+  </ul>
+  <p class="meta">All sources checked December 29, 2026.</p>
+</Base>

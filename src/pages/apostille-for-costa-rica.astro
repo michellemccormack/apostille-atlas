@@ -1,0 +1,71 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Apostille for a U.S. document going to Costa Rica';
+const description = 'How to use a U.S. document in Costa Rica: where to get the apostille, documents for getting married, diplomas, powers of attorney, and Spanish translations. Checked December 29, 2026.';
+const S = {
+  emb: 'https://www.embassycr.org/en/servicioslegales',
+  tse: 'https://tse.go.cr/infoconsuladostse/Requisitos/Inscripci%C3%B3n%20de%20defunci%C3%B3n%20ocurrida%20en%20el%20extranjero.pdf',
+  tr: 'https://www.rree.go.cr/?cat=autenticaciones&cont=729&sec=servicios',
+  hcch: 'https://www.hcch.net/en/instruments/conventions/status-table/?cid=41',
+  conv: 'https://www.hcch.net/en/instruments/conventions/full-text/?cid=41',
+};
+const d = 'Dec 29, 2026';
+---
+<Base title={title} description={description} updated="2026-12-29">
+  <h1>Apostille for a U.S. document going to Costa Rica</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Get an apostille (<em>apostilla</em>) in the United States, usually from the Secretary of State of the state where the document was issued. The Embassy of Costa Rica says U.S. documents with an apostille are recognized in Costa Rica without a visit to a Costa Rican consulate or to the Foreign Ministry in San José.<Src href={S.emb} label={d} /></p></div>
+
+  <h2>Get the apostille in the United States</h2>
+  <p>The Hague Apostille Convention has been in force for Costa Rica since December 14, 2011, and for the United States since October 15, 1981.<Src href={S.hcch} label={d} /> The competent authority of the country where the document comes from issues the apostille.<Src href={S.conv} label={d} /></p>
+  <ol>
+    <li><strong>Get the right version of the document.</strong> Use an official public document, such as a birth certificate, or have a private document notarized. The Convention covers administrative documents, court documents, and notarial acts.<Src href={S.conv} label={d} /></li>
+    <li><strong>Send it to the competent U.S. authority.</strong> The Costa Rican Embassy points to the Secretary of State of the state where the document was issued.<Src href={S.emb} label={d} /> Some states use a different office; see <a href="/which-apostille-office/">which apostille office do I need?</a></li>
+    <li><strong>Submit the apostilled document in Costa Rica.</strong> The apostille certifies the authenticity of the signature, the capacity in which the person signed, and the identity of any seal or stamp.<Src href={S.conv} label={d} /></li>
+  </ol>
+
+  <h2>What you’ll need for common procedures</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Procedure</th><th>Documents</th></tr></thead>
+      <tbody>
+        <tr><td>Getting married in Costa Rica</td><td>Original birth certificate, valid passport, affidavit of single status if applicable, and divorce decree if applicable. The embassy says these documents must be authenticated before you take them to Costa Rica.<Src href={S.emb} label={d} /></td></tr>
+        <tr><td>Having U.S. studies recognized</td><td>Have the Secretary of State authenticate your diploma and grade certificates for the Costa Rican academic authority, university, school, or other institution.<Src href={S.emb} label={d} /></td></tr>
+        <tr><td>Giving someone authority in Costa Rica</td><td>Authenticate an existing power of attorney, or sign a new one before a Costa Rican consul. Ask your lawyer in Costa Rica which procedure fits.<Src href={S.emb} label={d} /></td></tr>
+        <tr><td>Registering a death that occurred abroad</td><td>For a Costa Rican citizen, or a foreign spouse or child of one: the original death certificate, apostilled or authenticated, plus a translation by an official translator if it isn’t in Spanish.<Src href={S.tse} label={d} /></td></tr>
+        <tr><td>Sending human remains to Costa Rica</td><td>The funeral home presents the original death certificate, a health department letter stating there was no contagious disease (not needed for cremated remains), and the embalmer’s report or cremation certificate to the Secretary of State for authentication.<Src href={S.emb} label={d} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>For a civil wedding, the embassy recommends contacting a lawyer or judge; for a religious wedding, contact a priest.<Src href={S.emb} label={d} /> See our guides to <a href="/birth-certificate-apostille/">birth certificates</a>, <a href="/single-status-affidavit-apostille/">single status affidavits</a>, and <a href="/divorce-decree-apostille/">divorce decrees</a>.</p>
+
+  <h2>Powers of attorney signed at a Costa Rican consulate</h2>
+  <p>A consular power of attorney follows a different route from an apostilled U.S. document. The Convention doesn’t apply to documents executed by diplomatic or consular agents.<Src href={S.conv} label={d} /></p>
+  <ul>
+    <li>A lawyer in Costa Rica writes a draft, which you email to the Costa Rican consulate for your jurisdiction. Use an official consulate; honorary consuls can’t sign this kind of power of attorney.<Src href={S.emb} label={d} /></li>
+    <li>An individual must attend in person with a valid passport, or an original and photocopy of a Costa Rican ID card if Costa Rican. Bring a copy of the ID of the person who will receive the power.<Src href={S.emb} label={d} /></li>
+    <li>To authorize a property sale, also bring the original property deed and photocopies.<Src href={S.emb} label={d} /></li>
+    <li>For a corporation, the embassy lists the lawyer’s draft, a certificate of good standing, the signer’s valid passport, a notarial certification of the signer’s authority, and a copy of the recipient’s ID. The notarial certification itself must go through the authentication process.<Src href={S.emb} label={d} /></li>
+    <li>Afterward, take the consular power of attorney to Costa Rica’s Ministry of Foreign Affairs to authenticate the consul’s signature. Some powers also need to go to the National Registry.<Src href={S.emb} label={d} /></li>
+  </ul>
+  <p>If you sign with a U.S. notary instead, see <a href="/power-of-attorney-apostille/">power of attorney apostille</a>.</p>
+
+  <h2>Spanish translations</h2>
+  <p>Costa Rica’s Ministry of Foreign Affairs publishes a <a href={S.tr} target="_blank" rel="noopener">list of official translators registered for apostilles and authentications</a>.<Src href={S.tr} label={d} /> The Supreme Electoral Tribunal (Tribunal Supremo de Elecciones) requires one of these registered translators when a foreign death certificate in another language is submitted for registration.<Src href={S.tse} label={d} /> For other procedures, ask the receiving office what translation it requires. See <a href="/translation-apostille/">translations and apostilles</a>.</p>
+  <p>To register a foreign death with that tribunal, the declarant also shows a valid ID and provides an email address and phone number. The tribunal lists this registration service as free and gives a processing period of 22 business days from the date its Registrations Section receives the request.<Src href={S.tse} label={d} /></p>
+
+  <HelpCTA />
+
+  <p>Related: <a href="/apostille-countries/costa-rica/">Costa Rica’s Hague status and apostille office</a>, <a href="/apostille-for-panama/">U.S. documents for Panama</a>, <a href="/apostille-for-mexico/">U.S. documents for Mexico</a>, <a href="/diploma-transcript-apostille/">diploma and transcript apostille</a>, <a href="/death-certificate-apostille/">death certificate apostille</a>, and <a href="/">Apostille Atlas home</a>.</p>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.emb} target="_blank" rel="noopener">Embassy of Costa Rica in the United States: Legal Services</a></li>
+    <li><a href={S.tse} target="_blank" rel="noopener">Costa Rica Supreme Electoral Tribunal: registration of a death abroad (PDF)</a></li>
+    <li><a href={S.tr} target="_blank" rel="noopener">Costa Rica Ministry of Foreign Affairs: official translators</a></li>
+    <li><a href={S.hcch} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+    <li><a href={S.conv} target="_blank" rel="noopener">HCCH: full text of the Apostille Convention</a></li>
+  </ul>
+  <p class="meta">All sources checked December 29, 2026.</p>
+</Base>

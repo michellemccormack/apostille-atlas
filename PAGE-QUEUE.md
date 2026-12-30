@@ -232,6 +232,13 @@ December 28, 2026 (Search Console check first: of 24 recent pages from Dec 25-27
 - [x] Iowa apostille (/iowa-apostille/): Secretary of State apostille page and November 2026 request form
 - Skipped Dec 28 (left queued): Illinois (official site timed out), Ohio (official page gives only general information, no fee, address or submission steps), federal documents and FBI background check (travel.state.gov and fbi.gov 403; state.gov timed out).
 
+December 29, 2026 (Search Console check first: of 19 recent pages from Dec 26-28 inspected, 8 are "Submitted and indexed" (all 8 Dec 26 pages); all 8 Dec 27 pages and all 3 Dec 28 pages are "URL is unknown to Google"; 0 "Crawled - currently not indexed". Indexed share is 8 of 19 (42.1%, below 90%), so the night was capped at 3 pages):
+
+- [x] Montana apostille (/montana-apostille/): Secretary of State apostilles page and certification request form
+- [x] Alaska apostille (/alaska-apostille/): Lieutenant Governor authentications and foreign authentications pages
+- [x] Sending a U.S. document to Costa Rica (/apostille-for-costa-rica/): HCCH, Embassy of Costa Rica in the United States, Supreme Electoral Tribunal, Ministry of Foreign Affairs
+- Skipped Dec 29 (left queued): Illinois (official sites timed out or failed), Ohio (readable official page still gives no fee, address or submission steps), federal documents and FBI background check (travel.state.gov, state.gov and fbi.gov refused or timed out), Houston and Dallas (no matching Search Console queries), driver's license copy (previous overlap), naturalization (needs federal sources), New Hampshire (official site returned 403), Hawaii vital records and same-day apostilles (conditional or overlapping items), New Zealand (official pages found describe New Zealand documents or only list legislation; current legislative text for foreign documents could not be retrieved).
+
 ## Queued (next first)
 
 ### Buyer-intent first (added 2026-12-07)
@@ -310,8 +317,8 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 - [x] Nebraska apostille (shipped Dec 11 as /nebraska-apostille/)
 - [x] Mississippi apostille (shipped Dec 11 as /mississippi-apostille/)
 - [ ] New Hampshire apostille (Secretary of State; sos.nh.gov returned 403 Dec 12 and Dec 13)
-- [ ] Montana apostille (Secretary of State; sosmt.gov returned 403 Dec 12 and Dec 13)
-- [ ] Alaska apostille (Lieutenant Governor; ltgov.alaska.gov gave no response Dec 12 and Dec 13; HCCH lists the Lieutenant Governor, Attorney General and Clerk of the Appellate Courts)
+- [x] (Shipped Dec 29 as /montana-apostille/) Montana apostille (Secretary of State; sosmt.gov returned 403 Dec 12 and Dec 13)
+- [x] (Shipped Dec 29 as /alaska-apostille/) Alaska apostille (Lieutenant Governor; ltgov.alaska.gov gave no response Dec 12 and Dec 13; HCCH lists the Lieutenant Governor, Attorney General and Clerk of the Appellate Courts)
 - [ ] Hawaii vital records apostille before and after January 1, 2025: reorder rule from the Department of Health apostille page (only if a reader question shows up; otherwise fold into /birth-certificate-apostille/)
 - [x] (Shipped Dec 14 as /apostille-fee-per-document-or-per-signature/) Record search and per-notary fees: states that charge by notary or signer rather than by document (North Dakota $5 search, Nebraska per notarization; official pages already cited)
 - [x] (Shipped Dec 13 as /apostille-walk-in-or-appointment/) Apostille appointment-only states: where you can't walk in (Idaho, Wyoming, South Dakota expedited, North Dakota encouraged; official pages already cited)
@@ -362,7 +369,7 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 - [x] (Shipped Dec 23-24 as /apostille-for-finland/, /apostille-for-norway/, /apostille-for-denmark/ and /apostille-for-sweden/) Apostille for a U.S. document going to Sweden, Norway, Denmark or Finland (official Nordic authority pages on foreign documents).
 - [x] (Shipped Dec 25 as /apostille-for-south-africa/) Apostille for a U.S. document going to South Africa (official DIRCO pages on foreign documents)
 - [x] (Shipped Dec 25 as /apostille-for-israel/) Apostille for a U.S. document going to Israel (official Israeli pages on foreign documents)
-- [ ] Apostille for a U.S. document going to Costa Rica or Panama (official foreign ministry pages on foreign documents). Panama shipped Dec 25 as /apostille-for-panama/; Costa Rica left queued (migracion.go.cr timed out Dec 25).
+- [x] Apostille for a U.S. document going to Costa Rica or Panama (official foreign ministry pages on foreign documents). Panama shipped Dec 25 as /apostille-for-panama/; Costa Rica shipped Dec 29 as /apostille-for-costa-rica/.
 - [ ] Apostille for a U.S. document going to Hungary, Slovakia or Slovenia (official foreign ministry or embassy pages). Hungary and Slovenia shipped Dec 25 as /apostille-for-hungary/ and /apostille-for-slovenia/; Slovakia left queued (mzv.sk pages returned 404 Dec 25).
 - [x] (Shipped Dec 25 as /apostille-for-croatia/ and /apostille-for-serbia/) Apostille for a U.S. document going to Croatia or Serbia (official foreign ministry or embassy pages)
 - [ ] Apostille for a U.S. document going to Paraguay, Bolivia or Honduras (official foreign ministry or consulate pages). Bolivia shipped Dec 26 as /apostille-for-bolivia/; Paraguay (mre.gov.py timed out Dec 26) and Honduras (sreci.gob.hn timed out Dec 26) stay queued.

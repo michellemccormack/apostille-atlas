@@ -1,0 +1,93 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTATop from '../components/HelpCTATop.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = 'Alaska Apostille: $5 Fee, Juneau Address and Vital Records';
+const description = 'The Alaska Lieutenant Governor in Juneau issues apostilles for $5 per certificate. Learn the original-signature rules, Vital Records options, and return shipping restrictions. Checked December 29, 2026.';
+const S = {
+  page: 'https://ltgov.alaska.gov/notaries-public/authentications-and-apostilles/',
+  foreign: 'https://ltgov.alaska.gov/foreign-authentications-apostilles-and-certificates-of-authority/',
+};
+const d = 'Dec 29, 2026';
+---
+<Base title={title} description={description} updated="2026-12-29">
+  <h1>Alaska apostille: how to get one</h1>
+  <div class="answer"><p><strong>Short answer:</strong> The Office of the Lieutenant Governor in Juneau is the only Alaska office currently issuing apostilles. The fee is <strong>$5 per certificate</strong>. Mail documents with original signatures to Juneau, and write <strong>“Authentications”</strong> in the address so the office sorts your order quickly.<Src href={S.page} label={d} /><Src href={S.foreign} label={d} /></p></div>
+  <HelpCTATop state="Alaska" />
+
+  <h2>Which certificate do you need?</h2>
+  <p>Alaska issues an apostille for countries in the Hague Apostille Convention and a Certificate of Authority for other countries. Name the destination country in your order. For use within the United States, the office offers a Certificate of Good Standing instead. Apostilles and Certificates of Authority are only for foreign use.<Src href={S.page} label={d} /> See <a href="/hague-apostille-convention/">Hague Apostille Convention</a> and <a href="/non-hague-embassy-legalization/">non-Hague embassy legalization</a>.</p>
+
+  <h2>Document requirements</h2>
+  <p>The Lieutenant Governor authenticates only original signatures: those of commissioned Alaska notaries, or of Alaska officials whose signatures the office has on file.<Src href={S.page} label={d} /> A notarized document needs all of the following:<Src href={S.page} label={d} /></p>
+  <ul>
+    <li>The signature of the person being notarized</li>
+    <li>A notarial certificate, either on the document or on an attached page</li>
+    <li>The notary’s signature</li>
+    <li>The expiration date of the notary’s commission</li>
+    <li>A notary seal that shows up when copied; embossed seals must be shaded with pencil or ink</li>
+  </ul>
+  <p>Each additional copy you need must be a separate original, notarized separately, or a separate certified copy of an official record. Send the complete document, with its pages stapled or paper-clipped together, and group documents by the same signer.<Src href={S.page} label={d} /></p>
+  <p>If you’re unsure about a signature, email images of just the notarized or officially signed pages to <a href="mailto:apostille@alaska.gov">apostille@alaska.gov</a> before mailing. Include your name, phone number, and the destination country.<Src href={S.page} label={d} /> This helps with older official records, because the office can collect missing signatures only from officials who still work for the state.<Src href={S.page} label={d} /></p>
+
+  <h2>Birth, marriage, and other vital records</h2>
+  <p>Alaska has two ways to get an apostille on a vital record:<Src href={S.page} label={d} /></p>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Route</th><th>Authentication cost</th><th>How it works</th></tr></thead>
+      <tbody>
+        <tr><td>Order the certified copy, then send it yourself</td><td>$5 per certificate</td><td>Order a certified copy from Alaska Vital Records and mail it to the Lieutenant Governor.<Src href={S.page} label={d} /></td></tr>
+        <tr><td>Order an authenticated copy through Vital Records</td><td>$12 authentication service</td><td>Vital Records gets the certificate from the Lieutenant Governor for you. The Lieutenant Governor’s office describes this as the fastest way to get a new authenticated copy.<Src href={S.page} label={d} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>These amounts don’t include the cost of the vital record itself. When ordering through Vital Records, name the destination country, even if you need a Certificate of Authority for a non-Hague country. Vital Records can be reached at (907) 465-3392.<Src href={S.page} label={d} /></p>
+  <p><strong>Use a certified copy from Vital Records.</strong> The Lieutenant Governor generally can’t authenticate court-issued copies of vital records from before 2005. The office also won’t authenticate photocopies of Alaska vital records, even notarized ones; it points out that copying these documents is against Alaska law.<Src href={S.page} label={d} /></p>
+
+  <h2>Court records, diplomas, and copies of private documents</h2>
+  <ul>
+    <li><strong>Court records:</strong> ask the clerk to print their name under the signature or add a note identifying the official.<Src href={S.page} label={d} /></li>
+    <li><strong>Transcripts and diplomas:</strong> Alaska prefers a document in which the school registrar’s own certification signature is notarized. Ask the registrar before ordering.<Src href={S.page} label={d} /></li>
+    <li><strong>Other copies:</strong> Alaska notaries can’t directly certify documents or photocopies. Instead, you sign a statement saying the copy is true, correct, and complete, and an Alaska notary notarizes your signature. Check with the recipient first, because the foreign country may not accept this kind of copy.<Src href={S.page} label={d} /></li>
+  </ul>
+  <p>If your document is from another state, see <a href="/which-apostille-office/">which apostille office do I need?</a></p>
+
+  <h2>Fees and what to include</h2>
+  <p>Alaska charges <strong>$5 per certificate</strong>. A document needs one certificate for each different notary who notarized it. Two notarizations by the same notary on one document cost $5; two notaries on one document cost $10.<Src href={S.page} label={d} /></p>
+  <p>Send the complete original documents with the order form, or with a note giving your contact information, return address, and destination country. Pay by personal check, money order, or cashier’s check payable to <strong>State of Alaska</strong>, or by Visa or Mastercard with the office’s Credit Card Payment Form. Don’t send cash. An overpayment is kept as a credit for a future order.<Src href={S.page} label={d} /><Src href={S.foreign} label={d} /></p>
+
+  <h2>Addresses and appointments</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Method</th><th>Details</th></tr></thead>
+      <tbody>
+        <tr><td>Mail</td><td>Office of the Lt. Governor, Authentications Department, P.O. Box 110015, Juneau, AK 99811.<Src href={S.page} label={d} /></td></tr>
+        <tr><td>FedEx</td><td>Office of the Lt. Governor, Authentications Department, 240 Main Street, Room 301, Juneau, AK 99801.<Src href={S.page} label={d} /><Src href={S.foreign} label={d} /></td></tr>
+        <tr><td>In person</td><td>Third floor of the Capitol building in Juneau. Call (907) 465-4081 to schedule an appointment before visiting.<Src href={S.foreign} label={d} /></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>The Lieutenant Governor’s foreign authentications page says orders are typically processed and mailed back within 48 hours of receipt.<Src href={S.foreign} label={d} /> Its detailed instructions page says the office tries to return orders the same day they arrive.<Src href={S.page} label={d} /> For questions, call (907) 465-3509.<Src href={S.page} label={d} /></p>
+
+  <h2>Return shipping from Juneau</h2>
+  <p>The fee includes return by First-Class USPS mail within the United States, without tracking. Include a ready-to-use prepaid mailer if you want tracking or need the documents sent to a foreign address. Keep your tracking number; the office doesn’t keep it.<Src href={S.page} label={d} /></p>
+  <ul>
+    <li><strong>USPS Priority Mail Express:</strong> the office’s recommended option when you’re in a hurry. Put postage stamps on the return mailer, not metered postage.<Src href={S.page} label={d} /></li>
+    <li><strong>FedEx:</strong> pickups are early each weekday morning, so a FedEx return usually leaves the day after processing, or later after a Friday.<Src href={S.page} label={d} /></li>
+    <li><strong>UPS:</strong> the office advises against it if you’re in a hurry, because pickups can take several days.<Src href={S.page} label={d} /></li>
+    <li><strong>DHL:</strong> don’t use it for returns. The office can’t send documents back by DHL from Juneau.<Src href={S.page} label={d} /></li>
+  </ul>
+  <p>Allow for extra postage if you’re sending many documents: each certificate adds a sheet of paper and a metal eyelet. Make any personal copies you’re allowed to make before you mail the documents, because the certificates are permanently attached.<Src href={S.page} label={d} /></p>
+
+  <HelpCTA />
+
+  <p>Related: <a href="/washington-apostille/">Washington apostille</a>, <a href="/hawaii-apostille/">Hawaii apostille</a>, <a href="/montana-apostille/">Montana apostille</a>, <a href="/birth-certificate-apostille/">birth certificate apostille</a>, and <a href="/">all state guides</a>.</p>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.page} target="_blank" rel="noopener">Alaska Lieutenant Governor: Authentications and Apostilles</a></li>
+    <li><a href={S.foreign} target="_blank" rel="noopener">Alaska Lieutenant Governor: Foreign Authentications, Apostilles and Certificates of Authority</a></li>
+  </ul>
+  <p class="meta">All sources checked December 29, 2026.</p>
+</Base>
