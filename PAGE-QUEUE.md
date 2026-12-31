@@ -373,7 +373,7 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 - [x] (Shipped Dec 21 as /apostille-for-portugal/) Apostille for a U.S. document going to Portugal (AIMA recognition of documents page)
 - [x] (Shipped Dec 22 as /apostille-for-austria/) Apostille for a U.S. document going to Austria (official Austrian pages on foreign documents for use in Austria)
 - [x] (Shipped Dec 22 as /apostille-for-poland/ and /apostille-for-czechia/) Apostille for a U.S. document going to Poland or Czechia (official foreign ministry or embassy pages)
-- [ ] Apostille for a U.S. document going to Australia or New Zealand (official DFAT / DIA pages on foreign documents). Australia shipped Dec 22 as /apostille-for-australia/ (Attorney-General's Department apostilles page). New Zealand skipped Dec 22: the govt.nz, DIA and MFAT pages found cover only New Zealand documents going overseas; the Evidence Act 2006 sections on the legislation.govt.nz site returned a WAF challenge, so New Zealand stays queued.
+- [x] (Australia shipped Dec 22 as /apostille-for-australia/; New Zealand shipped Dec 31 as /apostille-for-new-zealand/) Apostille for a U.S. document going to Australia or New Zealand (official DFAT / DIA pages on foreign documents). Australia shipped Dec 22 as /apostille-for-australia/ (Attorney-General's Department apostilles page). New Zealand skipped Dec 22: the govt.nz, DIA and MFAT pages found cover only New Zealand documents going overseas; the Evidence Act 2006 sections on the legislation.govt.nz site returned a WAF challenge, so New Zealand stays queued.
 - [x] (Shipped Dec 22 as /apostille-for-argentina/, /apostille-for-ecuador/ and /apostille-for-uruguay/) Apostille for a U.S. document going to Argentina, Ecuador or Uruguay (official foreign ministry pages)
 
 ## Ideas added December 22, 2026
@@ -384,7 +384,7 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 - [x] Apostille for a U.S. document going to Costa Rica or Panama (official foreign ministry pages on foreign documents). Panama shipped Dec 25 as /apostille-for-panama/; Costa Rica shipped Dec 29 as /apostille-for-costa-rica/.
 - [x] Apostille for a U.S. document going to Hungary, Slovakia or Slovenia (official foreign ministry or embassy pages). Hungary and Slovenia shipped Dec 25 as /apostille-for-hungary/ and /apostille-for-slovenia/; Slovakia shipped Dec 30 as /apostille-for-slovakia/.
 - [x] (Shipped Dec 25 as /apostille-for-croatia/ and /apostille-for-serbia/) Apostille for a U.S. document going to Croatia or Serbia (official foreign ministry or embassy pages)
-- [ ] Apostille for a U.S. document going to Paraguay, Bolivia or Honduras (official foreign ministry or consulate pages). Bolivia shipped Dec 26 as /apostille-for-bolivia/; Paraguay shipped Dec 30 as /apostille-for-paraguay/; Honduras stays queued (sreci.gob.hn timed out Dec 26). (Dec 30: Honduras still insufficient official detail.)
+- [x] (Bolivia shipped Dec 26; Paraguay shipped Dec 30; Honduras shipped Dec 31 as /apostille-for-honduras/) Apostille for a U.S. document going to Paraguay, Bolivia or Honduras (official foreign ministry or consulate pages). Bolivia shipped Dec 26 as /apostille-for-bolivia/; Paraguay shipped Dec 30 as /apostille-for-paraguay/; Honduras stays queued (sreci.gob.hn timed out Dec 26). (Dec 30: Honduras still insufficient official detail.)
 - [x] (Shipped Dec 25 as /apostille-for-morocco/ and Dec 26 as /apostille-for-tunisia/) Apostille for a U.S. document going to Morocco or Tunisia (Hague status per HCCH; official mission pages).
 - [x] (Shipped Dec 30 as /apostille-for-turkiye/) Apostille for a U.S. document going to Türkiye (official Turkish consulate pages) (Dec 26: newyork-cg.mfa.gov.tr and disisleritasdik.mfa.gov.tr TLS certificate errors, konsolosluk.gov.tr 404; left queued)
 
@@ -393,8 +393,8 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 - [x] (Shipped Dec 30 as /apostille-for-malta/) Apostille for a U.S. document going to Malta (HCCH status + Malta MFA / Identità official pages) (added Dec 27)
 - [x] (Shipped Dec 30 as /apostille-for-hong-kong/) Apostille for a U.S. document going to Hong Kong (HCCH SAR status + Hong Kong Judiciary / Immigration Department official pages) (added Dec 27)
 - [x] (Shipped Dec 30 as /apostille-for-taiwan/) Authentication and TECO legalization for a U.S. document going to Taiwan (non-Hague; official Taiwan BOCA / TECO pages) (added Dec 27)
-- [ ] Authentication and embassy legalization for a U.S. document going to Qatar (non-Hague; official Qatar MOFA / Embassy pages) (added Dec 27)
-- [ ] Apostille for a U.S. document going to El Salvador or Guatemala (HCCH status + official foreign ministry / embassy pages) (added Dec 27)
-- [ ] Apostille for a U.S. document going to Ukraine (HCCH status + official Ukrainian MFA / embassy pages) (added Dec 27)
-- [ ] Consent to travel with a minor apostille: notarizing a parental travel consent letter and apostilling by state (official state notarization pages) (added Dec 27)
-- [ ] Last will, testament, or living trust apostille: notarized private estate documents vs. probate-court certified copies (official state pages) (added Dec 27)
+- [x] (Shipped Dec 31 as /apostille-for-qatar/) Authentication and embassy legalization for a U.S. document going to Qatar (non-Hague; official Qatar MOFA / Embassy pages) (added Dec 27)
+- [x] (Shipped Dec 31 as /apostille-for-el-salvador/ and /apostille-for-guatemala/) Apostille for a U.S. document going to El Salvador or Guatemala (HCCH status + official foreign ministry / embassy pages) (added Dec 27)
+- [x] (Shipped Dec 31 as /apostille-for-ukraine/) Apostille for a U.S. document going to Ukraine (HCCH status + official Ukrainian MFA / embassy pages) (added Dec 27)
+- [x] (Shipped Dec 31 as /minor-travel-consent-apostille/) Consent to travel with a minor apostille: notarizing a parental travel consent letter and apostilling by state (official state notarization pages) (added Dec 27)
+- [x] (Shipped Dec 31 as /will-trust-apostille/) Last will, testament, or living trust apostille: notarized private estate documents vs. probate-court certified copies (official state pages) (added Dec 27)

@@ -1,0 +1,44 @@
+---
+import Aff from '../components/Aff.astro';
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = "Apostille for a U.S. document going to Honduras";
+const description = "How to apostille a U.S. document for Honduras: Hague Convention status since September 30, 2004, U.S. state vs. federal apostille steps, Spanish translations, and Honduras’s Foreign Ministry fee for the reverse trip. Checked December 31, 2026.";
+const S = {
+  auth: "https://www.hcch.net/en/states/authorities/details3/?aid=645",
+  h: "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+  c: "https://www.hcch.net/en/instruments/conventions/full-text/?cid=41",
+};
+const d = 'Dec 31, 2026';
+---
+<Base title={title} description={description} updated="2026-12-31">
+  <h1>{title}</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Get a Hague apostille in the United States. Honduras acceded to the Hague Apostille Convention effective September 30, 2004, so a U.S. apostille replaces Honduran embassy or consular legalization for covered public documents.<Src href={S.h} label={d} /></p></div>
+
+  <h2>How to apostille a U.S. document for Honduras</h2>
+  <p>Both Honduras (in force since September 30, 2004) and the United States (in force since October 15, 1981) are contracting parties to the 1961 Hague Apostille Convention.<Src href={S.h} label={d} /></p>
+  <ol>
+    <li><strong>Start with an eligible document:</strong> Obtain an official certified copy for state vital records (birth, marriage, or death certificates) or court orders. Private documents—such as powers of attorney, parental travel consents, or affidavits—must be signed and notarized before a U.S. notary first.<Src href={S.c} label={d} /> If your state permits remote online notarization for apostilles, check state requirements before using <Aff id="notarylive" href="https://notarylive.com#atlasguides" text="NotaryLive" /> or <Aff id="onenotary" href="https://app.onenotary.us/acts/no_account/90d3b880-df41-415a-9361-12f3585e1b35" text="OneNotary" />.</li>
+    <li><strong>Obtain the apostille from the competent U.S. authority:</strong> State and notarized documents go to that state’s Secretary of State (or designated office); federal documents go to the U.S. Department of State.<Src href={S.c} label={d} /> Use <a href="/which-apostille-office/">which apostille office do I need?</a> to check the exact office and whether a county-clerk certification is needed first.</li>
+    <li><strong>Submit in Honduras without consular legalization:</strong> Under the Convention, no further legalization by a Honduran consulate in the United States is required.<Src href={S.c} label={d} /> Keep the apostille attached; see <a href="/can-you-remove-an-apostille/">can you remove an apostille?</a>.</li>
+  </ol>
+
+  <h2>Spanish translation for use in Honduras</h2>
+  <p>Honduran registries, courts, and government offices generally require English-language documents to be translated into Spanish. Ask your receiving office in Honduras whether the translation must be done by an official translator in Honduras or if a certified U.S. translation is accepted. If you need a certified Spanish translation, <Aff id="official-translations" href="https://officialtranslations.com/partners/apostillesteps" text="Official Translations" /> provides certified translations; see <a href="/translation-apostille/">translation apostille</a> for how translations are apostilled when required.</p>
+
+  <h2>Going the other direction: Honduran documents for the United States</h2>
+  <p>Honduras’s designated competent authority on the HCCH register is the Ministry of Foreign Affairs (Secretaría de Relaciones Exteriores y Cooperación Internacional) at Centro Cívico Gubernamental in Tegucigalpa.<Src href={S.auth} label={d} /> Honduras’s HCCH authority filing lists a fee of Lps. 150.00 per apostille.<Src href={S.auth} label={d} /></p>
+
+  <HelpCTA />
+
+  <p>Related: <a href="/apostille-countries/honduras/">Honduras’s Hague status and apostille office</a>, <a href="/apostille-for-el-salvador/">U.S. documents for El Salvador</a>, <a href="/apostille-for-guatemala/">U.S. documents for Guatemala</a>, <a href="/apostille-for-mexico/">U.S. documents for Mexico</a>, <a href="/translation-apostille/">translation apostille</a>, and <a href="/">Apostille Atlas home</a>.</p>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.auth} target="_blank" rel="noopener">HCCH: Honduras — Competent Authority (Art. 6)</a></li>
+    <li><a href={S.h} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+    <li><a href={S.c} target="_blank" rel="noopener">HCCH: Full text of the Apostille Convention</a></li>
+  </ul>
+  <p class="meta">All sources checked December 31, 2026.</p>
+</Base>

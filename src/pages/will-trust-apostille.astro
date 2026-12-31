@@ -1,0 +1,82 @@
+---
+import Aff from '../components/Aff.astro';
+import Base from '../layouts/Base.astro';
+import Crumbs from '../components/Crumbs.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = "Last will, testament, or living trust apostille: notarized estate documents vs. probate court copies";
+const description = "How to apostille a U.S. last will and testament, probate court record, or living trust for use abroad: when you need a probate-court certified copy versus a notarized estate document, county-clerk rules, and translations. Checked December 31, 2026.";
+const S = {
+  c: "https://www.hcch.net/en/instruments/conventions/full-text/?cid=41",
+  ca: "https://www.sos.ca.gov/notary/apostille-faqs",
+  tx: "https://www.sos.texas.gov/notary-and-apostille/request-an-apostille",
+  co: "https://www.coloradosos.gov/pubs/apostilles/general.html",
+  md: "https://sos.maryland.gov/Certifications/Pages/default.aspx",
+  ny: "https://dos.ny.gov/apostille-or-certificate-authentication",
+  ky: "https://www.sos.ky.gov/bus/apostilles/Pages/default.aspx",
+};
+const d = 'Dec 31, 2026';
+---
+<Base title={title} description={description} updated="2026-12-31">
+  <Crumbs items={[{ name: 'Home', href: '/' }, { name: 'Last will, testament, or living trust apostille' }]} />
+  <h1>{title}</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Which path you use depends on whether the estate document is a court record or a private document. A probated will, letters testamentary, or probate decree must be an official certified copy from the probate court clerk, apostilled by that state. An unprobated living trust, certification of trust, or private estate affidavit must be notarized by a U.S. notary first, then apostilled by the notary’s state.<Src href={S.c} label={d} /></p></div>
+
+  <h2>Two different routes: probate-court copies vs. notarized private documents</h2>
+  <p>Under Article 1 of the Hague Apostille Convention, apostilles cover judicial/court documents and notarial acts, but never an uncertified private photocopy.<Src href={S.c} label={d} /> Foreign banks, land registries, and notaries settling cross-border estates typically ask for one of two categories:</p>
+  <div class="tablewrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Document type</th>
+          <th>Required starting copy</th>
+          <th>Where the apostille comes from</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Probated last will &amp; testament, letters testamentary, letters of administration, or probate decree</td>
+          <td>Certified copy bearing the probate court clerk’s original signature and court seal</td>
+          <td>The Secretary of State (or designated office) in the state where the probate court sits</td>
+        </tr>
+        <tr>
+          <td>Living trust, revocable trust certification, trustee affidavit, or unprobated private estate instrument</td>
+          <td>Original notarized document (or, where state law allows, a properly notarized copy certification) with a complete state notarial block</td>
+          <td>The Secretary of State (or designated office) in the state where the notary is commissioned</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Route 1: Apostilling a probated will or probate court record</h2>
+  <ol>
+    <li><strong>Request a certified copy from the probate court clerk:</strong> Ask the clerk of the probate or surrogate’s court for a certified copy of the admitted will, letters testamentary, or probate order with the clerk’s wet signature and seal—plain docket printouts will be rejected. See our <a href="/court-documents-apostille/">court documents apostille guide</a> for state-by-state clerk rules.</li>
+    <li><strong>Check whether your state needs a clerk-of-court verification first:</strong> Some states require an extra certification of the court clerk’s signature (such as a county-clerk authentication or Certificate of Incumbency) before the state apostille office will issue the apostille; see <a href="/certificate-of-incumbency-apostille/">certificate of incumbency for court clerks</a>.</li>
+    <li><strong>Submit to the state apostille office:</strong> Send the court-certified document to the competent authority in the state where the probate court is located.<Src href={S.ca} label={d} /><Src href={S.tx} label={d} /> Use <a href="/which-apostille-office/">which apostille office do I need?</a> to check the exact office.</li>
+  </ol>
+
+  <h2>Route 2: Apostilling a living trust or notarized private estate document</h2>
+  <ol>
+    <li><strong>Have the document properly notarized:</strong> A living trust, certification of trust, or executor/trustee affidavit must carry a complete notarial certificate (acknowledgment or jurat, notary signature, seal, and commission details) from a notary in the state where you will request the apostille.<Src href={S.ca} label={d} /><Src href={S.co} label={d} /> Be careful with self-proving wills: if the original will was notarized years ago by a notary whose commission has expired or whose signature is no longer on file, check with the state office or foreign counsel whether a new notarized certification or probate-court copy is needed instead.</li>
+    <li><strong>Complete any required county-clerk step:</strong> In states such as New York, Maryland, and Kentucky, notarized documents must be certified by the county clerk before going to the state apostille office.<Src href={S.ny} label={d} /><Src href={S.md} label={d} /><Src href={S.ky} label={d} /></li>
+    <li><strong>Online notarization note:</strong> If you are notarizing a fresh certification of trust or trustee affidavit and your state accepts remote online notarization for apostilles, check <a href="/online-notarization-for-apostille/">online notarization for apostille</a> before booking with <Aff id="notarylive" href="https://notarylive.com#atlasguides" text="NotaryLive" /> or <Aff id="onenotary" href="https://app.onenotary.us/acts/no_account/90d3b880-df41-415a-9361-12f3585e1b35" text="OneNotary" />.</li>
+  </ol>
+
+  <h2>Death certificates and foreign-language translations</h2>
+  <p>Cross-border estate transfers almost always require an apostilled certified death certificate alongside the will or probate papers—see <a href="/death-certificate-apostille/">death certificate apostille</a>. If the foreign bank, notary, or registry requires a translation into the local language, confirm whether it accepts a certified U.S. translation or requires a sworn local translator; for certified translations prepared in the U.S., see <Aff id="official-translations" href="https://officialtranslations.com/partners/apostillesteps" text="Official Translations" /> and our <a href="/translation-apostille/">translation apostille guide</a>.</p>
+
+  <HelpCTA />
+
+  <p>Related: <a href="/court-documents-apostille/">court documents apostille</a>, <a href="/death-certificate-apostille/">death certificate apostille</a>, <a href="/power-of-attorney-apostille/">power of attorney apostille</a>, <a href="/certificate-of-incumbency-apostille/">certificate of incumbency for court clerks</a>, and <a href="/">Apostille Atlas home</a>.</p>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.c} target="_blank" rel="noopener">HCCH: Full text of the Apostille Convention</a></li>
+    <li><a href={S.ca} target="_blank" rel="noopener">California Secretary of State: Apostille FAQs</a></li>
+    <li><a href={S.tx} target="_blank" rel="noopener">Texas Secretary of State: Request an Apostille</a></li>
+    <li><a href={S.co} target="_blank" rel="noopener">Colorado Secretary of State: General Apostille Information</a></li>
+    <li><a href={S.ny} target="_blank" rel="noopener">New York Department of State: Apostille or Certificate of Authentication</a></li>
+    <li><a href={S.md} target="_blank" rel="noopener">Maryland Secretary of State: Certifications and Apostilles</a></li>
+  </ul>
+  <p class="meta">All sources checked December 31, 2026.</p>
+</Base>

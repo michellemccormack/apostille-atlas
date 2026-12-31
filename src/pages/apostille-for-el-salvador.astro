@@ -1,0 +1,49 @@
+---
+import Aff from '../components/Aff.astro';
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = "Apostille for a U.S. document going to El Salvador";
+const description = "How to apostille a U.S. document for El Salvador: Hague Convention status since May 31, 1996, what El Salvador’s Foreign Ministry says about foreign apostilles, exclusions, and the reverse process. Checked December 31, 2026.";
+const S = {
+  rree: "https://rree.gob.sv/autenticas-y-apostillas/",
+  h: "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+  c: "https://www.hcch.net/en/instruments/conventions/full-text/?cid=41",
+  auth: "https://www.hcch.net/en/states/authorities/details3/?aid=365",
+};
+const d = 'Dec 31, 2026';
+---
+<Base title={title} description={description} updated="2026-12-31">
+  <h1>{title}</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Get a Hague apostille in the United States. El Salvador’s Ministry of Foreign Affairs states that when a document is issued in a Hague Convention member country, the applicant obtains an apostille from the competent national authority designated by that country rather than consular legalization.<Src href={S.rree} label={d} /></p></div>
+
+  <h2>Get the apostille in the United States first</h2>
+  <p>The Hague Apostille Convention entered into force for El Salvador on May 31, 1996 (by accession) and has been in force for the United States since October 15, 1981.<Src href={S.h} label={d} /></p>
+  <ol>
+    <li>Start with an eligible public document: a certified state vital record, court document, federal record, or a private document (such as a power of attorney or consent letter) properly notarized by a U.S. notary.<Src href={S.c} label={d} /> If your state accepts remote online notarization for apostilles, you can check options like <Aff id="notarylive" href="https://notarylive.com#atlasguides" text="NotaryLive" /> or <Aff id="onenotary" href="https://app.onenotary.us/acts/no_account/90d3b880-df41-415a-9361-12f3585e1b35" text="OneNotary" />.</li>
+    <li>Request the apostille from the competent U.S. authority where the document was issued or notarized (state Secretary of State for state and notarized documents, or the U.S. Department of State for federal documents).<Src href={S.c} label={d} /> Use <a href="/which-apostille-office/">which apostille office do I need?</a> to check your state’s office.</li>
+    <li>Keep the apostille attached to the document when presenting it in El Salvador. See <a href="/can-you-remove-an-apostille/">can you remove an apostille?</a> before separating staples or certificates.</li>
+  </ol>
+
+  <h2>Documents excluded from the Hague Apostille Convention</h2>
+  <p>El Salvador’s Foreign Ministry highlights Article 1 of the Convention: an apostille does not apply to (1) documents executed by diplomatic or consular agents, or (2) administrative documents dealing directly with commercial or customs operations.<Src href={S.rree} label={d} /> It also notes that legalization certifies only the signature of the issuing official, not the underlying content of the document.<Src href={S.rree} label={d} /></p>
+
+  <h2>Spanish translation for use in El Salvador</h2>
+  <p>Ask the Salvadoran registry, court, or agency receiving your U.S. document whether it requires a Spanish translation and whether the translation must be completed in El Salvador or accompanied by a certified translation from the United States. If you need a certified Spanish translation, <Aff id="official-translations" href="https://officialtranslations.com/partners/apostillesteps" text="Official Translations" /> handles certified translations; see <a href="/translation-apostille/">translation apostille</a> for how translations are apostilled when required.</p>
+
+  <h2>Going the other direction: Salvadoran documents for the United States</h2>
+  <p>El Salvador’s designated competent authority under Article 6 of the Convention is the Ministry of Foreign Affairs (Ministerio de Relaciones Exteriores). The HCCH authority listing records no charge for Salvadoran apostilles.<Src href={S.auth} label={d} /> For non-Hague auténticas handled by the Ministry, its page lists US $5.00 to authenticate a Salvadoran official’s signature and US $20.00 for a foreign diplomatic or consular official accredited in El Salvador.<Src href={S.rree} label={d} /></p>
+
+  <HelpCTA />
+
+  <p>Related: <a href="/apostille-countries/el-salvador/">El Salvador’s Hague status and apostille office</a>, <a href="/apostille-for-guatemala/">U.S. documents for Guatemala</a>, <a href="/apostille-for-honduras/">U.S. documents for Honduras</a>, <a href="/apostille-for-mexico/">U.S. documents for Mexico</a>, <a href="/translation-apostille/">translation apostille</a>, and <a href="/">Apostille Atlas home</a>.</p>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.rree} target="_blank" rel="noopener">Ministerio de Relaciones Exteriores de El Salvador: Auténticas y Apostillas</a></li>
+    <li><a href={S.auth} target="_blank" rel="noopener">HCCH: El Salvador — Competent Authority (Art. 6)</a></li>
+    <li><a href={S.h} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+    <li><a href={S.c} target="_blank" rel="noopener">HCCH: Full text of the Apostille Convention</a></li>
+  </ul>
+  <p class="meta">All sources checked December 31, 2026.</p>
+</Base>

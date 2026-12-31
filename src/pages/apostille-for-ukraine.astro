@@ -1,0 +1,46 @@
+---
+import Aff from '../components/Aff.astro';
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = "Apostille for a U.S. document going to Ukraine";
+const description = "How to apostille a U.S. document for Ukraine: Hague Convention status since December 22, 2003, U.S. issuing offices, Ukrainian translation guidance, and Ukraine’s MFA apostille fees for the reverse trip. Checked December 31, 2026.";
+const S = {
+  uaEmb: "https://usa.mfa.gov.ua/konsulski-pitannya/zasvidchennya-dokumentiv",
+  auth: "https://www.hcch.net/en/states/authorities/details3/?aid=351",
+  h: "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+  c: "https://www.hcch.net/en/instruments/conventions/full-text/?cid=41",
+};
+const d = 'Dec 31, 2026';
+---
+<Base title={title} description={description} updated="2026-12-31">
+  <h1>{title}</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Get a Hague apostille in the United States. The Embassy of Ukraine in the United States confirms that public documents issued in Hague Convention member states are certified with an apostille rather than consular legalization.<Src href={S.uaEmb} label={d} /></p></div>
+
+  <h2>How to apostille a U.S. document for Ukraine</h2>
+  <p>The Hague Apostille Convention entered into force for Ukraine on December 22, 2003 (by accession) and has been in force for the United States since October 15, 1981.<Src href={S.h} label={d} /></p>
+  <ol>
+    <li><strong>Prepare an eligible U.S. public document:</strong> Obtain an official certified copy for state vital records or court orders, or have a private document (such as a power of attorney, affidavit, or consent letter) notarized by a U.S. notary.<Src href={S.c} label={d} /> Where your state permits remote online notarization for apostilles, you can compare <Aff id="notarylive" href="https://notarylive.com#atlasguides" text="NotaryLive" /> and <Aff id="onenotary" href="https://app.onenotary.us/acts/no_account/90d3b880-df41-415a-9361-12f3585e1b35" text="OneNotary" />.</li>
+    <li><strong>Get the apostille from the competent U.S. authority:</strong> State and notarized documents are apostilled by that state’s Secretary of State (or designated state office); federal records (such as FBI background checks) are apostilled by the U.S. Department of State.<Src href={S.c} label={d} /> Use <a href="/which-apostille-office/">which apostille office do I need?</a> to confirm the right office.</li>
+    <li><strong>Keep the apostille attached:</strong> Submit the original document with the apostille certificate intact. See <a href="/can-you-remove-an-apostille/">can you remove an apostille?</a> before removing staples.</li>
+  </ol>
+
+  <h2>Ukrainian translation considerations</h2>
+  <p>Ukrainian authorities generally require English-language documents to be accompanied by a Ukrainian translation (often notarized in Ukraine or certified to the receiving agency’s specifications). Confirm with the receiving Ukrainian authority whether the translation should be done after the U.S. apostille is attached. If you need a certified translation prepared in the U.S., <Aff id="official-translations" href="https://officialtranslations.com/partners/apostillesteps" text="Official Translations" /> offers certified document translations; see <a href="/translation-apostille/">translation apostille</a> for details.</p>
+
+  <h2>Going the other direction: Ukrainian documents for the United States</h2>
+  <p>Ukraine designates multiple competent authorities depending on the document type (including the Ministry of Foreign Affairs, Ministry of Justice, Ministry of Education and Science, and other agencies listed on the HCCH register).<Src href={S.auth} label={d} /> For documents handled by the Ministry of Foreign Affairs Directorate General for Consular Service in Kyiv, Ukraine’s HCCH filing lists published fees of 150 UAH (normal procedure, 5 working days or more) and 350 UAH (urgent, up to 5 working days) for individuals, and 450 UAH (normal) / 900 UAH (urgent) for legal entities.<Src href={S.auth} label={d} /></p>
+
+  <HelpCTA />
+
+  <p>Related: <a href="/apostille-countries/ukraine/">Ukraine’s Hague status and apostille office</a>, <a href="/apostille-for-poland/">U.S. documents for Poland</a>, <a href="/apostille-for-romania/">U.S. documents for Romania</a>, <a href="/apostille-for-slovakia/">U.S. documents for Slovakia</a>, <a href="/translation-apostille/">translation apostille</a>, and <a href="/">Apostille Atlas home</a>.</p>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.uaEmb} target="_blank" rel="noopener">Embassy of Ukraine in the United States: Certification of Documents (Legalization and Apostille)</a></li>
+    <li><a href={S.auth} target="_blank" rel="noopener">HCCH: Ukraine — Competent Authorities (Art. 6)</a></li>
+    <li><a href={S.h} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+    <li><a href={S.c} target="_blank" rel="noopener">HCCH: Full text of the Apostille Convention</a></li>
+  </ul>
+  <p class="meta">All sources checked December 31, 2026.</p>
+</Base>

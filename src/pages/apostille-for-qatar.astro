@@ -1,0 +1,49 @@
+---
+import Aff from '../components/Aff.astro';
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = "Authentication and embassy legalization for a U.S. document going to Qatar";
+const description = "Qatar is not a Hague Apostille Convention member. Follow the 5-step U.S. authentication and Embassy of Qatar legalization chain, plus how Qatari documents are authenticated for the U.S. Checked December 31, 2026.";
+const S = {
+  usEmb: "https://qa.usembassy.gov/document-authentications/",
+  qaEmb: "https://washington.embassy.qa/en/services/consular-services",
+  h: "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+};
+const d = 'Dec 31, 2026';
+---
+<Base title={title} description={description} updated="2026-12-31">
+  <h1>{title}</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Do not request a Hague apostille for Qatar. Qatar is not a contracting party to the 1961 Hague Apostille Convention.<Src href={S.h} label={d} /> U.S. documents going to Qatar must go through full chain authentication: state authentication (or federal authentication for federal records), the U.S. Department of State Office of Authentications, legalization by the Embassy of Qatar in Washington, D.C., and final attestation by Qatar’s Ministry of Foreign Affairs.<Src href={S.usEmb} label={d} /></p></div>
+
+  <h2>Why a Hague apostille will not work for Qatar</h2>
+  <p>Because Qatar does not appear on the HCCH Hague Apostille Convention status table, a state-issued apostille certificate alone will not be accepted by Qatari authorities.<Src href={S.h} label={d} /> Instead, ask your U.S. Secretary of State office for a <strong>Certificate of Authentication</strong> (the non-Hague certificate) rather than an apostille. See <a href="/non-hague-embassy-legalization/">non-Hague embassy legalization</a> for how authentication differs from an apostille.</p>
+
+  <h2>5-step legalization chain for a U.S. document going to Qatar</h2>
+  <p>The U.S. Embassy in Doha states that it cannot authenticate U.S. documents in Qatar and outlines the following chain for U.S.-issued documents:<Src href={S.usEmb} label={d} /></p>
+  <ol>
+    <li><strong>Local certification or notarization:</strong> Start with an official certified copy from the issuing authority (city, town, county, or state). For U.S. academic degrees and credentials, the U.S. Embassy in Qatar notes that the school registrar should execute an affidavit attesting to the document’s validity before a notary public at the registrar’s office or university.<Src href={S.usEmb} label={d} /> If your document requires notarization and your state permits remote online notarization, check your state office’s rules before booking with <Aff id="notarylive" href="https://notarylive.com#atlasguides" text="NotaryLive" /> or <Aff id="onenotary" href="https://app.onenotary.us/acts/no_account/90d3b880-df41-415a-9361-12f3585e1b35" text="OneNotary" />.</li>
+    <li><strong>State Secretary of State authentication:</strong> Send the document to the Secretary of State in the U.S. state where it was issued (or notarized) for state-level authentication—specifying Qatar as the destination so the office issues an authentication certificate rather than a Hague apostille.<Src href={S.usEmb} label={d} /> Use <a href="/which-apostille-office/">which apostille office do I need?</a> to locate the right state office.</li>
+    <li><strong>U.S. Department of State Office of Authentications:</strong> After state authentication (or directly for federal documents like FBI background checks), submit the document to the U.S. Department of State’s Office of Authentications in Washington, D.C.<Src href={S.usEmb} label={d} /></li>
+    <li><strong>Embassy of Qatar in Washington, D.C.:</strong> Forward the U.S. Department of State–authenticated document to the Embassy of Qatar in Washington, D.C. for consular legalization.<Src href={S.usEmb} label={d} /> Check the <a href={S.qaEmb} target="_blank" rel="noopener">Embassy of Qatar consular services page</a> for current submission instructions and fees before mailing.<Src href={S.qaEmb} label={d} /></li>
+    <li><strong>Qatar Ministry of Foreign Affairs (MOFA):</strong> Once the document arrives in Qatar, present it to the Consular Affairs Section of Qatar’s Ministry of Foreign Affairs so MOFA can authenticate the Embassy of Qatar’s seal and signature.<Src href={S.usEmb} label={d} /></li>
+  </ol>
+
+  <h2>Arabic translation considerations</h2>
+  <p>Confirm with your Qatari employer, university, or government ministry whether an Arabic translation is required and whether it should be completed before or after legalization. If you need a certified translation, <Aff id="official-translations" href="https://officialtranslations.com/partners/apostillesteps" text="Official Translations" /> provides certified document translations; see our <a href="/translation-apostille/">translation apostille guide</a> for how translations are handled alongside authenticated originals.</p>
+
+  <h2>Going the other direction: Qatari documents for the United States</h2>
+  <p>The U.S. Embassy in Qatar authenticates Qatari documents only after Qatar’s Ministry of Foreign Affairs Consular Affairs Department has authenticated them first—the Embassy will not authenticate a document if the chain is broken.<Src href={S.usEmb} label={d} /> Its published fee is $50 per seal required, with online payment required effective January 1, 2026, and an appointment plus passport and government-issued photo ID matching the signature line.<Src href={S.usEmb} label={d} /></p>
+
+  <HelpCTA federal={true} />
+
+  <p>Related: <a href="/non-hague-embassy-legalization/">non-Hague embassy legalization</a>, <a href="/apostille-for-uae/">U.S. documents for the UAE</a>, <a href="/diploma-transcript-apostille/">diploma and transcript apostille</a>, <a href="/which-apostille-office/">which apostille office do I need?</a>, and <a href="/">Apostille Atlas home</a>.</p>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.usEmb} target="_blank" rel="noopener">U.S. Embassy in Qatar: Document Authentications</a></li>
+    <li><a href={S.qaEmb} target="_blank" rel="noopener">Embassy of the State of Qatar in Washington, D.C.: Consular Services</a></li>
+    <li><a href={S.h} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+  </ul>
+  <p class="meta">All sources checked December 31, 2026.</p>
+</Base>

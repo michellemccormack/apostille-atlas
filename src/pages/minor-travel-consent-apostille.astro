@@ -1,0 +1,57 @@
+---
+import Aff from '../components/Aff.astro';
+import Base from '../layouts/Base.astro';
+import Crumbs from '../components/Crumbs.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = "Consent to travel with a minor apostille: notarize first, then apostille";
+const description = "How to apostille a U.S. parental travel consent letter for international travel with a minor: notarizing the parent’s signature, county-clerk steps, online notarization caveats, and Spanish or foreign translations. Checked December 31, 2026.";
+const S = {
+  cbp: "https://help.cbp.gov/s/article/Article-1375",
+  c: "https://www.hcch.net/en/instruments/conventions/full-text/?cid=41",
+  ca: "https://www.sos.ca.gov/notary/apostille-faqs",
+  tx: "https://www.sos.texas.gov/notary-and-apostille/request-an-apostille",
+  co: "https://www.coloradosos.gov/pubs/apostilles/general.html",
+  md: "https://sos.maryland.gov/Certifications/Pages/default.aspx",
+  ky: "https://www.sos.ky.gov/bus/apostilles/Pages/default.aspx",
+  ny: "https://dos.ny.gov/apostille-or-certificate-authentication",
+};
+const d = 'Dec 31, 2026';
+---
+<Base title={title} description={description} updated="2026-12-31">
+  <Crumbs items={[{ name: 'Home', href: '/' }, { name: 'Consent to travel with a minor apostille' }]} />
+  <h1>{title}</h1>
+  <div class="answer"><p><strong>Short answer:</strong> A parental consent letter for a minor traveling abroad is a private document, so a U.S. Secretary of State cannot apostille it until a U.S. notary public notarizes the signing parent’s signature first. Once notarized, send the original notarized letter to the apostille office in the state where that notary is commissioned.<Src href={S.c} label={d} /></p></div>
+
+  <h2>When a minor travel consent letter needs an apostille</h2>
+  <p>U.S. Customs and Border Protection notes that certain destination countries require children arriving in or departing from that country without both parents or a legal guardian to carry a letter of consent—in some cases notarized—and advises checking with the destination country’s embassy or consulate before travel.<Src href={S.cbp} label={d} /> Some destination countries (especially in Latin America and Europe) go one step further and ask for a Hague apostille on the notarized consent letter so border or immigration officers can verify the U.S. notary’s authority.</p>
+
+  <h2>Step-by-step: notarizing and apostilling a parental travel consent letter</h2>
+  <ol>
+    <li><strong>Confirm the destination country’s requirements:</strong> Check whether the destination is a Hague Apostille Convention member (see <a href="/apostille-countries/">apostille by country</a>) or a non-Hague country requiring <a href="/non-hague-embassy-legalization/">embassy legalization</a>, and confirm whether the letter must list passport numbers, flight dates, and the accompanying adult’s full name.</li>
+    <li><strong>Sign in front of a U.S. notary public:</strong> Do not sign the consent letter ahead of time. Sign it before a notary commissioned in the state whose Secretary of State will issue the apostille, and make sure the notary completes a full state-compliant notarial certificate (acknowledgment or jurat, signature, seal, and commission expiration date). State offices reject incomplete notarial blocks.<Src href={S.ca} label={d} /><Src href={S.tx} label={d} /></li>
+    <li><strong>Check for a county-clerk step:</strong> A few states require the notary’s signature to be authenticated by the county clerk before the state apostille office will process it—for example, New York, Maryland, and Kentucky.<Src href={S.ny} label={d} /><Src href={S.md} label={d} /><Src href={S.ky} label={d} /> Most states (including California, Texas, and Colorado) accept notarized documents directly.<Src href={S.ca} label={d} /><Src href={S.tx} label={d} /><Src href={S.co} label={d} /></li>
+    <li><strong>Submit to that state’s apostille office:</strong> Send the original notarized letter to the competent authority for the state where the notary is commissioned—not necessarily the state where the child was born. Use <a href="/which-apostille-office/">which apostille office do I need?</a> to find the exact office and fee.</li>
+  </ol>
+
+  <h2>Can you use an online notary (RON) for a minor travel consent letter?</h2>
+  <p>Some U.S. states accept remote online notarizations for apostilles, while others still require a wet-ink notarization, and some foreign border authorities expect a paper original with a wet-ink stamp. Check our <a href="/online-notarization-for-apostille/">online notarization for apostille guide</a> and confirm with the destination country before booking. If online notarization fits your state and destination, two services we work with are <Aff id="notarylive" href="https://notarylive.com#atlasguides" text="NotaryLive" /> and <Aff id="onenotary" href="https://app.onenotary.us/acts/no_account/90d3b880-df41-415a-9361-12f3585e1b35" text="OneNotary" />.</p>
+
+  <h2>Translations and accompanying birth certificates</h2>
+  <p>If the destination country requires the consent letter in Spanish or another language, either draft a bilingual letter before notarization (making sure the notary’s own certificate stays in English as required by state law) or attach a certified translation. <Aff id="official-translations" href="https://officialtranslations.com/partners/apostillesteps" text="Official Translations" /> provides certified translations; see <a href="/translation-apostille/">translation apostille</a> for how translations are apostilled. If the destination also asks for an apostilled copy of the child’s birth certificate, remember that the birth certificate must be apostilled in the state that issued it—see <a href="/birth-certificate-apostille/">birth certificate apostille</a>.</p>
+
+  <HelpCTA />
+
+  <p>Related: <a href="/power-of-attorney-apostille/">power of attorney apostille</a>, <a href="/birth-certificate-apostille/">birth certificate apostille</a>, <a href="/online-notarization-for-apostille/">online notarization for apostille</a>, <a href="/expedited-apostille/">expedited apostille options</a>, and <a href="/">Apostille Atlas home</a>.</p>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.cbp} target="_blank" rel="noopener">U.S. Customs and Border Protection: Children traveling to another country without their parents</a></li>
+    <li><a href={S.c} target="_blank" rel="noopener">HCCH: Full text of the Apostille Convention</a></li>
+    <li><a href={S.ca} target="_blank" rel="noopener">California Secretary of State: Apostille FAQs</a></li>
+    <li><a href={S.tx} target="_blank" rel="noopener">Texas Secretary of State: Request an Apostille</a></li>
+    <li><a href={S.ny} target="_blank" rel="noopener">New York Department of State: Apostille or Certificate of Authentication</a></li>
+    <li><a href={S.md} target="_blank" rel="noopener">Maryland Secretary of State: Certifications and Apostilles</a></li>
+  </ul>
+  <p class="meta">All sources checked December 31, 2026.</p>
+</Base>

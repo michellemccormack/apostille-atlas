@@ -1,0 +1,46 @@
+---
+import Aff from '../components/Aff.astro';
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = "Apostille for a U.S. document going to Guatemala";
+const description = "How to apostille a U.S. document for Guatemala: Hague Convention status since September 18, 2017, U.S. issuing offices, Spanish translation tips, and Guatemala’s MINEX apostille office and e-Register. Checked December 31, 2026.";
+const S = {
+  auth: "https://www.hcch.net/en/states/authorities/details3/?aid=1074",
+  ereg: "https://apostilla.minex.gob.gt/public/consultar/apostilla",
+  h: "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+  c: "https://www.hcch.net/en/instruments/conventions/full-text/?cid=41",
+};
+const d = 'Dec 31, 2026';
+---
+<Base title={title} description={description} updated="2026-12-31">
+  <h1>{title}</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Get a Hague apostille in the United States. Guatemala acceded to the Hague Apostille Convention effective September 18, 2017, so a U.S. apostille replaces Guatemalan embassy or consular legalization for public documents covered by the Convention.<Src href={S.h} label={d} /></p></div>
+
+  <h2>How to apostille a U.S. document for Guatemala</h2>
+  <p>Both Guatemala (in force since September 18, 2017) and the United States (in force since October 15, 1981) are contracting parties to the 1961 Hague Apostille Convention.<Src href={S.h} label={d} /></p>
+  <ol>
+    <li><strong>Obtain the right underlying document:</strong> Vital records (birth, marriage, death certificates) and court records must be official certified copies. Private documents—such as powers of attorney, affidavits, or travel consent letters—must be notarized first by a U.S. notary.<Src href={S.c} label={d} /> If your state allows remote online notarization for apostilles, check your state rules before using <Aff id="notarylive" href="https://notarylive.com#atlasguides" text="NotaryLive" /> or <Aff id="onenotary" href="https://app.onenotary.us/acts/no_account/90d3b880-df41-415a-9361-12f3585e1b35" text="OneNotary" />.</li>
+    <li><strong>Request the apostille from the competent U.S. authority:</strong> State-issued and notarized documents go to the Secretary of State (or equivalent office) in that state; federal documents go to the U.S. Department of State.<Src href={S.c} label={d} /> Use <a href="/which-apostille-office/">which apostille office do I need?</a> to confirm the exact office and any county-clerk step.</li>
+    <li><strong>Submit the apostilled document in Guatemala:</strong> Under the Convention, no further diplomatic or consular legalization by a Guatemalan consulate in the U.S. is required.<Src href={S.c} label={d} /> Do not detach the apostille certificate; see <a href="/can-you-remove-an-apostille/">can you remove an apostille?</a>.</li>
+  </ol>
+
+  <h2>Spanish translations for Guatemalan agencies</h2>
+  <p>Guatemalan agencies, registries, and courts generally require foreign-language documents to be translated into Spanish. Check with the receiving authority in Guatemala whether it requires a sworn translator (<em>traductor jurado</em>) in Guatemala or accepts a certified translation prepared in the United States. If a U.S. certified translation fits your case, <Aff id="official-translations" href="https://officialtranslations.com/partners/apostillesteps" text="Official Translations" /> provides certified Spanish translations; see our <a href="/translation-apostille/">translation apostille guide</a>.</p>
+
+  <h2>Going the other direction: Guatemalan documents for the United States</h2>
+  <p>Guatemala’s designated competent authority on the HCCH register is the Ministry of Foreign Affairs (MINEX), Department of Authentication of the Directorate of Legal Affairs, located at 2nd Avenue 4-17, Zone 10, Guatemala City.<Src href={S.auth} label={d} /> According to Guatemala’s HCCH filing, the apostille itself is free of charge, with only a Q.10.00 fiscal stamp tax required, and Guatemalan apostilles can be verified online through the <a href={S.ereg} target="_blank" rel="noopener">MINEX apostille e-Register</a>.<Src href={S.auth} label={d} /></p>
+
+  <HelpCTA />
+
+  <p>Related: <a href="/apostille-countries/guatemala/">Guatemala’s Hague status and apostille office</a>, <a href="/apostille-for-el-salvador/">U.S. documents for El Salvador</a>, <a href="/apostille-for-honduras/">U.S. documents for Honduras</a>, <a href="/apostille-for-mexico/">U.S. documents for Mexico</a>, <a href="/translation-apostille/">translation apostille</a>, and <a href="/">Apostille Atlas home</a>.</p>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.auth} target="_blank" rel="noopener">HCCH: Guatemala — Competent Authority (Art. 6)</a></li>
+    <li><a href={S.ereg} target="_blank" rel="noopener">MINEX Guatemala: Apostille Verification Portal (e-Register)</a></li>
+    <li><a href={S.h} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+    <li><a href={S.c} target="_blank" rel="noopener">HCCH: Full text of the Apostille Convention</a></li>
+  </ul>
+  <p class="meta">All sources checked December 31, 2026.</p>
+</Base>

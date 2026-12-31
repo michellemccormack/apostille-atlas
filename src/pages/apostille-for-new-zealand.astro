@@ -1,0 +1,44 @@
+---
+import Aff from '../components/Aff.astro';
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = "Apostille for a U.S. document going to New Zealand";
+const description = "How to apostille a U.S. document for New Zealand: Hague Convention status since November 22, 2001, when New Zealand courts and agencies ask for an apostille, and New Zealand’s Authentication Unit fees for the reverse trip. Checked December 31, 2026.";
+const S = {
+  moj: "https://www.justice.govt.nz/courts/going-to-court/pre/get-a-document-witnessed-certified-or-authenticated/",
+  auth: "https://www.hcch.net/en/states/authorities/details3/?aid=336",
+  ereg: "https://www.dia.govt.nz/web/apostille.nsf/verify?openForm",
+  h: "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+  c: "https://www.hcch.net/en/instruments/conventions/full-text/?cid=41",
+};
+const d = 'Dec 31, 2026';
+---
+<Base title={title} description={description} updated="2026-12-31">
+  <h1>{title}</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Get a Hague apostille in the United States when a New Zealand court, registry, or agency requests an apostilled or authenticated U.S. document. Both New Zealand (in force since November 22, 2001) and the United States (since October 15, 1981) are parties to the Hague Apostille Convention, so no New Zealand embassy or consular legalization is required.<Src href={S.h} label={d} /></p></div>
+
+  <h2>How to apostille a U.S. document for New Zealand</h2>
+  <p>New Zealand’s Ministry of Justice notes that courts and agencies may require witnessed, certified, authenticated, or apostille-certified documents depending on the filing.<Src href={S.moj} label={d} /> When a New Zealand recipient asks for a U.S. apostille:</p>
+  <ol>
+    <li><strong>Start with a certified or notarized U.S. document:</strong> Vital records and court orders must be official certified copies from the issuing U.S. office; private documents such as affidavits, statutory declarations, or powers of attorney must be notarized by a U.S. notary.<Src href={S.c} label={d} /> If your state accepts remote online notarization for apostilles, check state rules before booking with <Aff id="notarylive" href="https://notarylive.com#atlasguides" text="NotaryLive" /> or <Aff id="onenotary" href="https://app.onenotary.us/acts/no_account/90d3b880-df41-415a-9361-12f3585e1b35" text="OneNotary" />.</li>
+    <li><strong>Request the apostille from the competent U.S. authority:</strong> Send state-issued and notarized documents to that state’s Secretary of State (or designated office), and federal documents (such as FBI background checks) to the U.S. Department of State.<Src href={S.c} label={d} /> Use <a href="/which-apostille-office/">which apostille office do I need?</a> to check the right office.</li>
+    <li><strong>Submit with the apostille attached:</strong> Because English is an official language of New Zealand, U.S. English-language documents do not normally need translation unless a supporting record is in another language. Do not remove the apostille certificate; see <a href="/can-you-remove-an-apostille/">can you remove an apostille?</a>.</li>
+  </ol>
+
+  <h2>Going the other direction: New Zealand documents for the United States</h2>
+  <p>New Zealand’s competent authority under Article 6 of the Convention is the Authentication Unit (Department of Internal Affairs) in Wellington.<Src href={S.auth} label={d} /> New Zealand’s HCCH filing lists a fee of NZ$32 for the initial apostille and NZ$15 for each subsequent apostille received in the same request, and New Zealand apostilles can be verified online through the <a href={S.ereg} target="_blank" rel="noopener">DIA Apostille Verification Register</a>.<Src href={S.auth} label={d} /></p>
+
+  <HelpCTA />
+
+  <p>Related: <a href="/apostille-countries/new-zealand/">New Zealand’s Hague status and apostille office</a>, <a href="/apostille-for-australia/">U.S. documents for Australia</a>, <a href="/apostille-for-united-kingdom/">U.S. documents for the United Kingdom</a>, <a href="/apostille-for-canada/">U.S. documents for Canada</a>, <a href="/which-apostille-office/">which apostille office do I need?</a>, and <a href="/">Apostille Atlas home</a>.</p>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.moj} target="_blank" rel="noopener">New Zealand Ministry of Justice: Get a document witnessed, certified or authenticated</a></li>
+    <li><a href={S.auth} target="_blank" rel="noopener">HCCH: New Zealand — Competent Authority (Art. 6)</a></li>
+    <li><a href={S.ereg} target="_blank" rel="noopener">New Zealand Department of Internal Affairs: Apostille e-Register Verification</a></li>
+    <li><a href={S.h} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+  </ul>
+  <p class="meta">All sources checked December 31, 2026.</p>
+</Base>
