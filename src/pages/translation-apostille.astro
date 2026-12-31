@@ -1,4 +1,5 @@
 ---
+import Aff from '../components/Aff.astro';
 import Base from '../layouts/Base.astro';
 import Src from '../components/Src.astro';
 import Crumbs from '../components/Crumbs.astro';
@@ -33,6 +34,8 @@ const schema = [
     <li><strong>The country abroad wants a translation into its language.</strong> The translation is a new document. To carry an apostille it needs a signature the state can certify, which in practice means the translator’s statement notarized by a notary in that state. Georgia, for instance, lists translations among the notarized documents it apostilles, and Texas lists translations among the documents a Texas notary can notarize.<Src href={GA} /> <Src href={TX} /> Ask the receiving office whether it wants the apostille on the original, on the translation, or on both.</li>
     <li><strong>Your document is not in English and you are sending it to a U.S. state office.</strong> Several offices won’t process it without an English translation; others don’t care what language the document is in, as long as the notarization is readable. See the table.</li>
   </ul>
+
+  <p>If you need a certified translation, <Aff id="official-translations" href="https://officialtranslations.com/partners/apostillesteps" text="Official Translations" /> provides online translations into more than 100 languages and offers optional notarization and apostille services. Confirm the receiving office’s translation requirements, including which state the notary must be in, before ordering. Orders through this link or with code <code>APOSTILLESTEPS</code> get 10% off, excluding shipping. We may earn a commission; see our <a href="/affiliate-disclosure/">affiliate disclosure</a>.</p>
 
   <h2>What each state says</h2>
   <div class="tablewrap">

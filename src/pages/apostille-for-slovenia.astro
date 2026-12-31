@@ -1,4 +1,5 @@
 ---
+import Aff from '../components/Aff.astro';
 import Base from '../layouts/Base.astro';
 import HelpCTA from '../components/HelpCTA.astro';
 import Src from '../components/Src.astro';
@@ -38,6 +39,8 @@ const schema = [
 
   <h2>Consular authentication of translations and photocopies</h2>
   <p>The Consulate General of Slovenia in Cleveland states that it does not provide translation services—it only checks and authenticates translations provided by the applicant.<Src href={S.clev} /> Authentication of photocopies or translations can be completed by mail by sending the request form, the original document, the photocopy or translation, a prepaid express courier envelope (such as USPS or UPS), and the consular fee of <strong>16 USD per document</strong>.<Src href={S.clev} /></p>
+
+  <p>If you want to order a Slovenian translation, <Aff id="official-translations" href="https://officialtranslations.com/partners/apostillesteps" text="Official Translations" /> provides online certified translations and offers optional notarization and apostille services. Before ordering, confirm that your recipient accepts a translation from this provider and check which certifications it requires. Orders through this link or with code <code>APOSTILLESTEPS</code> get 10% off, excluding shipping. We may earn a commission; see our <a href="/affiliate-disclosure/">affiliate disclosure</a>.</p>
 
   <h2>Hague Apostille Convention dates</h2>
   <div class="table-wrap">

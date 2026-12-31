@@ -1,4 +1,5 @@
 ---
+import Aff from '../components/Aff.astro';
 import Base from '../layouts/Base.astro';
 import HelpCTA from '../components/HelpCTA.astro';
 import Src from '../components/Src.astro';
@@ -36,6 +37,8 @@ const schema = [
     <li><strong>Translator authorized by the Romanian Ministry of Justice:</strong> The translation is legalized either by a notary in Romania where the translator has registered a signature specimen, or by the Romanian diplomatic mission in the U.S. where that translator has a signature specimen on file. No U.S. notarization or second U.S. apostille is needed for translations done by a mission-registered Romanian Ministry of Justice translator.<Src href={S.translations} /></li>
     <li><strong>U.S. specialized translation company:</strong> A translation produced by a U.S. translation firm must itself be notarized and legalized with a Hague apostille.<Src href={S.translations} /></li>
   </ul>
+
+  <p>If you want to order a Romanian translation, <Aff id="official-translations" href="https://officialtranslations.com/partners/apostillesteps" text="Official Translations" /> provides online certified translations and offers optional notarization and apostille services. Before ordering, confirm that your recipient accepts a translation from this provider and check which certifications it requires. Orders through this link or with code <code>APOSTILLESTEPS</code> get 10% off, excluding shipping. We may earn a commission; see our <a href="/affiliate-disclosure/">affiliate disclosure</a>.</p>
 
   <h2>Civil status transcription (birth, marriage, and death certificates)</h2>
   <p>The Consulate General of Romania in New York states that foreign civil status records of Romanian citizens must be transcribed into Romanian civil status registers within <strong>6 months</strong> of returning to Romania or receiving the foreign certificate or extract.<Src href={S.nyCivil} /></p>

@@ -1,4 +1,5 @@
 ---
+import Aff from '../components/Aff.astro';
 import Base from '../layouts/Base.astro';
 import HelpCTA from '../components/HelpCTA.astro';
 import Src from '../components/Src.astro';
@@ -30,6 +31,8 @@ const schema = [
     <li><strong>Check the translation.</strong> The FPS says documents written in a foreign language and intended for use in Belgium must be translated into one of Belgium’s national languages.<Src href={S.beg} /> See <a href="/translation-apostille/">translations and apostilles</a>.</li>
     <li><strong>Present the apostilled document in Belgium.</strong></li>
   </ol>
+
+  <p>If you want to order a translation for use in Belgium, <Aff id="official-translations" href="https://officialtranslations.com/partners/apostillesteps" text="Official Translations" /> provides online certified translations and offers optional notarization and apostille services. Before ordering, confirm that your recipient accepts a translation from this provider and check which certifications it requires. Orders through this link or with code <code>APOSTILLESTEPS</code> get 10% off, excluding shipping. We may earn a commission; see our <a href="/affiliate-disclosure/">affiliate disclosure</a>.</p>
 
   <h2>Legalisation at a Belgian consulate: when it applies</h2>
   <p>The FPS describes a second step for a foreign document that has already been legalised by the country that issued it: that document must also be legalised by Belgium’s competent consular post for that country. A foreign document legalised by a Belgian consular post with a sticker bearing a control number of at least 12 figures is immediately valid and can be used right away in Belgium.<Src href={S.bef} /> It then contrasts this with Apostille Convention countries, where the competent foreign authority applies the apostille stamp and the document can be used right away in Belgium.<Src href={S.bef} /> The United States is party to the Convention.<Src href={S.status} /></p>

@@ -1,4 +1,5 @@
 ---
+import Aff from '../components/Aff.astro';
 import Base from '../layouts/Base.astro';
 import HelpCTA from '../components/HelpCTA.astro';
 import Src from '../components/Src.astro';
@@ -38,6 +39,8 @@ const schema = [
     <li>a sworn translator authorized to make such translations in the member states of the European Union or the European Economic Area.<Src href={S.mar} /></li>
   </ul>
   <p>The site adds that the translation obligation applies to marriage certificates, but there is <strong>no obligation to translate the apostille clause</strong>.<Src href={S.mar} /> See <a href="/translation-apostille/">translations and apostilles</a>.</p>
+
+  <p>If you want to order a Polish translation, <Aff id="official-translations" href="https://officialtranslations.com/partners/apostillesteps" text="Official Translations" /> provides online certified translations and offers optional notarization and apostille services. Before ordering, confirm that your recipient accepts a translation from this provider and check which certifications it requires. Orders through this link or with code <code>APOSTILLESTEPS</code> get 10% off, excluding shipping. We may earn a commission; see our <a href="/affiliate-disclosure/">affiliate disclosure</a>.</p>
 
   <h2>Documents from other EU countries</h2>
   <p>The embassy site notes that since February 16, 2019, Regulation (EU) 2016/1191 makes attaching an apostille to certain kinds of documents unnecessary, and that authorities of EU member states cannot require an apostille when the document presented was issued in another EU member state and is covered by the regulation. The listed documents relate to birth, life, death, name, marriage, divorce, parentage, adoption, residence, citizenship and criminal record.<Src href={S.pl} /> This EU simplification does not apply to documents issued in the United States.</p>

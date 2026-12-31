@@ -1,4 +1,5 @@
 ---
+import Aff from '../components/Aff.astro';
 import Base from '../layouts/Base.astro';
 import HelpCTA from '../components/HelpCTA.astro';
 import Src from '../components/Src.astro';
@@ -46,6 +47,8 @@ const schema = [
     <li><strong>Citizenship verification and vital records:</strong> Verification of Hungarian citizenship is free of charge and must be submitted in person (mailed applications are returned). Only full (“long-form”) U.S. birth and marriage certificates are accepted.<Src href={S.cit} /></li>
     <li><strong>Divorce registration:</strong> Must be submitted in person with the final U.S. court divorce decree (specifying the exact effective date) and a Hungarian translation, which may be prepared by a U.S.-based translator or the applicant and authenticated by the consulate for an extra fee.<Src href={S.divorce} /><Src href={S.cit} /></li>
   </ul>
+
+  <p>If you want to order a Hungarian translation, <Aff id="official-translations" href="https://officialtranslations.com/partners/apostillesteps" text="Official Translations" /> provides online certified translations and offers optional notarization and apostille services. Before ordering, confirm that your recipient accepts a translation from this provider and check which certifications it requires. Orders through this link or with code <code>APOSTILLESTEPS</code> get 10% off, excluding shipping. We may earn a commission; see our <a href="/affiliate-disclosure/">affiliate disclosure</a>.</p>
 
   <h2>Hague Apostille Convention dates</h2>
   <div class="table-wrap">
