@@ -1,0 +1,60 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = "Apostille for a U.S. document going to Malta";
+const description = "Use U.S. documents with Identità in Malta: original records, who must issue a certified copy, and which translations need their own apostille. Checked December 30, 2026.";
+const S = {
+  pol: "https://identita.gov.mt/public-registry-sec-page-policy-for-the-recognition-of-foreign-public-documents/",
+  exp: "https://identita.gov.mt/expatriates-unit-main-page/noneu-nationals/useful-information/format-of-foreign-documents/documents-issued-outside-malta/",
+  tr: "https://identita.gov.mt/expatriates-unit-main-page/noneu-nationals/useful-information/format-of-foreign-documents/format-of-foreign-documents-translated-documents/",
+  mfa: "https://foreign.gov.mt/service/legalisation-of-documents/",
+  h: "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+  c: "https://www.hcch.net/en/instruments/conventions/full-text/?cid=41",
+};
+const d = 'Dec 30, 2026';
+---
+<Base title={title} description={description} updated="2026-12-30">
+  <h1>{title}</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Submit an original or a certified true copy with a U.S. apostille. Identità, Malta’s identity and public registry agency, requires public documents issued by non-EU authorities, and certified copies of them, to be apostilled or fully legalized.<Src href={S.pol} label={d} /></p></div>
+
+    <h2>Order the certified copy from the office that issued the record</h2>
+    <p>The Hague Apostille Convention has been in force for Malta since March 3, 1968, and for the United States since October 15, 1981.<Src href={S.h} label={d} /></p>
+    <p>Identità accepts originals or certified true copies. Its general policy says a certified true copy must come from the same competent authority or court that issued the original document.<Src href={S.pol} label={d} /> For a U.S. birth certificate, for example, order another certified copy from the vital records office rather than relying on an ordinary photocopy. See <a href="/birth-certificate-apostille/">birth certificate apostilles</a> and <a href="/court-documents-apostille/">court documents</a>.</p>
+    <p>Send that record to the competent authority where it was issued to get the apostille.<Src href={S.c} label={d} /> Use <a href="/which-apostille-office/">which apostille office do I need?</a></p>
+    <p>Identità’s Expatriates Unit gives the same rule for documents from non-EU countries: originals or certified true copies must be apostilled or fully legalized. It also accepts such documents when they are accompanied by a forensic consultation certificate.<Src href={S.exp} label={d} /></p>
+    
+    <h2>English documents still need an apostille</h2>
+    <p>Writing a document in English doesn’t remove the authentication requirement. The Expatriates Unit says English-language documents issued by non-EU countries must be legalized or apostilled.<Src href={S.tr} label={d} /></p>
+    <div class="tablewrap"><table>
+    <thead><tr><th>What you submit to Identità</th><th>Translation and authentication</th></tr></thead>
+    <tbody>
+    <tr><td>U.S. document entirely in English</td><td>Apostille or fully legalize the document.<Src href={S.tr} label={d} /></td></tr>
+    <tr><td>U.S. document partly or entirely in another language, for the Expatriates Unit</td><td>Translate it into English through an authorized translator, and have it legalized or apostilled.<Src href={S.tr} label={d} /></td></tr>
+    <tr><td>Translation of a non-EU document made outside Malta and outside the EU</td><td>The translation must be apostilled or legalized.<Src href={S.pol} label={d} /><Src href={S.tr} label={d} /></td></tr>
+    <tr><td>Translation by a translator in an EU member state who can be verified on the EU portal</td><td>Identità’s general policy accepts it without an apostille or full legalization.<Src href={S.pol} label={d} /></td></tr>
+    </tbody></table></div>
+    <p>Identità’s general policy allows non-English documents from non-EU countries to be translated into English or Maltese, and the agency may ask for a translation of any individual data field needed for registration.<Src href={S.pol} label={d} /> The Expatriates Unit points applicants to <a href="https://identita.gov.mt/public-registry-sec-page-translators-list/" target="_blank" rel="noopener">Identità’s translators list</a>.<Src href={S.tr} label={d} /> If you plan to translate a document in the United States, read <a href="/translation-apostille/">translations and apostilles</a> before deciding which signature to notarize.</p>
+    
+    <h2>Malta’s own legalization office handles Malta-based signatures</h2>
+    <p>The Consular Services Office of Malta’s Ministry for Foreign and European Affairs legalizes documents signed by a person based in Malta whose signature is registered with the Ministry. Those signers include notaries, lawyers, accountants, heads of schools, government officials, diplomats and translators.<Src href={S.mfa} label={d} /> For a U.S. public document, the apostille instead comes from the United States, where the document originates.<Src href={S.c} label={d} /></p>
+    
+    <h2>If you can’t get an apostilled copy</h2>
+    <p>For registration with the Public Registry, Identità says that if you cannot provide apostilled or fully legalized documents, you should explain the circumstances to the Public Registry so it can assist. The policy lists the Public Registry’s telephone number as +356 25904200.<Src href={S.pol} label={d} /></p>
+    <p>Identità may keep documents that applicants present and preserve them indefinitely in its archives.<Src href={S.pol} label={d} /> Consider ordering an extra certified copy if you need the same record elsewhere.</p>
+
+  <HelpCTA />
+
+  <p>Related: <a href="/apostille-countries/malta/">Malta’s Hague status and apostille office</a>, <a href="/apostille-for-italy/">U.S. documents for Italy</a>, <a href="/apostille-for-cyprus/">U.S. documents for Cyprus</a>, <a href="/apostille-for-united-kingdom/">U.S. documents for the United Kingdom</a>, <a href="/marriage-certificate-apostille/">marriage certificate apostille</a>, <a href="/can-you-remove-an-apostille/">can you remove an apostille?</a>, and <a href="/">Apostille Atlas home</a>.</p>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.pol} target="_blank" rel="noopener">Identità: Policy for the Recognition of Foreign Public Documents</a></li>
+    <li><a href={S.exp} target="_blank" rel="noopener">Identità Expatriates Unit: Documents issued outside Malta</a></li>
+    <li><a href={S.tr} target="_blank" rel="noopener">Identità Expatriates Unit: Translated documents</a></li>
+    <li><a href={S.mfa} target="_blank" rel="noopener">Malta Ministry for Foreign and European Affairs: Legalisation of Documents</a></li>
+    <li><a href={S.h} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+    <li><a href={S.c} target="_blank" rel="noopener">HCCH: full text of the Apostille Convention</a></li>
+  </ul>
+  <p class="meta">All sources checked December 30, 2026.</p>
+</Base>

@@ -239,6 +239,18 @@ December 29, 2026 (Search Console check first: of 19 recent pages from Dec 26-28
 - [x] Sending a U.S. document to Costa Rica (/apostille-for-costa-rica/): HCCH, Embassy of Costa Rica in the United States, Supreme Electoral Tribunal, Ministry of Foreign Affairs
 - Skipped Dec 29 (left queued): Illinois (official sites timed out or failed), Ohio (readable official page still gives no fee, address or submission steps), federal documents and FBI background check (travel.state.gov, state.gov and fbi.gov refused or timed out), Houston and Dallas (no matching Search Console queries), driver's license copy (previous overlap), naturalization (needs federal sources), New Hampshire (official site returned 403), Hawaii vital records and same-day apostilles (conditional or overlapping items), New Zealand (official pages found describe New Zealand documents or only list legislation; current legislative text for foreign documents could not be retrieved).
 
+December 30, 2026 (Search Console check first: of 22 recent pages from Dec 26-29 inspected, all 22 are "Submitted and indexed" (8 from Dec 26, 8 from Dec 27, 3 from Dec 28 and 3 from Dec 29); 0 "Crawled - currently not indexed". Indexed share is 22 of 22 (100%), so indexing has caught up and the cap was raised from 3 back to 8 pages):
+
+- [x] Sending a U.S. document to Slovakia (/apostille-for-slovakia/): Slovak Consulate General in New York, Slovak Ministry of Justice, New York Department of State, HCCH
+- [x] Sending a U.S. document to Paraguay (/apostille-for-paraguay/): Paraguay National Directorate of Migration, HCCH
+- [x] Sending a U.S. document to Türkiye (/apostille-for-turkiye/): Turkish Ministry of Foreign Affairs, HCCH
+- [x] Sending a U.S. document to Bulgaria (/apostille-for-bulgaria/): Bulgarian Ministry of Foreign Affairs, HCCH
+- [x] Sending a U.S. document to Cyprus (/apostille-for-cyprus/): Cyprus Ministry of Interior, HCCH
+- [x] Sending a U.S. document to Malta (/apostille-for-malta/): Identità, Maltese Ministry for Foreign and European Affairs, HCCH
+- [x] Sending a U.S. document to Hong Kong (/apostille-for-hong-kong/): HCCH, Hong Kong Judiciary, Hong Kong Immigration Department
+- [x] Authenticating a U.S. document for Taiwan (/apostille-for-taiwan/): Taiwan Document Legalization Act and enforcement rules, BOCA, HCCH
+- Skipped Dec 30 (left queued): Illinois (official sites returned 403 or timed out), Ohio (official pages returned 403; previously readable official page gives no fee, address or submission steps), federal documents and FBI background check (travel.state.gov, state.gov and fbi.gov returned 403), Houston and Dallas (no matching Search Console queries), driver's license copy (previous overlap), naturalization (needs federal sources), New Hampshire (official site returned 403), Hawaii vital records and same-day apostilles (conditional or overlapping items), New Zealand (no additional official detail found for U.S. documents), Honduras (official foreign ministry site timed out or failed; other official pages found lack enough detail on U.S. documents).
+
 ## Queued (next first)
 
 ### Buyer-intent first (added 2026-12-07)
@@ -370,17 +382,17 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 - [x] (Shipped Dec 25 as /apostille-for-south-africa/) Apostille for a U.S. document going to South Africa (official DIRCO pages on foreign documents)
 - [x] (Shipped Dec 25 as /apostille-for-israel/) Apostille for a U.S. document going to Israel (official Israeli pages on foreign documents)
 - [x] Apostille for a U.S. document going to Costa Rica or Panama (official foreign ministry pages on foreign documents). Panama shipped Dec 25 as /apostille-for-panama/; Costa Rica shipped Dec 29 as /apostille-for-costa-rica/.
-- [ ] Apostille for a U.S. document going to Hungary, Slovakia or Slovenia (official foreign ministry or embassy pages). Hungary and Slovenia shipped Dec 25 as /apostille-for-hungary/ and /apostille-for-slovenia/; Slovakia left queued (mzv.sk pages returned 404 Dec 25).
+- [x] Apostille for a U.S. document going to Hungary, Slovakia or Slovenia (official foreign ministry or embassy pages). Hungary and Slovenia shipped Dec 25 as /apostille-for-hungary/ and /apostille-for-slovenia/; Slovakia shipped Dec 30 as /apostille-for-slovakia/.
 - [x] (Shipped Dec 25 as /apostille-for-croatia/ and /apostille-for-serbia/) Apostille for a U.S. document going to Croatia or Serbia (official foreign ministry or embassy pages)
-- [ ] Apostille for a U.S. document going to Paraguay, Bolivia or Honduras (official foreign ministry or consulate pages). Bolivia shipped Dec 26 as /apostille-for-bolivia/; Paraguay (mre.gov.py timed out Dec 26) and Honduras (sreci.gob.hn timed out Dec 26) stay queued.
+- [ ] Apostille for a U.S. document going to Paraguay, Bolivia or Honduras (official foreign ministry or consulate pages). Bolivia shipped Dec 26 as /apostille-for-bolivia/; Paraguay shipped Dec 30 as /apostille-for-paraguay/; Honduras stays queued (sreci.gob.hn timed out Dec 26). (Dec 30: Honduras still insufficient official detail.)
 - [x] (Shipped Dec 25 as /apostille-for-morocco/ and Dec 26 as /apostille-for-tunisia/) Apostille for a U.S. document going to Morocco or Tunisia (Hague status per HCCH; official mission pages).
-- [ ] Apostille for a U.S. document going to Türkiye (official Turkish consulate pages) (Dec 26: newyork-cg.mfa.gov.tr and disisleritasdik.mfa.gov.tr TLS certificate errors, konsolosluk.gov.tr 404; left queued)
+- [x] (Shipped Dec 30 as /apostille-for-turkiye/) Apostille for a U.S. document going to Türkiye (official Turkish consulate pages) (Dec 26: newyork-cg.mfa.gov.tr and disisleritasdik.mfa.gov.tr TLS certificate errors, konsolosluk.gov.tr 404; left queued)
 
-- [ ] Apostille for a U.S. document going to Bulgaria (HCCH status + Bulgarian MFA civil-status and Hague Convention PDF pages) (added Dec 27)
-- [ ] Apostille for a U.S. document going to Cyprus (HCCH status + Cyprus MFA / Ministry of Interior official pages) (added Dec 27)
-- [ ] Apostille for a U.S. document going to Malta (HCCH status + Malta MFA / Identità official pages) (added Dec 27)
-- [ ] Apostille for a U.S. document going to Hong Kong (HCCH SAR status + Hong Kong Judiciary / Immigration Department official pages) (added Dec 27)
-- [ ] Authentication and TECO legalization for a U.S. document going to Taiwan (non-Hague; official Taiwan BOCA / TECO pages) (added Dec 27)
+- [x] (Shipped Dec 30 as /apostille-for-bulgaria/) Apostille for a U.S. document going to Bulgaria (HCCH status + Bulgarian MFA civil-status and Hague Convention PDF pages) (added Dec 27)
+- [x] (Shipped Dec 30 as /apostille-for-cyprus/) Apostille for a U.S. document going to Cyprus (HCCH status + Cyprus MFA / Ministry of Interior official pages) (added Dec 27)
+- [x] (Shipped Dec 30 as /apostille-for-malta/) Apostille for a U.S. document going to Malta (HCCH status + Malta MFA / Identità official pages) (added Dec 27)
+- [x] (Shipped Dec 30 as /apostille-for-hong-kong/) Apostille for a U.S. document going to Hong Kong (HCCH SAR status + Hong Kong Judiciary / Immigration Department official pages) (added Dec 27)
+- [x] (Shipped Dec 30 as /apostille-for-taiwan/) Authentication and TECO legalization for a U.S. document going to Taiwan (non-Hague; official Taiwan BOCA / TECO pages) (added Dec 27)
 - [ ] Authentication and embassy legalization for a U.S. document going to Qatar (non-Hague; official Qatar MOFA / Embassy pages) (added Dec 27)
 - [ ] Apostille for a U.S. document going to El Salvador or Guatemala (HCCH status + official foreign ministry / embassy pages) (added Dec 27)
 - [ ] Apostille for a U.S. document going to Ukraine (HCCH status + official Ukrainian MFA / embassy pages) (added Dec 27)

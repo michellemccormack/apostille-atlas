@@ -1,0 +1,65 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = "Authentication for a U.S. document going to Taiwan";
+const description = "How U.S. documents are authenticated for Taiwan by Taiwan’s overseas missions: jurisdiction, signatures, private documents, translations, copies, and refusals. Checked December 30, 2026.";
+const S = {
+  act: "https://law.moj.gov.tw/ENG/LawClass/LawAll.aspx?pcode=E0030012",
+  rules: "https://law.mofa.gov.tw/EngLawContent.aspx?lan=E&id=28",
+  boca: "https://www.boca.gov.tw/np-203-2.html",
+  h: "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+};
+const d = 'Dec 30, 2026';
+---
+<Base title={title} description={description} updated="2026-12-30">
+  <h1>{title}</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Use Taiwan’s document authentication process rather than relying on an apostille. Taiwan is not listed among the contracting parties on the HCCH Apostille Convention status table.<Src href={S.h} label={d} /> In the United States, Taiwan’s overseas missions can authenticate documents issued within their consular jurisdiction under Taiwan’s Document Legalization Act.<Src href={S.act} label={d} /></p></div>
+
+    <h2>Which U.S. documents a Taiwan overseas office can authenticate</h2>
+    <p>Under Article 9 of the Act, an overseas mission may authenticate the original or an exemplification of several kinds of documents, including:<Src href={S.act} label={d} /></p>
+    <ul>
+    <li>Documents notarized or attested by a notary public within its consular jurisdiction.<Src href={S.act} label={d} /></li>
+    <li>Documents issued or authenticated by local government agencies within its consular jurisdiction.<Src href={S.act} label={d} /></li>
+    <li>Documents issued or authenticated by an embassy, consulate or representative office of a foreign country in that jurisdiction.<Src href={S.act} label={d} /></li>
+    <li>Private documents issued or executed by the parties within that jurisdiction.<Src href={S.act} label={d} /></li>
+    </ul>
+    <p>The mission can also authenticate a photocopy that the issuing authority, or that authority’s superior, has certified as a true copy.<Src href={S.act} label={d} /></p>
+    <p>An overseas mission legalizes only documents issued within its own jurisdiction, unless the Ministry of Foreign Affairs approves an exception for a special case where verification isn’t difficult.<Src href={S.act} label={d} /> Check which office covers the place where your document was issued before sending anything, and follow that office’s instructions on advance certification.</p>
+    
+    <h2>Why an office may ask for another certification first</h2>
+    <p>The overseas office compares the signature or seal on a notarized, government or similar document with the signature or seal it has on file. If there is no signature or seal, or none on file to compare, it may ask you to take the document for authentication to the issuing authority’s superior or to another competent authority that has provided its specimen signature or seal.<Src href={S.act} label={d} /> See <a href="/which-apostille-office/">which apostille office do I need?</a> and <a href="/apostille-vs-authentication/">apostille versus authentication</a>.</p>
+    <p>For a private document, the office may have you sign or acknowledge your signature in person before its officer, or it may require a notary or another competent authority to notarize or authenticate the document first.<Src href={S.act} label={d} /></p>
+    <p>After authenticating the document, the office issues a legalization certificate.<Src href={S.act} label={d} /></p>
+    
+    <h2>In person, by mail, and identification</h2>
+    <p>Outside Taiwan, you or your agent submit the application to the relevant overseas mission in person. Mail is available only where that mission has indicated that it accepts mail-in applications.<Src href={S.rules} label={d} /></p>
+    <ul>
+    <li>An individual can identify themselves with a valid passport, national identification card, driver’s license, resident certificate, or other photo identification.<Src href={S.rules} label={d} /></li>
+    <li>An organization submits a certificate of registration. An agent presents identification or other proof of representation.<Src href={S.rules} label={d} /></li>
+    <li>For a mailed application, a photocopy can replace the identification document.<Src href={S.rules} label={d} /></li>
+    </ul>
+    
+    <h2>Authenticating a translation</h2>
+    <p>When you submit a translation together with the original for authentication, the overseas mission will either ask you to have the translation notarized, attested or authenticated by a notary or competent authority in its jurisdiction whose signature or seal is on file, or have you sign the translation and declare before its officer that it is a true and accurate translation.<Src href={S.rules} label={d} /> The mission then seals the original and the translation together across them, or uses another method to show that they belong together.<Src href={S.rules} label={d} /></p>
+    <p>If the certificate is difficult to attach to the document, or if you request it, the office may issue the certificate on a photocopy and note that the photocopy matches the authenticated original.<Src href={S.rules} label={d} /> See <a href="/translation-apostille/">translations and apostilles</a>.</p>
+    
+    <h2>Reasons for refusal</h2>
+    <p>The Act lists grounds on which the Ministry or an overseas mission rejects an application, including submission to the wrong jurisdiction, a forged or altered document, an uncertified photocopy, failure to provide the requested prior authentication, and failure to submit the original or exemplification when required. Where possible, the office may allow you to supply missing information within a set period.<Src href={S.act} label={d} /></p>
+    
+    <h2>Documents that are already in Taiwan</h2>
+    <p>Taiwan’s Bureau of Consular Affairs (BOCA) and the Ministry’s branch offices in Taiwan authenticate, among other things, the signatures and seals of Taiwan’s overseas offices on documents those offices have handled. BOCA describes its own authentication service as walk-in only.<Src href={S.boca} label={d} /></p>
+
+  <HelpCTA />
+
+  <p>Related: <a href="/non-hague-embassy-legalization/">non-Hague embassy legalization</a>, <a href="/apostille-for-hong-kong/">U.S. documents for Hong Kong</a>, <a href="/apostille-for-japan/">U.S. documents for Japan</a>, <a href="/power-of-attorney-apostille/">power of attorney apostille</a>, <a href="/diploma-transcript-apostille/">diploma and transcript apostille</a>, and <a href="/">Apostille Atlas home</a>.</p>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.act} target="_blank" rel="noopener">Taiwan Ministry of Justice, Laws & Regulations Database: Document Legalization Act for the Ministry of Foreign Affairs and Overseas Missions</a></li>
+    <li><a href={S.rules} target="_blank" rel="noopener">Taiwan Ministry of Foreign Affairs: Enforcement Rules for the Document Legalization Act</a></li>
+    <li><a href={S.boca} target="_blank" rel="noopener">Taiwan Bureau of Consular Affairs: Document Authentication Services</a></li>
+    <li><a href={S.h} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+  </ul>
+  <p class="meta">All sources checked December 30, 2026.</p>
+</Base>

@@ -1,0 +1,55 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = "Apostille for a U.S. document going to Slovakia";
+const description = "How to use a U.S. birth certificate, court record or notarized document in Slovakia, including the New York county clerk step and certified Slovak translations. Checked December 30, 2026.";
+const S = {
+  con: "https://www.mzv.sk/en/web/gknewyork-en/services/legalization-of-documents",
+  ny: "https://dos.ny.gov/apostille-certificate-authentication",
+  jus: "https://www.justice.gov.sk/agenda-ministerstva/medzinarodne-pravo/verification-of-documents/",
+  h: "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+  c: "https://www.hcch.net/en/instruments/conventions/full-text/?cid=41",
+};
+const d = 'Dec 30, 2026';
+---
+<Base title={title} description={description} updated="2026-12-30">
+  <h1>{title}</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Get an apostille in the United States. The Consulate General of the Slovak Republic in New York says the Slovak Embassy and Consulate General have not legalized U.S. documents since February 17, 2002; a U.S. document with an apostille can be recognized in Slovakia without further legalization by Slovak authorities.<Src href={S.con} label={d} /></p></div>
+
+    <h2>Which U.S. documents the Slovak consulate treats differently</h2>
+    <p>The Hague Apostille Convention has been in force for Slovakia since February 18, 2002, and for the United States since October 15, 1981.<Src href={S.h} label={d} /> The Slovak consulate divides U.S. documents into three groups:<Src href={S.con} label={d} /></p>
+    <div class="tablewrap"><table>
+    <thead><tr><th>U.S. document</th><th>What to do</th></tr></thead>
+    <tbody>
+    <tr><td>Birth, marriage and death certificates, and certified court judgments</td><td>The consulate lists these as notarial equivalents that don’t go through the notary and county clerk steps. Get the apostille from the Secretary of State of the state where the document was issued.<Src href={S.con} label={d} /></td></tr>
+    <tr><td>Private documents signed before a notary public</td><td>The county clerk where the notary is commissioned may first need to validate the notary’s signature. This step is skipped when the Secretary of State certifies the notary directly.<Src href={S.con} label={d} /></td></tr>
+    <tr><td>Documents under a federal agency seal, or certified by a U.S. consul</td><td>Request the apostille from the U.S. Department of State’s Authentication Office.<Src href={S.con} label={d} /></td></tr>
+    </tbody></table></div>
+    <p>Some states use an office other than the Secretary of State; see <a href="/which-apostille-office/">which apostille office do I need?</a></p>
+    
+    <h2>New York: the county clerk comes before the state</h2>
+    <p>New York is an example of the extra clerk step. The New York State Department of State requires a notarized document to be certified by the County Clerk of the county where the notary is certified to notarize. Local birth, death and marriage certificates issued by a city, town or county official also go to the County Clerk of the issuing county first. Vital records issued directly by the New York State Department of Health do not.<Src href={S.ny} label={d} /></p>
+    <p>After that certification, submit the document and request form to the New York State Department of State. Its apostille or certificate of authentication fee is $10 per document.<Src href={S.ny} label={d} /> See the <a href="/new-york-apostille/">New York apostille guide</a>.</p>
+    
+    <h2>Have a certified Slovak translation prepared</h2>
+    <p>In Slovakia, every document in a foreign language must be accompanied by a certified Slovak translation.<Src href={S.con} label={d} /> Plan for the translation as well as the apostille. See <a href="/translation-apostille/">translations and apostilles</a> for how U.S. states handle translations.</p>
+    
+    <h2>If the U.S. document will move on from Slovakia</h2>
+    <p>The Slovak Ministry of Justice lists foreign public documents intended for further use in a third country among the documents that Slovak regional courts do not certify; such documents must be legalized in the state of origin.<Src href={S.jus} label={d} /> The competent authority of the country where the document comes from issues the apostille.<Src href={S.c} label={d} /></p>
+    <p>The Slovak Ministry of Justice also notes that legalization confirms the signature, the signer’s function and the official stamp, not the content or truth of the document.<Src href={S.jus} label={d} /></p>
+
+  <HelpCTA />
+
+  <p>Related: <a href="/apostille-countries/slovakia/">Slovakia’s Hague status and apostille office</a>, <a href="/apostille-for-czechia/">U.S. documents for Czechia</a>, <a href="/apostille-for-hungary/">U.S. documents for Hungary</a>, <a href="/apostille-for-poland/">U.S. documents for Poland</a>, <a href="/certificate-of-incumbency-apostille/">certificates for court clerk documents</a>, <a href="/birth-certificate-apostille/">birth certificate apostille</a>, and <a href="/">Apostille Atlas home</a>.</p>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.con} target="_blank" rel="noopener">Consulate General of the Slovak Republic in New York: Legalization of documents</a></li>
+    <li><a href={S.ny} target="_blank" rel="noopener">New York State Department of State: Apostille or Certificate of Authentication</a></li>
+    <li><a href={S.jus} target="_blank" rel="noopener">Slovak Ministry of Justice: Verification of documents</a></li>
+    <li><a href={S.h} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+    <li><a href={S.c} target="_blank" rel="noopener">HCCH: full text of the Apostille Convention</a></li>
+  </ul>
+  <p class="meta">All sources checked December 30, 2026.</p>
+</Base>

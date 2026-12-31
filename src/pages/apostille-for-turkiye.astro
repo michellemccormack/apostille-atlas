@@ -1,0 +1,56 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = "Apostille for a U.S. document going to Türkiye";
+const description = "Use a U.S. document in Türkiye (Turkey) with a U.S. apostille. Why the Turkish Foreign Ministry won’t legalize apostilled documents, sworn translations, and the other legalization routes. Checked December 30, 2026.";
+const S = {
+  mfa: "https://www.mfa.gov.tr/site_media/html/tasdik--bilgilendirme.pdf",
+  en: "https://disisleritasdik.mfa.gov.tr/Pdfs/BilgiEN.pdf",
+  h: "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+  c: "https://www.hcch.net/en/instruments/conventions/full-text/?cid=41",
+};
+const d = 'Dec 30, 2026';
+---
+<Base title={title} description={description} updated="2026-12-30">
+  <h1>{title}</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Get an apostille (<em>apostil</em>) in the United States. Türkiye’s Ministry of Foreign Affairs says apostilled documents can be processed directly by the authorities of Apostille Convention countries, and the Ministry itself cannot legalize a document that has an apostille.<Src href={S.mfa} label={d} /></p></div>
+
+    <h2>Türkiye accepts apostilles under the Hague Convention</h2>
+    <p>The Hague Apostille Convention has been in force for Türkiye since September 29, 1985, and for the United States since October 15, 1981.<Src href={S.h} label={d} /> The apostille comes from the competent authority of the country where the document was issued.<Src href={S.c} label={d} /></p>
+    <p>For a U.S. document, that means completing the certification before you rely on it in Türkiye. Official administrative documents, court documents and notarial acts are covered by the Convention. Documents executed by diplomatic or consular agents, and administrative documents dealing directly with commercial or customs operations, are not.<Src href={S.c} label={d} /> See <a href="/which-apostille-office/">which apostille office do I need?</a> and <a href="/documents-that-cannot-be-apostilled/">documents a state can’t apostille</a>.</p>
+    
+    <h2>Don’t take an apostilled document to the Turkish ministry for another stamp</h2>
+    <p>The Ministry says its legalization unit often receives requests to legalize documents that already carry an apostille. It explains that it cannot do this, because an apostilled document is recognized directly.<Src href={S.mfa} label={d} /> The Ministry’s English notice repeats the same point: the Ministry cannot legalize documents with an apostille.<Src href={S.en} label={d} /></p>
+    <p>When the Ministry does legalize a signature or seal, it does not certify the content of the document.<Src href={S.en} label={d} /></p>
+    
+    <h2>Turkish translations</h2>
+    <p>The Ministry’s English notice says foreign-language documents to be used in Türkiye must be translated by a sworn translator (<em>yeminli tercüman</em>) and legalized by a notary.<Src href={S.en} label={d} /> Ask the office that will receive your document whether it wants the apostille translated along with the document. See <a href="/translation-apostille/">translations and apostilles</a>.</p>
+    
+    <h2>Routes for foreign documents without an apostille</h2>
+    <p>The following routes are the Ministry’s procedures for foreign documents that do <strong>not</strong> have an apostille. They are separate from the apostille process for an ordinary U.S. public document.</p>
+    <div class="tablewrap"><table>
+    <thead><tr><th>Route</th><th>Steps described by the Ministry</th></tr></thead>
+    <tbody>
+    <tr><td>Turkish mission abroad</td><td>Complete the authentication steps in the issuing country, through its foreign ministry, and have the document legalized by the Turkish mission there. Attach a Turkish translation by a sworn translator, certified by the Turkish mission. The document can then be used directly in Türkiye.<Src href={S.mfa} label={d} /></td></tr>
+    <tr><td>Foreign mission in Türkiye</td><td>After authentication in the issuing country, have the document legalized by that country’s mission in Türkiye. If that mission is in Ankara, the Turkish Ministry of Foreign Affairs then legalizes it; if it is in another city, that city’s governorship does.<Src href={S.mfa} label={d} /></td></tr>
+    </tbody></table></div>
+    <p>The Ministry’s English notice, which describes its own legalization unit, says that unit does not legalize documents older than six months. Documents submitted there must carry a recent date, the seal of the competent authority, and the name stamp of the signatory.<Src href={S.en} label={d} /> That six-month statement concerns the Ministry’s legalization service. For apostilles generally, see <a href="/does-an-apostille-expire/">does an apostille expire?</a></p>
+    <p>The Ministry’s legalization unit works by appointment. It directs visitors to make an appointment through its online appointment system before coming.<Src href={S.mfa} label={d} /></p>
+    
+    <h2>Sending a Turkish document the other way</h2>
+    <p>Turkish governorships (<em>valilik</em>) and district governorships (<em>kaymakamlık</em>) issue apostilles for Turkish documents; for judicial documents, the apostille is obtained from the courthouses.<Src href={S.en} label={d} /></p>
+
+  <HelpCTA />
+
+  <p>Related: <a href="/apostille-countries/turkey-turkiye/">Türkiye’s Hague status and apostille office</a>, <a href="/apostille-for-greece/">U.S. documents for Greece</a>, <a href="/apostille-for-cyprus/">U.S. documents for Cyprus</a>, <a href="/apostille-for-bulgaria/">U.S. documents for Bulgaria</a>, <a href="/marriage-certificate-apostille/">marriage certificate apostille</a>, <a href="/power-of-attorney-apostille/">power of attorney apostille</a>, and <a href="/">Apostille Atlas home</a>.</p>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.mfa} target="_blank" rel="noopener">Turkish Ministry of Foreign Affairs: information on legalization (Turkish PDF)</a></li>
+    <li><a href={S.en} target="_blank" rel="noopener">Turkish Ministry of Foreign Affairs: procedures before visiting the consular legalization unit (English PDF)</a></li>
+    <li><a href={S.h} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+    <li><a href={S.c} target="_blank" rel="noopener">HCCH: full text of the Apostille Convention</a></li>
+  </ul>
+  <p class="meta">All sources checked December 30, 2026.</p>
+</Base>

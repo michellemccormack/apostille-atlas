@@ -1,0 +1,64 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = "Apostille for a U.S. document going to Bulgaria";
+const description = "How to use a U.S. apostilled document in Bulgaria, when the Bulgarian Foreign Ministry certifies foreign documents instead, its translation-signature fees, and the reverse process. Checked December 30, 2026.";
+const S = {
+  mfa: "https://mfa.bg/upload/707/Hague%20Convention.pdf",
+  fees: "https://www.mfa.bg/upload/146054/%D0%98%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F%20%D0%B7%D0%B0%20%D1%82%D0%B0%D0%BA%D1%81%D0%B8%D1%82%D0%B5%20%D0%B8%20%D1%81%D1%80%D0%BE%D0%BA%D0%BE%D0%B2%D0%B5%D1%82%D0%B5%20%D0%B7%D0%B0%20%D0%BE%D0%B1%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B2%D0%B0%D0%BD%D0%B5%20%D0%B8%20%D0%BF%D1%80%D0%B5%D0%B4%D0%B0%D0%B2%D0%B0%D0%BD%D0%B5%20%D0%BD%D0%B0%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B8.pdf",
+  h: "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+  c: "https://www.hcch.net/en/instruments/conventions/full-text/?cid=41",
+};
+const d = 'Dec 30, 2026';
+---
+<Base title={title} description={description} updated="2026-12-30">
+  <h1>{title}</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Get an apostille in the United States. Bulgaria’s Ministry of Foreign Affairs says apostilled documents from Hague Convention countries are not legalized by Bulgarian embassies or consulates, and Bulgarian authorities recognize those documents when they bear an apostille or have one attached.<Src href={S.mfa} label={d} /></p></div>
+
+    <h2>Get the apostille before sending the document to Bulgaria</h2>
+    <p>The HCCH status table gives April 29, 2001 as the date the Hague Apostille Convention entered into force for Bulgaria. It has been in force for the United States since October 15, 1981.<Src href={S.h} label={d} /></p>
+    <ol>
+    <li>Start with a public document, such as an official civil record or a court document, or a document certified by a notary. The Convention covers administrative documents, court documents, notarial acts and official certifications on private documents.<Src href={S.c} label={d} /></li>
+    <li>Request the apostille from the competent authority in the country where the document was issued.<Src href={S.c} label={d} /> Use <a href="/which-apostille-office/">which apostille office do I need?</a> to find the U.S. office.</li>
+    <li>Submit the document with its apostille to the Bulgarian recipient. The Bulgarian ministry says an apostilled document is exempt from further legalization by higher authorities in the country of issue.<Src href={S.mfa} label={d} /></li>
+    </ol>
+    <p>See <a href="/can-you-remove-an-apostille/">can you remove an apostille?</a> before separating the certificate from the document.</p>
+    
+    <h2>What the Bulgarian Foreign Ministry still charges for</h2>
+    <p>The Ministry’s Legalizations and Certifications Sector in Sofia publishes separate services. These Bulgarian fees are not the fee for a U.S. apostille.<Src href={S.fees} label={d} /></p>
+    <div class="tablewrap"><table>
+    <thead><tr><th>Bulgarian ministry service</th><th>Standard</th><th>Fast</th><th>Express</th></tr></thead>
+    <tbody>
+    <tr><td>Certifying a translator’s signature</td><td>€7.67</td><td>€11.50</td><td>€15.34<Src href={S.fees} label={d} /></td></tr>
+    <tr><td>Authenticating a foreign document legalized by a diplomatic or consular mission of the country of origin</td><td>€10.23</td><td>€15.34</td><td>€20.45<Src href={S.fees} label={d} /></td></tr>
+    <tr><td>Apostille on a Bulgarian document for use abroad</td><td colspan="3">€2.56, within 8 working hours<Src href={S.fees} label={d} /></td></tr>
+    </tbody></table></div>
+    <p>The same fee sheet also lists the lev equivalents of these euro amounts. Payment is by debit or credit card at the counter or by bank transfer.<Src href={S.fees} label={d} /></p>
+    <p>The sector’s address is ul. Alfred Nobel 2, Sofia, opposite the main entrance of the Ministry of Foreign Affairs.<Src href={S.fees} label={d} /></p>
+    <p>Ask the Bulgarian office receiving your document what kind of translation it requires. If you arrange a translation in the United States, see <a href="/translation-apostille/">translations and apostilles</a>.</p>
+    
+    <h2>Documents the Convention doesn’t cover</h2>
+    <p>The Bulgarian ministry lists two exclusions: administrative documents dealing directly with commercial or customs operations, and documents executed by diplomatic or consular agents.<Src href={S.mfa} label={d} /> For Bulgarian documents in those categories that are going abroad, the Ministry says it can provide legalization under its existing requirements.<Src href={S.mfa} label={d} /></p>
+    
+    <h2>Sending a Bulgarian document to the United States</h2>
+    <p>In the other direction, two Bulgarian ministries issue apostilles:<Src href={S.mfa} label={d} /></p>
+    <ul>
+    <li><strong>Ministry of Justice:</strong> acts from courts and notaries.<Src href={S.mfa} label={d} /></li>
+    <li><strong>Ministry of Foreign Affairs:</strong> other public acts, including municipal civil status and address records, education certificates, licenses, and documents from the National Social Security Institute and the National Statistical Institute.<Src href={S.mfa} label={d} /></li>
+    </ul>
+    <p>Before the Ministry of Foreign Affairs apostilles a Bulgarian document, the issuing institution must add a rectangular ink stamp for use abroad, together with an authorized official’s round stamp and signature.<Src href={S.mfa} label={d} /></p>
+
+  <HelpCTA />
+
+  <p>Related: <a href="/apostille-countries/bulgaria/">Bulgaria’s Hague status and apostille office</a>, <a href="/apostille-for-romania/">U.S. documents for Romania</a>, <a href="/apostille-for-greece/">U.S. documents for Greece</a>, <a href="/apostille-for-serbia/">U.S. documents for Serbia</a>, <a href="/apostille-for-turkiye/">U.S. documents for Türkiye</a>, <a href="/birth-certificate-apostille/">birth certificate apostille</a>, and <a href="/">Apostille Atlas home</a>.</p>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.mfa} target="_blank" rel="noopener">Bulgarian Ministry of Foreign Affairs: Hague Convention (PDF)</a></li>
+    <li><a href={S.fees} target="_blank" rel="noopener">Bulgarian Ministry of Foreign Affairs: fees and time limits for processing documents (Bulgarian PDF)</a></li>
+    <li><a href={S.h} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+    <li><a href={S.c} target="_blank" rel="noopener">HCCH: full text of the Apostille Convention</a></li>
+  </ul>
+  <p class="meta">All sources checked December 30, 2026.</p>
+</Base>

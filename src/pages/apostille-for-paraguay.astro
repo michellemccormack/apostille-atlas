@@ -1,0 +1,65 @@
+---
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = "Apostille for a U.S. document going to Paraguay";
+const description = "U.S. documents for Paraguay: apostilles, the National Directorate of Migration residency checklist, criminal records, copies, and Spanish translation rules. Checked December 30, 2026.";
+const S = {
+  mig: "https://migraciones.gov.py/wp-content/uploads/2026/06/Residencia_Temporal_Ley_6984_-_010726.pdf",
+  dec: "https://www.mre.gov.py/wp-content/uploads/normativa-institucional/11_Decreto_N_520-13.Apostilla.pdf",
+  ny: "https://dos.ny.gov/apostille-certificate-authentication",
+  h: "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+  c: "https://www.hcch.net/en/instruments/conventions/full-text/?cid=41",
+};
+const d = 'Dec 30, 2026';
+---
+<Base title={title} description={description} updated="2026-12-30">
+  <h1>{title}</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Get an apostille (<em>apostilla</em>) in the United States and arrange a Spanish translation. For residency, Paraguay’s National Directorate of Migration recognizes apostilled documents from Hague Convention countries without any other legalization.<Src href={S.mig} label={d} /></p></div>
+
+    <h2>Apostille or consular legalization for Paraguay</h2>
+    <p>The Hague Apostille Convention has been in force for Paraguay since August 30, 2014, and for the United States since October 15, 1981.<Src href={S.h} label={d} /></p>
+    <p>The National Directorate of Migration (<em>Dirección Nacional de Migraciones</em>, DNM) distinguishes two routes. An apostille is issued by the designated authority in the country where the document originated. The alternative, legalization, is handled by the Paraguayan consulate in the country of origin and then by Paraguay’s Ministry of Foreign Affairs.<Src href={S.mig} label={d} /> U.S. applicants can use the apostille route.</p>
+    <p>Use an official record for a birth, marriage or court document. A private document, such as a power of attorney, falls under the Convention once it carries an official or notarial certification of the signature.<Src href={S.c} label={d} /> Find the issuing office with <a href="/which-apostille-office/">which apostille office do I need?</a></p>
+    
+    <h2>U.S. documents for temporary residence</h2>
+    <p>The DNM’s July 1, 2026 requirements list asks for the original and one authenticated copy of each of these foreign documents:<Src href={S.mig} label={d} /></p>
+    <div class="tablewrap"><table>
+    <thead><tr><th>Document</th><th>DNM requirement</th></tr></thead>
+    <tbody>
+    <tr><td>Birth certificate</td><td>Issued by the competent authority of the issuing country, and legalized or apostilled.<Src href={S.mig} label={d} /></td></tr>
+    <tr><td>Marital status record, if applicable</td><td>Marriage certificate if married, divorce judgment if divorced, or the spouse’s death certificate if widowed; legalized or apostilled.<Src href={S.mig} label={d} /></td></tr>
+    <tr><td>Criminal or police record</td><td>A current record, legalized or apostilled, for applicants aged 14 and older. If you lived in your country of origin, it must be a national or federal record from that country.<Src href={S.mig} label={d} /></td></tr>
+    <tr><td>Parental authorization for a child</td><td>If a child moves to Paraguay with only one parent, the DNM accepts either a court judgment or a notarized authorization from the absent parent stating expressly that the child may live in Paraguay with the other parent, along with copies of the parents’ ID.<Src href={S.mig} label={d} /></td></tr>
+    </tbody></table></div>
+    <p>The DNM’s wording calls for a record with national or federal coverage. An FBI background check is authenticated by the U.S. Department of State.<Src href={S.ny} label={d} /> See <a href="/criminal-background-check-apostille/">criminal background check apostilles</a>.</p>
+    <p>If you have also lived in another country during the last three years, the DNM may require records from that country as well. Applicants aged 14 and older also need INTERPOL and Paraguayan National Police records, which are listed separately from the foreign record.<Src href={S.mig} label={d} /></p>
+    
+    <h2>Two ways to get a Spanish translation</h2>
+    <p>For temporary residence, all documents issued abroad must be legalized or apostilled and translated into Spanish. The DNM accepts either of these translation routes:<Src href={S.mig} label={d} /></p>
+    <ul>
+    <li>A public translator registered in Paraguay (<em>traductor público matriculado</em>).</li>
+    <li>A foreign public translator authorized by the competent authority of the country where the translator works. In this case, the translation itself must also be apostilled or legalized.<Src href={S.mig} label={d} /></li>
+    </ul>
+    <p>If you choose to have the document translated in the United States, ask your state apostille office how it apostilles a translation. Our guide to <a href="/translation-apostille/">translations and apostilles</a> compares state rules.</p>
+    
+    <h2>Bringing the papers and getting originals back</h2>
+    <p>A temporary residence application is made in person. To have your original documents returned, you must give the DNM copies authenticated by a notary office (<em>Escribanía Pública</em>).<Src href={S.mig} label={d} /> The DNM can ask for additional documents in a particular case, and accepting your papers does not mean the residence has been granted.<Src href={S.mig} label={d} /></p>
+    
+    <h2>If you later send a Paraguayan document to the United States</h2>
+    <p>Paraguay’s own apostilles are issued by its Ministry of Foreign Affairs through the Directorate General of Consular Affairs, which also keeps the register of issued apostilles.<Src href={S.dec} label={d} /></p>
+
+  <HelpCTA />
+
+  <p>Related: <a href="/apostille-countries/paraguay/">Paraguay’s Hague status and apostille office</a>, <a href="/apostille-for-argentina/">U.S. documents for Argentina</a>, <a href="/apostille-for-uruguay/">U.S. documents for Uruguay</a>, <a href="/apostille-for-brazil/">U.S. documents for Brazil</a>, <a href="/birth-certificate-apostille/">birth certificate apostille</a>, <a href="/divorce-decree-apostille/">divorce decree apostille</a>, and <a href="/">Apostille Atlas home</a>.</p>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.mig} target="_blank" rel="noopener">Paraguay National Directorate of Migration: temporary residence requirements (July 1, 2026)</a></li>
+    <li><a href={S.dec} target="_blank" rel="noopener">Paraguay Decree No. 520/2013 on apostilles</a></li>
+    <li><a href={S.ny} target="_blank" rel="noopener">New York State Department of State: Apostille or Certificate of Authentication</a></li>
+    <li><a href={S.h} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+    <li><a href={S.c} target="_blank" rel="noopener">HCCH: full text of the Apostille Convention</a></li>
+  </ul>
+  <p class="meta">All sources checked December 30, 2026.</p>
+</Base>
