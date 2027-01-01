@@ -1,0 +1,49 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+const title = "Apostille for a U.S. document going to Moldova";
+const description = "U.S. documents for Moldova: when a U.S. apostille is enough, Moldova’s separate legalization procedure, Ministry roles, and documents that need copies. Checked December 31, 2026.";
+const S = {
+  "a": "https://mfa.gov.md/en/content/apostil",
+  "m": "https://mfa.gov.md/en/content/legalization",
+  "j": "https://www.justice.gov.md/ro/content/apostilare",
+  "h": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+  "c": "https://www.hcch.net/en/instruments/conventions/full-text/?cid=41"
+};
+const d = 'Dec 31, 2026';
+---
+<Base title={title} description={description} updated="2026-12-31">
+  <h1>{title}</h1>
+  <div class="answer"><p><strong>Short answer:</strong> For a U.S. public document covered by the Hague Apostille Convention, obtain an apostille in the United States before sending it to Moldova.<Src href={S.c} label={d} /> Moldova’s Ministry of Justice explains that, under the Convention, an apostille is the only formality that may be required to confirm the signature, the signer’s capacity or the seal.<Src href={S.j} label={d} /></p></div>
+<p>The Convention entered into force for Moldova on March 16, 2007, and for the United States on October 15, 1981.<Src href={S.h} label={d} /></p>
+<h2>Which Moldovan ministry handles which certificate</h2>
+<p>Moldova’s Ministry of Justice is its central authority for issuing apostilles on Moldovan documents.<Src href={S.a} label={d} /> The Ministry of Foreign Affairs and European Integration handles a separate legalization procedure and states that it does not issue apostilles.<Src href={S.m} label={d} /> Neither Moldovan office issues the apostille for a U.S. document; that comes from the competent authority in the United States.<Src href={S.c} label={d} /> See <a href="/which-apostille-office/">which apostille office do I need?</a></p>
+<h2>When Moldova’s legalization procedure applies</h2>
+<p>Some documents fall outside the Convention: documents executed by diplomatic or consular agents, and administrative documents dealing directly with commercial or customs operations.<Src href={S.c} label={d} /> If your document cannot receive an apostille, ask the receiving office what it requires.</p>
+<p>For a foreign document that needs legalization in Moldova, the Ministry of Foreign Affairs says the document must first be legalized by the diplomatic or consular mission of the issuing country and then by the Ministry’s Directorate of Consular Affairs.<Src href={S.m} label={d} /> The Ministry also says Moldovan diplomatic and consular missions legalize documents issued in the country where they are located after those documents have been legalized by that country’s competent authority.<Src href={S.m} label={d} /> This is a different route from a U.S. apostille.</p>
+<h2>If you apply for legalization in Chișinău</h2>
+<p>The Ministry lists the following for a legalization application:<Src href={S.m} label={d} /></p>
+<ul>
+<li>An application and the document. Copies must be authenticated by a public notary and the Ministry of Justice.<Src href={S.m} label={d} /></li>
+<li>A passport or ID card identifying the applicant.<Src href={S.m} label={d} /></li>
+<li>A power of attorney if someone applies by proxy. The Ministry exempts a mother, father, brother, sister, husband or wife from needing a power of attorney to submit documents.<Src href={S.m} label={d} /></li>
+</ul>
+<p>For documents issued by foreign authorities for use in Moldova, the Ministry charges 200 lei to an individual and 600 lei to a legal entity.<Src href={S.m} label={d} /> Submit to the Directorate of Consular Affairs, 80 Alexei Mateevici Street, Chișinău, MD-2009. Visiting hours are Monday to Friday, 8:30 to 11:45.<Src href={S.m} label={d} /></p>
+<h2>Employment certificates and identity documents</h2>
+<p>The Ministry says Moldovan consulates cannot legalize certain documents in original form, including employment certificates, military service records and identification cards.<Src href={S.m} label={d} /> If you need to prove your employment in Moldova, ask the recipient whether it will accept a notarized declaration or another certified form before preparing the document. See <a href="/employment-verification-letter-apostille/">employment verification letters</a> and <a href="/documents-that-cannot-be-apostilled/">documents that cannot be apostilled</a>.</p>
+<h2>Translations and Moldovan documents for the United States</h2>
+<p>Ask the Moldovan recipient which translation it accepts; an apostille certifies the origin of the document and does not itself translate it.<Src href={S.c} label={d} /> See <a href="/translation-apostille/">translations and apostilles</a>.</p>
+<p>For a Moldovan document going abroad, Moldova’s Ministry of Justice describes a specific order when the destination wants a translation made in Moldova: apostille the original first, then translate both the document and the apostille, and have the translation notarized.<Src href={S.j} label={d} /> Moldova also issues electronic apostilles as PDF files containing an electronically signed apostille and a scanned copy of the official document.<Src href={S.a} label={d} /></p>
+
+  <p>Related: <a href="/apostille-countries/moldova/">Moldova’s Hague status and apostille office</a>, <a href="/apostille-for-romania/">U.S. documents for Romania</a>, <a href="/apostille-for-ukraine/">U.S. documents for Ukraine</a>, <a href="/translation-apostille/">Translations and apostilles</a>, and <a href="/">Apostille Atlas home</a>.</p>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.a} target="_blank" rel="noopener">Moldova Ministry of Foreign Affairs: Apostille</a></li>
+    <li><a href={S.m} target="_blank" rel="noopener">Moldova Ministry of Foreign Affairs: Legalization</a></li>
+    <li><a href={S.j} target="_blank" rel="noopener">Moldova Ministry of Justice: Apostille</a></li>
+    <li><a href={S.h} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+    <li><a href={S.c} target="_blank" rel="noopener">HCCH: full text of the Apostille Convention</a></li>
+  </ul>
+  <p class="meta">All sources checked December 31, 2026 (2026-12-31).</p>
+</Base>

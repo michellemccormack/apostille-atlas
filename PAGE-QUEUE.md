@@ -251,6 +251,18 @@ December 30, 2026 (Search Console check first: of 22 recent pages from Dec 26-29
 - [x] Authenticating a U.S. document for Taiwan (/apostille-for-taiwan/): Taiwan Document Legalization Act and enforcement rules, BOCA, HCCH
 - Skipped Dec 30 (left queued): Illinois (official sites returned 403 or timed out), Ohio (official pages returned 403; previously readable official page gives no fee, address or submission steps), federal documents and FBI background check (travel.state.gov, state.gov and fbi.gov returned 403), Houston and Dallas (no matching Search Console queries), driver's license copy (previous overlap), naturalization (needs federal sources), New Hampshire (official site returned 403), Hawaii vital records and same-day apostilles (conditional or overlapping items), New Zealand (no additional official detail found for U.S. documents), Honduras (official foreign ministry site timed out or failed; other official pages found lack enough detail on U.S. documents).
 
+December 31, 2026 — nightly run (Search Console check first: all 14 pages from Dec 27-29 are "Submitted and indexed" (8 from Dec 27, 3 from Dec 28 and 3 from Dec 29); 0 "Crawled - currently not indexed". Of the 8 Dec 30 pages, Hong Kong is indexed, 5 are "Discovered - currently not indexed" and Bulgaria and Taiwan are unknown to Google; these are not counted as failures. Indexed share excluding last night's pages is 14 of 14 (100%), so the cap was 8. Eight other pages were published earlier on Dec 31):
+
+- [x] Authenticating a U.S. document for Egypt (/apostille-for-egypt/): Egyptian consular jurisdictions, notarization, degrees, fees, USPS mailing rules and pet documents.
+- [x] Authenticating a U.S. document for Lebanon (/apostille-for-lebanon/): Lebanese embassy rules for company documents, two-witness notarization, education records and document-specific fees.
+- [x] Authenticating a U.S. document for Iraq (/apostille-for-iraq/): Iraqi embassy jurisdiction, personal and commercial certification, cash fees and academic-record referrals.
+- [x] Sending a U.S. document to Luxembourg (/apostille-for-luxembourg/): Luxembourg apostille rules, civil marriage documents, translations and recognition of marriages celebrated in the U.S.
+- [x] Sending a U.S. document to Belize (/apostille-for-belize/): Why U.S. documents must be apostilled in the U.S., and Belize citizenship requirements for birth, marriage and divorce records.
+- [x] Sending a U.S. document to The Bahamas (/apostille-for-bahamas/): U.S. apostilles for The Bahamas, the alternative county-clerk and consular route, and Bahamian authentication fees.
+- [x] Sending a U.S. document to Moldova (/apostille-for-moldova/): Moldovan apostille rules, the separate legalization procedure, fees, representatives and excluded original documents.
+- [x] Sending a U.S. document to Indonesia (/apostille-for-indonesia/): Indonesia’s rule since June 2022, the customs and export exception, and consular powers of attorney for Indonesian citizens.
+- Skipped Dec 31 nightly run (left queued): Illinois (official sites timed out or failed), Ohio and New Hampshire (official pages returned 403; the readable Ohio overview still gives no fee, address or submission steps), federal documents, FBI background check and naturalization (travel.state.gov, state.gov and fbi.gov refused access or timed out; only Form DS-4194, whose listed expiration date is December 31, 2026, loaded), Houston and Dallas (no matching Search Console queries), driver's license copy (overlap with passport copy page), Hawaii vital records and same-day apostilles (conditional or overlapping items).
+
 ## Queued (next first)
 
 ### Buyer-intent first (added 2026-12-07)
@@ -398,3 +410,35 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 - [x] (Shipped Dec 31 as /apostille-for-ukraine/) Apostille for a U.S. document going to Ukraine (HCCH status + official Ukrainian MFA / embassy pages) (added Dec 27)
 - [x] (Shipped Dec 31 as /minor-travel-consent-apostille/) Consent to travel with a minor apostille: notarizing a parental travel consent letter and apostilling by state (official state notarization pages) (added Dec 27)
 - [x] (Shipped Dec 31 as /will-trust-apostille/) Last will, testament, or living trust apostille: notarized private estate documents vs. probate-court certified copies (official state pages) (added Dec 27)
+
+## Ideas added December 31, 2026
+- [x] (Shipped Dec 31 nightly run as /apostille-for-egypt/) Authentication and embassy legalization for a U.S. document going to Egypt (added Dec 31)
+- [x] (Shipped Dec 31 nightly run as /apostille-for-lebanon/) Authentication and embassy legalization for a U.S. document going to Lebanon (added Dec 31)
+- [x] (Shipped Dec 31 nightly run as /apostille-for-iraq/) Authentication and embassy legalization for a U.S. document going to Iraq (added Dec 31)
+- [x] (Shipped Dec 31 nightly run as /apostille-for-luxembourg/) Apostille for a U.S. document going to Luxembourg (added Dec 31)
+- [x] (Shipped Dec 31 nightly run as /apostille-for-belize/) Apostille for a U.S. document going to Belize (added Dec 31)
+- [x] (Shipped Dec 31 nightly run as /apostille-for-bahamas/) Apostille for a U.S. document going to The Bahamas (added Dec 31)
+- [x] (Shipped Dec 31 nightly run as /apostille-for-moldova/) Apostille for a U.S. document going to Moldova (added Dec 31)
+- [x] (Shipped Dec 31 nightly run as /apostille-for-indonesia/) Apostille for a U.S. document going to Indonesia (added Dec 31)
+- [ ] Name change documents apostille: court-ordered name changes, marriage name changes and the record needed to connect different names (official state vital records and court pages) (added Dec 31)
+- [ ] Probate letters and letters testamentary apostille: court-certified letters used for foreign estates (official state court and Secretary of State pages) (added Dec 31)
+- [ ] Apostille on a U.S. tax certificate or IRS residency certificate for use abroad (official IRS and U.S. Department of State pages) (added Dec 31)
+- [ ] Apostille requested on behalf of someone else: couriers, relatives and authorization requirements (official state apostille pages) (added Dec 31)
+- [ ] Rejected apostille requests: fees, refunds and resubmitting corrected documents (official state pages) (added Dec 31)
+- [ ] Apostille for a document signed by someone who reads only another language: notary rules for foreign-language documents and interpreters (official notary handbooks) (added Dec 31)
+- [ ] Apostille for an electronic birth certificate or digitally signed PDF printed on paper (official state vital records and apostille pages) (added Dec 31)
+- [ ] Hague Apostille Convention objections: what to do when two countries are both parties but the Convention does not apply between them (HCCH) (added Dec 31)
+- [ ] Apostille for a U.S. document going to Saudi Arabia: banking rules, verification and translation (SAMA rulebook, Saudi official pages, HCCH) (added Dec 31)
+- [ ] Apostille for a U.S. document going to Montenegro: foreign public documents, translation and marriage documents (official Montenegro government pages, HCCH) (added Dec 31)
+- [ ] Apostille for a U.S. document going to Monaco: using foreign civil-status documents and French translations (Monaco official public service pages, HCCH) (added Dec 31)
+- [ ] Legalization of U.S. documents for Jordan: online consular portal, U.S. Department of State authentication and the separate route for academic records (official Jordan embassy pages) (added Dec 31)
+- [ ] Apostille for a U.S. document going to Jamaica: marriage and citizenship documents issued in the United States (official Jamaica government pages, HCCH) (added Dec 31)
+- [ ] Pet health certificates for travel abroad: USDA APHIS endorsement compared with state or federal apostilles (official USDA and destination government pages) (added Dec 31)
+- [ ] Federal court documents apostille: which office certifies a federal court record for use abroad (official federal court and HCCH sources) (added Dec 31)
+- [ ] Online notarization while traveling outside the United States: whether a U.S. remote notarization can be apostilled (official state remote-notarization rules) (added Dec 31)
+- [ ] Apostille shipping directly to a foreign address: state offices that return documents internationally (official state apostille pages) (added Dec 31)
+- [ ] Guam apostille: Department of Administration appointments, fees and accepted documents (official Guam and HCCH sources) (added Dec 31)
+- [ ] Life certificate apostille for a foreign pension: notarized proof-of-life forms versus consular certificates (official state and foreign pension authority pages) (added Dec 31)
+- [ ] Apostille for a police clearance or state criminal record used for a foreign work visa: validity periods set by destination countries (official destination immigration pages) (added Dec 31)
+- [ ] e-Apostille versus notarized electronic document: how recipients verify each type (HCCH e-APP and official state pages) (added Dec 31)
+- [ ] Apostille for a U.S. document going to Kazakhstan or Armenia: recognizing foreign civil records (official government pages, HCCH) (added Dec 31)

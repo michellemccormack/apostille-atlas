@@ -1,0 +1,53 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+const title = "Apostille for a U.S. document going to Belize";
+const description = "U.S. documents for Belize: getting the apostille in the United States, and the birth, marriage and divorce records Belize immigration requires for citizenship. Checked December 31, 2026.";
+const S = {
+  "s": "https://www.belizejudiciary.org/wp-content/uploads/2025/10/Apostille-Notice-approved-20-Oct-2025.pdf",
+  "i": "https://immigration.gov.bz/citizenship/citizenship-requirements/",
+  "b": "https://mfa.gov.bz/document-authentication/",
+  "h": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+  "c": "https://www.hcch.net/en/instruments/conventions/full-text/?cid=41"
+};
+const d = 'Dec 31, 2026';
+---
+<Base title={title} description={description} updated="2026-12-31">
+  <h1>{title}</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Have a U.S. document apostilled in the United States before taking it to Belize. The Senior Courts of Belize do not apostille documents created, executed or issued outside Belize unless they were notarized in Belize.<Src href={S.s} label={d} /></p></div>
+<p>The Hague Apostille Convention has been in force for Belize since April 11, 1993, and for the United States since October 15, 1981.<Src href={S.h} label={d} /> For a covered U.S. public document, the apostille issued by the competent U.S. authority replaces diplomatic or consular legalization.<Src href={S.c} label={d} /></p>
+<h2>Prepare the U.S. document before you travel</h2>
+<ol>
+<li>Obtain the official record from the U.S. office that issued it, or have a private document notarized. A notarization on a private document is among the official acts covered by the Convention.<Src href={S.c} label={d} /></li>
+<li>Send it to the competent U.S. apostille authority.<Src href={S.c} label={d} /> See <a href="/which-apostille-office/">which apostille office do I need?</a></li>
+<li>Keep the apostille with the document. Under the Convention, the apostille is placed on the document itself or on an attached sheet.<Src href={S.c} label={d} /></li>
+</ol>
+<p>Belize’s Ministry of Foreign Affairs describes a separate, free certifying statement for certain Belize documents intended for non-Hague countries. The Ministry also states that it cannot authenticate an apostille.<Src href={S.b} label={d} /> There is therefore no need to add a Belize Ministry certification to a U.S. apostille.</p>
+<h2>Marriage records for Belize citizenship</h2>
+<p>If you apply for Belize citizenship through marriage to a Belizean and the marriage took place outside Belize, the Immigration and Nationality Department requires a marriage certificate that was authenticated or apostilled.<Src href={S.i} label={d} /> If either spouse was previously divorced, include the divorce decree; if either was widowed, include the death certificate.<Src href={S.i} label={d} /> You also need proof of your spouse’s Belizean citizenship.<Src href={S.i} label={d} /></p>
+<p>Prepare those earlier records together rather than apostilling only the current marriage certificate. See <a href="/marriage-certificate-apostille/">marriage certificates</a>, <a href="/divorce-decree-apostille/">divorce decrees</a> and <a href="/death-certificate-apostille/">death certificates</a>.</p>
+<h2>Citizenship by descent</h2>
+<p>An applicant for citizenship by descent must submit an original birth certificate. The department lists a passport as identification. For an applicant under 18 who has no passport, the birth certificate must be apostilled; an applicant aged 18 or older must provide photo identification.<Src href={S.i} label={d} /> See <a href="/birth-certificate-apostille/">birth certificate apostilles</a>.</p>
+<h2>Names, copies and translations</h2>
+<p>Belize immigration asks for original documents and copies at submission. Documents must be in good condition and legible, and names of applicants, parents and grandparents must be consistent across the file.<Src href={S.i} label={d} /></p>
+<ul>
+<li>Support a change of name with legal documentation, such as an adoption certificate or deed poll.<Src href={S.i} label={d} /></li>
+<li>If a name is misspelled, the department requires a clarifying affidavit from the person concerned. A parent may complete it only for a minor child.<Src href={S.i} label={d} /></li>
+<li>Any document not in English must be translated by a certified translator.<Src href={S.i} label={d} /></li>
+<li>Do not use correction fluid on the application form; forms with errors or scratches may be rejected.<Src href={S.i} label={d} /></li>
+</ul>
+<h2>Belize documents going to the United States</h2>
+<p>The Senior Courts of Belize issue apostilles for Belize public documents and documents notarized by a Belize notary. Their October 2025 notice directs applicants to the Office of the Registrar, High Court, #1 Treasury Lane, Belize City; the published court fee is BZ$50 per document.<Src href={S.s} label={d} /></p>
+
+  <p>Related: <a href="/apostille-countries/belize/">Belize’s Hague status and apostille office</a>, <a href="/apostille-for-guatemala/">U.S. documents for Guatemala</a>, <a href="/apostille-for-mexico/">U.S. documents for Mexico</a>, <a href="/adoption-documents-apostille/">Adoption documents</a>, and <a href="/">Apostille Atlas home</a>.</p>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.s} target="_blank" rel="noopener">Senior Courts of Belize: Apostille Notice (October 20, 2025)</a></li>
+    <li><a href={S.i} target="_blank" rel="noopener">Belize Immigration and Nationality Department: Citizenship Requirements</a></li>
+    <li><a href={S.b} target="_blank" rel="noopener">Belize Ministry of Foreign Affairs: Document Authentication</a></li>
+    <li><a href={S.h} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+    <li><a href={S.c} target="_blank" rel="noopener">HCCH: full text of the Apostille Convention</a></li>
+  </ul>
+  <p class="meta">All sources checked December 31, 2026 (2026-12-31).</p>
+</Base>

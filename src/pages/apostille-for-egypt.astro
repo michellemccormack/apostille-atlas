@@ -1,0 +1,58 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+const title = "Authenticating a U.S. document for Egypt";
+const description = "Legalizing U.S. documents for Egypt: which Egyptian consulate serves your state, civil records, degrees, fees, mailing rules and pet documents. Checked December 31, 2026.";
+const S = {
+  "e": "https://egyptembassy.net/consular-services/legalization/personal-legalization-procedure/",
+  "j": "https://egyptembassy.net/consular-services/egyptian-consulate-in-us/",
+  "h": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"
+};
+const d = 'Dec 31, 2026';
+---
+<Base title={title} description={description} updated="2026-12-31">
+  <h1>{title}</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Egypt is not listed as a party to the Hague Apostille Convention, so U.S. documents for use there go through legalization by an Egyptian consulate.<Src href={S.h} label={d} /> Start by finding the consulate responsible for the state. The Washington consulate, for example, accepts U.S. documents only from the states and the District of Columbia under its jurisdiction.<Src href={S.e} label={d} /></p></div>
+<h2>Choose the Egyptian consulate first</h2>
+<p>The Embassy of Egypt lists these consular districts in the United States:<Src href={S.j} label={d} /></p>
+<div class="tablewrap"><table>
+<thead><tr><th>Consulate</th><th>States and areas served</th></tr></thead>
+<tbody>
+<tr><td>Washington, D.C.</td><td>Delaware, Florida, Georgia, Maryland, North Carolina, South Carolina, Virginia, Washington, D.C., West Virginia<Src href={S.j} label={d} /></td></tr>
+<tr><td>New York</td><td>Connecticut, Maine, Massachusetts, New Hampshire, New Jersey, Ohio, Pennsylvania, Puerto Rico, Rhode Island, Vermont, New York<Src href={S.j} label={d} /></td></tr>
+<tr><td>Chicago</td><td>Illinois, Indiana, Iowa, Kentucky, Michigan, Minnesota, Nebraska, North Dakota, South Dakota, Wisconsin<Src href={S.j} label={d} /></td></tr>
+<tr><td>Los Angeles</td><td>Alaska, Arizona, California, Idaho, Hawaii, Montana, Nevada, Oregon, Washington, Wyoming, Utah<Src href={S.j} label={d} /></td></tr>
+<tr><td>Houston</td><td>Alabama, Arkansas, Colorado, Kansas, Louisiana, Mississippi, Missouri, New Mexico, Oklahoma, Tennessee, Texas<Src href={S.j} label={d} /></td></tr>
+</tbody></table></div>
+<p>The fees and mailing details below are those published for the Washington consulate.</p>
+<h2>Civil records, employment letters and medical reports</h2>
+<p>Where a document needs notarization, such as an employment letter or medical report, the notary must witness the signature of the person who wrote it. The notary’s dry seal must be placed next to that signature, not on a separate sheet. The document then goes to the Secretary of State of the issuing state.<Src href={S.e} label={d} /> See <a href="/employment-verification-letter-apostille/">employment verification letters</a> and <a href="/medical-records-apostille/">medical records</a>.</p>
+<p>For court records, a marriage certificate issued by a court or county, or a divorce decree issued by a court or county, the embassy requires authentication by the U.S. Department of State as well, before the Egyptian consulate legalizes it.<Src href={S.e} label={d} /> Read more about <a href="/non-hague-embassy-legalization/">authentication and embassy legalization</a>.</p>
+<h2>Degrees and educational certificates</h2>
+<ol>
+<li>Send the degree or certificate to the Egyptian Cultural &amp; Educational Bureau for its legalization. The Washington bureau is at 1303 New Hampshire Avenue NW, Washington, DC 20036.<Src href={S.e} label={d} /></li>
+<li>Take or mail the document stamped by that bureau to the Egyptian consulate serving your state for final legalization. In Washington, the embassy lists a fee of $47 for each educational document.<Src href={S.e} label={d} /></li>
+</ol>
+<p>See <a href="/diploma-transcript-apostille/">diploma and transcript authentication</a> for the earlier steps on school records.</p>
+<h2>Mailing a request to Washington</h2>
+<p>Mail to Consulate of Egypt, 3521 International Court, NW, Washington, D.C. 20008. The general mailing instructions ask for:<Src href={S.e} label={d} /></p>
+<ul>
+<li>The original document and one photocopy of each document, plus the consulate’s request form.<Src href={S.e} label={d} /></li>
+<li>A copy of the passport; Egyptian citizens may send a copy of an Egyptian passport or Egyptian ID card.<Src href={S.e} label={d} /></li>
+<li>A cashier’s check payable to the Consulate of Egypt. The general fee is $47 per document, or $135 for pet legalization. Personal checks and money orders are not accepted.<Src href={S.e} label={d} /></li>
+<li>A prepaid, self-addressed USPS Express Mail or Certified Mail return envelope.<Src href={S.e} label={d} /></li>
+</ul>
+<p>Send the package by USPS in a Priority Mail envelope of approximately 11 by 8.5 inches. The consulate does not accept FedEx, UPS or other carriers, and it holds documents sent in unapproved packaging until the correct envelope is provided.<Src href={S.e} label={d} /> Mailed documents take 10 business days for educational documents and at least 10 business days for pet documents. Those periods cover only the Egyptian consulate’s step.<Src href={S.e} label={d} /></p>
+<h2>Taking a pet to Egypt</h2>
+<p>The embassy asks for a veterinarian’s letter stating that the pet meets health requirements and is free of disease. The letter must be authenticated by USDA Animal and Plant Health Inspection Service (APHIS) and carry the dry embossed seal. Include a copy of the owner’s passport.<Src href={S.e} label={d} /> The USDA certificate is valid for only 14 days after issue, so the embassy advises planning around its own processing time.<Src href={S.e} label={d} /></p>
+
+  <p>Related: <a href="/non-hague-embassy-legalization/">Authentication and embassy legalization</a>, <a href="/apostille-for-morocco/">U.S. documents for Morocco</a>, <a href="/marriage-certificate-apostille/">Marriage certificates</a>, <a href="/diploma-transcript-apostille/">Diplomas and transcripts</a>, and <a href="/">Apostille Atlas home</a>.</p>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.e} target="_blank" rel="noopener">Embassy of Egypt in Washington: Authentication of Personal Documents</a></li>
+    <li><a href={S.j} target="_blank" rel="noopener">Embassy of Egypt in Washington: Egyptian Consulates in US</a></li>
+    <li><a href={S.h} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+  </ul>
+  <p class="meta">All sources checked December 31, 2026 (2026-12-31).</p>
+</Base>

@@ -1,0 +1,53 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+const title = "Authenticating a U.S. document for Iraq";
+const description = "Certifying U.S. personal and commercial documents for Iraq through the Iraqi Embassy in Washington: jurisdiction, authentication steps, cash fees and carrier rules. Checked December 31, 2026.";
+const S = {
+  "n": "https://iraqiembassy.us/non-commercial-certifications/",
+  "k": "https://iraqiembassy.us/certification-of-commercial-documents/",
+  "h": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"
+};
+const d = 'Dec 31, 2026';
+---
+<Base title={title} description={description} updated="2026-12-31">
+  <h1>{title}</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Iraq is not listed among the parties to the Hague Apostille Convention.<Src href={S.h} label={d} /> The Iraqi Embassy in Washington asks for U.S. documents to be notarized, authenticated by the Secretary of State, and then certified by the U.S. Department of State’s Office of Authentications before the embassy certifies them.<Src href={S.n} label={d} /><Src href={S.k} label={d} /></p></div>
+<h2>Check the embassy’s jurisdiction</h2>
+<p>The Washington consular section handles documents issued in Alabama, Connecticut, Delaware, Florida, Georgia, Louisiana, Maine, Maryland, Massachusetts, Mississippi, New Hampshire, New Jersey, New York, North Carolina, Pennsylvania, Rhode Island, South Carolina, Tennessee, Vermont, Virginia and West Virginia.<Src href={S.n} label={d} /> For documents from other states, contact the Iraqi consulate responsible for that area.<Src href={S.n} label={d} /></p>
+<p>Academic records, transcripts and diplomas are handled separately: the embassy refers students to the Iraqi Cultural Office in Washington for certification of official academic records.<Src href={S.n} label={d} /> See <a href="/diploma-transcript-apostille/">diplomas and transcripts</a>.</p>
+<h2>Prepare the document in the right order</h2>
+<ol>
+<li>Have the document notarized by a notary public.<Src href={S.n} label={d} /></li>
+<li>Obtain authentication from the Office of the Secretary of State.<Src href={S.n} label={d} /> The guide <a href="/which-apostille-office/">which apostille office do I need?</a> helps identify the state office.</li>
+<li>Obtain certification from the U.S. Department of State, Office of Authentications.<Src href={S.n} label={d} /></li>
+<li>Submit the originals to the Iraqi Embassy together with photocopies of all documents.<Src href={S.n} label={d} /></li>
+</ol>
+<p>The embassy gives the same authentication order for commercial documents, with an additional certification form to complete.<Src href={S.k} label={d} /></p>
+<h2>Consular fees, all paid in cash</h2>
+<div class="tablewrap"><table>
+<thead><tr><th>Service</th><th>Fee listed by the embassy</th></tr></thead>
+<tbody>
+<tr><td>Non-commercial document<Src href={S.n} label={d} /></td><td>$15 per document<Src href={S.n} label={d} /></td></tr>
+<tr><td>Identical true copy<Src href={S.n} label={d} /></td><td>$10<Src href={S.n} label={d} /></td></tr>
+<tr><td>NGO documentation, submitted with a copy of the tax exemption certificate<Src href={S.n} label={d} /></td><td>$50<Src href={S.n} label={d} /></td></tr>
+<tr><td>Medical report for a foreigner<Src href={S.n} label={d} /></td><td>$25<Src href={S.n} label={d} /></td></tr>
+<tr><td>Commercial document, excluding certificates of origin and commercial invoices<Src href={S.k} label={d} /></td><td>$160 per document<Src href={S.k} label={d} /></td></tr>
+</tbody></table></div>
+<p>The embassy states that it accepts only cash.<Src href={S.n} label={d} /> The fee schedule also lists $15 for authenticity of the seal and $10 for another seal-authenticity entry; ask the consular section which charge applies to a seal certification before visiting.<Src href={S.n} label={d} /></p>
+<h2>Commercial documents and business powers of attorney</h2>
+<p>The Washington consular section certifies commercial powers of attorney and other commercial documents issued by businesses and institutions in its jurisdiction. It excludes certificates of origin and commercial invoices, which it refers to the Iraqi Commercial Office at 6066 Leesburg Pike, Suite 550, Falls Church, Virginia 22041.<Src href={S.k} label={d} /> Allow 5 business days for commercial documents to be processed by the embassy.<Src href={S.k} label={d} /> See <a href="/corporate-documents-apostille/">corporate documents</a> and <a href="/power-of-attorney-apostille/">powers of attorney</a>.</p>
+<h2>Visiting or mailing</h2>
+<p>The embassy says no appointment is needed to visit Monday through Friday, 10 a.m. to 2 p.m., excluding U.S. federal holidays and consulate closings. On the same pages, it lists drop-off and pickup hours of Monday through Friday, 10 a.m. to 12 p.m.<Src href={S.n} label={d} /><Src href={S.k} label={d} /> Plan to drop off or collect documents during the morning window.</p>
+<p>Mailed requests can be sent by registered mail with an addressed, prepaid return envelope. The non-commercial instructions name USPS Priority Express, UPS and FedEx. The commercial instructions say the embassy deals only with USPS Priority Express and UPS, although the same commercial page also mentions FedEx as preferred; for commercial documents, USPS Priority Express or UPS satisfies both statements.<Src href={S.n} label={d} /><Src href={S.k} label={d} /></p>
+
+  <p>Related: <a href="/non-hague-embassy-legalization/">Authentication and embassy legalization</a>, <a href="/apostille-for-lebanon/">U.S. documents for Lebanon</a>, <a href="/apostille-for-egypt/">U.S. documents for Egypt</a>, <a href="/power-of-attorney-apostille/">Powers of attorney</a>, and <a href="/">Apostille Atlas home</a>.</p>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.n} target="_blank" rel="noopener">Embassy of the Republic of Iraq in Washington: Non-Commercial Certifications</a></li>
+    <li><a href={S.k} target="_blank" rel="noopener">Embassy of the Republic of Iraq in Washington: Certification of Commercial Documents</a></li>
+    <li><a href={S.h} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+  </ul>
+  <p class="meta">All sources checked December 31, 2026 (2026-12-31).</p>
+</Base>

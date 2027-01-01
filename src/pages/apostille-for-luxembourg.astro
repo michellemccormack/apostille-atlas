@@ -1,0 +1,42 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+const title = "Apostille for a U.S. document going to Luxembourg";
+const description = "U.S. documents for Luxembourg: apostilles, civil marriage paperwork, birth certificates less than six months old, translations and recognition of a U.S. marriage. Checked December 31, 2026.";
+const S = {
+  "m": "https://guichet.public.lu/en/citoyens/famille-education/vie-conjugale/mariage/preparation-mariage.html",
+  "r": "https://guichet.public.lu/en/citoyens/famille-education/vie-conjugale/mariage/reconnaissance-mariage-etranger.html",
+  "l": "https://guichet.public.lu/en/citoyens/justice/certificats-copies-actes-casier-judiciaire/legalisation/legalisation-actes.html",
+  "h": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+  "c": "https://www.hcch.net/en/instruments/conventions/full-text/?cid=41"
+};
+const d = 'Dec 31, 2026';
+---
+<Base title={title} description={description} updated="2026-12-31">
+  <h1>{title}</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Get an apostille from the competent U.S. authority when a public document issued in the United States needs to be authenticated for Luxembourg.<Src href={S.c} label={d} /> For a civil marriage in Luxembourg, a U.S. birth certificate must be legalized or apostilled, and it must be less than six months old.<Src href={S.m} label={d} /></p></div>
+<p>The Hague Apostille Convention has been in force for Luxembourg since June 3, 1979, and for the United States since October 15, 1981.<Src href={S.h} label={d} /> Luxembourg’s government portal describes apostilles as both paper certificates and electronic apostilles. Luxembourg itself handles apostilles for documents established in Luxembourg through the legalisation department of its Directorate of Consular Affairs, so a U.S. document starts with the authority where it was issued.<Src href={S.l} label={d} /><Src href={S.c} label={d} /> See <a href="/which-apostille-office/">which apostille office do I need?</a></p>
+<h2>If you are getting married in Luxembourg</h2>
+<p>A foreign national must provide a certificate of legal capacity to marry. If the authorities of the country of origin cannot issue one, it may be replaced by a certificate of national custom (<em>certificat de coutume</em>) and a certificate of celibacy. The portal suggests asking the commune of your last place of residence abroad or the relevant embassy which authority issues these documents.<Src href={S.m} label={d} /> Ask before ordering a <a href="/single-status-affidavit-apostille/">single status affidavit</a>, so you know which substitute the commune will accept.</p>
+<p>You also need a full copy of your birth certificate showing your parents’ names. It must be less than six months old. For a birth certificate from a country outside the European Union, such as the United States, the signature must be legalized or apostilled.<Src href={S.m} label={d} /> Order the fresh copy before arranging the apostille. See <a href="/birth-certificate-apostille/">birth certificate apostilles</a>.</p>
+<p>Supporting marriage documents must be in French, German or English. The rule for non-EU birth certificates also refers to translation by a sworn translator into one of those languages.<Src href={S.m} label={d} /> Confirm with the commune whether it wants a translation even if your birth certificate is already in English. See <a href="/translation-apostille/">translations and apostilles</a>.</p>
+<h2>Previous marriages</h2>
+<p>A widowed applicant submits the previous spouse’s death certificate where applicable. A divorced applicant submits either the previous marriage certificate or certificates showing the divorce, or a transcript of the divorce judgment.<Src href={S.m} label={d} /> A divorce judgment pronounced in a non-EU country must be made enforceable in Luxembourg by a judgment of the Luxembourg court.<Src href={S.m} label={d} /> An apostille alone does not accomplish that: it certifies the origin of the document, not the legal effect of its contents.<Src href={S.c} label={d} /></p>
+<h2>If you already married in the United States</h2>
+<p>To have a U.S. marriage recognized, you and your partner apply to the civil registrar of the Luxembourg commune where you both reside. Nationals of countries outside Luxembourg and the EU present a valid passport. Both partners present a marriage certificate duly certified under the law of the country where the marriage took place.<Src href={S.r} label={d} /></p>
+<p>If that marriage certificate is written in English, German or French, this recognition procedure does not require a translation. Any other language requires a certified translation by a sworn translator. Luxembourg accepts civil status documents issued abroad if they were drawn up in the format normally used in the issuing country.<Src href={S.r} label={d} /> See <a href="/marriage-certificate-apostille/">marriage certificate apostilles</a>.</p>
+<h2>Moving documents in the opposite direction</h2>
+<p>For a Luxembourg public document going to the United States, Luxembourg issues the apostille. Its government portal gives a processing time of three working days for legal certification, with priority for applications filed online.<Src href={S.l} label={d} /> That timing does not apply to apostilles requested from U.S. offices.</p>
+
+  <p>Related: <a href="/apostille-countries/luxembourg/">Luxembourg’s Hague status and apostille office</a>, <a href="/apostille-for-belgium/">U.S. documents for Belgium</a>, <a href="/apostille-for-france/">U.S. documents for France</a>, <a href="/apostille-for-germany/">U.S. documents for Germany</a>, and <a href="/">Apostille Atlas home</a>.</p>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.m} target="_blank" rel="noopener">Guichet.lu: Preparing for a civil marriage in Luxembourg</a></li>
+    <li><a href={S.r} target="_blank" rel="noopener">Guichet.lu: application for recognition of a marriage contracted abroad</a></li>
+    <li><a href={S.l} target="_blank" rel="noopener">Guichet.lu: Legal certification of public documents in Luxembourg</a></li>
+    <li><a href={S.h} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+    <li><a href={S.c} target="_blank" rel="noopener">HCCH: full text of the Apostille Convention</a></li>
+  </ul>
+  <p class="meta">All sources checked December 31, 2026 (2026-12-31).</p>
+</Base>

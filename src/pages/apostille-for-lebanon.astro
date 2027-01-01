@@ -1,0 +1,53 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+const title = "Authenticating a U.S. document for Lebanon";
+const description = "Legalizing U.S. company documents, school records and other papers for Lebanon: Embassy of Lebanon requirements, notarization wording, fees and mailing. Checked December 31, 2026.";
+const S = {
+  "l": "https://www.lebanonembassyus.org/consular-services/legalization-of-documents-and-signature/",
+  "h": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"
+};
+const d = 'Dec 31, 2026';
+---
+<Base title={title} description={description} updated="2026-12-31">
+  <h1>{title}</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Lebanon does not appear in the Hague Apostille Convention status table.<Src href={S.h} label={d} /> The Embassy of Lebanon in the United States legalizes U.S. documents for use in Lebanon, and the steps and fees depend on the type of document.<Src href={S.l} label={d} /></p></div>
+<h2>Fees by type of document</h2>
+<div class="tablewrap"><table>
+<thead><tr><th>Document</th><th>Embassy fee</th></tr></thead>
+<tbody>
+<tr><td>Company incorporation documents, bylaws, commercial register and representative office documents<Src href={S.l} label={d} /></td><td>$225 per document, plus 4 per thousand of amounts in the document, up to $3,125<Src href={S.l} label={d} /></td></tr>
+<tr><td>Other commercial documents, such as statements of work and balance sheets<Src href={S.l} label={d} /></td><td>$90 per document<Src href={S.l} label={d} /></td></tr>
+<tr><td>Life certificate<Src href={S.l} label={d} /></td><td>$40 per certificate<Src href={S.l} label={d} /></td></tr>
+<tr><td>School documents<Src href={S.l} label={d} /></td><td>No fee<Src href={S.l} label={d} /></td></tr>
+<tr><td>University documents for the current academic year<Src href={S.l} label={d} /></td><td>No fee, with proof of current enrollment<Src href={S.l} label={d} /></td></tr>
+<tr><td>University documents from prior academic years<Src href={S.l} label={d} /></td><td>$60 per certificate<Src href={S.l} label={d} /></td></tr>
+<tr><td>Medical report<Src href={S.l} label={d} /></td><td>$60, for private sector employees only<Src href={S.l} label={d} /></td></tr>
+</tbody></table></div>
+<p>These are the Lebanese embassy’s fees only. Pay by money order or cashier’s check payable to “Embassy of Lebanon”. In person, the embassy also accepts credit or debit cards and adds a card payment fee.<Src href={S.l} label={d} /></p>
+<h2>Commercial documents: notarization wording and witnesses</h2>
+<p>The embassy requires the notarization on a commercial document to appear on the same page as the signatures of the applicant and two witnesses. The notarization must include the statement “Before me personally appeared Mr./Ms./Mrs. …… and signed the above document, this day …/…/…”, along with the notary’s signature and seal and the commission expiration date. After notarization, obtain authentication from the Secretary of State.<Src href={S.l} label={d} /></p>
+<p>The additional 4-per-thousand charge applies to monetary amounts mentioned in the company documents named above, including certificates of incorporation, bylaws, amendments to bylaws and documents needed to open a representative office.<Src href={S.l} label={d} /> Check whether the document states any such amounts before preparing payment.</p>
+<p>Send the notarized and authenticated document, a photocopy of it, a company letter confirming that the signer is authorized to sign for the company, payment, and a stamped self-addressed envelope.<Src href={S.l} label={d} /> See <a href="/corporate-documents-apostille/">corporate documents</a>.</p>
+<h2>School and university records</h2>
+<p>Since March 1, 2026, the embassy has exempted school documents from consular fees. Current-year university documents are also exempt when submitted with proof of current enrollment.<Src href={S.l} label={d} /> The institution must be accredited by an agency recognized by the U.S. Department of Education.<Src href={S.l} label={d} /></p>
+<ol>
+<li>Have the institution’s notary public notarize the signature of the registrar or principal.<Src href={S.l} label={d} /></li>
+<li>Obtain authentication from the Secretary of State where the institution is located, or from the U.S. Department of State.<Src href={S.l} label={d} /></li>
+<li>Send the authenticated certificate, copies of your Lebanese or U.S. ID and the student ID with the student’s phone number, a copy of the authenticated original, and payment if the document is subject to a fee.<Src href={S.l} label={d} /></li>
+</ol>
+<h2>Life certificates and medical bills</h2>
+<p>A life certificate for Lebanon follows the federal route: write a letter, have it notarized, and have it authenticated by the U.S. Department of State. Send a copy of the authenticated document and a copy of your Lebanese ID with it.<Src href={S.l} label={d} /></p>
+<p>For medical bills, the embassy lists three steps: notarization, authentication by the Secretary of State, and authentication by the U.S. Department of State. Its fee table limits this service to private sector employees.<Src href={S.l} label={d} /> See <a href="/medical-records-apostille/">medical records</a>.</p>
+<h2>Where to mail</h2>
+<p>Mail legalization requests to Embassy of Lebanon, Attention: Legalization Department, 2560 28th St. NW, Washington, D.C. 20008. The commercial-document instructions allow USPS or FedEx only. Include one copy of every document you send.<Src href={S.l} label={d} /></p>
+
+  <p>Related: <a href="/non-hague-embassy-legalization/">Authentication and embassy legalization</a>, <a href="/apostille-for-egypt/">U.S. documents for Egypt</a>, <a href="/corporate-documents-apostille/">Corporate documents</a>, <a href="/diploma-transcript-apostille/">Diplomas and transcripts</a>, and <a href="/">Apostille Atlas home</a>.</p>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.l} target="_blank" rel="noopener">Embassy of Lebanon in the United States: Legalization of Documents and Signature</a></li>
+    <li><a href={S.h} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+  </ul>
+  <p class="meta">All sources checked December 31, 2026 (2026-12-31).</p>
+</Base>

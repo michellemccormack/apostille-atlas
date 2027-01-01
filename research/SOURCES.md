@@ -1223,3 +1223,50 @@ Search Console check first: of 22 recent pages from Dec 26-29 inspected, all 22 
 - Taiwan Ministry of Foreign Affairs: Enforcement Rules for the Document Legalization Act: https://law.mofa.gov.tw/EngLawContent.aspx?lan=E&id=28 (in-person and mail applications; identification; translations; certificates on photocopies)
 - Taiwan Bureau of Consular Affairs: Document Authentication Services: https://www.boca.gov.tw/np-203-2.html (BOCA authenticates signatures and seals of overseas missions; walk-in service in Taiwan)
 - HCCH: Apostille Convention status table: https://www.hcch.net/en/instruments/conventions/status-table/?cid=41 (Taiwan not listed as a contracting party; United States in force 1981-10-15)
+
+## December 31, 2026 — nightly run (all sources below checked 2026-12-31)
+
+### Egypt (/apostille-for-egypt/) — checked December 31, 2026
+- Embassy of Egypt in Washington: Authentication of Personal Documents: https://egyptembassy.net/consular-services/legalization/personal-legalization-procedure/ (checked 2026-12-31; Washington consulate jurisdiction; dry-seal notarization; state and U.S. Department of State authentication; educational documents; fees, payment, mailing and processing times; pet documents)
+- Embassy of Egypt in Washington: Egyptian Consulates in US: https://egyptembassy.net/consular-services/egyptian-consulate-in-us/ (checked 2026-12-31; Consular districts and addresses; Washington mailing address)
+- HCCH: Apostille Convention status table: https://www.hcch.net/en/instruments/conventions/status-table/?cid=41 (checked 2026-12-31; Contracting parties and entry-into-force dates, including the United States since October 15, 1981)
+
+### Lebanon (/apostille-for-lebanon/) — checked December 31, 2026
+- Embassy of Lebanon in the United States: Legalization of Documents and Signature: https://www.lebanonembassyus.org/consular-services/legalization-of-documents-and-signature/ (checked 2026-12-31; Covered document types; notarization wording; authentication steps; fees and exemptions; mailing checklist, address, permitted carriers and payment methods)
+- HCCH: Apostille Convention status table: https://www.hcch.net/en/instruments/conventions/status-table/?cid=41 (checked 2026-12-31; Contracting parties and entry-into-force dates, including the United States since October 15, 1981)
+
+### Iraq (/apostille-for-iraq/) — checked December 31, 2026
+- Embassy of the Republic of Iraq in Washington: Non-Commercial Certifications: https://iraqiembassy.us/non-commercial-certifications/ (checked 2026-12-31; Jurisdiction; academic records referral; authentication chain; photocopies; cash fees; visits, mail and carriers)
+- Embassy of the Republic of Iraq in Washington: Certification of Commercial Documents: https://iraqiembassy.us/certification-of-commercial-documents/ (checked 2026-12-31; Commercial documents covered and excluded; Iraqi Commercial Office; certification form; cash fee; processing time; mail instructions)
+- HCCH: Apostille Convention status table: https://www.hcch.net/en/instruments/conventions/status-table/?cid=41 (checked 2026-12-31; Contracting parties and entry-into-force dates, including the United States since October 15, 1981)
+
+### Luxembourg (/apostille-for-luxembourg/) — checked December 31, 2026
+- Guichet.lu: Preparing for a civil marriage in Luxembourg: https://guichet.public.lu/en/citoyens/famille-education/vie-conjugale/mariage/preparation-mariage.html (checked 2026-12-31; Foreign nationals' marriage documents; birth certificate age; languages and apostille of non-EU birth certificates; divorce documents)
+- Guichet.lu: application for recognition of a marriage contracted abroad: https://guichet.public.lu/en/citoyens/famille-education/vie-conjugale/mariage/reconnaissance-mariage-etranger.html (checked 2026-12-31; Recognition through the civil registrar; passport and marriage certificate; translation; validity of foreign civil status documents)
+- Guichet.lu: Legal certification of public documents in Luxembourg: https://guichet.public.lu/en/citoyens/justice/certificats-copies-actes-casier-judiciaire/legalisation/legalisation-actes.html (checked 2026-12-31; Direction of authentication; Luxembourg documents; paper and electronic apostilles; three working days for Luxembourg legal certification)
+- HCCH: Apostille Convention status table: https://www.hcch.net/en/instruments/conventions/status-table/?cid=41 (checked 2026-12-31; Contracting parties and entry-into-force dates, including the United States since October 15, 1981)
+- HCCH: full text of the Apostille Convention: https://www.hcch.net/en/instruments/conventions/full-text/?cid=41 (checked 2026-12-31; Articles 1–5: covered public documents and exclusions, issuing authority, attachment and effect of an apostille)
+
+### Belize (/apostille-for-belize/) — checked December 31, 2026
+- Senior Courts of Belize: Apostille Notice (October 20, 2025): https://www.belizejudiciary.org/wp-content/uploads/2025/10/Apostille-Notice-approved-20-Oct-2025.pdf (checked 2026-12-31; Belize courts apostille only Belize-origin or Belize-notarized documents; registry address; Belize fees and collection)
+- Belize Immigration and Nationality Department: Citizenship Requirements: https://immigration.gov.bz/citizenship/citizenship-requirements/ (checked 2026-12-31; Originals and copies; name consistency; translations; marriage, divorce and death documents; citizenship by descent)
+- Belize Ministry of Foreign Affairs: Document Authentication: https://mfa.gov.bz/document-authentication/ (checked 2026-12-31; Belize certifying statements and apostilles for Belize documents; Ministry cannot authenticate an apostille)
+- HCCH: Apostille Convention status table: https://www.hcch.net/en/instruments/conventions/status-table/?cid=41 (checked 2026-12-31; Contracting parties and entry-into-force dates, including the United States since October 15, 1981)
+- HCCH: full text of the Apostille Convention: https://www.hcch.net/en/instruments/conventions/full-text/?cid=41 (checked 2026-12-31; Articles 1–5: covered public documents and exclusions, issuing authority, attachment and effect of an apostille)
+
+### The Bahamas (/apostille-for-bahamas/) — checked December 31, 2026
+- Bahamas Ministry of Foreign Affairs: Apostilles/Legalization of Documents: https://mofa.gov.bs/consular-services/apostilleslegalization-of-documents/ (checked 2026-12-31; Legal documents for use in The Bahamas; apostille accepted without embassy action; alternative consular route; reverse direction; authentication fees)
+- HCCH: Apostille Convention status table: https://www.hcch.net/en/instruments/conventions/status-table/?cid=41 (checked 2026-12-31; Contracting parties and entry-into-force dates, including the United States since October 15, 1981)
+- HCCH: full text of the Apostille Convention: https://www.hcch.net/en/instruments/conventions/full-text/?cid=41 (checked 2026-12-31; Articles 1–5: covered public documents and exclusions, issuing authority, attachment and effect of an apostille)
+
+### Moldova (/apostille-for-moldova/) — checked December 31, 2026
+- Moldova Ministry of Foreign Affairs: Apostille: https://mfa.gov.md/en/content/apostil (checked 2026-12-31; Moldova's participation in the Convention; Ministry of Justice role; Moldovan electronic apostilles)
+- Moldova Ministry of Foreign Affairs: Legalization: https://mfa.gov.md/en/content/legalization (checked 2026-12-31; Legalization of foreign documents; application documents and representatives; fees and address; consular legalization; documents not legalized in original)
+- Moldova Ministry of Justice: Apostille: https://www.justice.gov.md/ro/content/apostilare (checked 2026-12-31; Convention entered into force in Moldova March 16, 2007; apostille is the only formality that may be required to attest signature, capacity or seal; translations of Moldovan documents)
+- HCCH: Apostille Convention status table: https://www.hcch.net/en/instruments/conventions/status-table/?cid=41 (checked 2026-12-31; Contracting parties and entry-into-force dates, including the United States since October 15, 1981)
+- HCCH: full text of the Apostille Convention: https://www.hcch.net/en/instruments/conventions/full-text/?cid=41 (checked 2026-12-31; Articles 1–5: covered public documents and exclusions, issuing authority, attachment and effect of an apostille)
+
+### Indonesia (/apostille-for-indonesia/) — checked December 31, 2026
+- Consular Office of the Republic of Indonesia in the United States: Document Legalization: https://consular.embassyofindonesia.org/page/documentlegalization.html (checked 2026-12-31; No Indonesian embassy legalization for U.S. public documents since June 4, 2022; state and federal apostille authorities; customs and export exception; Indonesian citizens' powers of attorney)
+- HCCH: Apostille Convention status table: https://www.hcch.net/en/instruments/conventions/status-table/?cid=41 (checked 2026-12-31; Contracting parties and entry-into-force dates, including the United States since October 15, 1981)
+- HCCH: full text of the Apostille Convention: https://www.hcch.net/en/instruments/conventions/full-text/?cid=41 (checked 2026-12-31; Articles 1–5: covered public documents and exclusions, issuing authority, attachment and effect of an apostille)

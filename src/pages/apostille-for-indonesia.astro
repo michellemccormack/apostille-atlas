@@ -1,0 +1,48 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+const title = "Apostille for a U.S. document going to Indonesia";
+const description = "U.S. documents for Indonesia: why the Indonesian Embassy no longer legalizes U.S. public documents, which documents still need consular legalization, and where to get an apostille. Checked December 31, 2026.";
+const S = {
+  "i": "https://consular.embassyofindonesia.org/page/documentlegalization.html",
+  "h": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+  "c": "https://www.hcch.net/en/instruments/conventions/full-text/?cid=41"
+};
+const d = 'Dec 31, 2026';
+---
+<Base title={title} description={description} updated="2026-12-31">
+  <h1>{title}</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Obtain an apostille in the United States for a U.S. public document going to Indonesia. The Indonesian Embassy in Washington states that it does not accept applications to legalize public documents issued by Apostille Convention countries, including the United States.<Src href={S.i} label={d} /></p></div>
+<p>The Hague Apostille Convention entered into force for Indonesia on June 4, 2022. It has been in force for the United States since October 15, 1981.<Src href={S.h} label={d} /> If an older checklist still tells you to send a birth certificate, court record or notarized affidavit to the Indonesian Embassy for legalization, compare it with the embassy’s current instructions.<Src href={S.i} label={d} /></p>
+<h2>Where to get the U.S. apostille</h2>
+<ul>
+<li><strong>State-issued and state-notarized documents:</strong> the embassy directs applicants to the competent authority designated by each state, listed by the Hague Conference.<Src href={S.i} label={d} /> See <a href="/which-apostille-office/">which apostille office do I need?</a></li>
+<li><strong>Federal documents:</strong> the embassy identifies the U.S. Department of State as the authority for federal apostilles.<Src href={S.i} label={d} /></li>
+<li><strong>Private documents:</strong> an official or notarial certification of a signature on a private document is covered by the Convention.<Src href={S.c} label={d} /> See <a href="/power-of-attorney-apostille/">powers of attorney</a>.</li>
+</ul>
+<p>The apostille certifies the signature, the capacity in which the signer acted and, where appropriate, the seal or stamp. It does not certify that the contents are true.<Src href={S.c} label={d} /> Ask the Indonesian recipient whether it also wants a translation, and whether the translation should include the apostille. See <a href="/translation-apostille/">translations and apostilles</a>.</p>
+<h2>Customs and export documents still go to the embassy or consulate</h2>
+<p>The Indonesian consular office says that documents related to the export of non-hazardous materials or non-toxic waste, and documents related to customs or excise, still need legalization from the Indonesian Embassy or a consulate.<Src href={S.i} label={d} /> It tells applicants to contact the nearest Indonesian mission or the commercial attaché at commercial-attache@embassyofindonesia.org for the requirements.<Src href={S.i} label={d} /></p>
+<p>This exception matches the Convention itself, which excludes administrative documents dealing directly with commercial or customs operations.<Src href={S.c} label={d} /> A company’s private contract or notarized corporate authorization is a different kind of document from an administrative customs document; the Convention covers notarial acts and official certificates placed on private documents.<Src href={S.c} label={d} /> See <a href="/corporate-documents-apostille/">corporate documents</a>.</p>
+<h2>Powers of attorney made at the consulate by Indonesian citizens</h2>
+<p>Indonesian citizens in the United States can use a separate consular service for a power of attorney. The consular office lists these requirements:<Src href={S.i} label={d} /></p>
+<ul>
+<li>A completed Lapor Diri form.<Src href={S.i} label={d} /></li>
+<li>A typed and printed power of attorney showing the passport number and the applicant’s U.S. address, with the name matching the Indonesian passport.<Src href={S.i} label={d} /></li>
+<li>If duty stamps are used, a signature placed partly on the duty stamp.<Src href={S.i} label={d} /></li>
+<li>The original Indonesian passport, a valid green card or a copy of the latest visa, proof of address, and a stamped return envelope with tracking.<Src href={S.i} label={d} /></li>
+</ul>
+<p>This consular option is specific to Indonesian citizens. A power of attorney notarized by a U.S. notary instead follows the U.S. apostille route described above.<Src href={S.i} label={d} /><Src href={S.c} label={d} /></p>
+<h2>Indonesian documents going to the United States</h2>
+<p>For documents issued in Indonesia, the consular office refers applicants to Indonesia’s own apostille service at <a href="https://apostille.ahu.go.id/">apostille.ahu.go.id</a>.<Src href={S.i} label={d} /></p>
+
+  <p>Related: <a href="/apostille-countries/indonesia/">Indonesia’s Hague status and apostille office</a>, <a href="/apostille-for-singapore/">U.S. documents for Singapore</a>, <a href="/apostille-for-philippines/">U.S. documents for the Philippines</a>, <a href="/apostille-for-thailand/">U.S. documents for Thailand</a>, and <a href="/">Apostille Atlas home</a>.</p>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.i} target="_blank" rel="noopener">Consular Office of the Republic of Indonesia in the United States: Document Legalization</a></li>
+    <li><a href={S.h} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+    <li><a href={S.c} target="_blank" rel="noopener">HCCH: full text of the Apostille Convention</a></li>
+  </ul>
+  <p class="meta">All sources checked December 31, 2026 (2026-12-31).</p>
+</Base>

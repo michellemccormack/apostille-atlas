@@ -1,0 +1,45 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+const title = "Apostille for a U.S. document going to The Bahamas";
+const description = "U.S. documents for The Bahamas: using a U.S. apostille instead of Bahamian consular authentication, the alternative clerk-certified route, and Bahamian documents for the U.S. Checked December 31, 2026.";
+const S = {
+  "b": "https://mofa.gov.bs/consular-services/apostilleslegalization-of-documents/",
+  "h": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+  "c": "https://www.hcch.net/en/instruments/conventions/full-text/?cid=41"
+};
+const d = 'Dec 31, 2026';
+---
+<Base title={title} description={description} updated="2026-12-31">
+  <h1>{title}</h1>
+  <div class="answer"><p><strong>Short answer:</strong> A U.S. document with an apostille can be used in The Bahamas without further authentication by the Bahamian embassy. The Bahamas Ministry of Foreign Affairs says that when a document already has an apostille, no embassy action is required and the document may be returned to the sender.<Src href={S.b} label={d} /></p></div>
+<p>The HCCH status table lists The Bahamas as continuing under the Hague Apostille Convention from July 10, 1973, and records its succession in 1976. The Convention has been in force for the United States since October 15, 1981.<Src href={S.h} label={d} /></p>
+<h2>The apostille route</h2>
+<p>The Bahamian Ministry accepts legal documents authenticated either by the Embassy or a Bahamian Consulate, or by an apostille issued by the Secretary of State.<Src href={S.b} label={d} /> Under the Convention, the competent authority of the country where the document originates issues the apostille.<Src href={S.c} label={d} /> For most state and notarized documents, check which office in the issuing state handles apostilles; not every state uses an office named Secretary of State. See <a href="/which-apostille-office/">which apostille office do I need?</a></p>
+<p>Once the U.S. apostille is attached, send the document directly to the person or organization in The Bahamas that requested it, unless that recipient has asked for something else. Keep the apostille attached: it is placed on the document itself or on an attached sheet.<Src href={S.c} label={d} /></p>
+<h2>The alternative consular route</h2>
+<p>The Ministry also describes a procedure for notarized documents without an apostille:<Src href={S.b} label={d} /></p>
+<ol>
+<li>Have a notary public notarize the document.<Src href={S.b} label={d} /></li>
+<li>Obtain a certificate from the county or circuit court clerk of the administering county, certifying the notary’s signature.<Src href={S.b} label={d} /></li>
+<li>Submit the document for notarization or authentication by a Bahamian consular officer.<Src href={S.b} label={d} /></li>
+</ol>
+<p>If the clerk’s certificate is missing, the Ministry says the document must be returned to the sender to obtain it.<Src href={S.b} label={d} /> Several states already require a county clerk to certify a notary before issuing an apostille; see <a href="/certificate-of-incumbency-apostille/">certificates of incumbency</a>.</p>
+<h2>Private documents and multiple copies</h2>
+<p>For a private paper such as a power of attorney, the apostille authenticates the notarial act or the official certification of the signature. It does not certify the contents of the private paper.<Src href={S.c} label={d} /> See <a href="/power-of-attorney-apostille/">powers of attorney</a>.</p>
+<p>The Ministry’s fee schedule is published for its own authentication service. Its main charge is $20 per document, and it charges $20 for each duplicate copy. When several certificates for separate signatures are attached to the same document, it lists $20 for the first signature and $10 for each subsequent signature.<Src href={S.b} label={d} /> These are not the fees of a U.S. apostille office. If you use the U.S. apostille route, check the fees in <a href="/apostille-fees-and-processing-times-by-state/">apostille fees and processing times by state</a>.</p>
+<h2>Bahamian documents going to the United States</h2>
+<p>The Ministry names powers of attorney, certificates of incorporation, articles of association, and marriage and birth certificates among documents commonly sent out of The Bahamas. A Bahamian apostille for the United States comes from the Bahamas Ministry of Foreign Affairs.<Src href={S.b} label={d} /></p>
+<h2>Documents outside the Convention</h2>
+<p>The Convention does not apply to documents executed by diplomatic or consular agents, or to administrative documents dealing directly with commercial or customs operations.<Src href={S.c} label={d} /> For those, ask the recipient which formalities apply. See <a href="/documents-that-cannot-be-apostilled/">documents that cannot be apostilled</a>.</p>
+
+  <p>Related: <a href="/apostille-countries/bahamas/">The Bahamas’ Hague status and apostille office</a>, <a href="/apostille-for-dominican-republic/">U.S. documents for the Dominican Republic</a>, <a href="/florida-apostille/">Florida apostille</a>, <a href="/apostille-vs-authentication/">Apostille versus authentication</a>, and <a href="/">Apostille Atlas home</a>.</p>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.b} target="_blank" rel="noopener">Bahamas Ministry of Foreign Affairs: Apostilles/Legalization of Documents</a></li>
+    <li><a href={S.h} target="_blank" rel="noopener">HCCH: Apostille Convention status table</a></li>
+    <li><a href={S.c} target="_blank" rel="noopener">HCCH: full text of the Apostille Convention</a></li>
+  </ul>
+  <p class="meta">All sources checked December 31, 2026 (2026-12-31).</p>
+</Base>
