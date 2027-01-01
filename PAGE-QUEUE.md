@@ -2,6 +2,8 @@
 
 Rules: one distinct reader question per page; every fee, address, time, and rule from an official source (state office, U.S. Department of State, HCCH, official embassy page), logged in research/SOURCES.md with a checked-on date. Skip any idea that can't be sourced and leave it queued.
 
+Affiliate links for new content pages: every new content page must include the existing HelpCTA component and relevant approved affiliate components (apostille services, online notaries, translations, and geographically relevant services), using rel="sponsored nofollow noopener". Approved programs are all active programs listed on the site’s affiliate disclosure page (src/pages/affiliate-disclosure.astro) and in /workspace/aff-research/applications.md, not only Notarize and BlueNotary. Use /apostille-for-qatar/ as the model, and check before publishing that the new page includes these links.
+
 ## Shipped
 
 November 22, 2026:

@@ -1,5 +1,7 @@
 ---
+import Aff from '../components/Aff.astro';
 import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
 import Src from '../components/Src.astro';
 const title = "Authenticating a U.S. document for Lebanon";
 const description = "Legalizing U.S. company documents, school records and other papers for Lebanon: Embassy of Lebanon requirements, notarization wording, fees and mailing. Checked December 31, 2026.";
@@ -9,7 +11,7 @@ const S = {
 };
 const d = 'Dec 31, 2026';
 ---
-<Base title={title} description={description} updated="2026-12-31">
+<Base title={title} description={description} updated="2027-01-01">
   <h1>{title}</h1>
   <div class="answer"><p><strong>Short answer:</strong> Lebanon does not appear in the Hague Apostille Convention status table.<Src href={S.h} label={d} /> The Embassy of Lebanon in the United States legalizes U.S. documents for use in Lebanon, and the steps and fees depend on the type of document.<Src href={S.l} label={d} /></p></div>
 <h2>Fees by type of document</h2>
@@ -41,6 +43,12 @@ const d = 'Dec 31, 2026';
 <p>For medical bills, the embassy lists three steps: notarization, authentication by the Secretary of State, and authentication by the U.S. Department of State. Its fee table limits this service to private sector employees.<Src href={S.l} label={d} /> See <a href="/medical-records-apostille/">medical records</a>.</p>
 <h2>Where to mail</h2>
 <p>Mail legalization requests to Embassy of Lebanon, Attention: Legalization Department, 2560 28th St. NW, Washington, D.C. 20008. The commercial-document instructions allow USPS or FedEx only. Include one copy of every document you send.<Src href={S.l} label={d} /></p>
+
+  <h2>Notarization and translation services</h2>
+  <p>Lebanon requires some documents, such as school records, to be handled by a particular notary; follow the requirements described above for your document. If your U.S. private document requires notarization, check your state office’s rules and confirm that the recipient accepts remote online notarization before booking with <Aff id="notarylive" href="https://notarylive.com#atlasguides" text="NotaryLive" /> or <Aff id="onenotary" href="https://app.onenotary.us/acts/no_account/90d3b880-df41-415a-9361-12f3585e1b35" text="OneNotary" />. An online notary platform does not issue an apostille.</p>
+  <p>Ask the Embassy of Lebanon or the recipient whether your document needs a translation and what kind of translation it accepts. If the recipient accepts a certified translation that you arrange yourself, <Aff id="official-translations" href="https://officialtranslations.com/partners/apostillesteps" text="Official Translations" /> provides certified document translations; see our <a href="/translation-apostille/">translation apostille guide</a> for how translations are handled alongside apostilled or authenticated originals.</p>
+
+  <HelpCTA federal={true} />
 
   <p>Related: <a href="/non-hague-embassy-legalization/">Authentication and embassy legalization</a>, <a href="/apostille-for-egypt/">U.S. documents for Egypt</a>, <a href="/corporate-documents-apostille/">Corporate documents</a>, <a href="/diploma-transcript-apostille/">Diplomas and transcripts</a>, and <a href="/">Apostille Atlas home</a>.</p>
 

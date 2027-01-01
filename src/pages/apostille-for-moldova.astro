@@ -1,5 +1,7 @@
 ---
+import Aff from '../components/Aff.astro';
 import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
 import Src from '../components/Src.astro';
 const title = "Apostille for a U.S. document going to Moldova";
 const description = "U.S. documents for Moldova: when a U.S. apostille is enough, Moldova’s separate legalization procedure, Ministry roles, and documents that need copies. Checked December 31, 2026.";
@@ -12,7 +14,7 @@ const S = {
 };
 const d = 'Dec 31, 2026';
 ---
-<Base title={title} description={description} updated="2026-12-31">
+<Base title={title} description={description} updated="2027-01-01">
   <h1>{title}</h1>
   <div class="answer"><p><strong>Short answer:</strong> For a U.S. public document covered by the Hague Apostille Convention, obtain an apostille in the United States before sending it to Moldova.<Src href={S.c} label={d} /> Moldova’s Ministry of Justice explains that, under the Convention, an apostille is the only formality that may be required to confirm the signature, the signer’s capacity or the seal.<Src href={S.j} label={d} /></p></div>
 <p>The Convention entered into force for Moldova on March 16, 2007, and for the United States on October 15, 1981.<Src href={S.h} label={d} /></p>
@@ -34,6 +36,12 @@ const d = 'Dec 31, 2026';
 <h2>Translations and Moldovan documents for the United States</h2>
 <p>Ask the Moldovan recipient which translation it accepts; an apostille certifies the origin of the document and does not itself translate it.<Src href={S.c} label={d} /> See <a href="/translation-apostille/">translations and apostilles</a>.</p>
 <p>For a Moldovan document going abroad, Moldova’s Ministry of Justice describes a specific order when the destination wants a translation made in Moldova: apostille the original first, then translate both the document and the apostille, and have the translation notarized.<Src href={S.j} label={d} /> Moldova also issues electronic apostilles as PDF files containing an electronically signed apostille and a scanned copy of the official document.<Src href={S.a} label={d} /></p>
+
+  <h2>Notarization and translation services</h2>
+  <p>If your U.S. private document requires notarization, check your state office’s rules and confirm that the recipient accepts remote online notarization before booking with <Aff id="notarylive" href="https://notarylive.com#atlasguides" text="NotaryLive" /> or <Aff id="onenotary" href="https://app.onenotary.us/acts/no_account/90d3b880-df41-415a-9361-12f3585e1b35" text="OneNotary" />. An online notary platform does not issue an apostille.</p>
+  <p>Before ordering a translation of a U.S. document for Moldova, ask the Moldovan recipient which translation it accepts and whether the translation must be made in Moldova. If the recipient accepts a certified translation that you arrange yourself, <Aff id="official-translations" href="https://officialtranslations.com/partners/apostillesteps" text="Official Translations" /> provides certified document translations; see our <a href="/translation-apostille/">translation apostille guide</a> for how translations are handled alongside apostilled or authenticated originals.</p>
+
+  <HelpCTA federal={true} />
 
   <p>Related: <a href="/apostille-countries/moldova/">Moldova’s Hague status and apostille office</a>, <a href="/apostille-for-romania/">U.S. documents for Romania</a>, <a href="/apostille-for-ukraine/">U.S. documents for Ukraine</a>, <a href="/translation-apostille/">Translations and apostilles</a>, and <a href="/">Apostille Atlas home</a>.</p>
 

@@ -1,5 +1,7 @@
 ---
+import Aff from '../components/Aff.astro';
 import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
 import Src from '../components/Src.astro';
 const title = "Apostille for a U.S. document going to Luxembourg";
 const description = "U.S. documents for Luxembourg: apostilles, civil marriage paperwork, birth certificates less than six months old, translations and recognition of a U.S. marriage. Checked December 31, 2026.";
@@ -12,7 +14,7 @@ const S = {
 };
 const d = 'Dec 31, 2026';
 ---
-<Base title={title} description={description} updated="2026-12-31">
+<Base title={title} description={description} updated="2027-01-01">
   <h1>{title}</h1>
   <div class="answer"><p><strong>Short answer:</strong> Get an apostille from the competent U.S. authority when a public document issued in the United States needs to be authenticated for Luxembourg.<Src href={S.c} label={d} /> For a civil marriage in Luxembourg, a U.S. birth certificate must be legalized or apostilled, and it must be less than six months old.<Src href={S.m} label={d} /></p></div>
 <p>The Hague Apostille Convention has been in force for Luxembourg since June 3, 1979, and for the United States since October 15, 1981.<Src href={S.h} label={d} /> Luxembourg’s government portal describes apostilles as both paper certificates and electronic apostilles. Luxembourg itself handles apostilles for documents established in Luxembourg through the legalisation department of its Directorate of Consular Affairs, so a U.S. document starts with the authority where it was issued.<Src href={S.l} label={d} /><Src href={S.c} label={d} /> See <a href="/which-apostille-office/">which apostille office do I need?</a></p>
@@ -27,6 +29,12 @@ const d = 'Dec 31, 2026';
 <p>If that marriage certificate is written in English, German or French, this recognition procedure does not require a translation. Any other language requires a certified translation by a sworn translator. Luxembourg accepts civil status documents issued abroad if they were drawn up in the format normally used in the issuing country.<Src href={S.r} label={d} /> See <a href="/marriage-certificate-apostille/">marriage certificate apostilles</a>.</p>
 <h2>Moving documents in the opposite direction</h2>
 <p>For a Luxembourg public document going to the United States, Luxembourg issues the apostille. Its government portal gives a processing time of three working days for legal certification, with priority for applications filed online.<Src href={S.l} label={d} /> That timing does not apply to apostilles requested from U.S. offices.</p>
+
+  <h2>Notarization and translation services</h2>
+  <p>If your U.S. private document requires notarization, check your state office’s rules and confirm that the recipient accepts remote online notarization before booking with <Aff id="notarylive" href="https://notarylive.com#atlasguides" text="NotaryLive" /> or <Aff id="onenotary" href="https://app.onenotary.us/acts/no_account/90d3b880-df41-415a-9361-12f3585e1b35" text="OneNotary" />. An online notary platform does not issue an apostille.</p>
+  <p>If you need a translation for use in Luxembourg, confirm with the commune or other recipient whether it requires a sworn translator, and use a sworn translator when one is required. If the recipient accepts a standard certified translation, <Aff id="official-translations" href="https://officialtranslations.com/partners/apostillesteps" text="Official Translations" /> provides certified document translations; see our <a href="/translation-apostille/">translation apostille guide</a>.</p>
+
+  <HelpCTA federal={true} />
 
   <p>Related: <a href="/apostille-countries/luxembourg/">Luxembourg’s Hague status and apostille office</a>, <a href="/apostille-for-belgium/">U.S. documents for Belgium</a>, <a href="/apostille-for-france/">U.S. documents for France</a>, <a href="/apostille-for-germany/">U.S. documents for Germany</a>, and <a href="/">Apostille Atlas home</a>.</p>
 

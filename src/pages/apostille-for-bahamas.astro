@@ -1,5 +1,7 @@
 ---
+import Aff from '../components/Aff.astro';
 import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
 import Src from '../components/Src.astro';
 const title = "Apostille for a U.S. document going to The Bahamas";
 const description = "U.S. documents for The Bahamas: using a U.S. apostille instead of Bahamian consular authentication, the alternative clerk-certified route, and Bahamian documents for the U.S. Checked December 31, 2026.";
@@ -10,7 +12,7 @@ const S = {
 };
 const d = 'Dec 31, 2026';
 ---
-<Base title={title} description={description} updated="2026-12-31">
+<Base title={title} description={description} updated="2027-01-01">
   <h1>{title}</h1>
   <div class="answer"><p><strong>Short answer:</strong> A U.S. document with an apostille can be used in The Bahamas without further authentication by the Bahamian embassy. The Bahamas Ministry of Foreign Affairs says that when a document already has an apostille, no embassy action is required and the document may be returned to the sender.<Src href={S.b} label={d} /></p></div>
 <p>The HCCH status table lists The Bahamas as continuing under the Hague Apostille Convention from July 10, 1973, and records its succession in 1976. The Convention has been in force for the United States since October 15, 1981.<Src href={S.h} label={d} /></p>
@@ -32,6 +34,12 @@ const d = 'Dec 31, 2026';
 <p>The Ministry names powers of attorney, certificates of incorporation, articles of association, and marriage and birth certificates among documents commonly sent out of The Bahamas. A Bahamian apostille for the United States comes from the Bahamas Ministry of Foreign Affairs.<Src href={S.b} label={d} /></p>
 <h2>Documents outside the Convention</h2>
 <p>The Convention does not apply to documents executed by diplomatic or consular agents, or to administrative documents dealing directly with commercial or customs operations.<Src href={S.c} label={d} /> For those, ask the recipient which formalities apply. See <a href="/documents-that-cannot-be-apostilled/">documents that cannot be apostilled</a>.</p>
+
+  <h2>Notarization and translation services</h2>
+  <p>For the alternative consular route, The Bahamas requires a county or circuit court clerk’s certificate for the notary’s signature. If your U.S. private document requires notarization, check your state office’s rules and confirm that the recipient accepts remote online notarization before booking with <Aff id="notarylive" href="https://notarylive.com#atlasguides" text="NotaryLive" /> or <Aff id="onenotary" href="https://app.onenotary.us/acts/no_account/90d3b880-df41-415a-9361-12f3585e1b35" text="OneNotary" />. An online notary platform does not issue an apostille.</p>
+  <p>If a supporting document is not in a language the recipient reads, ask the recipient in The Bahamas whether it needs a translation. If the recipient accepts a certified translation that you arrange yourself, <Aff id="official-translations" href="https://officialtranslations.com/partners/apostillesteps" text="Official Translations" /> provides certified document translations; see our <a href="/translation-apostille/">translation apostille guide</a> for how translations are handled alongside apostilled or authenticated originals.</p>
+
+  <HelpCTA federal={true} />
 
   <p>Related: <a href="/apostille-countries/bahamas/">The Bahamas’ Hague status and apostille office</a>, <a href="/apostille-for-dominican-republic/">U.S. documents for the Dominican Republic</a>, <a href="/florida-apostille/">Florida apostille</a>, <a href="/apostille-vs-authentication/">Apostille versus authentication</a>, and <a href="/">Apostille Atlas home</a>.</p>
 

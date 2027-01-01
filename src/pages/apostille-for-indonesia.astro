@@ -1,5 +1,7 @@
 ---
+import Aff from '../components/Aff.astro';
 import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
 import Src from '../components/Src.astro';
 const title = "Apostille for a U.S. document going to Indonesia";
 const description = "U.S. documents for Indonesia: why the Indonesian Embassy no longer legalizes U.S. public documents, which documents still need consular legalization, and where to get an apostille. Checked December 31, 2026.";
@@ -10,7 +12,7 @@ const S = {
 };
 const d = 'Dec 31, 2026';
 ---
-<Base title={title} description={description} updated="2026-12-31">
+<Base title={title} description={description} updated="2027-01-01">
   <h1>{title}</h1>
   <div class="answer"><p><strong>Short answer:</strong> Obtain an apostille in the United States for a U.S. public document going to Indonesia. The Indonesian Embassy in Washington states that it does not accept applications to legalize public documents issued by Apostille Convention countries, including the United States.<Src href={S.i} label={d} /></p></div>
 <p>The Hague Apostille Convention entered into force for Indonesia on June 4, 2022. It has been in force for the United States since October 15, 1981.<Src href={S.h} label={d} /> If an older checklist still tells you to send a birth certificate, court record or notarized affidavit to the Indonesian Embassy for legalization, compare it with the embassy’s current instructions.<Src href={S.i} label={d} /></p>
@@ -35,6 +37,12 @@ const d = 'Dec 31, 2026';
 <p>This consular option is specific to Indonesian citizens. A power of attorney notarized by a U.S. notary instead follows the U.S. apostille route described above.<Src href={S.i} label={d} /><Src href={S.c} label={d} /></p>
 <h2>Indonesian documents going to the United States</h2>
 <p>For documents issued in Indonesia, the consular office refers applicants to Indonesia’s own apostille service at <a href="https://apostille.ahu.go.id/">apostille.ahu.go.id</a>.<Src href={S.i} label={d} /></p>
+
+  <h2>Notarization and translation services</h2>
+  <p>If your U.S. private document requires notarization, check your state office’s rules and confirm that the recipient accepts remote online notarization before booking with <Aff id="notarylive" href="https://notarylive.com#atlasguides" text="NotaryLive" /> or <Aff id="onenotary" href="https://app.onenotary.us/acts/no_account/90d3b880-df41-415a-9361-12f3585e1b35" text="OneNotary" />. An online notary platform does not issue an apostille.</p>
+  <p>For a U.S. document going to Indonesia, ask the Indonesian recipient whether it wants a translation and whether the translation should include the apostille. If the recipient accepts a certified translation that you arrange yourself, <Aff id="official-translations" href="https://officialtranslations.com/partners/apostillesteps" text="Official Translations" /> provides certified document translations; see our <a href="/translation-apostille/">translation apostille guide</a> for how translations are handled alongside apostilled or authenticated originals.</p>
+
+  <HelpCTA federal={true} />
 
   <p>Related: <a href="/apostille-countries/indonesia/">Indonesia’s Hague status and apostille office</a>, <a href="/apostille-for-singapore/">U.S. documents for Singapore</a>, <a href="/apostille-for-philippines/">U.S. documents for the Philippines</a>, <a href="/apostille-for-thailand/">U.S. documents for Thailand</a>, and <a href="/">Apostille Atlas home</a>.</p>
 

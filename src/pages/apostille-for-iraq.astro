@@ -1,5 +1,7 @@
 ---
+import Aff from '../components/Aff.astro';
 import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
 import Src from '../components/Src.astro';
 const title = "Authenticating a U.S. document for Iraq";
 const description = "Certifying U.S. personal and commercial documents for Iraq through the Iraqi Embassy in Washington: jurisdiction, authentication steps, cash fees and carrier rules. Checked December 31, 2026.";
@@ -10,7 +12,7 @@ const S = {
 };
 const d = 'Dec 31, 2026';
 ---
-<Base title={title} description={description} updated="2026-12-31">
+<Base title={title} description={description} updated="2027-01-01">
   <h1>{title}</h1>
   <div class="answer"><p><strong>Short answer:</strong> Iraq is not listed among the parties to the Hague Apostille Convention.<Src href={S.h} label={d} /> The Iraqi Embassy in Washington asks for U.S. documents to be notarized, authenticated by the Secretary of State, and then certified by the U.S. Department of State’s Office of Authentications before the embassy certifies them.<Src href={S.n} label={d} /><Src href={S.k} label={d} /></p></div>
 <h2>Check the embassy’s jurisdiction</h2>
@@ -40,6 +42,12 @@ const d = 'Dec 31, 2026';
 <h2>Visiting or mailing</h2>
 <p>The embassy says no appointment is needed to visit Monday through Friday, 10 a.m. to 2 p.m., excluding U.S. federal holidays and consulate closings. On the same pages, it lists drop-off and pickup hours of Monday through Friday, 10 a.m. to 12 p.m.<Src href={S.n} label={d} /><Src href={S.k} label={d} /> Plan to drop off or collect documents during the morning window.</p>
 <p>Mailed requests can be sent by registered mail with an addressed, prepaid return envelope. The non-commercial instructions name USPS Priority Express, UPS and FedEx. The commercial instructions say the embassy deals only with USPS Priority Express and UPS, although the same commercial page also mentions FedEx as preferred; for commercial documents, USPS Priority Express or UPS satisfies both statements.<Src href={S.n} label={d} /><Src href={S.k} label={d} /></p>
+
+  <h2>Notarization and translation services</h2>
+  <p>The Iraqi Embassy in Washington asks for original documents, as described above. If your U.S. private document requires notarization, check your state office’s rules and confirm that the recipient accepts remote online notarization before booking with <Aff id="notarylive" href="https://notarylive.com#atlasguides" text="NotaryLive" /> or <Aff id="onenotary" href="https://app.onenotary.us/acts/no_account/90d3b880-df41-415a-9361-12f3585e1b35" text="OneNotary" />. An online notary platform does not issue an apostille.</p>
+  <p>Ask the Iraqi Embassy or the recipient whether your document needs a translation and what kind of translation it accepts. If the recipient accepts a certified translation that you arrange yourself, <Aff id="official-translations" href="https://officialtranslations.com/partners/apostillesteps" text="Official Translations" /> provides certified document translations; see our <a href="/translation-apostille/">translation apostille guide</a> for how translations are handled alongside apostilled or authenticated originals.</p>
+
+  <HelpCTA federal={true} />
 
   <p>Related: <a href="/non-hague-embassy-legalization/">Authentication and embassy legalization</a>, <a href="/apostille-for-lebanon/">U.S. documents for Lebanon</a>, <a href="/apostille-for-egypt/">U.S. documents for Egypt</a>, <a href="/power-of-attorney-apostille/">Powers of attorney</a>, and <a href="/">Apostille Atlas home</a>.</p>
 
