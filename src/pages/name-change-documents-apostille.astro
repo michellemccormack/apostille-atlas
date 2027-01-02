@@ -1,0 +1,96 @@
+---
+import Aff from '../components/Aff.astro';
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = "Apostille for name change documents: marriage, divorce and court orders";
+const description = "Which U.S. record proves a change of name abroad, how to connect documents issued under different names, and where to get each record apostilled. Checked January 1, 2027.";
+const S = {
+  mar: "https://selfhelp.courts.ca.gov/change-your-name-when-you-get-married",
+  txd: "https://guides.sll.texas.gov/name-changes/divorce",
+  dec: "https://selfhelp.courts.ca.gov/name-change/name-adult/get-decree",
+  hu: "https://www.hcch.net/index.cfm?act=authorities.details&aid=353",
+  tx: "https://www.sos.texas.gov/notary-and-apostille/request-an-apostille",
+  birth: "https://www.cdph.ca.gov/documents/controlledforms/vs23.pdf",
+  h: "https://www.hcch.net/en/instruments/conventions/full-text/?cid=41",
+  ny: "https://dos.ny.gov/apostille-certificate-authentication",
+  txvs: "https://www.dshs.texas.gov/vs/birth/apostille.aspx",
+  ca: "https://www.sos.ca.gov/notary/request-apostille",
+  cafaq: "https://www.sos.ca.gov/notary/apostille-faqs/",
+  or: "https://sos.oregon.gov/business/Pages/authenticating-documents-faq.aspx",
+  va: "https://www.commonwealth.virginia.gov/official-documents/authentications/types-of-documents/",
+  co: "https://www.coloradosos.gov/pubs/apostilles/general.html",
+  ct: "https://portal.ct.gov/sots/legislative-services/authentication-of-documents-and-the-apostille",
+  upd: "https://selfhelp.courts.ca.gov/name-change/update-documents",
+};
+const d = 'Jan 1, 2027';
+---
+<Base title={title} description={description} updated="2027-01-01">
+  <h1>{title}</h1>
+<div class="answer"><p><strong>Short answer:</strong> Use the official record that shows the change: a marriage certificate if you changed your name when you married, a divorce decree or name change certificate if a divorce changed your name, or a court clerk’s certified copy of a name change decree. <Src href={S.mar} label={d} /> <Src href={S.txd} label={d} /> <Src href={S.dec} label={d} /> Send that record to the apostille office in the state that issued it. <Src href={S.hu} label={d} /> If the recipient already has a diploma, birth certificate or other document in your former name, ask whether it wants that document and the name-change record together.</p></div>
+
+<h2>Which record connects your former name and your current name</h2>
+<div class="tablewrap"><table>
+<thead><tr><th>How your name changed</th><th>Record to send for an apostille</th></tr></thead>
+<tbody>
+<tr><td>Marriage</td><td>A marriage certificate or certified marriage license from the issuing office. <Src href={S.mar} label={d} /> <Src href={S.tx} label={d} /></td></tr>
+<tr><td>Divorce</td><td>A certified divorce decree that orders the name change. In Texas, the court clerk can instead issue a name change certificate. <Src href={S.txd} label={d} /></td></tr>
+<tr><td>Separate court petition</td><td>A certified copy of the decree or order from the court clerk where the case was filed. <Src href={S.dec} label={d} /></td></tr>
+<tr><td>The recipient wants an updated birth certificate</td><td>An amended birth certificate from the vital records office, if you first applied to amend the record. <Src href={S.birth} label={d} /></td></tr>
+</tbody></table></div>
+<p>Before ordering, lay out every document you plan to use abroad and compare the names. For example, if a university diploma is in your birth name, your marriage certificate shows a married name, and a later divorce restored another name, the foreign office may need to see each link between those names. Ask the recipient which records it wants and whether it needs an apostille on each one. An apostille certifies the signature, the signer’s capacity and the seal; it does not itself establish that two differently named documents belong to the same person. <Src href={S.h} label={d} /></p>
+
+<h2>Changing your name through marriage</h2>
+<p>In California, you can change your middle or last name by listing the new name on your marriage license application. After the marriage, the marriage certificate carries the new name, and you do not need a court order. This route cannot be used to change a first name. If you did not add the new name before the wedding, you cannot add it to the marriage license afterward and will need to go to court. <Src href={S.mar} label={d} /> See <a href="/marriage-certificate-apostille/">marriage certificate apostille</a> for how to obtain a certified copy.</p>
+<p>New York adds a step for a marriage certificate issued by a local or county official or a county health department: the county clerk of the county where it was issued must certify it before the New York Department of State can apostille it. <Src href={S.ny} label={d} /> In Texas, certified marriage and divorce records come from the local registrar in the county where the event occurred. <Src href={S.txvs} label={d} /></p>
+
+<h2>Court-ordered name changes and divorce</h2>
+<p>California Courts tells people who receive a Decree Changing Name (form NC-130) to get a certified copy from the court clerk. Each certified copy costs $40, and the fee is waived if you have a fee waiver. Ask for as many certified decrees as you need. <Src href={S.dec} label={d} /> Each apostille is placed on the document itself or on a page attached to it. <Src href={S.h} label={d} /></p>
+<p>A Texas divorce decree can restore the name you had before marriage; choosing a different name may require a separate court order. Because a divorce decree can contain personal details, you can ask the Texas court clerk for a name change certificate under Family Code Section 45.106. Ask the foreign recipient whether it will accept that shorter certificate in place of the decree. <Src href={S.txd} label={d} /> More detail is in <a href="/divorce-decree-apostille/">divorce decree apostille</a>.</p>
+
+<h2>State requirements for the apostille</h2>
+<div class="tablewrap"><table>
+<thead><tr><th>State</th><th>What the apostille office needs</th><th>Apostille fee</th></tr></thead>
+<tbody>
+<tr><td><a href="/california-apostille/">California</a></td><td>An original notarized or certified document, or a document signed by a California public official. No photocopies. Include a cover sheet naming the destination country and a return envelope. <Src href={S.ca} label={d} /></td><td>$20 per apostille. In-person requests add $6 for each different official’s signature. <Src href={S.ca} label={d} /> <Src href={S.cafaq} label={d} /></td></tr>
+<tr><td><a href="/texas-apostille/">Texas</a></td><td>Marriage licenses, divorce decrees and judgments are recordable documents. Texas says these cannot be notarized or turned into certified copies by a notary. The office guarantees apostilles only for documents issued less than five years ago, so order a fresh certified copy of an older decree. Use Form 2102 for requests unrelated to adoption. <Src href={S.tx} label={d} /></td><td>$15 per document <Src href={S.tx} label={d} /></td></tr>
+<tr><td><a href="/oregon-apostille/">Oregon</a></td><td>A circuit clerk or circuit judge’s document, such as a divorce decree or legal name change, must include the official’s signature, printed name and title. <Src href={S.or} label={d} /></td><td>—</td></tr>
+<tr><td><a href="/virginia-apostille/">Virginia</a></td><td>Circuit court documents must have been issued within the past 12 months and should carry the two-page Certification of Official Record/Triple Seal, with the date and the clerk’s signature and printed name. A photocopy of a court document cannot be notarized. <Src href={S.va} label={d} /></td><td>—</td></tr>
+<tr><td><a href="/colorado-apostille/">Colorado</a></td><td>Order copies of marriage licenses, divorce decrees and other court documents from the County Clerk and Recorder or the District Court clerk where they were issued. Colorado will review a PDF emailed to Authentications@coloradosos.gov before you submit. <Src href={S.co} label={d} /></td><td>—</td></tr>
+<tr><td><a href="/connecticut-apostille/">Connecticut</a></td><td>Documents certified by clerks and assistant clerks of the Superior and Probate Courts are eligible. Certification must be within the last 10 years. All orders are placed online. <Src href={S.ct} label={d} /></td><td>—</td></tr>
+</tbody></table></div>
+<p>When your records come from different states, such as a birth in one state and a marriage in another, send each original state record to its own issuing state. Connecticut, for example, says out-of-state vital records and court documents must be submitted to the issuing state. <Src href={S.ct} label={d} /> Colorado describes another option: a Colorado notary can make a certified copy of some out-of-state government documents, including birth certificates and marriage licenses. Ask the recipient before using a notary’s copy. <Src href={S.co} label={d} /> See <a href="/apostille-out-of-state-notary/">documents notarized in another state</a>.</p>
+
+<h2>Should you amend your birth certificate first?</h2>
+<p>A name change does not automatically update your other records. California says you must contact each agency separately. <Src href={S.dec} label={d} /> <Src href={S.upd} label={d} /> If you want an amended California birth certificate, use form VS 23 and include a certified court order that identifies the name on the current birth certificate and has an original court certification stamp and seal. A foreign court order must include a certified English translation. The fee is $26, which includes one certified copy of the amended record; additional certified copies are $31 each. <Src href={S.birth} label={d} /> For a public California marriage record, the Department of Public Health issues a new certificate based on the court order; confidential marriage records are updated through the county. <Src href={S.upd} label={d} /></p>
+<p>If the foreign office will accept your existing birth certificate together with proof of the name change, ask it whether an amendment is necessary before paying for one. See <a href="/birth-certificate-apostille/">birth certificate apostille</a>.</p>
+
+<h2>Separate affidavits and translations</h2>
+<p>If the recipient also asks for your own sworn statement listing your previous names, that private statement is a different document from the court record. Check whether the apostille office accepts online notarization in <a href="/online-notarization-for-apostille/">online notarization for apostilles</a> before booking with <Aff id="notarize" href="https://app.proof.com/referral?campaign=813d4b9c-eab9-4604-8f1b-99eb28ff49b8" text="Notarize (Proof)" />, <Aff id="bluenotary" href="https://app.bluenotary.us/business/register?referralCode=ve5sumc1gl" text="BlueNotary" />, <Aff id="notarylive" href="https://notarylive.com#atlasguides" text="NotaryLive" /> or <Aff id="onenotary" href="https://app.onenotary.us/acts/no_account/90d3b880-df41-415a-9361-12f3585e1b35" text="OneNotary" />. To prepare the statement as a PDF, you can use <Aff id="dochub" href="https://dochub.sjv.io/c/8280160/1615320/18108" text="DocHub" />; the notarization still has to be completed separately.</p>
+<p>When ordering a translation, provide both the former and current records so the translator can reproduce each name. If the recipient accepts a certified translation, <Aff id="official-translations" href="https://officialtranslations.com/partners/apostillesteps" text="Official Translations" /> provides certified document translations. See <a href="/translation-apostille/">translations and apostilles</a>.</p>
+
+  <HelpCTA federal={true} />
+
+  <p>Related: <a href="/court-documents-apostille/">court documents apostille</a>, <a href="/marriage-certificate-apostille/">marriage certificate apostille</a>, <a href="/divorce-decree-apostille/">divorce decree apostille</a>, <a href="/birth-certificate-apostille/">birth certificate apostille</a>, <a href="/diploma-transcript-apostille/">diploma and transcript apostille</a>, <a href="/apostille-vs-authentication/">apostille versus authentication</a>, and <a href="/">Apostille Atlas home</a>.</p>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.mar} target="_blank" rel="noopener">California Courts: Change your name when you get married</a></li>
+    <li><a href={S.txd} target="_blank" rel="noopener">Texas State Law Library: Divorce and name changes</a></li>
+    <li><a href={S.dec} target="_blank" rel="noopener">California Courts: Get your name change decree</a></li>
+    <li><a href={S.hu} target="_blank" rel="noopener">HCCH: United States competent authorities</a></li>
+    <li><a href={S.tx} target="_blank" rel="noopener">Texas Secretary of State: Request an Apostille</a></li>
+    <li><a href={S.birth} target="_blank" rel="noopener">California Department of Public Health: VS 23 Birth application</a></li>
+    <li><a href={S.h} target="_blank" rel="noopener">HCCH: full text of the Apostille Convention</a></li>
+    <li><a href={S.ny} target="_blank" rel="noopener">New York Department of State: Apostille or Certificate of Authentication</a></li>
+    <li><a href={S.txvs} target="_blank" rel="noopener">Texas Department of State Health Services: Records for foreign governments</a></li>
+    <li><a href={S.ca} target="_blank" rel="noopener">California Secretary of State: Request an Apostille</a></li>
+    <li><a href={S.cafaq} target="_blank" rel="noopener">California Secretary of State: Apostille frequently asked questions</a></li>
+    <li><a href={S.or} target="_blank" rel="noopener">Oregon Secretary of State: Authenticating documents FAQ</a></li>
+    <li><a href={S.va} target="_blank" rel="noopener">Virginia Secretary of the Commonwealth: Types of documents</a></li>
+    <li><a href={S.co} target="_blank" rel="noopener">Colorado Secretary of State: General apostille information</a></li>
+    <li><a href={S.ct} target="_blank" rel="noopener">Connecticut Secretary of the State: Authentication of Documents and the Apostille</a></li>
+    <li><a href={S.upd} target="_blank" rel="noopener">California Courts: Update your identity documents</a></li>
+  </ul>
+  <p class="meta">All sources checked January 1, 2027.</p>
+</Base>

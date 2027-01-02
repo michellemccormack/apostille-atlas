@@ -1,0 +1,95 @@
+---
+import Aff from '../components/Aff.astro';
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = "Apostille for probate letters and letters testamentary";
+const description = "How an executor or administrator gets a court-certified copy of probate letters, letters testamentary or letters of administration apostilled for a foreign estate. Checked January 1, 2027.";
+const S = {
+  h: "https://www.hcch.net/en/instruments/conventions/full-text/?cid=41",
+  ct: "https://portal.ct.gov/sots/legislative-services/authentication-of-documents-and-the-apostille",
+  pa: "https://www.pa.gov/agencies/dos/programs/document-certification",
+  al: "https://www.sos.alabama.gov/administrative-services/authentications",
+  cap: "https://selfhelp.courts.ca.gov/probate",
+  de: "https://www.courts.ca.gov/documents/de150.pdf",
+  tx: "https://www.sos.texas.gov/notary-and-apostille/request-an-apostille",
+  small: "https://selfhelp.courts.ca.gov/probate/small-estate",
+  txvs: "https://www.dshs.texas.gov/vs/birth/apostille.aspx",
+  ca: "https://www.sos.ca.gov/notary/request-apostille",
+  erie: "https://www4.erie.gov/clerk/apostilles",
+  ny: "https://dos.ny.gov/apostille-certificate-authentication",
+  nc: "https://www.sosnc.gov/divisions/authentications/Apostille_Certificates",
+  dau: "https://www.dauphincounty.gov/docs/default-source/wills/online-forms/probate-estates/Request-for-Short-Certificate---2022-Update.pdf",
+  va: "https://www.commonwealth.virginia.gov/official-documents/authentications/types-of-documents/",
+  cafaq: "https://www.sos.ca.gov/notary/apostille-faqs/",
+};
+const d = 'Jan 1, 2027';
+---
+<Base title={title} description={description} updated="2027-01-01">
+  <h1>{title}</h1>
+<div class="answer"><p><strong>Short answer:</strong> Get a freshly certified copy of your letters from the probate court that appointed you, and send it to the apostille office in that state. The Hague Apostille Convention covers documents issued by courts and court clerks. <Src href={S.h} label={d} /> Check the signature before you leave the courthouse: Connecticut accepts assistant clerks of its Probate Courts, Pennsylvania requires the clerk in charge of a county office, and Alabama accepts signatures of currently commissioned probate judges. <Src href={S.ct} label={d} /> <Src href={S.pa} label={d} /> <Src href={S.al} label={d} /></p></div>
+
+<h2>Letters, wills and small estate affidavits</h2>
+<p>Probate letters show that a court appointed you to act for an estate. In California, a judge appoints a personal representative, who collects the deceased person’s property, pays debts and distributes what remains. <Src href={S.cap} label={d} /> California’s mandatory form DE-150 is used for letters testamentary, letters of administration, letters of administration with will annexed, and special administration. <Src href={S.de} label={d} /></p>
+<div class="tablewrap"><table>
+<thead><tr><th>Document</th><th>What it shows or how it is prepared</th></tr></thead>
+<tbody>
+<tr><td>Letters testamentary or of administration</td><td>The court’s appointment of the personal representative. Ask the clerk for a certified copy with the seal. <Src href={S.de} label={d} /></td></tr>
+<tr><td>Probated will</td><td>The will admitted to probate. Texas treats probated wills as recordable documents that a notary cannot certify. <Src href={S.tx} label={d} /></td></tr>
+<tr><td>Small estate affidavit</td><td>A statement signed by heirs, used in California to collect certain personal property. Institutions may ask for the affidavit to be notarized. <Src href={S.small} label={d} /></td></tr>
+<tr><td>Death certificate</td><td>The vital record of the death. Texas lists settling an estate among the situations in which a death certificate apostille may be needed. <Src href={S.txvs} label={d} /></td></tr>
+</tbody></table></div>
+<p>Ask the bank, registry or lawyer abroad exactly which of these documents it needs and how recently each certified copy must have been issued. A bank that asks for letters is asking for the court’s certificate of appointment; California Courts explains how a small estate affidavit differs from letters. <Src href={S.small} label={d} /></p>
+
+<h2>What to check on a certified copy of letters</h2>
+<p>On California form DE-150, the clerk certifies that the copy is correct and that the letters have not been revoked, annulled or set aside and are still in full force and effect. The form also records limits on the representative’s authority, and special administration letters have a field for an expiration date. <Src href={S.de} label={d} /> Compare the name of the deceased person, the names of all representatives and those limits with what the foreign institution expects. Include every page of the certified letters when you submit them.</p>
+<p>If the foreign institution needs documents in more than one place, count how many authenticated sets you need before ordering certified copies, because the apostille is attached to the document or to an additional page. <Src href={S.h} label={d} /></p>
+
+<h2>Who must sign probate records, by state</h2>
+<div class="tablewrap"><table>
+<thead><tr><th>State</th><th>Certification requirement</th><th>Apostille fee</th></tr></thead>
+<tbody>
+<tr><td><a href="/alabama-apostille/">Alabama</a></td><td>An apostille can be attached to a document bearing the official signature and seal of a currently commissioned probate judge, a notary public or the current State Registrar. For a certification (used for non-Hague countries), Alabama lists a probate judge, circuit clerk or the current State Registrar, and notarized documents also need county authentication. Every death certificate must bear the current State Registrar’s signature. <Src href={S.al} label={d} /></td><td>$5 per document <Src href={S.al} label={d} /></td></tr>
+<tr><td><a href="/california-apostille/">California</a></td><td>Submit the court-certified letters. The Secretary of State does not accept photocopies. Mail the document with a cover sheet naming the destination country, payment and a return envelope to the Notary Public Section, P.O. Box 942877, Sacramento, CA 94277–0001. <Src href={S.ca} label={d} /></td><td>$20 per apostille <Src href={S.ca} label={d} /></td></tr>
+<tr><td><a href="/connecticut-apostille/">Connecticut</a></td><td>Clerks and assistant clerks of the Probate Courts are among the officials whose signatures are accepted. Documents must have been certified within the last 10 years. Order online, then mail paper documents with the order receipt. Regular orders are processed within 5–7 business days after receipt. <Src href={S.ct} label={d} /></td><td>—</td></tr>
+<tr><td><a href="/new-york-apostille/">New York</a></td><td>Documents not signed by an official whose signature the state holds need an intermediate certification. Erie County Clerk charges $3 for a county authentication of a public official’s or notary’s signature, available from the county clerk holding that signature. Ask the surrogate’s court whether your letters need this step. <Src href={S.erie} label={d} /> <Src href={S.ny} label={d} /></td><td>$10 per document <Src href={S.ny} label={d} /></td></tr>
+<tr><td><a href="/north-carolina-apostille/">North Carolina</a></td><td>Documents from the Clerk of Superior Courts do not need to be notarized. <Src href={S.nc} label={d} /></td><td>$10 per document <Src href={S.nc} label={d} /></td></tr>
+<tr><td><a href="/pennsylvania-apostille/">Pennsylvania</a></td><td>County documents must be originals signed by the clerk in charge of the county office. The state will not accept documents signed by an assistant or deputy clerk. <Src href={S.pa} label={d} /> Dauphin County Register of Wills charges $10 for each additional short certificate. <Src href={S.dau} label={d} /></td><td>$15 per document <Src href={S.pa} label={d} /></td></tr>
+<tr><td><a href="/texas-apostille/">Texas</a></td><td>Probated wills and judgments are recordable documents and cannot be notarized. The office guarantees apostilles only for government documents issued less than five years ago. <Src href={S.tx} label={d} /></td><td>$15 per document <Src href={S.tx} label={d} /></td></tr>
+<tr><td><a href="/virginia-apostille/">Virginia</a></td><td>Circuit court records must have been issued within the past 12 months and should have a Certification of Official Record/Triple Seal. <Src href={S.va} label={d} /></td><td>—</td></tr>
+</tbody></table></div>
+<p>For other states, use <a href="/which-apostille-office/">which apostille office do I need?</a> If you are also sending a death certificate, check its signature requirements separately. In New York, for example, a death certificate from a local official needs county clerk certification first. <Src href={S.ny} label={d} /> See <a href="/death-certificate-apostille/">death certificate apostille</a>.</p>
+
+<h2>If there are no probate letters</h2>
+<p>Some California estates use a small estate affidavit for personal property instead. The affidavit cannot be used until at least 40 days after the death, and if other people are entitled to inherit the property, they must also sign. California law does not require this affidavit to be notarized, but many institutions ask for notarization. <Src href={S.small} label={d} /> If a foreign institution will accept a notarized affidavit, have it notarized before requesting the apostille. <Src href={S.ca} label={d} /> An apostille on a notarized affidavit certifies the notary’s signature; it does not turn the affidavit into a court appointment. <Src href={S.h} label={d} /></p>
+
+<h2>Sending the documents abroad or hiring someone there</h2>
+<p>In California, any individual can request an apostille in person for someone else, whether or not they are related to the person named in the document. <Src href={S.cafaq} label={d} /> Alabama will send finished documents directly to a third party if you enclose a pre-addressed, prepaid carrier envelope. <Src href={S.al} label={d} /></p>
+<p>If you authorize a lawyer abroad to handle the estate, that lawyer may ask for a separate notarized power of attorney. Confirm with the lawyer and your state’s apostille office whether an online notarization will be accepted; see <a href="/online-notarization-for-apostille/">online notarization for apostilles</a>. Online notary services include <Aff id="notarize" href="https://app.proof.com/referral?campaign=813d4b9c-eab9-4604-8f1b-99eb28ff49b8" text="Notarize (Proof)" />, <Aff id="bluenotary" href="https://app.bluenotary.us/business/register?referralCode=ve5sumc1gl" text="BlueNotary" />, <Aff id="notarylive" href="https://notarylive.com#atlasguides" text="NotaryLive" /> or <Aff id="onenotary" href="https://app.onenotary.us/acts/no_account/90d3b880-df41-415a-9361-12f3585e1b35" text="OneNotary" />. You can fill in a private affidavit or power of attorney PDF with <Aff id="dochub" href="https://dochub.sjv.io/c/8280160/1615320/18108" text="DocHub" /> before notarization. See also <a href="/power-of-attorney-apostille/">power of attorney apostille</a>.</p>
+<p>Ask the foreign institution whether it requires a sworn translator. If it accepts a standard certified translation of the letters and apostille, <Aff id="official-translations" href="https://officialtranslations.com/partners/apostillesteps" text="Official Translations" /> provides certified document translations. See <a href="/translation-apostille/">translations and apostilles</a>.</p>
+
+  <HelpCTA federal={true} />
+
+  <p>Related: <a href="/will-trust-apostille/">will and trust apostille</a>, <a href="/court-documents-apostille/">court documents apostille</a>, <a href="/death-certificate-apostille/">death certificate apostille</a>, <a href="/certificate-of-incumbency-apostille/">certificate of incumbency</a>, <a href="/apostille-vs-authentication/">apostille versus authentication</a>, <a href="/name-change-documents-apostille/">name change documents apostille</a>, and <a href="/">Apostille Atlas home</a>.</p>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.h} target="_blank" rel="noopener">HCCH: full text of the Apostille Convention</a></li>
+    <li><a href={S.ct} target="_blank" rel="noopener">Connecticut Secretary of the State: Authentication of Documents and the Apostille</a></li>
+    <li><a href={S.pa} target="_blank" rel="noopener">Pennsylvania Department of State: Document Certification</a></li>
+    <li><a href={S.al} target="_blank" rel="noopener">Alabama Secretary of State: Authentications</a></li>
+    <li><a href={S.cap} target="_blank" rel="noopener">California Courts: Guide to property after someone dies</a></li>
+    <li><a href={S.de} target="_blank" rel="noopener">California Courts: Form DE-150, Letters</a></li>
+    <li><a href={S.tx} target="_blank" rel="noopener">Texas Secretary of State: Request an Apostille</a></li>
+    <li><a href={S.small} target="_blank" rel="noopener">California Courts: Small estate affidavit to transfer personal property</a></li>
+    <li><a href={S.txvs} target="_blank" rel="noopener">Texas Department of State Health Services: Records for foreign governments</a></li>
+    <li><a href={S.ca} target="_blank" rel="noopener">California Secretary of State: Request an Apostille</a></li>
+    <li><a href={S.erie} target="_blank" rel="noopener">Erie County Clerk: Apostilles</a></li>
+    <li><a href={S.ny} target="_blank" rel="noopener">New York Department of State: Apostille or Certificate of Authentication</a></li>
+    <li><a href={S.nc} target="_blank" rel="noopener">North Carolina Secretary of State: Apostille certificates</a></li>
+    <li><a href={S.dau} target="_blank" rel="noopener">Dauphin County Register of Wills: Request for additional short certificates</a></li>
+    <li><a href={S.va} target="_blank" rel="noopener">Virginia Secretary of the Commonwealth: Types of documents</a></li>
+    <li><a href={S.cafaq} target="_blank" rel="noopener">California Secretary of State: Apostille frequently asked questions</a></li>
+  </ul>
+  <p class="meta">All sources checked January 1, 2027.</p>
+</Base>

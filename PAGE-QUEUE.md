@@ -265,6 +265,14 @@ December 31, 2026 — nightly run (Search Console check first: all 14 pages from
 - [x] Sending a U.S. document to Indonesia (/apostille-for-indonesia/): Indonesia’s rule since June 2022, the customs and export exception, and consular powers of attorney for Indonesian citizens.
 - Skipped Dec 31 nightly run (left queued): Illinois (official sites timed out or failed), Ohio and New Hampshire (official pages returned 403; the readable Ohio overview still gives no fee, address or submission steps), federal documents, FBI background check and naturalization (travel.state.gov, state.gov and fbi.gov refused access or timed out; only Form DS-4194, whose listed expiration date is December 31, 2026, loaded), Houston and Dallas (no matching Search Console queries), driver's license copy (overlap with passport copy page), Hawaii vital records and same-day apostilles (conditional or overlapping items).
 
+January 1, 2027 (Search Console check first: of 30 recent pages from Dec 28-31 inspected, 7 are "Submitted and indexed" (all 3 from Dec 28, all 3 from Dec 29 and Hong Kong from Dec 30); 4 Dec 30 pages are "Discovered - currently not indexed", 3 Dec 30 pages and all 16 Dec 31 pages are "URL is unknown to Google"; 0 "Crawled - currently not indexed". Indexed share is 7 of 30 (23.3%, below 90%), so the night was capped at 3 pages.):
+
+- [x] Name change documents apostille (/name-change-documents-apostille/)
+- [x] Probate letters apostille (/probate-letters-apostille/)
+- [x] IRS Form 6166 apostille (/irs-form-6166-apostille/)
+
+- Skipped Jan 1 (left queued): Illinois (official site did not respond), Ohio and New Hampshire (official pages returned 403), federal documents, FBI background check and naturalization (travel.state.gov and fbi.gov returned 403; the available DS-4194 form lists an expiration date of December 31, 2026), Houston and Dallas (no matching Search Console queries), driver's license copy (overlap with passport copy page), Hawaii vital records and same-day apostilles (conditional or overlapping items), New York City apostille office idea (the existing New York apostille page already covers 123 William Street). Updates to existing pages and the two provider-comparison items were left queued as in previous runs.
+
 ## Queued (next first)
 
 ### Buyer-intent first (added 2026-12-07)
@@ -422,9 +430,9 @@ Approved programs (src/components/Aff.astro): Notarize/Proof (notarize), BlueNot
 - [x] (Shipped Dec 31 nightly run as /apostille-for-bahamas/) Apostille for a U.S. document going to The Bahamas (added Dec 31)
 - [x] (Shipped Dec 31 nightly run as /apostille-for-moldova/) Apostille for a U.S. document going to Moldova (added Dec 31)
 - [x] (Shipped Dec 31 nightly run as /apostille-for-indonesia/) Apostille for a U.S. document going to Indonesia (added Dec 31)
-- [ ] Name change documents apostille: court-ordered name changes, marriage name changes and the record needed to connect different names (official state vital records and court pages) (added Dec 31)
-- [ ] Probate letters and letters testamentary apostille: court-certified letters used for foreign estates (official state court and Secretary of State pages) (added Dec 31)
-- [ ] Apostille on a U.S. tax certificate or IRS residency certificate for use abroad (official IRS and U.S. Department of State pages) (added Dec 31)
+- [x] (Shipped Jan 1, 2027 as /name-change-documents-apostille/) Name change documents apostille: court-ordered name changes, marriage name changes and the record needed to connect different names (official state vital records and court pages) (added Dec 31)
+- [x] (Shipped Jan 1, 2027 as /probate-letters-apostille/) Probate letters and letters testamentary apostille: court-certified letters used for foreign estates (official state court and Secretary of State pages) (added Dec 31)
+- [x] (Shipped Jan 1, 2027 as /irs-form-6166-apostille/) Apostille on a U.S. tax certificate or IRS residency certificate for use abroad (official IRS and U.S. Department of State pages) (added Dec 31)
 - [ ] Apostille requested on behalf of someone else: couriers, relatives and authorization requirements (official state apostille pages) (added Dec 31)
 - [ ] Rejected apostille requests: fees, refunds and resubmitting corrected documents (official state pages) (added Dec 31)
 - [ ] Apostille for a document signed by someone who reads only another language: notary rules for foreign-language documents and interpreters (official notary handbooks) (added Dec 31)

@@ -1,0 +1,76 @@
+---
+import Aff from '../components/Aff.astro';
+import Base from '../layouts/Base.astro';
+import HelpCTA from '../components/HelpCTA.astro';
+import Src from '../components/Src.astro';
+const title = "Apostille for IRS Form 6166, the U.S. tax residency certificate";
+const description = "How to request IRS Form 6166 with Form 8802, current user fees, and when to send the federal residency certificate to the U.S. Department of State for an apostille. Checked January 1, 2027.";
+const S = {
+  hu: "https://www.hcch.net/index.cfm?act=authorities.details&aid=353",
+  irs: "https://www.irs.gov/individuals/international-taxpayers/form-6166-certification-of-us-tax-residency",
+  i88: "https://www.irs.gov/instructions/i8802",
+  about: "https://www.irs.gov/forms-pubs/about-form-8802",
+  h: "https://www.hcch.net/en/instruments/conventions/full-text/?cid=41",
+  add: "https://www.irs.gov/individuals/international-taxpayers/form-8802-application-for-united-states-residency-certification-additional-certification-requests",
+  wa: "https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page",
+  erie: "https://www4.erie.gov/clerk/apostilles",
+};
+const d = 'Jan 1, 2027';
+---
+<Base title={title} description={description} updated="2027-01-01">
+  <h1>{title}</h1>
+<div class="answer"><p><strong>Short answer:</strong> IRS Form 6166 is a federal document. If the foreign recipient requires an apostille, it comes from the U.S. Department of State’s Office of Authentications, which issues apostilles for documents of U.S. federal agencies. <Src href={S.hu} label={d} /> First ask the recipient whether it needs an apostille at all, then obtain Form 6166 from the IRS by filing Form 8802 and paying the IRS user fee. <Src href={S.irs} label={d} /></p></div>
+
+<h2>What Form 6166 certifies</h2>
+<p>Form 6166 is a computer-generated letter on U.S. Department of the Treasury stationery with the facsimile signature of the Field Director, Philadelphia Accounts Management Center. It certifies U.S. residency for tax purposes for the certification year requested. <Src href={S.i88} label={d} /> It is used to claim income tax treaty benefits, and it can also support a request for an exemption from a foreign value-added tax. <Src href={S.irs} label={d} /></p>
+<p>Form 6166 is not proof that you paid U.S. taxes. The IRS says you cannot use it to substantiate payment of U.S. taxes when claiming a foreign tax credit. <Src href={S.about} label={d} /> If the recipient asked for a tax return, a transcript or proof of tax payment, confirm whether Form 6166 is the right document before applying.</p>
+
+<h2>Does the recipient require an apostille?</h2>
+<p>Under the Hague Apostille Convention, an apostille cannot be required when the laws, regulations or practice of the receiving country, or an agreement between the countries, have removed or simplified that formality. <Src href={S.h} label={d} /> Ask the foreign tax authority, bank or other recipient whether it needs an apostille and whether a scan is acceptable.</p>
+<p>Indonesia is one example of a country-specific arrangement. The IRS says Indonesian authorities have announced that the U.S. competent authority does not need to sign and stamp Indonesian Forms DGT-1 or DGT-2 for residency purposes; Form 6166 replaces part of those forms. <Src href={S.irs} label={d} /></p>
+<p>If a foreign country sent you its own claim form, you can include it with Form 8802. The IRS will return that foreign form without processing it if it has no agreement with that country to process such forms. <Src href={S.i88} label={d} /></p>
+
+<h2>Fees and forms</h2>
+<div class="tablewrap"><table>
+<thead><tr><th>Step</th><th>Agency</th><th>Fee</th><th>Timing</th></tr></thead>
+<tbody>
+<tr><td>Apply for Form 6166 using Form 8802</td><td>Internal Revenue Service</td><td>$105 per application for an individual; $230 for a non-individual applicant, under the fees effective October 1, 2026. The fee is nonrefundable. <Src href={S.i88} label={d} /></td><td>Mail the application at least 45 days before you need Form 6166. <Src href={S.i88} label={d} /></td></tr>
+<tr><td>Apostille or authentication, if required</td><td>U.S. Department of State, Office of Authentications</td><td>—</td><td>—</td></tr>
+</tbody></table></div>
+<p>The IRS charges by application, not by the number of certifications. One individual application costs $105 regardless of how many countries or tax years it covers. The IRS encourages applicants to put all their Form 6166 requests on a single Form 8802, with separate applications for individual and non-individual applicants. <Src href={S.i88} label={d} /> Decide how many letters you need when you apply: a later request on a separate Form 8802 requires another user fee. <Src href={S.i88} label={d} /></p>
+
+<h2>How to apply to the IRS</h2>
+<ol>
+<li><strong>Check the timing.</strong> The IRS says to apply at least 45 days ahead and will contact you after 30 days if processing is delayed. It will not accept an application for a current-year certification postmarked before December 1 of the previous year. Add time for the apostille and for shipping if you need both. <Src href={S.i88} label={d} /></li>
+<li><strong>Complete and sign Form 8802.</strong> The form must be signed and dated by someone authorized to sign it. <Src href={S.irs} label={d} /> You must state the purpose of the certification, or the IRS will return the application. List the countries and the total number of certifications you want. <Src href={S.i88} label={d} /></li>
+<li><strong>Pay and submit the application separately.</strong> If you pay through Pay.gov, you upload a copy of Form 8802 during payment, but that upload is not processed as your application. You must still mail or fax the complete application. <Src href={S.add} label={d} /></li>
+<li><strong>Use the right address.</strong> Mail Form 8802 and attachments to Department of the Treasury, Internal Revenue Service, Philadelphia, PA 19255-0625. Private delivery services use Internal Revenue Service, 2970 Market Street, BLN# 3-E08.123, Philadelphia, PA 19104-5016. Fax is available only if you paid electronically. <Src href={S.add} label={d} /></li>
+</ol>
+<p>You may appoint a third party to submit Form 8802 for you, and the IRS may require additional forms authorizing it to deal with that person. <Src href={S.irs} label={d} /></p>
+
+<h2>Requesting the federal apostille</h2>
+<p>State offices do not apostille federal documents; Washington’s Secretary of State, for example, says federally issued documents must go to the U.S. Department of State. <Src href={S.wa} label={d} /> Conversely, the U.S. Department of State does not issue apostilles for state-issued documents, so a tax certificate issued by a state belongs with that state’s apostille authority. <Src href={S.erie} label={d} /> <Src href={S.hu} label={d} /></p>
+<p>Check the current federal request form, fee, mailing instructions and processing times with the <a href="https://travel.state.gov/en/replace-certify/authenticate-documents/apostille-certificate.html" target="_blank" rel="noopener">U.S. Department of State</a> before mailing. If the destination country is not a party to the Hague Apostille Convention, the document may need an authentication certificate and further legalization; see <a href="/non-hague-embassy-legalization/">non-Hague embassy legalization</a>.</p>
+<p>The apostille certifies only the signature, the signer’s capacity and any seal; it does not certify the tax treatment of your income. <Src href={S.h} label={d} /> See <a href="/how-to-verify-an-apostille/">how to verify an apostille</a>.</p>
+
+<h2>Needing another letter or a translation</h2>
+<p>If you have already been approved and your tax information has not changed, you can make an additional request for Form 6166, including for a country not listed on the earlier application. The additional request must be made within 12 months of the most recently issued Form 6166 for the same tax period, and the user fee applies again. <Src href={S.i88} label={d} /></p>
+<p>For help with a federal apostille, <Aff id="luro" href="https://www.lurodocs.com/r/apostille-steps" text="Luro Docs" /> is an independent service that handles Florida and federal apostilles. If the foreign recipient accepts a certified translation, <Aff id="official-translations" href="https://officialtranslations.com/partners/apostillesteps" text="Official Translations" /> provides certified document translations; see <a href="/translation-apostille/">translations and apostilles</a>. A separate private document, such as a power of attorney appointing a representative, may need notarization before a state apostille. If the foreign recipient and the relevant state accept online notarization, options include <Aff id="notarize" href="https://app.proof.com/referral?campaign=813d4b9c-eab9-4604-8f1b-99eb28ff49b8" text="Notarize (Proof)" />, <Aff id="bluenotary" href="https://app.bluenotary.us/business/register?referralCode=ve5sumc1gl" text="BlueNotary" />, <Aff id="notarylive" href="https://notarylive.com#atlasguides" text="NotaryLive" /> or <Aff id="onenotary" href="https://app.onenotary.us/acts/no_account/90d3b880-df41-415a-9361-12f3585e1b35" text="OneNotary" />; see <a href="/online-notarization-for-apostille/">online notarization for apostilles</a>.</p>
+
+  <HelpCTA federal={true} />
+
+  <p>Related: <a href="/apostille-vs-authentication/">apostille versus authentication</a>, <a href="/corporate-documents-apostille/">corporate documents apostille</a>, <a href="/bank-letter-apostille/">bank letter apostille</a>, <a href="/which-apostille-office/">which apostille office do I need?</a>, <a href="/non-hague-embassy-legalization/">non-Hague embassy legalization</a>, and <a href="/">Apostille Atlas home</a>.</p>
+
+  <h2>Official sources</h2>
+  <ul>
+    <li><a href={S.hu} target="_blank" rel="noopener">HCCH: United States competent authorities</a></li>
+    <li><a href={S.irs} target="_blank" rel="noopener">IRS: Form 6166 – Certification of U.S. tax residency</a></li>
+    <li><a href={S.i88} target="_blank" rel="noopener">IRS: Instructions for Form 8802 (10/2026)</a></li>
+    <li><a href={S.about} target="_blank" rel="noopener">IRS: About Form 8802</a></li>
+    <li><a href={S.h} target="_blank" rel="noopener">HCCH: full text of the Apostille Convention</a></li>
+    <li><a href={S.add} target="_blank" rel="noopener">IRS: Form 8802 additional certification requests, payment and mailing addresses</a></li>
+    <li><a href={S.wa} target="_blank" rel="noopener">Washington Secretary of State: Apostilles</a></li>
+    <li><a href={S.erie} target="_blank" rel="noopener">Erie County Clerk: Apostilles</a></li>
+  </ul>
+  <p class="meta">All sources checked January 1, 2027.</p>
+</Base>
